@@ -79,7 +79,7 @@
 - [ڤيدا ريزيدنس Vida Residence](https://imoo-real-estate.github.io/imoo-website/p/vida-residence/): شقق في حدائق أكتوبر
 - [سيفن ريزيدنس Seven Residence](https://imoo-real-estate.github.io/imoo-website/p/seven-residence/): شقق في حدائق أكتوبر
 - [ويسترا Westra](https://imoo-real-estate.github.io/imoo-website/p/westra/): شقق في حدائق أكتوبر
-- [أستوريا بارك Astoria Park](https://imoo-real-estate.github.io/imoo-website/p/astoria-park/): شقق في حدائق أكتوبر
+- [أستوريا بارك Astoria Park](https://imoo-real-estate.github.io/imoo-website/p/astoria-park/): شقق وفيلات في حدائق أكتوبر
 - [فيوري Fiory](https://imoo-real-estate.github.io/imoo-website/p/fiory/): شقق في حدائق أكتوبر
 - [أزها الساحل Azha North Coast](https://imoo-real-estate.github.io/imoo-website/p/azha-north-coast/): شاليهات وفيلات في الساحل الشمالي
 - [مارينا 8 Marina 8](https://imoo-real-estate.github.io/imoo-website/p/marina-8/): شاليهات وفيلات في الساحل الشمالي
@@ -140,4 +140,5 @@
 - [فويا ](https://imoo-real-estate.github.io/imoo-website/d/dev-cd1ec7bc/)
 - [حربي جروب ](https://imoo-real-estate.github.io/imoo-website/d/dev-48260e59/)
 - [كاستوريا للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-23ab7cfb/)
+- [إيرا للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-3093d3d5/)
 - [زهور للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-50569a1b/)
