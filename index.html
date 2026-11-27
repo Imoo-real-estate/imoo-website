@@ -266,7 +266,7 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 <div class="wrap">
 <h2>قارن بين المشاريع قبل ما تقرر</h2>
 <p class="lead">سعر المتر، المقدم، القسط السنوي، ميعاد الاستلام. علّم على "ضيف للمقارنة" في أي مشروع، وهتلاقي المقارنة هنا مع رأي المستشار الذكي.</p>
-<div class="tbl" id="ctbl"><div class="empty">لسه ماختارتش مشاريع للمقارنة.</div></div>
+<div class="tbl" id="ctbl"><div class="empty">لسه ماختارتش مشاريع للمقارنة.<br><a class="btn btn-p" style="margin-top:12px" href="#all-projects">اختار مشاريع للمقارنة</a></div></div>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn btn-p hide" id="cmpai" type="button">إيه الأنسب ليا؟ اسأل المستشار</button><button class="btn btn-o hide" id="cmpclr" type="button">امسح المقارنة</button></div>
 <div class="ai-note hide" id="cmpnote" style="margin-top:14px;color:var(--ink);background:var(--card);border-color:var(--line)"></div>
 </div>
@@ -450,7 +450,10 @@ $('#mf').addEventListener('submit', async e => {
 });
 
 /* ---- المشاريع ---- */
-const cmp = new Set();
+const CK = 'imoo_cmp';
+const loadCmp = () => { try { return JSON.parse(localStorage.getItem(CK) || '[]').filter(id => P.some(p => p.id === id)).slice(0, 3); } catch (x) { return []; } };
+const cmp = new Set(loadCmp());
+addEventListener('pageshow', () => { const s = loadCmp(); if (s.join() !== [...cmp].join()) { cmp.clear(); s.forEach(x => cmp.add(x)); renderGrid(); renderCmp(); } });
 let city = 'الكل';
 $('#fbar').innerHTML = ['الكل', ...cities].map(c => `<button type="button" class="chip" aria-pressed="${c === 'الكل'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
 $('#fbar').addEventListener('click', e => {
@@ -554,12 +557,13 @@ $('#gal').addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key 
 
 /* ---- المقارنة ---- */
 function renderCmp() {
+  try { localStorage.setItem(CK, JSON.stringify([...cmp])); } catch (x) {}
   renderBar();
   const ps = [...cmp].map(id => P.find(p => p.id === id));
   $('#cmpai').classList.toggle('hide', ps.length < 2);
   $('#cmpclr').classList.toggle('hide', !ps.length);
   $('#cmpnote').classList.add('hide');
-  if (!ps.length) { $('#ctbl').innerHTML = '<div class="empty">لسه ماختارتش مشاريع للمقارنة.</div>'; return; }
+  if (!ps.length) { $('#ctbl').innerHTML = '<div class="empty">لسه ماختارتش مشاريع للمقارنة.<br><a class="btn btn-p" style="margin-top:12px" href="#all-projects">اختار مشاريع للمقارنة</a></div>'; return; }
   const rows = [['المطور', p => p.developer || '—'], ['المنطقة', p => p.city], ['المساحات', p => areaL(p) || '—'], ['السعر', p => p.priceFrom ? 'يبدأ من ' + fmt(p.priceFrom) + ' مليون' : priceL(p)], ['المقدم', p => downL(p) + (total(p) && !p.downAmount ? ' (≈ ' + fmt(needDpOf(p)) + ' م)' : '')], ['القسط السنوي التقريبي', p => total(p) ? fmt((total(p) - needDpOf(p)) / p.years) + ' م' : 'عند التواصل'], ['مدة التقسيط', p => p.years + ' سنين'], ['الاستلام', p => p.delivery || 'عند التواصل'], ['أنواع الوحدات', p => p.types.join('، ')], ['الغرض', p => p.purposes.join('، ')], ['أهم مميزات', p => p.highlights.join('، ')]];
   $('#ctbl').innerHTML = `<table><thead><tr><th></th>${ps.map(p => `<th>${esc(p.name)}</th>`).join('')}</tr></thead><tbody>${rows.map(([k, f]) => `<tr><th>${k}</th>${ps.map(p => `<td>${esc(f(p))}</td>`).join('')}</tr>`).join('')}<tr><th></th>${ps.map(p => `<td><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، بقارن بين ' + ps.map(x => x.name).join(' و ') + ' وعايز رأيكم في ' + p.name + '.'))}"><svg class="i"><use href="#wa"/></svg>اسأل</a></td>`).join('')}</tr></tbody></table>`;
 }

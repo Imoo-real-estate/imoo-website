@@ -111,7 +111,7 @@ def logo_html(dv, cls='dlogo'):
 CSS = """:root{color-scheme:light}*{box-sizing:border-box;min-width:0}body{margin:0;font:17px/1.7 Tajawal,sans-serif;background:#F5F1EA;color:#1B1F27}
 header{background:#0F2340;padding:12px max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:12px}header img{height:38px;display:block}
 .wa{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;background:#1FA855;color:#fff;font-weight:700;text-decoration:none}
-.p{background:#D8C3A5;color:#0F2340}.o{background:none;border:1px solid #0F2340;color:#0F2340}main{max-width:960px;margin:0 auto;padding:24px max(5vw,16px) 60px}
+.p{background:#D8C3A5;color:#0F2340}.o{background:#fff;border:1px solid #0F2340;color:#0F2340;cursor:pointer;font:700 16px Tajawal}main{max-width:960px;margin:0 auto;padding:24px max(5vw,16px) 60px}
 nav.bc{font-size:14px;color:#6b7280}nav.bc a{color:#9C7F57}h1{font-size:clamp(28px,4vw,40px);line-height:1.2;color:#0F2340;margin:10px 0 4px}.sub{color:#6b7280;margin:0}
 h2{color:#0F2340;font-size:23px;margin:0 0 10px}.box{background:#fff;border:1px solid #E4DCCF;border-radius:18px;padding:18px 20px;margin:18px 0}
 .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:18px 0}.gal img{flex:0 0 100%;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;scroll-snap-align:center;background:#0F2340}
@@ -132,6 +132,11 @@ HEAD = """<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><
 <script type="application/ld+json">{ld}</script><style>{css}</style></head><body>
 <header><a href="../../index.html"><img src="../../assets/IMOO-horizontal-white-transparent.svg" alt="IMOO Real Estate"></a><a class="wa" href="{wa}">واتساب</a></header><main>"""
 FOOT = """</main><footer>IMOO Real Estate — استشارات مجانية عشان تلاقي اللي بتدوّر عليه · <a href="https://wa.me/{phone}" dir="ltr">+{phone}</a></footer></body></html>"""
+CMPJS = """<script>{const K='imoo_cmp',b=document.querySelector('.js-cmp'),g=document.querySelector('.js-cmpgo'),id=b.dataset.id;
+const get=()=>{try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(x){return[]}},set=v=>{try{localStorage.setItem(K,JSON.stringify(v))}catch(x){}};
+const draw=()=>{const l=get(),on=l.includes(id);b.textContent=on?'✓ في قائمة المقارنة (اضغط للشيل)':(l.length>=3?'قائمة المقارنة مليانة (3)':'+ أضف للمقارنة');g.hidden=!l.length;g.textContent='قارن الآن ('+l.length+')';};
+b.onclick=()=>{let l=get();if(l.includes(id))l=l.filter(x=>x!==id);else if(l.length<3)l.push(id);else{location.href='../../index.html#compare';return}set(l);draw();};
+addEventListener('pageshow',draw);draw();}</script>"""
 waq = lambda msg: 'https://wa.me/%s?text=%s' % (C['WHATSAPP'], urllib.parse.quote(msg))
 bydev = {}
 for p in P:
@@ -177,6 +182,7 @@ for p in P:
                      ld=json.dumps(ld_p, ensure_ascii=False).replace('<', '\\u003c'), css=CSS, wa=e(wa))]
     h.append('<nav class="bc"><a href="../../index.html">الرئيسية</a> › <a href="../../index.html#all-projects">كل المشروعات</a> › %s</nav>' % e(name))
     h.append('<h1>%s %s</h1><p class="sub">%s · %s</p>' % (e(name), e(en), e(city), e(k)))
+    h.append('<div class="cta" style="margin:14px 0 0"><button type="button" class="wa o js-cmp" data-id="%s">+ أضف للمقارنة</button><a class="wa p js-cmpgo" href="../../index.html#compare" hidden>قارن الآن</a></div>' % e(p['id']))
     h.append(gallery_html(name, city, imgs))
     if dv:
         n = len(bydev[dv['slug']][1])
@@ -204,6 +210,7 @@ for p in P:
     h.append('<div class="cta"><a class="wa" href="%s">اسأل عن %s على واتساب</a><a class="wa p" href="../../index.html#contact">سيبلنا رقمك ونكلمك</a></div>' % (e(wa), e(name)))
     h.append('<section class="box"><h2>أسئلة عن %s</h2>%s</section>' % (e(name), ''.join('<h3 style="font-size:18px;margin:12px 0 4px">%s</h3><p style="margin:0">%s</p>' % (e(q), e(a)) for q, a in qa)))
     h.append('<p class="note">%sالأسعار وأنظمة السداد بتتغير، وبتتأكد مع المستشار حسب آخر قائمة من المطور.</p>' % (e('آخر تحديث للبيانات: ' + p['updatedAt'] + '. ') if p.get('updatedAt') else ''))
+    h.append(CMPJS)
     h.append(FOOT.format(phone=C['WHATSAPP']))
     os.makedirs(os.path.join(d, 'p', p['id']), exist_ok=True)
     open(os.path.join(d, 'p', p['id'], 'index.html'), 'w', encoding='utf-8').write('\n'.join(h))
