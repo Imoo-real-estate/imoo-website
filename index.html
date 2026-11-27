@@ -365,7 +365,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const fmt = n => (Math.round(n*10)/10).toLocaleString('ar-EG');
 const total = p => p.priceFrom || (p.areaFrom && p.ppm ? p.areaFrom * p.ppm / 1e6 : null);
 const priceL = p => p.priceFrom ? fmt(p.priceFrom) + ' م' : p.ppm ? 'متر ' + fmt(p.ppm / 1000) + ' ألف' : 'عند التواصل';
-const downL = p => p.downAmount ? fmt(p.downAmount / 1000) + ' ألف' : (p.downPct ?? '') + '%';
+const downL = p => p.downAmount ? fmt(p.downAmount / 1000) + ' ألف' : p.downPct != null ? p.downPct + '%' : '';
 const areaL = p => p.areaFrom ? 'من ' + p.areaFrom + ' م²' + (p.areaTo ? ' لحد ' + p.areaTo + ' م²' : '') : '';
 const needDpOf = p => p.downAmount ? p.downAmount / 1e6 : (total(p) || 0) * (p.downPct || 0) / 100;
 const okUrl = u => typeof u === 'string' && u.startsWith('https://');
@@ -459,7 +459,7 @@ $('#fbar').addEventListener('click', e => {
   if (location.hash !== '#all-projects') location.hash = 'all-projects';
 });
 types.forEach(tp => $('#ftype').insertAdjacentHTML('beforeend', `<option>${esc(tp)}</option>`));
-const FEATS = [['ready', 'استلام فوري', /استلام فوري|جاهز/], ['finished', 'متشطب', /متشطب|تشطيب كامل/], ['lagoon', 'لاجون وبحيرات', /لاجون|بحير/], ['sea', 'على البحر', /البحر|شاطئ/], ['pool', 'حمام سباحة', /سباحة/], ['club', 'كلوب هاوس ونادي', /كلوب|نادي صحي|نادي رياضي/], ['green', 'مساحات خضرا', /خضر|بارك|حديقة/], ['nopay', 'بدون مقدم', null], ['long', 'تقسيط 10 سنين+', null]];
+const FEATS = [['ready', 'استلام فوري', /استلام فوري|جاهز/], ['finished', 'متشطب', /متشطب|تشطيب كامل/], ['lagoon', 'لاجون وبحيرات', /لاجون|بحير/], ['sea', 'على البحر', /البحر|شاطئ/], ['pool', 'حمام سباحة', /سباحة/], ['club', 'كلوب هاوس ونادي', /كلوب|نادي صحي|نادي رياضي/], ['green', 'مساحات خضرا', /خضر|بارك|حديقة/], ['nopay', 'بدون مقدم', null]];
 const hasFeat = (p, k) => {
   if (k === 'nopay') return p.downPct === 0 ? true : null;
   if (k === 'long') return p.years >= 10 ? true : (p.years ? false : null);
@@ -522,7 +522,7 @@ function card(p) {
   <article class="pc"><div class="art">${art(p, P.indexOf(p))}${imgs(p)[0] ? `<img src="${esc(imgs(p)[0])}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="city">${esc(p.city)}</span>${imgs(p).length || vids(p).length ? `<div class="media">${imgs(p).length ? `<button type="button" data-gal="${esc(p.id)}">صور ${imgs(p).length}</button>` : ''}${vids(p).length ? `<button type="button" data-gal="${esc(p.id)}" data-v="1">▶ فيديو</button>` : ''}</div>` : ''}</div>
   <div class="body"><h3>${esc(p.name)} <span class="en" style="font-size:14px;color:var(--mute);font-weight:400">${esc(p.nameEn)}</span></h3>
   <div class="dev">${esc(p.developer || areaL(p) || '')}</div>
-  <div class="kv"><div>${p.priceFrom ? 'يبدأ من' : 'السعر'}<b>${esc(priceL(p))}</b></div><div>مقدم<b>${esc(downL(p))}</b></div><div>تقسيط<b>${p.years} سنين</b></div></div>
+  ${(() => { const c = [(p.priceFrom || p.ppm) && !p.sample ? `<div>${p.priceFrom ? 'يبدأ من' : 'السعر'}<b>${esc(priceL(p))}</b></div>` : '', downL(p) && !p.sample ? `<div>مقدم<b>${esc(downL(p))}</b></div>` : '', p.years && !p.sample ? `<div>تقسيط<b>${p.years} سنين</b></div>` : '', p.delivery && !p.sample ? `<div>التسليم<b>${p.delivery}</b></div>` : '', areaL(p) ? `<div>المساحات<b>${esc(areaL(p).replace('من ', ''))}</b></div>` : ''].filter(Boolean).slice(0, 3); return c.length ? `<div class="kv">${c.join('')}</div>` : ''; })()}
   <ul>${p.highlights.map(h => `<li>${esc(h)}</li>`).join('')}</ul>${p.updatedAt ? `<div class="upd">آخر تحديث للبيانات: ${esc(p.updatedAt)}</div>` : ''}
   <div class="act"><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، عايز أعرف تفاصيل وأسعار مشروع ' + p.name + ' (' + p.nameEn + ') في ' + p.city + '.'))}"><svg class="i"><use href="#wa"/></svg>اسأل عنه</a>
   <a class="btn btn-o btn-sm" href="p/${esc(p.id)}/index.html">التفاصيل</a>

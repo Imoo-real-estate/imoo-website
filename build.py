@@ -96,7 +96,6 @@ def feats(p):
     txt = ' '.join(p.get('highlights', []) + p.get('amenities', []))
     out = [lbl for k, lbl, rx in FEATS if k in p.get('features', []) or re.search(rx, txt) or (k == 'ready' and p.get('delivery') and p['delivery'] <= int(today[:4]))]
     if p.get('downPct') == 0: out.append('بدون مقدم')
-    if (p.get('years') or 0) >= 10: out.append('تقسيط 10 سنين أو أكتر')
     if p.get('tag') == 'commercial': out.append('مناسب للاستثمار والإيجار')
     return out
 def gallery_html(name, city, imgs):
@@ -123,6 +122,7 @@ h2{color:#0F2340;font-size:23px;margin:0 0 10px}.box{background:#fff;border:1px 
 ul{padding-inline-start:20px;margin:0}li{margin:4px 0}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:#0F2340;color:#D8C3A5;border-radius:999px;padding:6px 14px;font-size:15px}
 .map{border:0;width:100%;aspect-ratio:16/9;border-radius:14px;background:#E4DCCF}.cta{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}.note{font-size:14px;color:#6b7280}
 .plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}.plist a{display:block;background:#fff;border:1px solid #E4DCCF;border-radius:16px;padding:14px 16px;text-decoration:none;color:inherit}.plist b{color:#0F2340;display:block;font-size:18px}.plist span{color:#6b7280;font-size:15px}
+table.ut{border-collapse:collapse;width:100%;min-width:420px}.ut th,.ut td{padding:10px;border-bottom:1px solid #EEE7DC;text-align:start}.ut th{color:#6b7280;font-weight:500}.ut td{font-weight:700;color:#0F2340}
 footer{text-align:center;padding:24px;color:#6b7280;font-size:14px}"""
 HEAD = """<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
@@ -147,12 +147,19 @@ for p in P:
     desc = '%s (%s) في %s%s: %s للبيع.%s اسأل مستشار IMOO مجانًا.' % (name, en, city, (' من ' + p['developer']) if p.get('developer') else '', '، '.join(p['types']), ' ' + '، '.join(x for x in [area and 'المساحات ' + area, pr, pl] if x) + '.' if (area or pr or pl) else ' اعرف الأسعار وأنظمة السداد.')
     imgs = [u for u in p.get('images', []) if u.startswith('https://')]
     vids = [u for u in p.get('videos', []) if u.startswith('https://')]
-    TBC = 'بيتأكد مع المستشار'
-    facts = [('موعد التسليم', str(p['delivery']) if p.get('delivery') and not p.get('sample') else TBC), ('الموقع', city), ('خطة السداد', pl or TBC),
-             ('عدد الأبنية', str(p['buildings']) if p.get('buildings') else TBC), ('أنواع العقارات', '، '.join(p['types']))]
-    if area: facts.append(('المساحات', area))
+    facts = []
+    if p.get('delivery') and not p.get('sample'): facts.append(('موعد التسليم', str(p['delivery'])))
+    facts.append(('الموقع', city + ((' — ' + p['district']) if p.get('district') else '')))
+    if pl: facts.append(('خطة السداد', pl))
+    if p.get('units'): facts.append(('عدد الوحدات', '%s وحدة' % money(p['units'])))
+    if p.get('floors'): facts.append(('عدد الأدوار', str(p['floors'])))
+    if p.get('landArea'): facts.append(('مساحة المشروع', p['landArea']))
+    facts.append(('أنواع العقارات', '، '.join(p['types'])))
+    if p.get('beds'): facts.append(('غرف النوم', p['beds']))
     if pr: facts.append(('السعر', pr))
-    if p.get('rooms'): facts.append(('الغرف', '، '.join(str(x) for x in p['rooms'])))
+    if p.get('ownership'): facts.append(('نوع الملكية', p['ownership']))
+    if p.get('finishing'): facts.append(('التشطيب', p['finishing']))
+    ut = p.get('unitTypes') or ([{'type': '، '.join(p['types']), 'areaFrom': p['areaFrom'], 'areaTo': p.get('areaTo')}] if p.get('areaFrom') else [])
     about = p.get('about') or '%s مشروع %s في %s%s. %s' % (name, k, city, (' من ' + p['developer']) if p.get('developer') else '', '، '.join(p.get('highlights', [])) + '.')
     mapq = p.get('mapQuery') or '%s %s Egypt' % (en, city)
     qa = [('فين مكان %s؟' % name, '%s في %s.%s' % (name, city, (' ' + '، '.join(p['nearby']) + '.') if p.get('nearby') else ''))]
@@ -177,6 +184,14 @@ for p in P:
             logo_html(dv), e(dv['name']), (' <span style="color:#6b7280;font-weight:400;font-size:15px">%s</span>' % e(dv['en'])) if dv['en'] else '',
             e(dv['about'] or 'مطور المشروع.'), e(dv['slug']), e(dv['name']), n))
     h.append('<section class="box"><h2>المعلومات الأساسية</h2><div class="facts">%s</div></section>' % ''.join('<div><span>%s</span><b>%s</b></div>' % (e(a), e(b)) for a, b in facts))
+    if ut:
+        rows = ''.join('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (e(u.get('type', '')), e(u.get('beds', '') or '—'),
+            e(('%s%s م²' % (u['areaFrom'], (' – %s' % u['areaTo']) if u.get('areaTo') else '')) if u.get('areaFrom') else '—'),
+            e(('من %s مليون' % fmt(u['priceFrom'])) if u.get('priceFrom') and not p.get('sample') else '—')) for u in ut)
+        h.append('<section class="box"><h2>أنواع الوحدات والمساحات المتاحة</h2><div style="overflow-x:auto"><table class="ut"><thead><tr><th>نوع الوحدة</th><th>الغرف</th><th>المساحة</th><th>السعر</th></tr></thead><tbody>%s</tbody></table></div></section>' % rows)
+    if p.get('constructionStart') or (p.get('delivery') and not p.get('sample')):
+        tl = ([('بداية الإنشاءات', p['constructionStart'])] if p.get('constructionStart') else []) + ([('التسليم المتوقع', str(p['delivery']))] if p.get('delivery') and not p.get('sample') else [])
+        h.append('<section class="box"><h2>الجدول الزمني</h2><div class="facts">%s</div></section>' % ''.join('<div><span>%s</span><b>%s</b></div>' % (e(a), e(b)) for a, b in tl))
     h.append('<section class="box"><h2>عن المشروع</h2><p style="margin:0">%s</p></section>' % e(about))
     h.append('<section class="box"><h2>الموقع والمعالم القريبة</h2>%s</section>' % (('<ul>%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in p['nearby'])) if p.get('nearby') else '<p style="margin:0">%s في %s.</p>' % (e(name), e(city))))
     h.append('<section class="box"><h2>المزايا الرئيسية</h2><ul>%s</ul></section>' % ''.join('<li>%s</li>' % e(x) for x in p.get('highlights', [])))
