@@ -2639,7 +2639,7 @@
 "id": "amaz-mall",
 "name": "أماز مول",
 "nameEn": "Amaz Mall",
-"developer": "",
+"developer": "الفتح جروب",
 "city": "العاصمة الإدارية",
 "types": [
 "تجاري",
@@ -2659,13 +2659,50 @@
 {
 "url": "https://aqarmap.com.eg/2851360",
 "date": "2026-11-27"
+},
+{
+"url": "https://aqarmap.com.eg/ar/listing/2851360-projects-amaz-mall/",
+"date": "2026-11-27"
 }
 ],
 "updatedAt": "2026-11-27",
 "posted": false,
 "sample": false,
 "downPct": 15,
-"years": 9
+"years": 9,
+"district": "العاصمة الإدارية - داون تاون",
+"floors": "جراج + أرضي + 14",
+"areaFrom": 26,
+"unitTypes": [
+{
+"type": "تجاري",
+"areaFrom": 26
+},
+{
+"type": "طبي"
+},
+{
+"type": "إداري"
+}
+],
+"features": [
+"green"
+],
+"about": "أماز مول من الفتح جروب في داون تاون العاصمة الإدارية ورا الأبراج السياحية، وبيطل على 3 شوارع رئيسية. المبنى أرضي و14 دور فوق جراج: من الأرضي للتاني تجاري، التالت طبي، ومن الرابع للـ14 إداري. وفيه أنظمة سداد بدون فوايد تبدأ من 5% مقدم.",
+"nearby": [
+"ورا الأبراج السياحية في الداون تاون",
+"حوالي 5 دقايق من محطة المونوريل المركزية"
+],
+"amenities": [
+"بلازا مركزية حوالي 2500 م²",
+"فود كورت بانورامي",
+"جراج كبير",
+"أسانسيرات بانوراما وسلالم كهربا",
+"قاعات اجتماعات مجهزة",
+"جيم وسبا ومنطقة ألعاب أطفال",
+"تكييف مركزي وسمارت لايتنج",
+"أمن 24 ساعة وكاميرات"
+]
 },
 {
 "id": "cubes-mall",
@@ -2691,11 +2728,61 @@
 {
 "url": "https://aqarmap.com.eg/ar/listing/6948722-for-sale/",
 "date": "2026-11-27"
+},
+{
+"url": "https://aqarmap.com.eg/ar/listing/3086313-projects-cubes-mall/",
+"date": "2026-11-27"
 }
 ],
 "updatedAt": "2026-11-27",
 "posted": false,
-"sample": false
+"sample": false,
+"district": "العاصمة الإدارية - داون تاون (MU-72)",
+"landArea": "4846 م²",
+"floors": "أرضي + 10",
+"downPct": 0,
+"years": 4,
+"areaFrom": 35,
+"areaTo": 69,
+"unitTypes": [
+{
+"type": "طبي",
+"areaFrom": 36,
+"areaTo": 69
+},
+{
+"type": "إداري",
+"areaFrom": 35,
+"areaTo": 62
+},
+{
+"type": "شقة فندقية",
+"areaFrom": 45,
+"areaTo": 45
+},
+{
+"type": "تجاري"
+}
+],
+"features": [
+"green"
+],
+"about": "كيوبس مول من ماجنا للاستثمار العقاري في داون تاون العاصمة الإدارية، على أرض حوالي 4846 م² وعلى شارع عرضه حوالي 100 متر. المشروع 3 مباني منفصلة بتصميم مكعبات من YBA، كل مبنى أرضي و10 أدوار، وفيه محلات وعيادات ومكاتب وشقق فندقية بإدارة ARMAN. أنظمة السداد مرنة من 0% مقدم على 4 سنين لحد 35% مقدم على 12 سنة.",
+"nearby": [
+"جنب سوق الدهب في الداون تاون",
+"قريب من حي الثقافة والفنون",
+"جنب كمبوند ياسمين"
+],
+"amenities": [
+"جراجات تحت الأرض على 3 أدوار",
+"جيم",
+"قاعات اجتماعات ومؤتمرات",
+"مطاعم وكافيهات",
+"تكييف مركزي وواي فاي",
+"استقبال VIP",
+"أمن وكاميرات",
+"ماكينات ATM"
+]
 },
 {
 "id": "pyramids-mall-capital",
@@ -2724,7 +2811,15 @@
 "updatedAt": "2026-11-27",
 "posted": false,
 "sample": false,
-"areaFrom": 10
+"areaFrom": 10,
+"district": "العاصمة الإدارية - داون تاون",
+"unitTypes": [
+{
+"type": "تجاري",
+"areaFrom": 15,
+"areaTo": 30
+}
+]
 },
 {
 "id": "glita-mall",
@@ -2761,7 +2856,8 @@
 "developer": "إيجي جاب",
 "city": "العاصمة الإدارية",
 "types": [
-"شقة"
+"شقة",
+"تاون هاوس"
 ],
 "purposes": [
 "سكن",
@@ -2777,13 +2873,72 @@
 {
 "url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-501349200/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
 "date": "2026-11-27"
+},
+{
+"url": "https://www.nawy.com/compound/1302-the-islands",
+"date": "2026-11-27"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/5080109-projects-the-islands",
+"date": "2026-11-27"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/7154424-projects-the-islands/",
+"date": "2026-11-27"
 }
 ],
 "updatedAt": "2026-11-27",
 "posted": false,
 "sample": false,
 "downPct": 5,
-"years": 12
+"years": 12,
+"district": "العاصمة الإدارية - الحي السكني الثامن R8",
+"landArea": "36 فدان",
+"beds": "2 - 3",
+"rooms": [
+2,
+3
+],
+"areaFrom": 99,
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2 - 3",
+"areaFrom": 99
+},
+{
+"type": "تاون هاوس",
+"areaFrom": 234
+}
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"about": "ذا آيلاندز كمبوند من إيجي جاب في الحي الثامن R8 بالعاصمة الإدارية، على مساحة حوالي 36 فدان مقسمة على أربع جزر. حوالي 80% من الأرض بحيرات صناعية ومساحات خضرا، والوحدات ما بين شقق بنسبة كبيرة وتاون هاوس.",
+"nearby": [
+"الحي الدبلوماسي",
+"الحي الحكومي",
+"النهر الأخضر",
+"محطة المونوريل",
+"مدينة المعارض",
+"المدينة الطبية",
+"الطريق الإقليمي",
+"طريق السخنة",
+"الدائري الأوسطي"
+],
+"amenities": [
+"مسجد",
+"كلوب هاوس",
+"حمامات سباحة مكشوفة",
+"ملاعب كورة وبادل",
+"منطقة ألعاب أطفال",
+"حدائق صغيرة بين العماير",
+"منطقة بيزنس",
+"مطاعم وكافيهات",
+"أمن وكاميرات 24 ساعة"
+]
 },
 {
 "id": "bleu-vert",
@@ -2792,7 +2947,9 @@
 "developer": "السعودية المصرية",
 "city": "العاصمة الإدارية",
 "types": [
-"شقة"
+"شقة",
+"تاون هاوس",
+"توين هاوس"
 ],
 "purposes": [
 "سكن",
@@ -2808,11 +2965,70 @@
 {
 "url": "https://aqarmap.com.eg/ar/listing/7081034-for-sale/",
 "date": "2026-11-27"
+},
+{
+"url": "https://www.nawy.com/compound/296-bleu-vert",
+"date": "2026-11-27"
+},
+{
+"url": "https://www.nawy.com/compound/296-bleu-vert/property/109991-Apartment-for-sale-in-Bleu%20Vert-with-21-bedrooms-in-New%20Capital%20City-by-Saudi%20Egyptian%20Developers%20(SED)",
+"date": "2026-11-27"
+},
+{
+"url": "https://zawya.com/en/press-release/companies-news/saudi-egyptian-developers-delivers-the-first-phase-of-bleu-vert-in-the-new-administrative-capital-nac2tu6l",
+"date": "2026-11-27"
 }
 ],
 "updatedAt": "2026-11-27",
 "posted": false,
-"sample": false
+"sample": false,
+"district": "العاصمة الإدارية - محور محمد بن زايد",
+"landArea": "70 فدان",
+"delivery": 2027,
+"downPct": 5,
+"years": 10,
+"finishing": "نصف تشطيب",
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 146,
+"areaTo": 147
+},
+{
+"type": "تاون هاوس"
+},
+{
+"type": "توين هاوس"
+}
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"about": "بلو فيرت مشروع السعودية المصرية للتعمير في قلب العاصمة الإدارية على محور محمد بن زايد، على مساحة 70 فدان. المرحلة الأولى اتسلمت فعلًا، والمشروع بيجمع بين شقق وتاون هاوس وتوين هاوس وسط مساحات خضرا ومسطحات مية.",
+"nearby": [
+"محور محمد بن زايد",
+"كاتدرائية ميلاد المسيح",
+"فندق الماسة",
+"المدينة الطبية",
+"المدينة الرياضية",
+"مدينة المعارض",
+"الحي الحكومي",
+"دار الأوبرا"
+],
+"amenities": [
+"كلوب هاوس بحمام سباحة وجيم",
+"سبا",
+"ملاعب",
+"منطقة ألعاب أطفال",
+"ممشى تجاري",
+"أمن وكاميرات 24 ساعة",
+"بوابات إلكترونية",
+"جراج ذكي",
+"مولدات كهربا احتياطي"
+]
 },
 {
 "id": "midtown-condo",
@@ -2837,21 +3053,70 @@
 {
 "url": "https://aqarmap.com.eg/ar/listing/7066027-for-sale/",
 "date": "2026-11-27"
+},
+{
+"url": "https://www.nawy.com/compound/445-midtown-condo",
+"date": "2026-11-27"
+},
+{
+"url": "https://www.nawy.com/compound/445-midtown-condo/property/132498-apartment-for-sale-in-midtown-condo-with-4-bedrooms-in-new-capital-city-by-better-home",
+"date": "2026-11-27"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/6561006-for-sale-cairo-new-administrative-capital-r7-midtown-condo",
+"date": "2026-11-27"
 }
 ],
 "updatedAt": "2026-11-27",
 "posted": false,
 "sample": false,
-"areaFrom": 120
+"areaFrom": 120,
+"district": "العاصمة الإدارية - الحي السابع R7",
+"landArea": "60 فدان",
+"downPct": 10,
+"areaTo": 210,
+"beds": "3 - 4",
+"rooms": [
+3,
+4
+],
+"baths": [
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "3 - 4",
+"areaFrom": 120,
+"areaTo": 210
+}
+],
+"about": "ميدتاون كوندو من بتر هوم في الحي السابع بالعاصمة الإدارية، على مساحة حوالي 60 فدان. المباني واخدة جزء صغير بس من الأرض والباقي لاندسكيب وبحيرات، وفيه شقق وبنتهاوس بمساحات واسعة وجزء منه اتسلم.",
+"nearby": [
+"طريق العين السخنة",
+"المدينة الأوليمبية",
+"الحي الدبلوماسي",
+"القاهرة الجديدة"
+],
+"amenities": [
+"حدائق ومسطحات مية",
+"مول تجاري",
+"حمامات سباحة",
+"منطقة شوي",
+"ميوزيك بارك",
+"صيانة ونظافة",
+"أمن متطور"
+]
 },
 {
 "id": "2-capital-heights",
 "name": "كابيتال هايتس 2",
 "nameEn": "2 Capital Heights",
-"developer": "",
+"developer": "صفوة للتنمية العمرانية",
 "city": "العاصمة الإدارية",
 "types": [
-"شقة"
+"شقة",
+"دوبلكس"
 ],
 "purposes": [
 "سكن",
@@ -2867,13 +3132,65 @@
 {
 "url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503881695/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
 "date": "2026-11-27"
+},
+{
+"url": "https://www.nawy.com/compound/998-capital-heights-2",
+"date": "2026-11-27"
+},
+{
+"url": "https://aqarmap.com.eg/1999238",
+"date": "2026-11-27"
 }
 ],
 "updatedAt": "2026-11-27",
 "posted": false,
 "sample": false,
 "downPct": 0,
-"years": 10
+"years": 10,
+"district": "العاصمة الإدارية - حي المستثمرين",
+"landArea": "57 فدان",
+"areaFrom": 107,
+"areaTo": 311,
+"unitTypes": [
+{
+"type": "شقة",
+"areaFrom": 107,
+"areaTo": 216
+},
+{
+"type": "دوبلكس",
+"areaFrom": 196,
+"areaTo": 311
+}
+],
+"features": [
+"finished",
+"pool",
+"club",
+"green"
+],
+"about": "كابيتال هايتس 2 من صفوة للتنمية العمرانية في حي المستثمرين بالعاصمة الإدارية على محور محمد بن زايد، على مساحة حوالي 57 فدان. أغلب الأرض مساحات خضرا وبحيرات صناعية، والوحدات شقق ودوبلكسات متشطبة بكثافة سكانية قليلة.",
+"nearby": [
+"محور محمد بن زايد",
+"المدينة الطبية",
+"كاتدرائية ميلاد المسيح",
+"مدينة المعارض",
+"حي السفارات",
+"محطة القطار الكهربائي LRT",
+"مطار العاصمة الدولي"
+],
+"amenities": [
+"حمامات سباحة منها مقفولة للسيدات",
+"نادي رياضي بملاعب اسكواش وتنس وباسكت",
+"أكاديمية كورة",
+"جيم",
+"مسار جري",
+"منطقة أطفال",
+"فود كورت وممشى تجاري",
+"مسجد",
+"جراج للسكان",
+"أمن 24 ساعة"
+]
 },
 {
 "id": "bloomfields",
@@ -2882,7 +3199,9 @@
 "developer": "تطوير مصر",
 "city": "مستقبل سيتي",
 "types": [
-"شقة"
+"شقة",
+"تاون هاوس",
+"توين هاوس"
 ],
 "purposes": [
 "سكن",
@@ -2898,11 +3217,65 @@
 {
 "url": "https://www.bayut.eg/%D8%B5%D9%81%D8%AD%D8%A9-13/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/",
 "date": "2026-11-27"
+},
+{
+"url": "https://tatweermisr.com/destinations/bloomfields",
+"date": "2026-11-27"
+},
+{
+"url": "https://www.nawy.com/blog/30666-find-the-bloomfields-mostakbal-city-master-plan",
+"date": "2026-11-27"
 }
 ],
 "updatedAt": "2026-11-27",
 "posted": false,
-"sample": false
+"sample": false,
+"landArea": "415 فدان",
+"delivery": 2027,
+"downPct": 10,
+"years": 7,
+"priceFrom": 6.3,
+"areaFrom": 76,
+"areaTo": 149,
+"beds": "1 - 3",
+"rooms": [
+1,
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 76,
+"areaTo": 149,
+"priceFrom": 6.3
+}
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"about": "بلوم فيلدز من أكبر مشاريع تطوير مصر في مستقبل سيتي، على مساحة حوالي 415 فدان. فكرته مدينة متكاملة فيها College Town بمدارس دولية وجامعة، وبارك مركزي وداون تاون وبيزنس بارك جنب الوحدات السكنية.",
+"nearby": [
+"الجامعة الأمريكية بالتجمع",
+"شارع التسعين",
+"الدائري الأوسطي",
+"الطريق الإقليمي",
+"مطار العاصمة الدولي",
+"مدينتي"
+],
+"amenities": [
+"College Town بمدارس دولية وجامعة",
+"بارك مركزي",
+"كلوب هاوس",
+"حمامات سباحة",
+"جيم وملعب بادل",
+"بحيرات صناعية",
+"داون تاون بمحلات ومطاعم",
+"بيزنس بارك ومساحات كو-ووركينج"
+]
 },
 {
 "id": "valda-village",
@@ -2931,7 +3304,15 @@
 ],
 "updatedAt": "2026-11-27",
 "posted": false,
-"sample": false
+"sample": false,
+"finishing": "متشطب بالكامل",
+"areaFrom": 192,
+"unitTypes": [
+{
+"type": "شقة",
+"areaFrom": 192
+}
+]
 },
 {
 "id": "hap-town",
@@ -2961,7 +3342,13 @@
 "updatedAt": "2026-11-27",
 "posted": false,
 "sample": false,
-"delivery": 2026
+"delivery": 2026,
+"unitTypes": [
+{
+"type": "شقة",
+"areaFrom": 199
+}
+]
 },
 {
 "id": "sarai",
