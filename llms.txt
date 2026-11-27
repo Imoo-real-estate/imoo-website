@@ -19,7 +19,7 @@
 - [سوديك إيست SODIC East](https://imoo-real-estate.github.io/imoo-website/p/sodic-east/): شقق وفيلات في الشروق / هليوبوليس الجديدة
 - [تلال إيست Telal East](https://imoo-real-estate.github.io/imoo-website/p/telal-east/): شقق وفيلات في القاهرة الجديدة
 - [زد ويست ZED West](https://imoo-real-estate.github.io/imoo-website/p/zed-west/): شقق في الشيخ زايد
-- [ذا إستيتس The Estates](https://imoo-real-estate.github.io/imoo-website/p/the-estates/): شقق وفيلات في الشيخ زايد
+- [ذا إستيتس The Estates](https://imoo-real-estate.github.io/imoo-website/p/the-estates/): شقق وفيلات في زايد الجديدة
 - [باديا Badya](https://imoo-real-estate.github.io/imoo-website/p/badya/): شقق وفيلات في 6 أكتوبر
 - [إل بوسكو سيتي IL Bosco City](https://imoo-real-estate.github.io/imoo-website/p/il-bosco-city/): شقق وفيلات في مستقبل سيتي
 - [إل بوسكو العاصمة IL Bosco New Capital](https://imoo-real-estate.github.io/imoo-website/p/il-bosco-new-capital/): شقق في العاصمة الإدارية

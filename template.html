@@ -185,6 +185,9 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 .gsep{grid-column:1/-1;padding:14px 16px;border-radius:14px;background:light-dark(#EDE6DA,#0E2140);color:var(--ink)}
 .gsep b{color:light-dark(var(--navy),var(--champ))}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.cbar{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:55;display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center;background:var(--navy);color:#fff;padding:10px 14px;border-radius:999px;box-shadow:0 14px 40px #0F234066;max-width:calc(100vw - 110px)}
+.cbar .btn-o{color:#fff;border-color:#ffffff55}#cbart{font-weight:700;padding-inline:6px}
+@media(max-width:600px){.cbar{left:auto;right:12px;transform:none;border-radius:18px;max-width:calc(100vw - 100px)}}
 .admin{display:none}.admin.on{display:block}
 .hide{display:none!important}
 </style>
@@ -339,6 +342,8 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 </footer>
 
 <dialog id="gal" aria-labelledby="galt"><div class="dlg-h"><h3 id="galt"></h3><button type="button" id="galx" aria-label="قفل">×</button></div><div class="gal" id="galb"></div><div class="dlg-f" id="galf"></div></dialog>
+
+<div class="cbar hide" id="cbar" role="region" aria-label="المقارنة"><span id="cbart"></span><button type="button" class="btn btn-p btn-sm" id="cbargo">قارن بالذكاء الاصطناعي</button><button type="button" class="btn btn-o btn-sm" id="cbarclr">امسح</button></div>
 
 <a class="fab js-wa" href="#" target="_blank" rel="noopener" aria-label="كلمنا على واتساب"><svg><use href="#wa"/></svg></a>
 
@@ -514,7 +519,7 @@ function renderGrid() {
 }
 function card(p) {
   return `
-  <article class="pc"><div class="art">${art(p, P.indexOf(p))}${imgs(p)[0] ? `<img src="${esc(imgs(p)[0])}" alt="${esc(p.name)}" loading="lazy" onerror="this.remove()">` : ''}<span class="city">${esc(p.city)}</span>${imgs(p).length || vids(p).length ? `<div class="media">${imgs(p).length ? `<button type="button" data-gal="${esc(p.id)}">صور ${imgs(p).length}</button>` : ''}${vids(p).length ? `<button type="button" data-gal="${esc(p.id)}" data-v="1">▶ فيديو</button>` : ''}</div>` : ''}</div>
+  <article class="pc"><div class="art">${art(p, P.indexOf(p))}${imgs(p)[0] ? `<img src="${esc(imgs(p)[0])}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="city">${esc(p.city)}</span>${imgs(p).length || vids(p).length ? `<div class="media">${imgs(p).length ? `<button type="button" data-gal="${esc(p.id)}">صور ${imgs(p).length}</button>` : ''}${vids(p).length ? `<button type="button" data-gal="${esc(p.id)}" data-v="1">▶ فيديو</button>` : ''}</div>` : ''}</div>
   <div class="body"><h3>${esc(p.name)} <span class="en" style="font-size:14px;color:var(--mute);font-weight:400">${esc(p.nameEn)}</span></h3>
   <div class="dev">${esc(p.developer || areaL(p) || '')}</div>
   <div class="kv"><div>${p.priceFrom ? 'يبدأ من' : 'السعر'}<b>${esc(priceL(p))}</b></div><div>مقدم<b>${esc(downL(p))}</b></div><div>تقسيط<b>${p.years} سنين</b></div></div>
@@ -549,6 +554,7 @@ $('#gal').addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key 
 
 /* ---- المقارنة ---- */
 function renderCmp() {
+  renderBar();
   const ps = [...cmp].map(id => P.find(p => p.id === id));
   $('#cmpai').classList.toggle('hide', ps.length < 2);
   $('#cmpclr').classList.toggle('hide', !ps.length);
@@ -558,6 +564,13 @@ function renderCmp() {
   $('#ctbl').innerHTML = `<table><thead><tr><th></th>${ps.map(p => `<th>${esc(p.name)}</th>`).join('')}</tr></thead><tbody>${rows.map(([k, f]) => `<tr><th>${k}</th>${ps.map(p => `<td>${esc(f(p))}</td>`).join('')}</tr>`).join('')}<tr><th></th>${ps.map(p => `<td><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، بقارن بين ' + ps.map(x => x.name).join(' و ') + ' وعايز رأيكم في ' + p.name + '.'))}"><svg class="i"><use href="#wa"/></svg>اسأل</a></td>`).join('')}</tr></tbody></table>`;
 }
 $('#cmpclr').onclick = () => { cmp.clear(); renderGrid(); renderCmp(); };
+function renderBar() {
+  const n = cmp.size; $('#cbar').classList.toggle('hide', !n);
+  $('#cbart').textContent = n === 1 ? 'اخترت مشروع واحد، اختار كمان واحد على الأقل' : 'اخترت ' + n + ' مشاريع للمقارنة';
+  $('#cbargo').disabled = n < 2; $('#cbargo').style.opacity = n < 2 ? .5 : 1;
+}
+$('#cbargo').onclick = () => { if (cmp.size < 2) return; $('#compare').scrollIntoView({ behavior: 'smooth' }); setTimeout(() => $('#cmpai').click(), 400); };
+$('#cbarclr').onclick = () => { cmp.clear(); renderGrid(); renderCmp(); };
 $('#cmpai').onclick = async () => {
   const ps = [...cmp].map(id => P.find(p => p.id === id)), n = $('#cmpnote');
   n.classList.remove('hide');

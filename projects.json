@@ -172,7 +172,21 @@
 ],
 "posted": true,
 "sample": true,
-"postedAt": "2026-11-27"
+"postedAt": "2026-11-27",
+"images": [
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Communities-Mivida-New-Cairo-1.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Communities-Mivida-New-Cairo-2.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Communities-Mivida-New-Cairo-3.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Communities-Mivida-New-Cairo-4.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Communities-Mivida-New-Cairo-5.jpg"
+],
+"sources": [
+{
+"url": "https://www.emaarmisr.com/?p=267",
+"date": "2026-11-27"
+}
+]
 },
 {
 "id": "hyde-park",
@@ -313,14 +327,27 @@
 "تشطيب كامل"
 ],
 "posted": false,
-"sample": true
+"sample": true,
+"images": [
+"https://d3lfybzdo3x59a.cloudfront.net/website-assets/zed-el-sheikh-zayed-web.jpg",
+"https://d3lfybzdo3x59a.cloudfront.net/website-assets/Bird%27s-eye-Cluster-m2.jpg",
+"https://d3lfybzdo3x59a.cloudfront.net/website-assets/OK-View-14_Aerial-01.jpg",
+"https://d3lfybzdo3x59a.cloudfront.net/website-assets/Park-Tower---(5-&-6-Bed-unit-Duplex).jpg",
+"https://d3lfybzdo3x59a.cloudfront.net/website-assets/view1.jpg"
+],
+"sources": [
+{
+"url": "https://www.oradevelopers.com/properties/zed-elsheikh-zayed",
+"date": "2026-11-27"
+}
+]
 },
 {
 "id": "the-estates",
 "name": "ذا إستيتس",
 "nameEn": "The Estates",
 "developer": "سوديك",
-"city": "الشيخ زايد",
+"city": "زايد الجديدة",
 "types": [
 "تاون هاوس",
 "توين هاوس",
@@ -340,7 +367,20 @@
 "موقع على محور 26 يوليو"
 ],
 "posted": false,
-"sample": true
+"sample": true,
+"images": [
+"https://cms.sodic.com/uploads/FV_Scene4_Duskt_m1_5a7ef80f9f.jpg",
+"https://cms.sodic.com/uploads/Type_TV_back_amends1_m1_546f4251f9.jpg",
+"https://cms.sodic.com/uploads/Cluster_2_panorama_amends5_M02_0b50e850ce.jpg",
+"https://cms.sodic.com/uploads/05_FV_Scene5_Night_amends_1_1_b24422534c.jpg",
+"https://cms.sodic.com/uploads/The_Eastates_Masterplan_4e31372738.jpg"
+],
+"sources": [
+{
+"url": "https://www.sodic.com/our-developments/the-estates",
+"date": "2026-11-27"
+}
+]
 },
 {
 "id": "badya",
@@ -451,7 +491,20 @@
 "إيجار صيفي عالي"
 ],
 "posted": false,
-"sample": true
+"sample": true,
+"images": [
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Marassi-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Marassi-Marina-Front-Residences-1.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Marassi-The-Village-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Marassi-Marina-West-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Marassi-Marassi-Bay-Hero.jpg"
+],
+"sources": [
+{
+"url": "https://www.emaarmisr.com/our-communities/marassi-north-coast/",
+"date": "2026-11-27"
+}
+]
 },
 {
 "id": "silver-sands",
@@ -478,7 +531,19 @@
 "فندق ضمن المشروع"
 ],
 "posted": false,
-"sample": true
+"sample": true,
+"images": [
+"https://d3lfybzdo3x59a.cloudfront.net/website-assets/SS-north-coast1.png",
+"https://d3lfybzdo3x59a.cloudfront.net/website-assets/WATG04_Silvertown_CGI01_03.jpg",
+"https://d3lfybzdo3x59a.cloudfront.net/website-assets/2B-Back-Dusk-m4-FINAL.jpg",
+"https://d3lfybzdo3x59a.cloudfront.net/website-assets/1B-back-Final-amends-m3.jpg"
+],
+"sources": [
+{
+"url": "https://www.oradevelopers.com/properties/silversands-north-coast",
+"date": "2026-11-27"
+}
+]
 },
 {
 "id": "hacienda-heneish",
@@ -1216,11 +1281,21 @@
 {
 "url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503622053/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
 "date": "2026-11-27"
+},
+{
+"url": "https://www.mountainviewegypt.com/projects/icity-new-cairo",
+"date": "2026-11-27"
 }
 ],
 "updatedAt": "2026-11-27",
 "posted": false,
-"sample": false
+"sample": false,
+"images": [
+"https://admin.mountainviewegypt.com/uploads/222_11zon_b8b0e0d2cd.webp",
+"https://admin.mountainviewegypt.com/uploads/Image00006_11zon_fa2c0eaca4.webp",
+"https://admin.mountainviewegypt.com/uploads/11_43_11zon_4bd4e6b4a0.webp",
+"https://admin.mountainviewegypt.com/uploads/22_44_11zon_5543e18818.webp"
+]
 },
 {
 "id": "n-mall-capital",
@@ -1917,6 +1992,10 @@
 {
 "url": "https://aqarmap.com.eg/ar/listing/6801059-for-sale/",
 "date": "2026-11-27"
+},
+{
+"url": "https://www.hydeparkdevelopments.com/projects/hydepark-signature",
+"date": "2026-11-27"
 }
 ],
 "updatedAt": "2026-11-27",
@@ -1924,7 +2003,10 @@
 "sample": false,
 "downPct": 5,
 "years": 10,
-"delivery": 2030
+"delivery": 2030,
+"images": [
+"https://assets.live.beyond-creation.net/hydepark/home_desk_b867571d24.webp"
+]
 },
 {
 "id": "green-6",

@@ -119,11 +119,8 @@ h2{{color:#0F2340;font-size:24px;margin:30px 0 8px}}ul{{padding-inline-start:20p
 def gallery_html(name, en, city, imgs):
     if imgs:
         return '<div class="gal" aria-label="صور %s">%s</div>' % (e(name), ''.join(
-            '<img src="%s" alt="%s %s صورة %d" loading="%s">' % (e(u), e(name), e(city), i + 1, 'eager' if i == 0 else 'lazy') for i, u in enumerate(imgs)))
-    import urllib.parse
-    wa = 'https://wa.me/%s?text=%s' % (C['WHATSAPP'], urllib.parse.quote('أهلًا IMOO، ممكن صور وبروشور مشروع %s (%s)؟' % (name, en)))
-    return ('<div class="ph"><div><b>صور %s</b>الصور والفيديوهات الرسمية للمشروع بتتضاف من المطور.<br>'
-            'عايز تشوفها دلوقتي؟<br><a class="wa" href="%s">اطلب الصور والبروشور على واتساب</a></div></div>') % (e(name), e(wa))
+            '<img src="%s" alt="%s %s صورة %d" loading="%s" referrerpolicy="no-referrer" onerror="this.remove()">' % (e(u), e(name), e(city), i + 1, 'eager' if i == 0 else 'lazy') for i, u in enumerate(imgs)))
+    return '<div class="ph"><div><b>%s</b>%s</div></div>' % (e(name), e(city))
 pages = []
 for p in P:
     name = p['name']; en = p['nameEn']; city = p['city']; k = kind(p)
