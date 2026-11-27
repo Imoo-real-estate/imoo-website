@@ -204,7 +204,7 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 <h1>قولّنا بتدوّر على إيه،<br>والذكاء الاصطناعي يرشّحلك الوحدة المناسبة</h1>
 <p class="sub">شقة أو فيلا أو شاليه، محل تجاري أو مكتب إداري أو عيادة: IMOO بيقارنلك مشاريع كل المطورين في المدن الجديدة، من الكمبوندات الاقتصادية لحد الفاخرة، في التجمع الخامس والشيخ زايد وأكتوبر والعاصمة الإدارية والساحل الشمالي، على ميزانيتك ونظام السداد اللي يناسبك. وبعدها مستشار من فريقنا يكلمك ويكمّل معاك لحد الاستلام.</p>
 <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-p" href="#contact">سيبلنا رقمك ونكلمك</a><a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>كلمنا واتساب</a></div>
-<div class="trust"><span><b id="pcount">+20</b> مشروع سكني وتجاري وإداري وطبي</span><span><b>مجانًا</b> استشارة وترشيح</span><span><b>بدون</b> عمولة على العميل</span></div>
+<div class="trust"><span><b>+20,000</b> وحدة سكنية وتجارية وإدارية وطبية متاحة</span><span><b>مجانًا</b> استشارة وترشيح</span><span><b>بدون</b> عمولة على العميل</span></div>
 </div>
 
 <div class="panel" aria-live="polite">
@@ -293,8 +293,6 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 <div><h3>تجاري وإداري وطبي</h3><p>محلات تجارية للبيع ومكاتب إدارية وعيادات ووحدات طبية في مولات الشيخ زايد وحدائق أكتوبر والتجمع والعاصمة. أنظمة سداد بمقدم يبدأ من 0% لبعض المشاريع، ومساحات صغيرة تبدأ من 30 متر، وفرص استثمار بعائد إيجاري.</p></div>
 <div><h3>مصايف</h3><p>شاليهات وفيلات للبيع في الساحل الشمالي والعين السخنة، في قرى ومنتجعات لمطورين من كل الشرائح، للمصيف أو للاستثمار والإيجار الصيفي.</p></div>
 </div>
-<h3 style="margin-top:28px">المشاريع المتاحة على IMOO</h3>
-<ul class="seo-list">__SEO_LIST__</ul>
 <h2 style="margin-top:40px">أسئلة بتتسأل كتير</h2>
 <div class="faq">__FAQ_HTML__</div>
 </div>
@@ -312,7 +310,7 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 <footer>
 <div class="ft">
 <img src="assets/IMOO-primary-white-transparent.svg" alt="IMOO Real Estate">
-<div>استشارات وتسويق عقاري: سكني · تجاري · إداري · طبي — التجمع الخامس · الشيخ زايد · 6 أكتوبر · العاصمة الإدارية · الساحل الشمالي<br>واتساب: <span class="js-wanum" dir="ltr"></span></div>
+<div>استشارات مجانية عشان تلاقي اللي بتدوّر عليه: سكني · تجاري · إداري · طبي — التجمع الخامس · الشيخ زايد · 6 أكتوبر · العاصمة الإدارية · الساحل الشمالي<br>واتساب: <span class="js-wanum" dir="ltr"></span></div>
 <div class="soc"><a class="js-fb" href="#" target="_blank" rel="noopener" aria-label="فيسبوك"><svg><use href="#fb"/></svg></a><a class="js-ig" href="#" target="_blank" rel="noopener" aria-label="إنستجرام"><svg><use href="#ig"/></svg></a><a class="js-wa" href="#" target="_blank" rel="noopener" aria-label="واتساب"><svg><use href="#wa"/></svg></a></div>
 </div>
 </footer>
@@ -352,7 +350,6 @@ const WA_DEFAULT = 'أهلًا IMOO، عايز استشارة عقارية من 
 $$('.js-wa').forEach(a => a.href = waLink(WA_DEFAULT));
 $$('.js-fb').forEach(a => a.href = CONFIG.FACEBOOK);
 $$('.js-ig').forEach(a => a.href = CONFIG.INSTAGRAM);
-{ const pc = document.getElementById('pcount'); if (pc) pc.textContent = '+' + P.length; }
 $$('.js-wanum').forEach(s => s.textContent = CONFIG.WHATSAPP ? '+' + CONFIG.WHATSAPP : 'هيتضاف قريب');
 
 const cities = [...new Set(P.map(p => p.city))];
