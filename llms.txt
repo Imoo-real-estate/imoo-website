@@ -64,14 +64,14 @@
 - [بلوم فيلدز Bloomfields](https://imoo-real-estate.github.io/imoo-website/p/bloomfields/): شقق في مستقبل سيتي
 - [ڤالدا فيلدج Valda Village](https://imoo-real-estate.github.io/imoo-website/p/valda-village/): شقق في مستقبل سيتي
 - [هاب تاون Hap Town](https://imoo-real-estate.github.io/imoo-website/p/hap-town/): شقق في مستقبل سيتي
-- [سراي Sarai](https://imoo-real-estate.github.io/imoo-website/p/sarai/): شقق في مستقبل سيتي
+- [سراي Sarai](https://imoo-real-estate.github.io/imoo-website/p/sarai/): شقق وفيلات في مستقبل سيتي
 - [البروج Al Burouj](https://imoo-real-estate.github.io/imoo-website/p/al-burouj/): شقق في الشروق / هليوبوليس الجديدة
 - [مايان Mayan](https://imoo-real-estate.github.io/imoo-website/p/mayan/): شقق في الشروق / هليوبوليس الجديدة
 - [المعادي فيو Maadi View](https://imoo-real-estate.github.io/imoo-website/p/maadi-view/): شقق في الشروق / هليوبوليس الجديدة
 - [أيكون مول IKON Mall](https://imoo-real-estate.github.io/imoo-website/p/ikon-mall/): محلات ومكاتب وعيادات في 6 أكتوبر
 - [مول هايڤ Hive Mall](https://imoo-real-estate.github.io/imoo-website/p/hive-mall/): محلات ومكاتب وعيادات في 6 أكتوبر
-- [داون تاون مول Downtown Mall October](https://imoo-real-estate.github.io/imoo-website/p/downtown-mall-october/): محلات تجارية في 6 أكتوبر
-- [مول ووكن Mall WALK'N](https://imoo-real-estate.github.io/imoo-website/p/mall-walkn/): محلات تجارية في 6 أكتوبر
+- [داون تاون مول Downtown Mall October](https://imoo-real-estate.github.io/imoo-website/p/downtown-mall-october/): محلات ومكاتب وعيادات في 6 أكتوبر
+- [مول ووكن Mall WALK'N](https://imoo-real-estate.github.io/imoo-website/p/mall-walkn/): محلات ومكاتب وعيادات في 6 أكتوبر
 - [هايد بارك سيجنتشر Hyde Park Signature October](https://imoo-real-estate.github.io/imoo-website/p/hyde-park-signature/): شقق في 6 أكتوبر
 - [جرين 6 Green 6](https://imoo-real-estate.github.io/imoo-website/p/green-6/): شقق في 6 أكتوبر
 - [كمبوند ذات That Compound](https://imoo-real-estate.github.io/imoo-website/p/that-hadayek/): شقق في حدائق أكتوبر
@@ -131,8 +131,13 @@
 - [تطوير مصر Tatweer Misr](https://imoo-real-estate.github.io/imoo-website/d/tatweer-misr/)
 - [حسن علام ](https://imoo-real-estate.github.io/imoo-website/d/dev-6da7e17a/)
 - [إمكان ](https://imoo-real-estate.github.io/imoo-website/d/dev-e86dfb87/)
+- [إس تي إم للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-6b2ff668/)
 - [ويست واي ](https://imoo-real-estate.github.io/imoo-website/d/dev-55d22266/)
+- [إيجي ديف ](https://imoo-real-estate.github.io/imoo-website/d/dev-98cd43d2/)
 - [ROI ](https://imoo-real-estate.github.io/imoo-website/d/dev-9c244bde/)
+- [دبي للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-85e7d7a6/)
 - [مباني إدريس ](https://imoo-real-estate.github.io/imoo-website/d/dev-4b6afc4d/)
 - [فويا ](https://imoo-real-estate.github.io/imoo-website/d/dev-cd1ec7bc/)
+- [حربي جروب ](https://imoo-real-estate.github.io/imoo-website/d/dev-48260e59/)
+- [كاستوريا للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-23ab7cfb/)
 - [زهور للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-50569a1b/)
