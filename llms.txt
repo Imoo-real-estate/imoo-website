@@ -1,0 +1,29 @@
+# IMOO Real Estate
+
+> شركة استشارات وتسويق عقاري في مصر. بتساعد العملاء مجانًا ومن غير عمولة يلاقوا شقق وفيلات وشاليهات ومحلات تجارية ومكاتب إدارية وعيادات للبيع بالتقسيط، في مشاريع كل المطورين في المدن الجديدة: 6 أكتوبر، الساحل الشمالي، الشروق / هليوبوليس الجديدة، الشيخ زايد، العاصمة الإدارية، العين السخنة، القاهرة الجديدة، حدائق أكتوبر، مستقبل سيتي. أكتر من 20,000 وحدة متاحة. واتساب: +201110507369
+
+## الموقع
+- [الرئيسية والمستشار الذكي](https://imoo-real-estate.github.io/imoo-website/): مستشار بالذكاء الاصطناعي بيرشّح أنسب 3 مشاريع حسب الميزانية والمنطقة ونوع الوحدة والمقدم.
+- [كل المشروعات](https://imoo-real-estate.github.io/imoo-website/#all-projects)
+
+## المشاريع
+- [جينيستا Genista](https://imoo-real-estate.github.io/imoo-website/p/genista/): شقق في الشيخ زايد
+- [ريزا Riza](https://imoo-real-estate.github.io/imoo-website/p/riza/): شقق في الشيخ زايد
+- [ڤيا VIA](https://imoo-real-estate.github.io/imoo-website/p/via/): شقق في الشيخ زايد
+- [أوري ORI](https://imoo-real-estate.github.io/imoo-website/p/ori/): شقق في الشيخ زايد
+- [لاجونا مول Laguna Mall](https://imoo-real-estate.github.io/imoo-website/p/laguna-mall/): محلات ومكاتب وعيادات في الشيخ زايد
+- [كريت مول CRE8T Mall](https://imoo-real-estate.github.io/imoo-website/p/cre8t-mall/): محلات تجارية في حدائق أكتوبر
+- [ميڤيدا Mivida](https://imoo-real-estate.github.io/imoo-website/p/mivida/): شقق وفيلات في القاهرة الجديدة
+- [هايد بارك Hyde Park](https://imoo-real-estate.github.io/imoo-website/p/hyde-park/): شقق وفيلات في القاهرة الجديدة
+- [بالم هيلز نيو كايرو Palm Hills New Cairo](https://imoo-real-estate.github.io/imoo-website/p/palm-hills-new-cairo/): شقق وفيلات في القاهرة الجديدة
+- [سوديك إيست SODIC East](https://imoo-real-estate.github.io/imoo-website/p/sodic-east/): شقق وفيلات في الشروق / هليوبوليس الجديدة
+- [تلال إيست Telal East](https://imoo-real-estate.github.io/imoo-website/p/telal-east/): شقق وفيلات في القاهرة الجديدة
+- [زد ويست ZED West](https://imoo-real-estate.github.io/imoo-website/p/zed-west/): شقق في الشيخ زايد
+- [ذا إستيتس The Estates](https://imoo-real-estate.github.io/imoo-website/p/the-estates/): شقق وفيلات في الشيخ زايد
+- [باديا Badya](https://imoo-real-estate.github.io/imoo-website/p/badya/): شقق وفيلات في 6 أكتوبر
+- [إل بوسكو سيتي IL Bosco City](https://imoo-real-estate.github.io/imoo-website/p/il-bosco-city/): شقق وفيلات في مستقبل سيتي
+- [إل بوسكو العاصمة IL Bosco New Capital](https://imoo-real-estate.github.io/imoo-website/p/il-bosco-new-capital/): شقق في العاصمة الإدارية
+- [مراسي Marassi](https://imoo-real-estate.github.io/imoo-website/p/marassi/): شاليهات وفيلات في الساحل الشمالي
+- [سيلفر ساندز Silver Sands](https://imoo-real-estate.github.io/imoo-website/p/silver-sands/): شاليهات وفيلات في الساحل الشمالي
+- [هاسيندا حنيش Hacienda Heneish](https://imoo-real-estate.github.io/imoo-website/p/hacienda-heneish/): شاليهات وفيلات في الساحل الشمالي
+- [أزها السخنة Azha Ain Sokhna](https://imoo-real-estate.github.io/imoo-website/p/azha/): شاليهات وفيلات في العين السخنة
