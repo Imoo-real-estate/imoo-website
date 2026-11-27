@@ -172,6 +172,10 @@ dialog::backdrop{background:#0A182Dcc}
 .faq details{border-bottom:1px solid var(--line);padding:14px 0}
 .faq summary{cursor:pointer;font-weight:700;font-size:17px;min-height:30px}
 .faq p{margin:8px 0 0;color:var(--mute)}
+body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,body.pv #ask,body.pv #guide{display:none!important}
+.back{display:inline-flex;align-items:center;min-height:44px;margin-bottom:10px;color:var(--acc);font-weight:700;text-decoration:none}
+.frow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:-8px 0 20px}.frow select{width:auto;min-width:220px}#fcount{color:var(--mute)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .admin{display:none}.admin.on{display:block}
 .hide{display:none!important}
 </style>
@@ -187,7 +191,7 @@ dialog::backdrop{background:#0A182Dcc}
 <header>
 <div class="hd">
 <a class="logo" href="#top" aria-label="IMOO Real Estate"><img src="assets/IMOO-horizontal-white-transparent.svg" alt="IMOO Real Estate"></a>
-<nav aria-label="القائمة"><a href="#advisor">المستشار الذكي</a><a href="#projects">المشاريع</a><a href="#compare">قارن</a><a href="#ask">اسأل IMOO</a><a href="#contact">كلمني</a></nav>
+<nav aria-label="القائمة"><a href="#advisor">المستشار الذكي</a><a href="#all-projects">كل المشروعات</a><a href="#compare">قارن</a><a href="#ask">اسأل IMOO</a><a href="#contact">كلمني</a></nav>
 <div class="soc"><a class="js-fb" href="#" target="_blank" rel="noopener" aria-label="فيسبوك"><svg><use href="#fb"/></svg></a><a class="js-ig" href="#" target="_blank" rel="noopener" aria-label="إنستجرام"><svg><use href="#ig"/></svg></a></div>
 <a class="btn btn-wa btn-sm js-wa" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg><span>واتساب</span></a>
 </div>
@@ -221,11 +225,14 @@ dialog::backdrop{background:#0A182Dcc}
 
 <section class="band" id="projects">
 <div class="wrap">
+<a class="back pv-only" href="#top">→ الرجوع للرئيسية</a>
 <h2>مشاريع سكنية وتجارية وإدارية وطبية للبيع بالتقسيط</h2>
 <p class="lead">شقق وفيلات في كمبوندات التجمع وزايد وأكتوبر، ومحلات ومكاتب وعيادات في المولات التجارية والإدارية والطبية، وشاليهات في الساحل والسخنة. كل مشروع عليه المساحات والمقدم ومدة التقسيط. اختار لحد 3 مشاريع وقارن بينهم، أو اسأل عن أي مشروع على واتساب.</p>
 <div class="bar" id="fbar" role="group" aria-label="فلتر المدينة"></div>
-<div class="grid" id="grid"></div>
-<p class="note">الأسعار ونسب المقدم المعروضة مبدئية للعرض، وبتتأكد مع المستشار حسب آخر قائمة أسعار من المطور.</p>
+<div class="pv-only frow"><label for="ftype" class="sr">نوع الوحدة</label><select id="ftype"><option value="">كل أنواع الوحدات</option></select><span id="fcount"></span></div>
+<div class="hv-only"><a class="btn btn-p" href="#all-projects">تصفّح كل المشروعات <span style="background:#0F2340;color:#D8C3A5;border-radius:999px;padding:0 10px;font-size:13px" class="js-pc"></span></a></div>
+<div class="grid pv-only" id="grid"></div>
+<p class="note pv-only">الأسعار ونسب المقدم المعروضة مبدئية للعرض، وبتتأكد مع المستشار حسب آخر قائمة أسعار من المطور.</p>
 </div>
 </section>
 
@@ -422,14 +429,20 @@ $('#fbar').innerHTML = ['الكل', ...cities].map(c => `<button type="button" c
 $('#fbar').addEventListener('click', e => {
   const b = e.target.closest('.chip'); if (!b) return;
   city = b.dataset.c; $$('#fbar .chip').forEach(x => x.setAttribute('aria-pressed', x === b)); renderGrid();
+  if (location.hash !== '#all-projects') location.hash = 'all-projects';
 });
+types.forEach(tp => $('#ftype').insertAdjacentHTML('beforeend', `<option>${esc(tp)}</option>`));
+$('#ftype').addEventListener('change', renderGrid);
+$$('.js-pc').forEach(s => s.textContent = P.length);
 function art(p, i) {
   if (p.tag === 'coastal') return `<svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="${70 + i * 17 % 160}" cy="52" r="20" fill="#D8C3A5" opacity=".9"/><path d="M0 112 Q75 100 150 110 T300 106 V150 H0Z" fill="#16305A"/><path d="M0 124 Q80 114 160 124 T300 120 V150 H0Z" fill="#D8C3A5" opacity=".85"/><g fill="#F5F1EA"><rect x="${150 + i % 3 * 10}" y="78" width="70" height="32" rx="2"/><rect x="${160 + i % 3 * 10}" y="64" width="44" height="16" rx="2"/></g><g fill="#0F2340"><rect x="${158 + i % 3 * 10}" y="86" width="12" height="10"/><rect x="${178 + i % 3 * 10}" y="86" width="12" height="10"/><rect x="${198 + i % 3 * 10}" y="86" width="12" height="10"/></g></svg>`;
   const hs = [0, 1, 2, 3, 4].map(k => { const h = 40 + ((i * 7 + k * 13) % 5) * 14, w = 34, x = 40 + k * 46; return `<rect x="${x}" y="${150 - h}" width="${w}" height="${h}" fill="${k % 2 ? '#F5F1EA' : '#D8C3A5'}" opacity="${k % 2 ? .95 : .85}"/>` + [...Array(Math.floor(h / 16))].map((_, r) => `<rect x="${x + 7}" y="${150 - h + 8 + r * 16}" width="20" height="5" fill="#0F2340" opacity=".55"/>`).join(''); }).join('');
   return `<svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 150 V138 H300 V150Z" fill="#16305A"/>${hs}</svg>`;
 }
 function renderGrid() {
-  const list = P.filter(p => city === 'الكل' || p.city === city);
+  const ft = $('#ftype').value;
+  const list = P.filter(p => (city === 'الكل' || p.city === city) && (!ft || p.types.includes(ft)));
+  $('#fcount').textContent = list.length + ' مشروع';
   $('#grid').innerHTML = list.map((p, i) => `
   <article class="pc"><div class="art">${art(p, P.indexOf(p))}${imgs(p)[0] ? `<img src="${esc(imgs(p)[0])}" alt="${esc(p.name)}" loading="lazy" onerror="this.remove()">` : ''}<span class="city">${esc(p.city)}</span>${imgs(p).length || vids(p).length ? `<div class="media">${imgs(p).length ? `<button type="button" data-gal="${esc(p.id)}">صور ${imgs(p).length}</button>` : ''}${vids(p).length ? `<button type="button" data-gal="${esc(p.id)}" data-v="1">▶ فيديو</button>` : ''}</div>` : ''}</div>
   <div class="body"><h3>${esc(p.name)} <span class="en" style="font-size:14px;color:var(--mute);font-weight:400">${esc(p.nameEn)}</span></h3>
@@ -544,9 +557,16 @@ async function showLeads() {
     $('#ltbl').innerHTML = rows.length ? `<table class="stack"><thead><tr><th>الاسم</th><th>الموبايل</th><th>الوقت</th><th>الميزانية</th><th>مهتم بـ</th><th>التاريخ</th></tr></thead><tbody>${rows.map(r => `<tr><td>${esc(r.name)}</td><td dir="ltr">${esc(r.phone)}</td><td>${esc(r.time)}</td><td>${esc(r.budget)}</td><td>${esc(r.interest)}</td><td>${esc((r.createdAt || '').slice(0, 10))}</td></tr>`).join('')}</tbody></table>` : '<div class="empty">لسه مفيش عملاء سابوا بياناتهم.</div>';
   } catch (x) { $('#ltbl').innerHTML = '<div class="empty">القائمة دي لصاحبة الحساب بس.</div>'; }
 }
-addEventListener('hashchange', showLeads);
+function route() {
+  const pv = location.hash === '#all-projects', was = document.body.classList.contains('pv');
+  document.body.classList.toggle('pv', pv);
+  if (pv && !was) window.scrollTo(0, 0);
+  else if (!pv && location.hash.length > 1) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+  showLeads();
+}
+addEventListener('hashchange', route);
 
-renderGrid(); renderCmp(); showLeads();
+renderGrid(); renderCmp(); route();
 }
 </script>
 </body>
