@@ -94,6 +94,9 @@
 - [مدينة الجلالة Galala City](https://imoo-real-estate.github.io/imoo-website/p/galala-city/): شاليهات وفيلات في العين السخنة
 
 ## المطورين
+- [الأماكن للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-07304a9f/)
+- [إيجلز للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-7ae915d5/)
+- [الأولى للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-4e8df52d/)
 - [إعمار مصر Emaar Misr](https://imoo-real-estate.github.io/imoo-website/d/emaar-misr/)
 - [هايد بارك للتطوير العقاري Hyde Park Developments](https://imoo-real-estate.github.io/imoo-website/d/hyde-park/)
 - [بالم هيلز Palm Hills Developments](https://imoo-real-estate.github.io/imoo-website/d/palm-hills/)
