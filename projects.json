@@ -1,0 +1,537 @@
+[
+{
+"id": "genista",
+"name": "جينيستا",
+"nameEn": "Genista",
+"developer": "",
+"city": "الشيخ زايد",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"areaFrom": 51,
+"ppm": 40000,
+"downPct": 10,
+"years": 10,
+"tag": "residential",
+"highlights": [
+"قريب من النادي الأهلي وهايبر وان",
+"كمبوند متكامل الخدمات",
+"مساحات صغيرة تبدأ من 51 متر"
+],
+"posted": true
+},
+{
+"id": "riza",
+"name": "ريزا",
+"nameEn": "Riza",
+"developer": "",
+"city": "الشيخ زايد",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"areaFrom": 57,
+"downPct": 10,
+"years": 10,
+"tag": "residential",
+"highlights": [
+"خطوات من هايبر وان والنادي الأهلي",
+"قريب من طريق الإسكندرية الصحراوي",
+"تصميمات عصرية وخدمات متكاملة"
+],
+"posted": true
+},
+{
+"id": "via",
+"name": "ڤيا",
+"nameEn": "VIA",
+"developer": "",
+"city": "الشيخ زايد",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن"
+],
+"areaFrom": 94,
+"downPct": 10,
+"years": 7,
+"tag": "residential",
+"highlights": [
+"في قلب الشيخ زايد",
+"قريب من هايبر وان",
+"كمبوند متكامل الخدمات"
+],
+"posted": true
+},
+{
+"id": "ori",
+"name": "أوري",
+"nameEn": "ORI",
+"developer": "",
+"city": "الشيخ زايد",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"areaFrom": 116,
+"areaTo": 220,
+"downAmount": 500000,
+"years": 15,
+"tag": "residential",
+"highlights": [
+"في أميز مواقع زايد القديمة",
+"قريب من كل خدمات زايد وهايبر 1",
+"تقسيط لحد 15 سنة"
+],
+"posted": true
+},
+{
+"id": "laguna-mall",
+"name": "لاجونا مول",
+"nameEn": "Laguna Mall",
+"developer": "",
+"city": "الشيخ زايد",
+"types": [
+"إداري",
+"تجاري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"areaFrom": 31,
+"downPct": 0,
+"years": 8,
+"tag": "commercial",
+"highlights": [
+"على محور الشباب",
+"0% مقدم",
+"أسعار فترة الإطلاق"
+],
+"posted": true
+},
+{
+"id": "cre8t-mall",
+"name": "كريت مول",
+"nameEn": "CRE8T Mall",
+"developer": "",
+"city": "حدائق أكتوبر",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"areaFrom": 30,
+"downAmount": 400000,
+"years": 8,
+"tag": "commercial",
+"highlights": [
+"منطقة كثافة سكانية عالية",
+"مناسب لكل الأنشطة التجارية",
+"مشروع متعدد الأنشطة"
+],
+"posted": true
+},
+{
+"id": "mivida",
+"name": "ميڤيدا",
+"nameEn": "Mivida",
+"developer": "إعمار مصر",
+"city": "القاهرة الجديدة",
+"types": [
+"شقة",
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"priceFrom": 14,
+"downPct": 10,
+"years": 8,
+"delivery": 2029,
+"tag": "residential",
+"highlights": [
+"حديقة مركزية ضخمة",
+"قريب من الجامعة الأمريكية",
+"مجتمع متكامل بخدماته"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "hyde-park",
+"name": "هايد بارك",
+"nameEn": "Hyde Park",
+"developer": "هايد بارك للتطوير العقاري",
+"city": "القاهرة الجديدة",
+"types": [
+"شقة",
+"دوبلكس",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"priceFrom": 11,
+"downPct": 10,
+"years": 9,
+"delivery": 2029,
+"tag": "residential",
+"highlights": [
+"بارك مركزي كبير",
+"على شارع التسعين",
+"تشطيب كامل لبعض الوحدات"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "palm-hills-new-cairo",
+"name": "بالم هيلز نيو كايرو",
+"nameEn": "Palm Hills New Cairo",
+"developer": "بالم هيلز",
+"city": "القاهرة الجديدة",
+"types": [
+"شقة",
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن"
+],
+"priceFrom": 13,
+"downPct": 5,
+"years": 9,
+"delivery": 2029,
+"tag": "residential",
+"highlights": [
+"كلوب هاوس",
+"مساحات خضراء واسعة",
+"مطور له سابقة أعمال كبيرة"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "sodic-east",
+"name": "سوديك إيست",
+"nameEn": "SODIC East",
+"developer": "سوديك",
+"city": "الشروق / هليوبوليس الجديدة",
+"types": [
+"شقة",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"priceFrom": 9,
+"downPct": 10,
+"years": 8,
+"delivery": 2029,
+"tag": "residential",
+"highlights": [
+"أسعار دخول أقل من التجمع",
+"مخطط مفتوح",
+"قريب من العاصمة الإدارية"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "telal-east",
+"name": "تلال إيست",
+"nameEn": "Telal East",
+"developer": "رؤية للتطوير",
+"city": "القاهرة الجديدة",
+"types": [
+"شقة",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"priceFrom": 8,
+"downPct": 10,
+"years": 10,
+"delivery": 2030,
+"tag": "residential",
+"highlights": [
+"تقسيط لحد 10 سنين",
+"لاجونات",
+"مقدم مناسب"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "zed-west",
+"name": "زد ويست",
+"nameEn": "ZED West",
+"developer": "أورا للتطوير",
+"city": "الشيخ زايد",
+"types": [
+"شقة",
+"دوبلكس",
+"بنتهاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"priceFrom": 15,
+"downPct": 10,
+"years": 8,
+"delivery": 2028,
+"tag": "residential",
+"highlights": [
+"أبراج سكنية فاخرة",
+"بارك رياضي",
+"تشطيب كامل"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "the-estates",
+"name": "ذا إستيتس",
+"nameEn": "The Estates",
+"developer": "سوديك",
+"city": "الشيخ زايد",
+"types": [
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن"
+],
+"priceFrom": 22,
+"downPct": 10,
+"years": 8,
+"delivery": 2029,
+"tag": "residential",
+"highlights": [
+"فيلات فقط تقريبًا",
+"خصوصية عالية",
+"موقع على محور 26 يوليو"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "badya",
+"name": "باديا",
+"nameEn": "Badya",
+"developer": "بالم هيلز",
+"city": "6 أكتوبر",
+"types": [
+"شقة",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"priceFrom": 7,
+"downPct": 5,
+"years": 10,
+"delivery": 2029,
+"tag": "residential",
+"highlights": [
+"مدينة ذكية متكاملة",
+"مقدم 5%",
+"سعر دخول مناسب"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "il-bosco-city",
+"name": "إل بوسكو سيتي",
+"nameEn": "IL Bosco City",
+"developer": "مصر إيطاليا",
+"city": "مستقبل سيتي",
+"types": [
+"شقة",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"priceFrom": 7.5,
+"downPct": 5,
+"years": 10,
+"delivery": 2029,
+"tag": "residential",
+"highlights": [
+"تصميم إيطالي",
+"مساحات خضراء",
+"أنظمة سداد مرنة"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "il-bosco-new-capital",
+"name": "إل بوسكو العاصمة",
+"nameEn": "IL Bosco New Capital",
+"developer": "مصر إيطاليا",
+"city": "العاصمة الإدارية",
+"types": [
+"شقة",
+"دوبلكس"
+],
+"purposes": [
+"استثمار",
+"سكن"
+],
+"priceFrom": 6,
+"downPct": 10,
+"years": 8,
+"delivery": 2028,
+"tag": "residential",
+"highlights": [
+"واجهات خضراء",
+"قريب من الحي الحكومي",
+"سعر دخول مناسب للاستثمار"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "marassi",
+"name": "مراسي",
+"nameEn": "Marassi",
+"developer": "إعمار مصر",
+"city": "الساحل الشمالي",
+"types": [
+"شاليه",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"priceFrom": 18,
+"downPct": 10,
+"years": 8,
+"delivery": 2028,
+"tag": "coastal",
+"highlights": [
+"مارينا يخوت",
+"أقوى اسم في الساحل",
+"إيجار صيفي عالي"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "silver-sands",
+"name": "سيلفر ساندز",
+"nameEn": "Silver Sands",
+"developer": "أورا للتطوير",
+"city": "الساحل الشمالي",
+"types": [
+"شاليه",
+"فيلا"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"priceFrom": 20,
+"downPct": 10,
+"years": 8,
+"delivery": 2028,
+"tag": "coastal",
+"highlights": [
+"شاطئ طويل",
+"تشطيب كامل",
+"فندق ضمن المشروع"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "hacienda-heneish",
+"name": "هاسيندا حنيش",
+"nameEn": "Hacienda Heneish",
+"developer": "بالم هيلز",
+"city": "الساحل الشمالي",
+"types": [
+"شاليه",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"مصيف"
+],
+"priceFrom": 16,
+"downPct": 5,
+"years": 9,
+"delivery": 2029,
+"tag": "coastal",
+"highlights": [
+"لاجونات",
+"مقدم 5%",
+"مجتمع هادي"
+],
+"posted": false,
+"sample": true
+},
+{
+"id": "azha",
+"name": "أزها السخنة",
+"nameEn": "Azha Ain Sokhna",
+"developer": "مدار",
+"city": "العين السخنة",
+"types": [
+"شاليه",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"priceFrom": 9,
+"downPct": 10,
+"years": 8,
+"delivery": 2028,
+"tag": "coastal",
+"highlights": [
+"ساعة من القاهرة",
+"مصيف طول السنة",
+"لاجونات كبيرة"
+],
+"posted": false,
+"sample": true
+}
+]

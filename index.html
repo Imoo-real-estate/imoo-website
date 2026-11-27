@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IMOO Real Estate</title>
+<meta name="description" content="IMOO Real Estate — رشّحلك الذكاء الاصطناعي أنسب مشروع لميزانيتك في القاهرة الجديدة وزايد والعاصمة والساحل.">
+<meta property="og:title" content="IMOO Real Estate — بيتك الجاي في دقيقة">
+<meta property="og:image" content="assets/og-image_1200x630.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: هادي وفاخر، كلام مصري مهذب لعميل الهاي إند
+   IDEA: مكتب استشاري خاص؛ الموقع بيتصرف كمستشار بيسمعك وبعدين يرشح
+   PICTURE: لوحة "المستشار الذكي" نفسها في الهيرو، على كحلي بنقشة الحلقتين
+   COLOUR and TYPE: كحلي #0F2340 مسيطر، شامبانيا #D8C3A5 مساند، برونزي للنص؛ Tajawal + Tenor Sans
+   LAYOUT: هيرو كحلي بعرض الشاشة → مشاريع → مقارنة → مستشار → سيبلنا رقمك → فوتر */
+:root{color-scheme:light dark;
+--navy:#0F2340;--navy2:#16305A;--champ:#D8C3A5;--bronze:#9C7F57;--off:#F5F1EA;
+--bg:light-dark(#F5F1EA,#0B1A30);--card:light-dark(#FFFFFF,#132A4C);--ink:light-dark(#1B1F27,#EEE8DE);
+--mute:light-dark(#5d6472,#AFB7C6);--line:light-dark(#E4DCCF,#24406B);--acc:light-dark(#9C7F57,#D8C3A5);--wa:#1FA855}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Tajawal',sans-serif;overflow-x:clip}
+.en{font-family:'Tenor Sans',serif}
+a{color:inherit}
+h1,h2,h3{font-weight:800;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.4vw,38px);color:light-dark(var(--navy),var(--champ))}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:62ch;margin:10px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 24px;border-radius:999px;border:0;font:700 15px 'Tajawal';cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--champ);outline-offset:2px}
+.btn-p{background:var(--champ);color:var(--navy)}.btn-p:hover{background:#E5D5BE}
+.btn-o{background:transparent;color:inherit;border:1px solid currentColor}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:#178f47}
+.btn-sm{min-height:40px;padding:0 16px;font-size:14px}
+svg.i{width:20px;height:20px;flex:none}
+/* header */
+header{position:sticky;top:0;z-index:40;background:var(--navy);color:var(--off);border-bottom:1px solid #ffffff14}
+.hd{display:flex;align-items:center;gap:18px;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px)}
+.hd .logo img{height:40px;display:block}
+nav{display:flex;gap:22px;margin-inline-start:auto;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;opacity:.85}nav a:hover{opacity:1;color:var(--champ)}
+.soc{display:flex;gap:8px}
+.soc a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid #ffffff30;color:var(--off)}
+.soc a:hover{background:var(--champ);color:var(--navy);border-color:var(--champ)}
+.soc svg{width:18px;height:18px}
+@media(max-width:860px){nav{display:none}.hd .soc{margin-inline-start:auto}}
+@media(max-width:420px){.hd .btn-wa span{display:none}.hd .btn-wa{padding:0 12px}}
+/* hero */
+.hero{background:var(--navy) url(assets/IMOO-pattern-tile-navy.svg);background-size:240px;color:var(--off)}
+.hero-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,54px);line-height:1.12;color:#fff}
+.hero p.sub{color:#D9DEE8;font-size:18px;max-width:46ch;margin:16px 0 22px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--champ);font-size:15px;margin-top:20px}
+.trust b{color:#fff;font-weight:700}
+@media(max-width:900px){.hero-g{grid-template-columns:1fr}}
+/* advisor panel */
+.panel{background:#ffffff0d;border:1px solid #D8C3A540;border-radius:22px;padding:clamp(18px,2.4vw,28px);backdrop-filter:blur(6px);box-shadow:0 30px 60px #00000040}
+.panel h3{font-size:20px;color:var(--champ);display:flex;align-items:center;gap:10px}
+.dot{width:9px;height:9px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px #3ddc8433}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.fgrid .full{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:500;margin-bottom:5px}
+.panel label{color:#C9D0DC}
+input,select,textarea{width:100%;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:16px 'Tajawal';padding:8px 12px}
+.panel input,.panel select{background:#0B1A30;border-color:#2A4670;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #2A4670;background:transparent;color:#DDE3EC;font:500 14px 'Tajawal';cursor:pointer}
+.chip[aria-pressed=true]{background:var(--champ);border-color:var(--champ);color:var(--navy);font-weight:700}
+.budget-out{font:800 26px 'Tajawal';color:#fff}
+input[type=range]{padding:0;min-height:30px;accent-color:var(--champ);background:none;border:0}
+.res{margin-top:18px;display:grid;gap:10px}
+.match{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:center;background:#0B1A30;border:1px solid #2A4670;border-radius:14px;padding:12px}
+.ring{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font:800 16px 'Tajawal';color:#fff;background:conic-gradient(var(--champ) calc(var(--p)*1%),#2A4670 0)}
+.ring span{width:46px;height:46px;border-radius:50%;background:#0B1A30;display:grid;place-items:center}
+.match b{color:#fff;display:block}.match small{color:#AFB9C9;display:block;line-height:1.45}
+.ai-note{background:#D8C3A514;border:1px dashed #D8C3A560;border-radius:14px;padding:12px 14px;color:#EDE4D6;font-size:15px;white-space:pre-line}
+.ai-note strong{color:var(--champ)}
+/* projects */
+.bar{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.bar .chip{border-color:var(--line);color:var(--ink)}
+.bar .chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--champ)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:18px}
+.pc{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 8px 30px #0F234014;display:flex;flex-direction:column;border:1px solid var(--line)}
+.pc .art{height:150px;position:relative;background:var(--navy) url(assets/IMOO-pattern-tile-navy.svg);background-size:160px}
+.pc .art svg{position:absolute;inset:auto 0 0 0;width:100%;height:100%}
+.pc .art .city{position:absolute;top:12px;inset-inline-start:12px;background:#0F2340cc;color:var(--champ);font-size:13px;padding:4px 12px;border-radius:999px}
+.pc .body{padding:16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pc h3{font-size:20px;color:light-dark(var(--navy),#fff)}
+.pc .dev{color:var(--acc);font-size:14px}
+.kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border-block:1px solid var(--line);padding:10px 0;margin:4px 0}
+.kv div{font-size:13px;color:var(--mute)}.kv b{display:block;color:var(--ink);font-size:16px;white-space:nowrap}
+.pc ul{margin:0;padding-inline-start:18px;color:var(--mute);font-size:14px}
+.pc .act{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.cmpchk{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);cursor:pointer;min-height:40px}
+.cmpchk input{width:20px;height:20px;min-height:0;accent-color:var(--navy)}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+/* compare */
+.cmp{background:light-dark(#EDE6DA,#0E2140)}
+.tbl{overflow-x:auto;margin-top:20px;background:var(--card);border-radius:16px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:520px}
+th,td{padding:12px 14px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--navy);color:var(--champ);font-weight:700}
+tbody th{color:var(--mute);font-weight:500;width:150px}
+.empty{padding:28px;text-align:center;color:var(--mute)}
+/* chat */
+.chat-g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;align-items:start}
+@media(max-width:860px){.chat-g{grid-template-columns:1fr}}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:20px;display:flex;flex-direction:column;height:480px;overflow:hidden}
+.msgs{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:85%;padding:10px 14px;border-radius:16px;white-space:pre-line;font-size:15px}
+.m.u{align-self:flex-start;background:var(--navy);color:#fff;border-end-start-radius:4px}
+.m.a{align-self:flex-end;background:light-dark(#F1EBE1,#1B3560);border-end-end-radius:4px}
+.chat form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+.sugg{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.sugg button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-height:40px;padding:0 14px;font:14px 'Tajawal';cursor:pointer}
+/* lead */
+.leadb{background:var(--navy);color:var(--off)}
+.lead-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:860px){.lead-g{grid-template-columns:1fr}}
+.leadb h2{color:var(--champ)}.leadb .lead{color:#C9D0DC}
+.lform{background:var(--card);color:var(--ink);border-radius:20px;padding:clamp(18px,3vw,30px);display:grid;gap:14px}
+.ok{background:#1FA85518;border:1px solid #1FA85566;border-radius:14px;padding:14px;color:var(--ink)}
+.err{color:#c0392b;font-size:14px}
+.perks{display:grid;gap:12px;margin-top:22px;padding:0;list-style:none}
+.perks li{display:flex;gap:10px;align-items:flex-start}.perks svg{color:var(--champ);margin-top:3px}
+/* footer */
+footer{background:#0A182D;color:#AFB9C9;padding:40px max(5vw,16px) 90px}
+.ft{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer img{height:62px}
+footer .soc a{color:#fff}
+/* floating whatsapp */
+.fab{position:fixed;bottom:18px;left:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px #1FA85566;animation:pulse 2.4s infinite}
+.fab svg{width:32px;height:32px}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #1FA85580}70%{box-shadow:0 0 0 16px #1FA85500}100%{box-shadow:0 0 0 0 #1FA85500}}
+@media(prefers-reduced-motion:reduce){.fab{animation:none}html{scroll-behavior:auto}}
+.pc .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pc .media{position:absolute;bottom:10px;inset-inline-end:10px;display:flex;gap:6px}
+.pc .media button{min-height:34px;padding:0 12px;border-radius:999px;border:0;background:#0F2340d9;color:var(--champ);font:600 13px 'Tajawal';cursor:pointer}
+.upd{font-size:12px;color:var(--mute)}
+dialog{border:0;border-radius:20px;padding:0;width:min(920px,94vw);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#0A182Dcc}
+.dlg-h{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line)}
+.dlg-h button{min-height:40px;min-width:40px;border-radius:50%;border:1px solid var(--line);background:none;color:inherit;font-size:20px;cursor:pointer}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding:14px 18px}
+.gal>*{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:var(--navy)}
+.gal img,.gal iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
+.gal .miss{display:grid;place-items:center;color:var(--champ);text-align:center;padding:20px}
+.dlg-f{display:flex;gap:8px;flex-wrap:wrap;padding:0 18px 16px;align-items:center}
+.admin{display:none}.admin.on{display:block}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+<symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.25-1.46 1.5-1.46h1.6V4.46A21 21 0 0 0 14.27 4.3c-2.3 0-3.87 1.4-3.87 3.98v2.22H7.8v3h2.6V21h3.1Z"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.75a3.05 3.05 0 1 1 0-6.1 3.05 3.05 0 0 1 0 6.1ZM17 6a1.1 1.1 0 1 0 0 2.2A1.1 1.1 0 0 0 17 6Zm4 2.3c-.06-1.3-.35-2.45-1.3-3.4-.95-.95-2.1-1.24-3.4-1.3-1.34-.08-5.36-.08-6.7 0-1.3.06-2.45.35-3.4 1.3-.95.95-1.24 2.1-1.3 3.4-.08 1.34-.08 5.36 0 6.7.06 1.3.35 2.45 1.3 3.4.95.95 2.1 1.24 3.4 1.3 1.34.08 5.36.08 6.7 0 1.3-.06 2.45-.35 3.4-1.3.95-.95 1.24-2.1 1.3-3.4.08-1.34.08-5.36 0-6.7Zm-1.9 8.13a2.74 2.74 0 0 1-1.54 1.54c-1.07.42-3.6.32-4.78.32-1.18 0-3.71.1-4.78-.32a2.74 2.74 0 0 1-1.54-1.54c-.42-1.07-.32-3.6-.32-4.78 0-1.18-.1-3.71.32-4.78A2.74 2.74 0 0 1 6.7 5.33c1.07-.42 3.6-.32 4.78-.32 1.18 0 3.71-.1 4.78.32.7.27 1.27.84 1.54 1.54.42 1.07.32 3.6.32 4.78 0 1.18.1 3.71-.32 4.78Z"/></symbol>
+<symbol id="chk" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+</svg>
+
+<header>
+<div class="hd">
+<a class="logo" href="#top" aria-label="IMOO Real Estate"><img src="assets/IMOO-horizontal-white-transparent.svg" alt="IMOO Real Estate"></a>
+<nav aria-label="القائمة"><a href="#advisor">المستشار الذكي</a><a href="#projects">المشاريع</a><a href="#compare">قارن</a><a href="#ask">اسأل IMOO</a><a href="#contact">كلمني</a></nav>
+<div class="soc"><a class="js-fb" href="#" target="_blank" rel="noopener" aria-label="فيسبوك"><svg><use href="#fb"/></svg></a><a class="js-ig" href="#" target="_blank" rel="noopener" aria-label="إنستجرام"><svg><use href="#ig"/></svg></a></div>
+<a class="btn btn-wa btn-sm js-wa" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg><span>واتساب</span></a>
+</div>
+</header>
+
+<main id="top">
+<section class="hero band" id="advisor">
+<div class="wrap hero-g">
+<div>
+<h1>قولّنا بتدوّر على إيه،<br>والذكاء الاصطناعي يرشّحلك بيتك الجاي</h1>
+<p class="sub">IMOO بيقارنلك مشاريع كبار المطورين في القاهرة الجديدة وزايد والعاصمة والساحل على ميزانيتك وطريقة السداد اللي تناسبك، وبعدها مستشار من فريقنا يكلمك ويكمّل معاك لحد الاستلام.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-p" href="#contact">سيبلنا رقمك ونكلمك</a><a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>كلمنا واتساب</a></div>
+<div class="trust"><span><b>+20</b> مشروع سكني وتجاري</span><span><b>مجانًا</b> استشارة وترشيح</span><span><b>بدون</b> عمولة على العميل</span></div>
+</div>
+
+<div class="panel" aria-live="polite">
+<h3><span class="dot"></span>مستشار IMOO الذكي</h3>
+<form id="mf" class="fgrid">
+<div class="full"><label for="bud">ميزانيتك الإجمالية</label><div class="budget-out"><span id="budv">12</span> مليون جنيه</div><input id="bud" type="range" min="3" max="60" step="1" value="12"></div>
+<div class="full"><label>عايزها فين؟</label><div class="chips" id="cityc"></div></div>
+<div><label for="typ">نوع الوحدة</label><select id="typ"><option value="">أي نوع</option></select></div>
+<div><label for="pur">الغرض</label><select id="pur"><option value="">أي غرض</option><option>سكن</option><option>استثمار</option><option>مصيف</option></select></div>
+<div><label for="dp">المقدم المتاح معاك (مليون)</label><input id="dp" type="number" inputmode="decimal" min="0" step="0.1" value="1.5"></div>
+<div><label for="yrs">أقصى مدة تقسيط</label><select id="yrs"><option value="0">أي مدة</option><option value="5">5 سنين</option><option value="8">8 سنين</option><option value="10">10 سنين</option></select></div>
+<div class="full"><button class="btn btn-p" style="width:100%" type="submit">رشّحلي أنسب 3 مشاريع</button></div>
+</form>
+<div class="res" id="res"></div>
+</div>
+</div>
+</section>
+
+<section class="band" id="projects">
+<div class="wrap">
+<h2>مشاريع مختارة لعملاء IMOO</h2>
+<p class="lead">كل مشروع عليه السعر المبدئي ونظام السداد. اختار لحد 3 مشاريع وقارن بينهم، أو اسأل عن أي مشروع على واتساب مباشرة.</p>
+<div class="bar" id="fbar" role="group" aria-label="فلتر المدينة"></div>
+<div class="grid" id="grid"></div>
+<p class="note">الأسعار ونسب المقدم المعروضة مبدئية للعرض، وبتتأكد مع المستشار حسب آخر قائمة أسعار من المطور.</p>
+</div>
+</section>
+
+<section class="band cmp" id="compare">
+<div class="wrap">
+<h2>قارن قبل ما تقرر</h2>
+<p class="lead">علّم على "ضيف للمقارنة" في أي مشروع، وهتلاقي المقارنة هنا مع رأي المستشار الذكي.</p>
+<div class="tbl" id="ctbl"><div class="empty">لسه ماختارتش مشاريع للمقارنة.</div></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn btn-p hide" id="cmpai" type="button">إيه الأنسب ليا؟ اسأل المستشار</button><button class="btn btn-o hide" id="cmpclr" type="button">امسح المقارنة</button></div>
+<div class="ai-note hide" id="cmpnote" style="margin-top:14px;color:var(--ink);background:var(--card);border-color:var(--line)"></div>
+</div>
+</section>
+
+<section class="band" id="ask">
+<div class="wrap chat-g">
+<div>
+<h2>اسأل IMOO أي سؤال</h2>
+<p class="lead">عن الفرق بين المناطق، المقدم والأقساط، الاستثمار ولا السكن، الساحل ولا السخنة. المستشار الذكي بيرد عليك حالًا، ولو حبيت تكمل مع حد من فريقنا الواتساب موجود.</p>
+<div class="sugg" id="sugg"></div>
+</div>
+<div>
+<div class="chat" id="chat">
+<div class="msgs" id="msgs"><div class="m a">أهلًا بيك في IMOO 👋
+قولّي ميزانيتك تقريبًا والمنطقة اللي في بالك، وأنا أرشحلك.</div></div>
+<form id="cf"><input id="ci" placeholder="اكتب سؤالك هنا…" autocomplete="off" aria-label="سؤالك"><button class="btn btn-p" type="submit">ابعت</button></form>
+</div>
+<div class="ai-note hide" id="chatoff" style="color:var(--ink);background:var(--card);border-color:var(--line)">المستشار الذكي مش متاح دلوقتي. كلمنا على واتساب وهنرد عليك فورًا.
+<a class="btn btn-wa js-wa" style="margin-top:10px" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>كلمنا واتساب</a></div>
+</div>
+</div>
+</section>
+
+<section class="band leadb" id="contact">
+<div class="wrap lead-g">
+<div>
+<h2>سيبلنا بياناتك ومستشار IMOO يكلمك</h2>
+<p class="lead">في الوقت اللي يناسبك. بنرشحلك الوحدة، بنفاوض المطور على أحسن عرض، وبنتابع معاك لحد الاستلام.</p>
+<ul class="perks"><li><svg class="i"><use href="#chk"/></svg>مكالمة استشارية مجانية بدون أي التزام</li><li><svg class="i"><use href="#chk"/></svg>نفس أسعار المطور، وساعات عروض حصرية</li><li><svg class="i"><use href="#chk"/></svg>متابعة من الحجز لحد الاستلام</li></ul>
+</div>
+<form class="lform" id="lf" novalidate>
+<div><label for="ln">الاسم</label><input id="ln" required autocomplete="name"></div>
+<div><label for="lp">رقم الموبايل</label><input id="lp" required type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" dir="ltr" style="text-align:right"></div>
+<div class="fgrid" style="margin:0"><div><label for="lt">أنسب وقت للمكالمة</label><select id="lt"><option>أي وقت</option><option>الصبح (10 - 1)</option><option>الضهر (1 - 5)</option><option>بالليل (5 - 9)</option></select></div>
+<div><label for="lb">الميزانية</label><select id="lb"><option>لسه مش محدد</option><option>أقل من 8 مليون</option><option>8 - 15 مليون</option><option>15 - 25 مليون</option><option>أكتر من 25 مليون</option></select></div></div>
+<div><label for="li">مهتم بإيه؟</label><input id="li" placeholder="مثلًا: شقة في التجمع / شاليه في الساحل"></div>
+<p class="err hide" id="lerr"></p>
+<button class="btn btn-p" type="submit" id="lbtn">كلّموني</button>
+<div id="lok"></div>
+</form>
+</div>
+</section>
+
+<section class="band admin" id="leads">
+<div class="wrap">
+<h2>العملاء اللي سابوا بياناتهم</h2>
+<p class="lead">الصفحة دي بتظهر لصاحبة الحساب بس.</p>
+<div class="tbl" id="ltbl"><div class="empty">بيحمّل…</div></div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="ft">
+<img src="assets/IMOO-primary-white-transparent.svg" alt="IMOO Real Estate">
+<div>استشارات وتسويق عقاري — القاهرة الجديدة · الشيخ زايد · العاصمة الإدارية · الساحل الشمالي<br>واتساب: <span class="js-wanum" dir="ltr"></span></div>
+<div class="soc"><a class="js-fb" href="#" target="_blank" rel="noopener" aria-label="فيسبوك"><svg><use href="#fb"/></svg></a><a class="js-ig" href="#" target="_blank" rel="noopener" aria-label="إنستجرام"><svg><use href="#ig"/></svg></a><a class="js-wa" href="#" target="_blank" rel="noopener" aria-label="واتساب"><svg><use href="#wa"/></svg></a></div>
+</div>
+</footer>
+
+<dialog id="gal" aria-labelledby="galt"><div class="dlg-h"><h3 id="galt"></h3><button type="button" id="galx" aria-label="قفل">×</button></div><div class="gal" id="galb"></div><div class="dlg-f" id="galf"></div></dialog>
+
+<a class="fab js-wa" href="#" target="_blank" rel="noopener" aria-label="كلمنا على واتساب"><svg><use href="#wa"/></svg></a>
+
+<script type="application/json" id="pdata">[{"id": "genista", "name": "جينيستا", "nameEn": "Genista", "developer": "", "city": "الشيخ زايد", "types": ["شقة"], "purposes": ["سكن", "استثمار"], "areaFrom": 51, "ppm": 40000, "downPct": 10, "years": 10, "tag": "residential", "highlights": ["قريب من النادي الأهلي وهايبر وان", "كمبوند متكامل الخدمات", "مساحات صغيرة تبدأ من 51 متر"], "posted": true}, {"id": "riza", "name": "ريزا", "nameEn": "Riza", "developer": "", "city": "الشيخ زايد", "types": ["شقة"], "purposes": ["سكن", "استثمار"], "areaFrom": 57, "downPct": 10, "years": 10, "tag": "residential", "highlights": ["خطوات من هايبر وان والنادي الأهلي", "قريب من طريق الإسكندرية الصحراوي", "تصميمات عصرية وخدمات متكاملة"], "posted": true}, {"id": "via", "name": "ڤيا", "nameEn": "VIA", "developer": "", "city": "الشيخ زايد", "types": ["شقة"], "purposes": ["سكن"], "areaFrom": 94, "downPct": 10, "years": 7, "tag": "residential", "highlights": ["في قلب الشيخ زايد", "قريب من هايبر وان", "كمبوند متكامل الخدمات"], "posted": true}, {"id": "ori", "name": "أوري", "nameEn": "ORI", "developer": "", "city": "الشيخ زايد", "types": ["شقة"], "purposes": ["سكن", "استثمار"], "areaFrom": 116, "areaTo": 220, "downAmount": 500000, "years": 15, "tag": "residential", "highlights": ["في أميز مواقع زايد القديمة", "قريب من كل خدمات زايد وهايبر 1", "تقسيط لحد 15 سنة"], "posted": true}, {"id": "laguna-mall", "name": "لاجونا مول", "nameEn": "Laguna Mall", "developer": "", "city": "الشيخ زايد", "types": ["إداري", "تجاري", "طبي"], "purposes": ["استثمار"], "areaFrom": 31, "downPct": 0, "years": 8, "tag": "commercial", "highlights": ["على محور الشباب", "0% مقدم", "أسعار فترة الإطلاق"], "posted": true}, {"id": "cre8t-mall", "name": "كريت مول", "nameEn": "CRE8T Mall", "developer": "", "city": "حدائق أكتوبر", "types": ["تجاري"], "purposes": ["استثمار"], "areaFrom": 30, "downAmount": 400000, "years": 8, "tag": "commercial", "highlights": ["منطقة كثافة سكانية عالية", "مناسب لكل الأنشطة التجارية", "مشروع متعدد الأنشطة"], "posted": true}, {"id": "mivida", "name": "ميڤيدا", "nameEn": "Mivida", "developer": "إعمار مصر", "city": "القاهرة الجديدة", "types": ["شقة", "تاون هاوس", "توين هاوس", "فيلا"], "purposes": ["سكن", "استثمار"], "priceFrom": 14, "downPct": 10, "years": 8, "delivery": 2029, "tag": "residential", "highlights": ["حديقة مركزية ضخمة", "قريب من الجامعة الأمريكية", "مجتمع متكامل بخدماته"], "posted": false, "sample": true}, {"id": "hyde-park", "name": "هايد بارك", "nameEn": "Hyde Park", "developer": "هايد بارك للتطوير العقاري", "city": "القاهرة الجديدة", "types": ["شقة", "دوبلكس", "تاون هاوس", "فيلا"], "purposes": ["سكن", "استثمار"], "priceFrom": 11, "downPct": 10, "years": 9, "delivery": 2029, "tag": "residential", "highlights": ["بارك مركزي كبير", "على شارع التسعين", "تشطيب كامل لبعض الوحدات"], "posted": false, "sample": true}, {"id": "palm-hills-new-cairo", "name": "بالم هيلز نيو كايرو", "nameEn": "Palm Hills New Cairo", "developer": "بالم هيلز", "city": "القاهرة الجديدة", "types": ["شقة", "تاون هاوس", "توين هاوس", "فيلا"], "purposes": ["سكن"], "priceFrom": 13, "downPct": 5, "years": 9, "delivery": 2029, "tag": "residential", "highlights": ["كلوب هاوس", "مساحات خضراء واسعة", "مطور له سابقة أعمال كبيرة"], "posted": false, "sample": true}, {"id": "sodic-east", "name": "سوديك إيست", "nameEn": "SODIC East", "developer": "سوديك", "city": "الشروق / هليوبوليس الجديدة", "types": ["شقة", "تاون هاوس", "فيلا"], "purposes": ["سكن", "استثمار"], "priceFrom": 9, "downPct": 10, "years": 8, "delivery": 2029, "tag": "residential", "highlights": ["أسعار دخول أقل من التجمع", "مخطط مفتوح", "قريب من العاصمة الإدارية"], "posted": false, "sample": true}, {"id": "telal-east", "name": "تلال إيست", "nameEn": "Telal East", "developer": "رؤية للتطوير", "city": "القاهرة الجديدة", "types": ["شقة", "تاون هاوس", "فيلا"], "purposes": ["سكن", "استثمار"], "priceFrom": 8, "downPct": 10, "years": 10, "delivery": 2030, "tag": "residential", "highlights": ["تقسيط لحد 10 سنين", "لاجونات", "مقدم مناسب"], "posted": false, "sample": true}, {"id": "zed-west", "name": "زد ويست", "nameEn": "ZED West", "developer": "أورا للتطوير", "city": "الشيخ زايد", "types": ["شقة", "دوبلكس", "بنتهاوس"], "purposes": ["سكن", "استثمار"], "priceFrom": 15, "downPct": 10, "years": 8, "delivery": 2028, "tag": "residential", "highlights": ["أبراج سكنية فاخرة", "بارك رياضي", "تشطيب كامل"], "posted": false, "sample": true}, {"id": "the-estates", "name": "ذا إستيتس", "nameEn": "The Estates", "developer": "سوديك", "city": "الشيخ زايد", "types": ["تاون هاوس", "توين هاوس", "فيلا"], "purposes": ["سكن"], "priceFrom": 22, "downPct": 10, "years": 8, "delivery": 2029, "tag": "residential", "highlights": ["فيلات فقط تقريبًا", "خصوصية عالية", "موقع على محور 26 يوليو"], "posted": false, "sample": true}, {"id": "badya", "name": "باديا", "nameEn": "Badya", "developer": "بالم هيلز", "city": "6 أكتوبر", "types": ["شقة", "تاون هاوس", "فيلا"], "purposes": ["سكن", "استثمار"], "priceFrom": 7, "downPct": 5, "years": 10, "delivery": 2029, "tag": "residential", "highlights": ["مدينة ذكية متكاملة", "مقدم 5%", "سعر دخول مناسب"], "posted": false, "sample": true}, {"id": "il-bosco-city", "name": "إل بوسكو سيتي", "nameEn": "IL Bosco City", "developer": "مصر إيطاليا", "city": "مستقبل سيتي", "types": ["شقة", "تاون هاوس", "فيلا"], "purposes": ["سكن", "استثمار"], "priceFrom": 7.5, "downPct": 5, "years": 10, "delivery": 2029, "tag": "residential", "highlights": ["تصميم إيطالي", "مساحات خضراء", "أنظمة سداد مرنة"], "posted": false, "sample": true}, {"id": "il-bosco-new-capital", "name": "إل بوسكو العاصمة", "nameEn": "IL Bosco New Capital", "developer": "مصر إيطاليا", "city": "العاصمة الإدارية", "types": ["شقة", "دوبلكس"], "purposes": ["استثمار", "سكن"], "priceFrom": 6, "downPct": 10, "years": 8, "delivery": 2028, "tag": "residential", "highlights": ["واجهات خضراء", "قريب من الحي الحكومي", "سعر دخول مناسب للاستثمار"], "posted": false, "sample": true}, {"id": "marassi", "name": "مراسي", "nameEn": "Marassi", "developer": "إعمار مصر", "city": "الساحل الشمالي", "types": ["شاليه", "توين هاوس", "فيلا"], "purposes": ["مصيف", "استثمار"], "priceFrom": 18, "downPct": 10, "years": 8, "delivery": 2028, "tag": "coastal", "highlights": ["مارينا يخوت", "أقوى اسم في الساحل", "إيجار صيفي عالي"], "posted": false, "sample": true}, {"id": "silver-sands", "name": "سيلفر ساندز", "nameEn": "Silver Sands", "developer": "أورا للتطوير", "city": "الساحل الشمالي", "types": ["شاليه", "فيلا"], "purposes": ["مصيف", "استثمار"], "priceFrom": 20, "downPct": 10, "years": 8, "delivery": 2028, "tag": "coastal", "highlights": ["شاطئ طويل", "تشطيب كامل", "فندق ضمن المشروع"], "posted": false, "sample": true}, {"id": "hacienda-heneish", "name": "هاسيندا حنيش", "nameEn": "Hacienda Heneish", "developer": "بالم هيلز", "city": "الساحل الشمالي", "types": ["شاليه", "تاون هاوس", "فيلا"], "purposes": ["مصيف"], "priceFrom": 16, "downPct": 5, "years": 9, "delivery": 2029, "tag": "coastal", "highlights": ["لاجونات", "مقدم 5%", "مجتمع هادي"], "posted": false, "sample": true}, {"id": "azha", "name": "أزها السخنة", "nameEn": "Azha Ain Sokhna", "developer": "مدار", "city": "العين السخنة", "types": ["شاليه", "توين هاوس", "فيلا"], "purposes": ["مصيف", "استثمار"], "priceFrom": 9, "downPct": 10, "years": 8, "delivery": 2028, "tag": "coastal", "highlights": ["ساعة من القاهرة", "مصيف طول السنة", "لاجونات كبيرة"], "posted": false, "sample": true}]</script>
+<script>
+{
+/* ====== الإعدادات: غيّري هنا بس ====== */
+const CONFIG = {
+  WHATSAPP: "201110507369",              // رقم الواتساب بالصيغة الدولية بدون + (مثال 2010xxxxxxxx)
+  FACEBOOK: "https://www.facebook.com/em.realestates",
+  INSTAGRAM: "https://www.instagram.com/em.realestates",
+  LEADS_WEBHOOK: ""           // رابط Google Apps Script اللي بيسجل العملاء في شيت (اختياري)
+};
+/* ===================================== */
+
+const P = JSON.parse(document.getElementById('pdata').textContent);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => (Math.round(n*10)/10).toLocaleString('ar-EG');
+const total = p => p.priceFrom || (p.areaFrom && p.ppm ? p.areaFrom * p.ppm / 1e6 : null);
+const priceL = p => p.priceFrom ? fmt(p.priceFrom) + ' م' : p.ppm ? 'متر ' + fmt(p.ppm / 1000) + ' ألف' : 'عند التواصل';
+const downL = p => p.downAmount ? fmt(p.downAmount / 1000) + ' ألف' : (p.downPct ?? '') + '%';
+const areaL = p => p.areaFrom ? 'من ' + p.areaFrom + ' م²' + (p.areaTo ? ' لحد ' + p.areaTo + ' م²' : '') : '';
+const needDpOf = p => p.downAmount ? p.downAmount / 1e6 : (total(p) || 0) * (p.downPct || 0) / 100;
+const okUrl = u => typeof u === 'string' && u.startsWith('https://');
+const imgs = p => (p.images || []).filter(okUrl);
+const vids = p => (p.videos || []).filter(okUrl);
+const ytId = u => { const m = u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/); return m ? m[1] : null; };
+const waLink = msg => 'https://wa.me/' + CONFIG.WHATSAPP + '?text=' + encodeURIComponent(msg);
+const WA_DEFAULT = 'أهلًا IMOO، عايز استشارة عقارية من فضلك.';
+
+$$('.js-wa').forEach(a => a.href = waLink(WA_DEFAULT));
+$$('.js-fb').forEach(a => a.href = CONFIG.FACEBOOK);
+$$('.js-ig').forEach(a => a.href = CONFIG.INSTAGRAM);
+$$('.js-wanum').forEach(s => s.textContent = CONFIG.WHATSAPP ? '+' + CONFIG.WHATSAPP : 'هيتضاف قريب');
+
+const cities = [...new Set(P.map(p => p.city))];
+const types = [...new Set(P.flatMap(p => p.types))];
+types.forEach(t => $('#typ').insertAdjacentHTML('beforeend', `<option>${esc(t)}</option>`));
+
+/* ---- اختيار المدن في المستشار ---- */
+const selCities = new Set();
+$('#cityc').innerHTML = cities.map(c => `<button type="button" class="chip" aria-pressed="false" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+$('#cityc').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  const c = b.dataset.c; selCities.has(c) ? selCities.delete(c) : selCities.add(c);
+  b.setAttribute('aria-pressed', selCities.has(c));
+});
+$('#bud').addEventListener('input', e => $('#budv').textContent = fmt(+e.target.value));
+
+/* ---- محرك الترشيح ---- */
+function score(p, q) {
+  let s = 0; const why = [];
+  const tp = total(p), r = tp ? tp / q.budget : null;
+  if (r === null) { s += 22; why.push(areaL(p) || 'السعر عند التواصل'); }
+  else if (r <= 1) { s += 40; why.push('في حدود ميزانيتك'); }
+  else if (r <= 1.15) { s += 22; why.push('أعلى من ميزانيتك بشوية بسيطة'); }
+  else s += Math.max(0, 10 - (r - 1.15) * 30);
+  if (!q.cities.length) s += 15; else if (q.cities.includes(p.city)) { s += 25; why.push('في المنطقة اللي اخترتها'); }
+  if (!q.type) s += 10; else if (p.types.includes(q.type)) { s += 15; why.push('فيه ' + q.type); }
+  if (!q.purpose) s += 6; else if (p.purposes.includes(q.purpose)) { s += 10; why.push('مناسب لل' + q.purpose); }
+  const needDp = needDpOf(p);
+  if (tp !== null || p.downAmount != null) { if (q.dp >= needDp) { s += 6; why.push('مقدم ' + downL(p) + (p.downAmount ? '' : ' ≈ ' + fmt(needDp) + ' مليون')); } }
+  else s += 3;
+  if (!q.years || p.years <= q.years) s += 4;
+  return { p, pct: Math.min(99, Math.round(s)), why };
+}
+function query() {
+  return { budget: +$('#bud').value, cities: [...selCities], type: $('#typ').value, purpose: $('#pur').value, dp: +$('#dp').value || 0, years: +$('#yrs').value };
+}
+
+const cap = name => new Promise(res => { let n = 0; const t = () => { if (window.claude && typeof window.claude.use === 'function') Promise.resolve(window.claude.use(name)).then(res, () => res(null)); else if (n++ > 15) res(null); else setTimeout(t, 100); }; t(); });
+const samplePromise = cap('sample'), dbPromise = cap('db');
+
+function projectBrief(p) {
+  return [p.name + ' (' + p.nameEn + ')', p.developer, p.city, 'أنواع: ' + p.types.join('، '), p.priceFrom ? 'يبدأ من ' + p.priceFrom + ' مليون جنيه' : '', p.ppm ? 'سعر المتر يبدأ من ' + p.ppm + ' جنيه' : '', areaL(p) ? 'مساحات ' + areaL(p) : '', 'مقدم ' + downL(p), 'تقسيط ' + p.years + ' سنين', p.delivery ? 'استلام ' + p.delivery : '', p.highlights.join('، ')].filter(Boolean).join(' — ');
+}
+const ADVISOR_RULES = 'إنت مستشار عقاري في شركة IMOO Real Estate في مصر، بتكلم عملاء هاي إند. اتكلم بالعامية المصرية المهذبة، باختصار ووضوح. اعتمد بس على بيانات المشاريع اللي معاك، وماتخترعش أسعار ولا معلومات مش موجودة، ولو المعلومة مش عندك قول إن المستشار البشري هيأكدها. الأسعار مبدئية وبتتأكد مع المستشار. ماتستخدمش ماركداون ولا نجوم.';
+
+$('#mf').addEventListener('submit', async e => {
+  e.preventDefault();
+  const q = query();
+  const top = P.map(p => score(p, q)).sort((a, b) => b.pct - a.pct).slice(0, 3);
+  $('#res').innerHTML = top.map(m => `
+    <div class="match"><div class="ring" style="--p:${m.pct}"><span>${m.pct}%</span></div>
+    <div><b>${esc(m.p.name)} · ${esc(m.p.city)}</b><small>${esc(priceL(m.p))} · ${esc(m.why.slice(0, 3).join(' · ') || 'أقرب اختيار متاح')}</small></div>
+    <a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، المستشار الذكي رشحلي مشروع ' + m.p.name + ' في ' + m.p.city + '، عايز أعرف التفاصيل والأسعار.'))}" aria-label="اسأل عن ${esc(m.p.name)} على واتساب"><svg class="i"><use href="#wa"/></svg></a></div>`).join('') +
+    `<div class="ai-note" id="mnote"></div>
+     <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-p btn-sm" href="#contact" id="tolead">عايز مستشار يكلمني عن الترشيحات دي</a><button class="btn btn-o btn-sm" style="color:#fff" type="button" id="tocmp">قارن التلاتة</button></div>`;
+  const interest = top.map(m => m.p.name).join(' / ');
+  $('#tolead').onclick = () => { $('#li').value = 'ترشيحات المستشار: ' + interest; };
+  $('#tocmp').onclick = () => { cmp.clear(); top.forEach(m => cmp.add(m.p.id)); renderGrid(); renderCmp(); $('#compare').scrollIntoView(); };
+  const note = $('#mnote');
+  const sample = await samplePromise;
+  const fallback = `<strong>رأي المستشار:</strong> ${esc(top[0].p.name)} هو الأقرب لطلبك. لو حابب نراجع معاك المساحات المتاحة وآخر عرض من المطور، سيبلنا رقمك أو كلمنا واتساب.`;
+  if (!sample) { note.innerHTML = fallback; return; }
+  note.innerHTML = '<strong>المستشار الذكي بيكتب…</strong>';
+  try {
+    const prompt = `${ADVISOR_RULES}\n\nطلب العميل: ميزانية ${q.budget} مليون جنيه، المناطق: ${q.cities.join('، ') || 'أي منطقة'}، النوع: ${q.type || 'أي نوع'}، الغرض: ${q.purpose || 'غير محدد'}، المقدم المتاح ${q.dp} مليون، أقصى تقسيط: ${q.years || 'أي مدة'} سنين.\n\nأنسب 3 مشاريع:\n${top.map((m, i) => (i + 1) + '. ' + projectBrief(m.p) + ' — نسبة التطابق ' + m.pct + '%').join('\n')}\n\nاكتب للعميل في 70 كلمة بالكتير: أنهي مشروع تنصحه بيه وليه، وحاجة واحدة ياخد باله منها، واختم بدعوة إنه يسيب رقمه عشان مستشار يكلمه.`;
+    await sample(prompt, { modelTier: 'quick', onText: ({ text }) => { note.textContent = text; } });
+  } catch (err) { note.innerHTML = fallback; }
+});
+
+/* ---- المشاريع ---- */
+const cmp = new Set();
+let city = 'الكل';
+$('#fbar').innerHTML = ['الكل', ...cities].map(c => `<button type="button" class="chip" aria-pressed="${c === 'الكل'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+$('#fbar').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  city = b.dataset.c; $$('#fbar .chip').forEach(x => x.setAttribute('aria-pressed', x === b)); renderGrid();
+});
+function art(p, i) {
+  if (p.tag === 'coastal') return `<svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="${70 + i * 17 % 160}" cy="52" r="20" fill="#D8C3A5" opacity=".9"/><path d="M0 112 Q75 100 150 110 T300 106 V150 H0Z" fill="#16305A"/><path d="M0 124 Q80 114 160 124 T300 120 V150 H0Z" fill="#D8C3A5" opacity=".85"/><g fill="#F5F1EA"><rect x="${150 + i % 3 * 10}" y="78" width="70" height="32" rx="2"/><rect x="${160 + i % 3 * 10}" y="64" width="44" height="16" rx="2"/></g><g fill="#0F2340"><rect x="${158 + i % 3 * 10}" y="86" width="12" height="10"/><rect x="${178 + i % 3 * 10}" y="86" width="12" height="10"/><rect x="${198 + i % 3 * 10}" y="86" width="12" height="10"/></g></svg>`;
+  const hs = [0, 1, 2, 3, 4].map(k => { const h = 40 + ((i * 7 + k * 13) % 5) * 14, w = 34, x = 40 + k * 46; return `<rect x="${x}" y="${150 - h}" width="${w}" height="${h}" fill="${k % 2 ? '#F5F1EA' : '#D8C3A5'}" opacity="${k % 2 ? .95 : .85}"/>` + [...Array(Math.floor(h / 16))].map((_, r) => `<rect x="${x + 7}" y="${150 - h + 8 + r * 16}" width="20" height="5" fill="#0F2340" opacity=".55"/>`).join(''); }).join('');
+  return `<svg viewBox="0 0 300 150" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 150 V138 H300 V150Z" fill="#16305A"/>${hs}</svg>`;
+}
+function renderGrid() {
+  const list = P.filter(p => city === 'الكل' || p.city === city);
+  $('#grid').innerHTML = list.map((p, i) => `
+  <article class="pc"><div class="art">${art(p, P.indexOf(p))}${imgs(p)[0] ? `<img src="${esc(imgs(p)[0])}" alt="${esc(p.name)}" loading="lazy" onerror="this.remove()">` : ''}<span class="city">${esc(p.city)}</span>${imgs(p).length || vids(p).length ? `<div class="media">${imgs(p).length ? `<button type="button" data-gal="${esc(p.id)}">صور ${imgs(p).length}</button>` : ''}${vids(p).length ? `<button type="button" data-gal="${esc(p.id)}" data-v="1">▶ فيديو</button>` : ''}</div>` : ''}</div>
+  <div class="body"><h3>${esc(p.name)} <span class="en" style="font-size:14px;color:var(--mute);font-weight:400">${esc(p.nameEn)}</span></h3>
+  <div class="dev">${esc(p.developer || areaL(p) || '')}</div>
+  <div class="kv"><div>${p.priceFrom ? 'يبدأ من' : 'السعر'}<b>${esc(priceL(p))}</b></div><div>مقدم<b>${esc(downL(p))}</b></div><div>تقسيط<b>${p.years} سنين</b></div></div>
+  <ul>${p.highlights.map(h => `<li>${esc(h)}</li>`).join('')}</ul>${p.updatedAt ? `<div class="upd">آخر تحديث للبيانات: ${esc(p.updatedAt)}</div>` : ''}
+  <div class="act"><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، عايز أعرف تفاصيل وأسعار مشروع ' + p.name + ' (' + p.nameEn + ') في ' + p.city + '.'))}"><svg class="i"><use href="#wa"/></svg>اسأل عنه</a>
+  <label class="cmpchk"><input type="checkbox" data-id="${esc(p.id)}" ${cmp.has(p.id) ? 'checked' : ''}>ضيف للمقارنة</label></div></div></article>`).join('');
+}
+$('#grid').addEventListener('change', e => {
+  const c = e.target.closest('input[data-id]'); if (!c) return;
+  if (c.checked) { if (cmp.size >= 3) { c.checked = false; flash('تقدر تقارن 3 مشاريع بالكتير'); return; } cmp.add(c.dataset.id); }
+  else cmp.delete(c.dataset.id);
+  renderCmp();
+});
+function flash(t) { const n = document.createElement('div'); n.textContent = t; n.style.cssText = 'position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:#0F2340;color:#D8C3A5;padding:10px 18px;border-radius:999px;z-index:60'; document.body.append(n); setTimeout(() => n.remove(), 2200); }
+
+/* ---- معرض الصور والفيديو ---- */
+const inClaude = () => !!window.claude;
+$('#grid').addEventListener('click', e => {
+  const b = e.target.closest('[data-gal]'); if (!b) return;
+  const p = P.find(x => x.id === b.dataset.gal), d = $('#gal');
+  $('#galt').textContent = p.name + ' · ' + p.city;
+  const vs = vids(p).map(u => { const id = ytId(u); return !inClaude() && id ? `<div><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}" title="فيديو ${esc(p.name)}" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>` : ''; }).join('');
+  const is = imgs(p).map(u => `<div><img src="${esc(u)}" alt="${esc(p.name)}" loading="lazy" onerror="this.parentNode.innerHTML='<div class=miss>الصورة هتظهر على الموقع الرسمي</div>'"></div>`).join('');
+  $('#galb').innerHTML = (b.dataset.v ? vs + is : is + vs) || '<div class="miss">مفيش صور لسه</div>';
+  $('#galf').innerHTML = vids(p).map((u, i) => `<a class="btn btn-o btn-sm" target="_blank" rel="noopener" href="${esc(u)}">▶ فيديو ${i + 1}</a>`).join('') + `<a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، شفت صور مشروع ' + p.name + ' وعايز أعرف التفاصيل.'))}"><svg class="i"><use href="#wa"/></svg>اسأل عنه</a>`;
+  try { d.showModal(); } catch (x) { d.setAttribute('open', ''); }
+});
+$('#galx').onclick = () => $('#gal').close();
+$('#gal').addEventListener('click', e => { if (e.target.id === 'gal') $('#gal').close(); });
+$('#gal').addEventListener('keydown', e => { if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { const g = $('#galb'); g.scrollBy({ left: (e.key === 'ArrowLeft' ? -1 : 1) * g.clientWidth, behavior: 'smooth' }); } });
+
+/* ---- المقارنة ---- */
+function renderCmp() {
+  const ps = [...cmp].map(id => P.find(p => p.id === id));
+  $('#cmpai').classList.toggle('hide', ps.length < 2);
+  $('#cmpclr').classList.toggle('hide', !ps.length);
+  $('#cmpnote').classList.add('hide');
+  if (!ps.length) { $('#ctbl').innerHTML = '<div class="empty">لسه ماختارتش مشاريع للمقارنة.</div>'; return; }
+  const rows = [['المطور', p => p.developer || '—'], ['المنطقة', p => p.city], ['المساحات', p => areaL(p) || '—'], ['السعر', p => p.priceFrom ? 'يبدأ من ' + fmt(p.priceFrom) + ' مليون' : priceL(p)], ['المقدم', p => downL(p) + (total(p) && !p.downAmount ? ' (≈ ' + fmt(needDpOf(p)) + ' م)' : '')], ['القسط السنوي التقريبي', p => total(p) ? fmt((total(p) - needDpOf(p)) / p.years) + ' م' : 'عند التواصل'], ['مدة التقسيط', p => p.years + ' سنين'], ['الاستلام', p => p.delivery || 'عند التواصل'], ['أنواع الوحدات', p => p.types.join('، ')], ['الغرض', p => p.purposes.join('، ')], ['أهم مميزات', p => p.highlights.join('، ')]];
+  $('#ctbl').innerHTML = `<table><thead><tr><th></th>${ps.map(p => `<th>${esc(p.name)}</th>`).join('')}</tr></thead><tbody>${rows.map(([k, f]) => `<tr><th>${k}</th>${ps.map(p => `<td>${esc(f(p))}</td>`).join('')}</tr>`).join('')}<tr><th></th>${ps.map(p => `<td><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، بقارن بين ' + ps.map(x => x.name).join(' و ') + ' وعايز رأيكم في ' + p.name + '.'))}"><svg class="i"><use href="#wa"/></svg>اسأل</a></td>`).join('')}</tr></tbody></table>`;
+}
+$('#cmpclr').onclick = () => { cmp.clear(); renderGrid(); renderCmp(); };
+$('#cmpai').onclick = async () => {
+  const ps = [...cmp].map(id => P.find(p => p.id === id)), n = $('#cmpnote');
+  n.classList.remove('hide');
+  const sample = await samplePromise;
+  if (!sample) { n.innerHTML = 'كل مشروع ليه ميزته حسب هدفك. كلمنا واتساب ومستشار IMOO هيقولك الأنسب ليك في دقايق.'; return; }
+  n.textContent = 'المستشار الذكي بيقارن…';
+  try {
+    await sample(`${ADVISOR_RULES}\n\nالعميل بيقارن بين:\n${ps.map(projectBrief).join('\n')}\n\nفي 90 كلمة بالكتير: مين الأنسب للسكن، مين الأنسب للاستثمار، ومين الأوفر في المقدم والقسط، واختم بدعوة إنه يكلمنا واتساب أو يسيب رقمه.`, { modelTier: 'quick', onText: ({ text }) => { n.textContent = text; } });
+  } catch (e) { n.textContent = 'حصلت مشكلة بسيطة. كلمنا واتساب ومستشار IMOO هيرد عليك فورًا.'; }
+};
+
+/* ---- الشات ---- */
+const SUGG = ['معايا 10 مليون، أشتري في التجمع ولا زايد؟', 'عايز شاليه في الساحل بمقدم قليل', 'إيه أحسن مشروع للاستثمار والإيجار؟', 'الفرق بين ميڤيدا وهايد بارك؟'];
+$('#sugg').innerHTML = SUGG.map(s => `<button type="button">${esc(s)}</button>`).join('');
+$('#sugg').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('#ci').value = b.textContent; $('#cf').requestSubmit(); } });
+const hist = [];
+function addMsg(r, t) { const d = document.createElement('div'); d.className = 'm ' + r; d.textContent = t; $('#msgs').append(d); $('#msgs').scrollTop = 1e6; return d; }
+$('#cf').addEventListener('submit', async e => {
+  e.preventDefault();
+  const t = $('#ci').value.trim(); if (!t) return;
+  $('#ci').value = ''; addMsg('u', t);
+  const sample = await samplePromise;
+  if (!sample) { addMsg('a', 'سؤال مهم! خليني أوصّلك بمستشار من فريقنا على واتساب يرد عليك بالتفصيل.'); $('#chatoff').classList.remove('hide'); return; }
+  hist.push({ role: 'user', content: t });
+  const d = addMsg('a', '…');
+  const sys = `${ADVISOR_RULES}\nالمشاريع المتاحة عندنا:\n${P.map(projectBrief).join('\n')}\nرد في 90 كلمة بالكتير. لو العميل باين إنه جاد، اقترح عليه يسيب رقمه في فورم "كلّموني" أو يكلمنا واتساب.`;
+  const msgs = [{ role: 'user', content: sys + '\n\nأول سؤال من العميل: ' + hist[0].content }, ...hist.slice(1)];
+  try {
+    const r = await sample(msgs.length > 1 ? msgs : msgs[0].content, { modelTier: 'quick', cache: false, onText: ({ text }) => { d.textContent = text; $('#msgs').scrollTop = 1e6; } });
+    hist.push({ role: 'assistant', content: r.text });
+  } catch (err) { hist.pop(); d.textContent = 'معلش حصلت مشكلة. جرّب تاني أو كلمنا واتساب.'; }
+});
+samplePromise.then(s => { if (!s) { $('#chatoff').classList.remove('hide'); } });
+
+/* ---- تسجيل العميل ---- */
+$('#lf').addEventListener('submit', async e => {
+  e.preventDefault();
+  const name = $('#ln').value.trim(), phone = $('#lp').value.replace(/[^\d+]/g, '');
+  const err = $('#lerr');
+  if (name.length < 2) { err.textContent = 'اكتب اسمك من فضلك'; err.classList.remove('hide'); return; }
+  if (!/^(\+?20)?0?1[0125]\d{8}$/.test(phone) && !/^\+?\d{10,15}$/.test(phone)) { err.textContent = 'رقم الموبايل مش مظبوط'; err.classList.remove('hide'); return; }
+  err.classList.add('hide');
+  const lead = { name, phone, time: $('#lt').value, budget: $('#lb').value, interest: $('#li').value.trim(), source: 'website', createdAt: new Date().toISOString() };
+  $('#lbtn').disabled = true; $('#lbtn').textContent = 'بيتسجل…';
+  let saved = false;
+  try { const db = await dbPromise; if (db) { await db.collection('leads').doc(Date.now().toString(36) + Math.random().toString(36).slice(2, 7)).set(lead); saved = true; } } catch (x) {}
+  if (CONFIG.LEADS_WEBHOOK.startsWith('https://')) {
+    try { await fetch(CONFIG.LEADS_WEBHOOK, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(lead) }); saved = true; } catch (x) {}
+  }
+  const waMsg = `أهلًا IMOO، أنا ${name}، رقمي ${phone}. أنسب وقت للمكالمة: ${lead.time}. الميزانية: ${lead.budget}. ${lead.interest ? 'مهتم بـ: ' + lead.interest : ''}`;
+  $('#lbtn').disabled = false; $('#lbtn').textContent = 'كلّموني';
+  $('#lok').innerHTML = saved
+    ? `<div class="ok"><b>شكرًا يا ${esc(name)}، بياناتك وصلت.</b><br>مستشار IMOO هيكلمك في الوقت اللي اخترته. لو مستعجل كلمنا واتساب دلوقتي.<br><a class="btn btn-wa btn-sm" style="margin-top:10px" target="_blank" rel="noopener" href="${esc(waLink(waMsg))}"><svg class="i"><use href="#wa"/></svg>كلمنا واتساب</a></div>`
+    : `<div class="ok"><b>فاضل خطوة واحدة يا ${esc(name)}</b><br>دوس على الزرار وابعت بياناتك جاهزة على واتساب، ومستشار IMOO هيكلمك.<br><a class="btn btn-wa btn-sm" style="margin-top:10px" target="_blank" rel="noopener" href="${esc(waLink(waMsg))}"><svg class="i"><use href="#wa"/></svg>ابعت بياناتي على واتساب</a></div>`;
+  if (saved) $('#lf').querySelectorAll('input').forEach(i => i.value = '');
+});
+
+/* ---- صفحة العملاء (لصاحبة الحساب) ---- */
+async function showLeads() {
+  const on = location.hash === '#leads';
+  $('#leads').classList.toggle('on', on);
+  if (!on) return;
+  const db = await dbPromise;
+  if (!db) { $('#ltbl').innerHTML = '<div class="empty">قائمة العملاء بتظهر من جوه Claude بس، أو في جوجل شيت لو الموقع مرفوع على الدومين.</div>'; return; }
+  try {
+    const snap = await db.collection('leads').orderBy('createdAt', 'desc').limit(200).get();
+    const rows = (snap.docs || snap).map(d => (typeof d.data === 'function' ? d.data() : d.data || d));
+    $('#ltbl').innerHTML = rows.length ? `<table class="stack"><thead><tr><th>الاسم</th><th>الموبايل</th><th>الوقت</th><th>الميزانية</th><th>مهتم بـ</th><th>التاريخ</th></tr></thead><tbody>${rows.map(r => `<tr><td>${esc(r.name)}</td><td dir="ltr">${esc(r.phone)}</td><td>${esc(r.time)}</td><td>${esc(r.budget)}</td><td>${esc(r.interest)}</td><td>${esc((r.createdAt || '').slice(0, 10))}</td></tr>`).join('')}</tbody></table>` : '<div class="empty">لسه مفيش عملاء سابوا بياناتهم.</div>';
+  } catch (x) { $('#ltbl').innerHTML = '<div class="empty">القائمة دي لصاحبة الحساب بس.</div>'; }
+}
+addEventListener('hashchange', showLeads);
+
+renderGrid(); renderCmp(); showLeads();
+}
+</script>
+</body>
+</html>
