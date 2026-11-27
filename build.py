@@ -102,7 +102,7 @@ nav.bc{{font-size:14px;color:#6b7280}}nav.bc a{{color:#9C7F57}}h1{{font-size:cla
 .hero{{border-radius:18px;overflow:hidden;background:#0F2340 url(../../assets/IMOO-pattern-tile-navy.svg);background-size:200px;aspect-ratio:16/8;margin:18px 0}}.hero img{{width:100%;height:100%;object-fit:cover;display:block}}
 dl{{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);background:#fff;border-radius:16px;padding:8px 20px;border:1px solid #E4DCCF}}dt,dd{{padding:10px 0;border-bottom:1px solid #EEE7DC;margin:0}}dt{{color:#6b7280}}dd{{font-weight:700}}
 h2{{color:#0F2340;font-size:24px;margin:30px 0 8px}}ul{{padding-inline-start:20px}}.cta{{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}}
-.vid a{{color:#9C7F57}}.note{{font-size:14px;color:#6b7280}}footer{{text-align:center;padding:24px;color:#6b7280;font-size:14px}}
+.vid a{{color:#9C7F57}}.gal{{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:18px 0}}.gal img{{flex:0 0 100%;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;scroll-snap-align:center;background:#0F2340}}.ph{{border-radius:18px;background:#0F2340 url(../../assets/IMOO-pattern-tile-navy.svg);background-size:200px;aspect-ratio:16/8;margin:18px 0;display:grid;place-items:center;text-align:center;color:#D8C3A5;padding:20px}}.ph b{{display:block;font-size:20px;color:#fff;margin-bottom:6px}}.ph a{{margin-top:12px}}.note{{font-size:14px;color:#6b7280}}footer{{text-align:center;padding:24px;color:#6b7280;font-size:14px}}
 </style></head><body>
 <header><a href="../../index.html"><img src="../../assets/IMOO-horizontal-white-transparent.svg" alt="IMOO Real Estate"></a><a class="wa" href="{wa}">واتساب</a></header>
 <main><nav class="bc"><a href="../../index.html">الرئيسية</a> › <a href="../../index.html#all-projects">كل المشروعات</a> › {name}</nav>
@@ -116,6 +116,14 @@ h2{{color:#0F2340;font-size:24px;margin:30px 0 8px}}ul{{padding-inline-start:20p
 <p class="note">{note}</p></main>
 <footer>IMOO Real Estate — استشارات مجانية عشان تلاقي اللي بتدوّر عليه · <a href="tel:+{phone}" dir="ltr">+{phone}</a></footer>
 </body></html>"""
+def gallery_html(name, en, city, imgs):
+    if imgs:
+        return '<div class="gal" aria-label="صور %s">%s</div>' % (e(name), ''.join(
+            '<img src="%s" alt="%s %s صورة %d" loading="%s">' % (e(u), e(name), e(city), i + 1, 'eager' if i == 0 else 'lazy') for i, u in enumerate(imgs)))
+    import urllib.parse
+    wa = 'https://wa.me/%s?text=%s' % (C['WHATSAPP'], urllib.parse.quote('أهلًا IMOO، ممكن صور وبروشور مشروع %s (%s)؟' % (name, en)))
+    return ('<div class="ph"><div><b>صور %s</b>الصور والفيديوهات الرسمية للمشروع بتتضاف من المطور.<br>'
+            'عايز تشوفها دلوقتي؟<br><a class="wa" href="%s">اطلب الصور والبروشور على واتساب</a></div></div>') % (e(name), e(wa))
 pages = []
 for p in P:
     name = p['name']; en = p['nameEn']; city = p['city']; k = kind(p)
@@ -146,7 +154,7 @@ for p in P:
         ld=json.dumps(ld_p, ensure_ascii=False).replace('<', '\\u003c'), wa=e(wa), name=e(name),
         h1=e('%s %s في %s' % (name, en, city)),
         intro=e('%s للبيع بالتقسيط في %s%s. %s' % (k, name, (' من ' + p['developer']) if p.get('developer') else '', '، '.join(p.get('highlights', [])) + '.')),
-        heroimg=('<div class="hero"><img src="%s" alt="%s"></div>' % (e(imgs[0]), e(name + ' ' + city))) if imgs else '',
+        heroimg=gallery_html(name, en, city, imgs),
         facts=''.join('<dt>%s</dt><dd>%s</dd>' % (e(a), e(str(b))) for a, b in fs),
         hl=''.join('<li>%s</li>' % e(x) for x in p.get('highlights', [])),
         videos=('<h2>فيديو %s</h2><p class="vid">%s</p>' % (e(name), ' · '.join('<a href="%s" rel="noopener">شوف الفيديو %d</a>' % (e(u), i + 1) for i, u in enumerate(vids)))) if vids else '',
