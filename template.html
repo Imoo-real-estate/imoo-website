@@ -3,10 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IMOO Real Estate</title>
-<meta name="description" content="IMOO Real Estate — رشّحلك الذكاء الاصطناعي أنسب مشروع لميزانيتك في القاهرة الجديدة وزايد والعاصمة والساحل.">
-<meta property="og:title" content="IMOO Real Estate — بيتك الجاي في دقيقة">
-<meta property="og:image" content="assets/og-image_1200x630.png">
+<title>IMOO Real Estate | شقق وفيلات ومحلات ومكاتب وعيادات للبيع بالتقسيط في مصر</title>
+<meta name="description" content="عقارات للبيع بالتقسيط في التجمع الخامس والشيخ زايد و6 أكتوبر والعاصمة الإدارية والساحل الشمالي: شقق وفيلات وشاليهات، محلات تجارية ومكاتب إدارية وعيادات. مستشار ذكي يرشّحلك الأنسب لميزانيتك، ومقدم يبدأ من 0%.">
+<meta name="keywords" content="شقق للبيع بالتقسيط, شقق للبيع في التجمع الخامس, فيلات للبيع في الشيخ زايد, كمبوندات الشيخ زايد, كمبوندات التجمع الخامس, محلات للبيع بالتقسيط, مكاتب إدارية للبيع, عيادات للبيع, وحدات طبية للبيع, شاليهات للبيع في الساحل الشمالي, شقق للبيع في العاصمة الإدارية, عقارات للبيع في 6 أكتوبر, حدائق أكتوبر, العين السخنة, مقدم 0%, تقسيط 10 سنوات, استلام فوري">
+<link rel="canonical" href="__SITE_URL__">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="IMOO Real Estate">
+<meta property="og:url" content="__SITE_URL__">
+<meta property="og:title" content="IMOO Real Estate | سكني وتجاري وإداري وطبي للبيع بالتقسيط">
+<meta property="og:description" content="قولّنا بتدوّر على إيه والذكاء الاصطناعي يرشّحلك الوحدة المناسبة: شقة أو فيلا أو شاليه أو محل أو مكتب أو عيادة، في أهم مناطق مصر.">
+<meta property="og:image" content="__SITE_URL__assets/og-image_1200x630.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F2340">
+<script type="application/ld+json">__JSONLD__</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,7 +66,7 @@ nav a{text-decoration:none;font-weight:500;opacity:.85}nav a:hover{opacity:1;col
 /* hero */
 .hero{background:var(--navy) url(assets/IMOO-pattern-tile-navy.svg);background-size:240px;color:var(--off)}
 .hero-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(34px,4.6vw,54px);line-height:1.12;color:#fff}
+.hero h1{font-size:clamp(32px,4vw,46px);line-height:1.12;color:#fff}
 .hero p.sub{color:#D9DEE8;font-size:18px;max-width:46ch;margin:16px 0 22px}
 .trust{display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--champ);font-size:15px;margin-top:20px}
 .trust b{color:#fff;font-weight:700}
@@ -152,6 +164,14 @@ dialog::backdrop{background:#0A182Dcc}
 .gal img,.gal iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
 .gal .miss{display:grid;place-items:center;color:var(--champ);text-align:center;padding:20px}
 .dlg-f{display:flex;gap:8px;flex-wrap:wrap;padding:0 18px 16px;align-items:center}
+.seo{background:light-dark(#fff,#0E2140)}
+.seo-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;margin-top:20px}
+.seo h3{font-size:19px;color:light-dark(var(--navy),var(--champ));margin-bottom:6px}
+.seo p{color:var(--mute);margin:0}
+.seo-list{columns:3 240px;padding-inline-start:18px;color:var(--mute);font-size:15px;margin:10px 0 0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px;min-height:30px}
+.faq p{margin:8px 0 0;color:var(--mute)}
 .admin{display:none}.admin.on{display:block}
 .hide{display:none!important}
 </style>
@@ -177,10 +197,10 @@ dialog::backdrop{background:#0A182Dcc}
 <section class="hero band" id="advisor">
 <div class="wrap hero-g">
 <div>
-<h1>قولّنا بتدوّر على إيه،<br>والذكاء الاصطناعي يرشّحلك بيتك الجاي</h1>
-<p class="sub">IMOO بيقارنلك مشاريع كبار المطورين في القاهرة الجديدة وزايد والعاصمة والساحل على ميزانيتك وطريقة السداد اللي تناسبك، وبعدها مستشار من فريقنا يكلمك ويكمّل معاك لحد الاستلام.</p>
+<h1>قولّنا بتدوّر على إيه،<br>والذكاء الاصطناعي يرشّحلك الوحدة المناسبة</h1>
+<p class="sub">شقة أو فيلا أو شاليه، محل تجاري أو مكتب إداري أو عيادة: IMOO بيقارنلك مشاريع كبار المطورين في التجمع الخامس والشيخ زايد وأكتوبر والعاصمة الإدارية والساحل الشمالي على ميزانيتك ونظام السداد اللي يناسبك، وبعدها مستشار من فريقنا يكلمك ويكمّل معاك لحد الاستلام.</p>
 <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-p" href="#contact">سيبلنا رقمك ونكلمك</a><a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>كلمنا واتساب</a></div>
-<div class="trust"><span><b>+20</b> مشروع سكني وتجاري</span><span><b>مجانًا</b> استشارة وترشيح</span><span><b>بدون</b> عمولة على العميل</span></div>
+<div class="trust"><span><b id="pcount">+20</b> مشروع سكني وتجاري وإداري وطبي</span><span><b>مجانًا</b> استشارة وترشيح</span><span><b>بدون</b> عمولة على العميل</span></div>
 </div>
 
 <div class="panel" aria-live="polite">
@@ -189,7 +209,7 @@ dialog::backdrop{background:#0A182Dcc}
 <div class="full"><label for="bud">ميزانيتك الإجمالية</label><div class="budget-out"><span id="budv">12</span> مليون جنيه</div><input id="bud" type="range" min="3" max="60" step="1" value="12"></div>
 <div class="full"><label>عايزها فين؟</label><div class="chips" id="cityc"></div></div>
 <div><label for="typ">نوع الوحدة</label><select id="typ"><option value="">أي نوع</option></select></div>
-<div><label for="pur">الغرض</label><select id="pur"><option value="">أي غرض</option><option>سكن</option><option>استثمار</option><option>مصيف</option></select></div>
+<div><label for="pur">الغرض</label><select id="pur"><option value="">أي غرض</option><option>سكن</option><option>استثمار</option><option>مصيف</option><option value="استثمار">نشاط تجاري / إداري / طبي</option></select></div>
 <div><label for="dp">المقدم المتاح معاك (مليون)</label><input id="dp" type="number" inputmode="decimal" min="0" step="0.1" value="1.5"></div>
 <div><label for="yrs">أقصى مدة تقسيط</label><select id="yrs"><option value="0">أي مدة</option><option value="5">5 سنين</option><option value="8">8 سنين</option><option value="10">10 سنين</option></select></div>
 <div class="full"><button class="btn btn-p" style="width:100%" type="submit">رشّحلي أنسب 3 مشاريع</button></div>
@@ -201,7 +221,7 @@ dialog::backdrop{background:#0A182Dcc}
 
 <section class="band" id="projects">
 <div class="wrap">
-<h2>مشاريع مختارة لعملاء IMOO</h2>
+<h2>مشاريع سكنية وتجارية وإدارية وطبية للبيع بالتقسيط</h2>
 <p class="lead">كل مشروع عليه السعر المبدئي ونظام السداد. اختار لحد 3 مشاريع وقارن بينهم، أو اسأل عن أي مشروع على واتساب مباشرة.</p>
 <div class="bar" id="fbar" role="group" aria-label="فلتر المدينة"></div>
 <div class="grid" id="grid"></div>
@@ -229,7 +249,7 @@ dialog::backdrop{background:#0A182Dcc}
 <div>
 <div class="chat" id="chat">
 <div class="msgs" id="msgs"><div class="m a">أهلًا بيك في IMOO 👋
-قولّي ميزانيتك تقريبًا والمنطقة اللي في بالك، وأنا أرشحلك.</div></div>
+قولّي بتدوّر على إيه (سكني، محل، مكتب، عيادة)، وميزانيتك تقريبًا والمنطقة اللي في بالك، وأنا أرشحلك.</div></div>
 <form id="cf"><input id="ci" placeholder="اكتب سؤالك هنا…" autocomplete="off" aria-label="سؤالك"><button class="btn btn-p" type="submit">ابعت</button></form>
 </div>
 <div class="ai-note hide" id="chatoff" style="color:var(--ink);background:var(--card);border-color:var(--line)">المستشار الذكي مش متاح دلوقتي. كلمنا على واتساب وهنرد عليك فورًا.
@@ -250,11 +270,26 @@ dialog::backdrop{background:#0A182Dcc}
 <div><label for="lp">رقم الموبايل</label><input id="lp" required type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" dir="ltr" style="text-align:right"></div>
 <div class="fgrid" style="margin:0"><div><label for="lt">أنسب وقت للمكالمة</label><select id="lt"><option>أي وقت</option><option>الصبح (10 - 1)</option><option>الضهر (1 - 5)</option><option>بالليل (5 - 9)</option></select></div>
 <div><label for="lb">الميزانية</label><select id="lb"><option>لسه مش محدد</option><option>أقل من 8 مليون</option><option>8 - 15 مليون</option><option>15 - 25 مليون</option><option>أكتر من 25 مليون</option></select></div></div>
-<div><label for="li">مهتم بإيه؟</label><input id="li" placeholder="مثلًا: شقة في التجمع / شاليه في الساحل"></div>
+<div><label for="li">مهتم بإيه؟</label><input id="li" placeholder="مثلًا: شقة في التجمع / محل في أكتوبر / عيادة في زايد"></div>
 <p class="err hide" id="lerr"></p>
 <button class="btn btn-p" type="submit" id="lbtn">كلّموني</button>
 <div id="lok"></div>
 </form>
+</div>
+</section>
+
+<section class="band seo" id="guide">
+<div class="wrap">
+<h2>عقارات للبيع بالتقسيط في أهم مناطق مصر</h2>
+<div class="seo-g">
+<div><h3>سكني</h3><p>شقق للبيع بالتقسيط في التجمع الخامس والقاهرة الجديدة، وفيلات وتاون هاوس وتوين هاوس في كمبوندات الشيخ زايد و6 أكتوبر، وشقق في العاصمة الإدارية الجديدة ومستقبل سيتي والشروق. مقدمات تبدأ من 5% وتقسيط لحد 10 سنين أو أكتر، ووحدات استلام فوري.</p></div>
+<div><h3>تجاري وإداري وطبي</h3><p>محلات تجارية للبيع ومكاتب إدارية وعيادات ووحدات طبية في مولات الشيخ زايد وحدائق أكتوبر والتجمع والعاصمة. أنظمة سداد بمقدم يبدأ من 0% لبعض المشاريع، ومساحات صغيرة تبدأ من 30 متر، وفرص استثمار بعائد إيجاري.</p></div>
+<div><h3>مصايف</h3><p>شاليهات وفيلات للبيع في الساحل الشمالي والعين السخنة، في قرى ومنتجعات لكبار المطورين، للمصيف أو للاستثمار والإيجار الصيفي.</p></div>
+</div>
+<h3 style="margin-top:28px">المشاريع المتاحة على IMOO</h3>
+<ul class="seo-list">__SEO_LIST__</ul>
+<h2 style="margin-top:40px">أسئلة بتتسأل كتير</h2>
+<div class="faq">__FAQ_HTML__</div>
 </div>
 </section>
 
@@ -270,7 +305,7 @@ dialog::backdrop{background:#0A182Dcc}
 <footer>
 <div class="ft">
 <img src="assets/IMOO-primary-white-transparent.svg" alt="IMOO Real Estate">
-<div>استشارات وتسويق عقاري — القاهرة الجديدة · الشيخ زايد · العاصمة الإدارية · الساحل الشمالي<br>واتساب: <span class="js-wanum" dir="ltr"></span></div>
+<div>استشارات وتسويق عقاري: سكني · تجاري · إداري · طبي — التجمع الخامس · الشيخ زايد · 6 أكتوبر · العاصمة الإدارية · الساحل الشمالي<br>واتساب: <span class="js-wanum" dir="ltr"></span></div>
 <div class="soc"><a class="js-fb" href="#" target="_blank" rel="noopener" aria-label="فيسبوك"><svg><use href="#fb"/></svg></a><a class="js-ig" href="#" target="_blank" rel="noopener" aria-label="إنستجرام"><svg><use href="#ig"/></svg></a><a class="js-wa" href="#" target="_blank" rel="noopener" aria-label="واتساب"><svg><use href="#wa"/></svg></a></div>
 </div>
 </footer>
@@ -310,6 +345,7 @@ const WA_DEFAULT = 'أهلًا IMOO، عايز استشارة عقارية من 
 $$('.js-wa').forEach(a => a.href = waLink(WA_DEFAULT));
 $$('.js-fb').forEach(a => a.href = CONFIG.FACEBOOK);
 $$('.js-ig').forEach(a => a.href = CONFIG.INSTAGRAM);
+{ const pc = document.getElementById('pcount'); if (pc) pc.textContent = '+' + P.length; }
 $$('.js-wanum').forEach(s => s.textContent = CONFIG.WHATSAPP ? '+' + CONFIG.WHATSAPP : 'هيتضاف قريب');
 
 const cities = [...new Set(P.map(p => p.city))];
@@ -450,7 +486,7 @@ $('#cmpai').onclick = async () => {
 };
 
 /* ---- الشات ---- */
-const SUGG = ['معايا 10 مليون، أشتري في التجمع ولا زايد؟', 'عايز شاليه في الساحل بمقدم قليل', 'إيه أحسن مشروع للاستثمار والإيجار؟', 'الفرق بين ميڤيدا وهايد بارك؟'];
+const SUGG = ['معايا 10 مليون، أشتري في التجمع ولا زايد؟', 'عايز محل تجاري بمقدم قليل', 'بدوّر على عيادة أو مكتب إداري في زايد', 'عايز شاليه في الساحل بمقدم قليل', 'إيه أحسن مشروع للاستثمار والإيجار؟', 'الفرق بين ميڤيدا وهايد بارك؟'];
 $('#sugg').innerHTML = SUGG.map(s => `<button type="button">${esc(s)}</button>`).join('');
 $('#sugg').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('#ci').value = b.textContent; $('#cf').requestSubmit(); } });
 const hist = [];
