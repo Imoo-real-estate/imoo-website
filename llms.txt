@@ -39,7 +39,7 @@
 - [نال مول NAL Mall](https://imoo-real-estate.github.io/imoo-website/p/nal-mall/): عيادات في الشيخ زايد
 - [205 أركان بالم 205 Arkan Palm](https://imoo-real-estate.github.io/imoo-website/p/205-arkan-palm/): محلات ومكاتب وعيادات في الشيخ زايد
 - [ويست مارك مول West Mark Mall](https://imoo-real-estate.github.io/imoo-website/p/west-mark-mall/): عيادات في الشيخ زايد
-- [بيس مول Pace Mall](https://imoo-real-estate.github.io/imoo-website/p/pace-mall/): محلات تجارية في الشيخ زايد
+- [بيس مول Pace Mall](https://imoo-real-estate.github.io/imoo-website/p/pace-mall/): محلات ومكاتب وعيادات في الشيخ زايد
 - [دي جويا De Joya New Zayed](https://imoo-real-estate.github.io/imoo-website/p/dejoya-new-zayed/): شقق وفيلات في زايد الجديدة
 - [سكون Sokoon](https://imoo-real-estate.github.io/imoo-website/p/sokoon-new-zayed/): شقق في زايد الجديدة
 - [جاليريا مول Galleria Mall](https://imoo-real-estate.github.io/imoo-website/p/galleria-mall/): محلات ومكاتب وعيادات في القاهرة الجديدة
@@ -47,8 +47,8 @@
 - [فايب مول Vybe Mall](https://imoo-real-estate.github.io/imoo-website/p/vybe-mall/): محلات ومكاتب وعيادات في القاهرة الجديدة
 - [فيفث سكوير مول Fifth Square Mall](https://imoo-real-estate.github.io/imoo-website/p/fifth-square-mall/): محلات تجارية في القاهرة الجديدة
 - [تريو مول Trio Mall](https://imoo-real-estate.github.io/imoo-website/p/trio-mall/): محلات تجارية في القاهرة الجديدة
-- [الباتيو أورو El Patio Oro](https://imoo-real-estate.github.io/imoo-website/p/el-patio-oro/): شقق في القاهرة الجديدة
-- [تريو جاردنز Trio Gardens](https://imoo-real-estate.github.io/imoo-website/p/trio-gardens/): شقق في القاهرة الجديدة
+- [الباتيو أورو El Patio Oro](https://imoo-real-estate.github.io/imoo-website/p/el-patio-oro/): شقق وفيلات في القاهرة الجديدة
+- [تريو جاردنز Trio Gardens](https://imoo-real-estate.github.io/imoo-website/p/trio-gardens/): شقق وفيلات في القاهرة الجديدة
 - [ماونتن فيو آي سيتي Mountain View iCity](https://imoo-real-estate.github.io/imoo-website/p/mountain-view-icity/): شقق وفيلات في القاهرة الجديدة
 - [إن مول N Mall](https://imoo-real-estate.github.io/imoo-website/p/n-mall-capital/): محلات ومكاتب وعيادات في العاصمة الإدارية
 - [ذا مول Za Mall](https://imoo-real-estate.github.io/imoo-website/p/za-mall/): محلات ومكاتب وعيادات في العاصمة الإدارية
@@ -111,12 +111,16 @@
 - [مدينة مصر Madinet Masr](https://imoo-real-estate.github.io/imoo-website/d/madinet-masr/)
 - [سيفيا للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-45f2ed39/)
 - [ديماند للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-7fba1964/)
+- [أركان بالم ](https://imoo-real-estate.github.io/imoo-website/d/dev-95bef3c1/)
+- [ريل مارك للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-5619f808/)
+- [ندرة للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-c4cb2dad/)
 - [تاج مصر ](https://imoo-real-estate.github.io/imoo-website/d/dev-12c77ff1/)
 - [المراسم ](https://imoo-real-estate.github.io/imoo-website/d/dev-d8f1abc0/)
 - [إيفرست للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-210b2108/)
 - [لافيستا ](https://imoo-real-estate.github.io/imoo-website/d/dev-e1647f8a/)
 - [إم سكويرد ](https://imoo-real-estate.github.io/imoo-website/d/dev-783f63d0/)
 - [ماونتن فيو Mountain View](https://imoo-real-estate.github.io/imoo-website/d/mountain-view/)
+- [زيتون للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-ee0dd7b1/)
 - [بروق للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-58687033/)
 - [ماجنا ](https://imoo-real-estate.github.io/imoo-website/d/dev-9a35dfc7/)
 - [إيجي جاب ](https://imoo-real-estate.github.io/imoo-website/d/dev-cde61c11/)
