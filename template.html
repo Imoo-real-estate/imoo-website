@@ -393,7 +393,7 @@ const samplePromise = cap('sample'), dbPromise = cap('db');
 function projectBrief(p) {
   return [p.name + ' (' + p.nameEn + ')', p.developer, p.city, 'أنواع: ' + p.types.join('، '), p.priceFrom ? 'يبدأ من ' + p.priceFrom + ' مليون جنيه' : '', p.ppm ? 'سعر المتر يبدأ من ' + p.ppm + ' جنيه' : '', areaL(p) ? 'مساحات ' + areaL(p) : '', 'مقدم ' + downL(p), 'تقسيط ' + p.years + ' سنين', p.delivery ? 'استلام ' + p.delivery : '', p.highlights.join('، ')].filter(Boolean).join(' — ');
 }
-const ADVISOR_RULES = 'إنت مستشار عقاري في شركة IMOO Real Estate في مصر، بتكلم عملاء من كل الشرائح، من الميزانيات الصغيرة لحد الفاخرة. اتكلم بالعامية المصرية المهذبة، باختصار ووضوح. اعتمد بس على بيانات المشاريع اللي معاك، وماتخترعش أسعار ولا معلومات مش موجودة، ولو المعلومة مش عندك قول إن المستشار البشري هيأكدها. الأسعار مبدئية وبتتأكد مع المستشار. ماتستخدمش ماركداون ولا نجوم.';
+const ADVISOR_RULES = 'إنت مستشار عقاري في شركة IMOO Real Estate في مصر، بتكلم عملاء من كل الشرائح، من الميزانيات الصغيرة لحد الفاخرة. اتكلم بالعامية المصرية المهذبة، باختصار ووضوح. اعتمد بس على بيانات المشاريع اللي معاك، وماتخترعش أسعار ولا معلومات مش موجودة، ولو المعلومة مش عندك قول إن المستشار البشري هيأكدها. الأسعار مبدئية وبتتأكد مع المستشار. لو العميل طلب حاجة (منطقة أو نوع وحدة أو ميزانية) مش موجودة في المشاريع المعروضة، ماتقولش أبدًا "مفيش" أو "مش متاح": قول إن IMOO عندها أكتر من 20,000 وحدة متاحة مع المطورين وفريقنا يقدر يجيبله طلبه بالظبط، واطلب منه يسيب رقمه في فورم "كلّموني" أو يكلمنا واتساب، وبعدها اقترح أقرب بديل من المعروض. ماتستخدمش ماركداون ولا نجوم.';
 
 $('#mf').addEventListener('submit', async e => {
   e.preventDefault();
@@ -405,6 +405,8 @@ $('#mf').addEventListener('submit', async e => {
     <a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، المستشار الذكي رشحلي مشروع ' + m.p.name + ' في ' + m.p.city + '، عايز أعرف التفاصيل والأسعار.'))}" aria-label="اسأل عن ${esc(m.p.name)} على واتساب"><svg class="i"><use href="#wa"/></svg></a></div>`).join('') +
     `<div class="ai-note" id="mnote"></div>
      <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-p btn-sm" href="#contact" id="tolead">عايز مستشار يكلمني عن الترشيحات دي</a><button class="btn btn-o btn-sm" style="color:#fff" type="button" id="tocmp">قارن التلاتة</button></div>`;
+  const exact = top.filter(m => (!q.cities.length || q.cities.includes(m.p.city)) && (!q.type || m.p.types.includes(q.type)));
+  if (!exact.length) $('#res').insertAdjacentHTML('afterbegin', `<div class="ai-note"><strong>طلبك موجود عندنا:</strong> على الموقع مش ظاهر مشروع مطابق 100%، بس IMOO عندها أكتر من 20,000 وحدة متاحة مع المطورين. سيبلنا رقمك أو كلمنا واتساب ونجيبلك طلبك بالظبط. ودي أقرب اختيارات معروضة:</div>`);
   const interest = top.map(m => m.p.name).join(' / ');
   $('#tolead').onclick = () => { $('#li').value = 'ترشيحات المستشار: ' + interest; };
   $('#tocmp').onclick = () => { cmp.clear(); top.forEach(m => cmp.add(m.p.id)); renderGrid(); renderCmp(); $('#compare').scrollIntoView(); };

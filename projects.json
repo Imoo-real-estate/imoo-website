@@ -534,5 +534,1968 @@
 ],
 "posted": false,
 "sample": true
+},
+{
+"id": "egypt-mall-obour",
+"name": "إيجيبت مول",
+"nameEn": "Egypt Mall",
+"developer": "",
+"city": "العبور الجديدة",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"مول جزيرة مستقلة على 4 واجهات",
+"2 بلازا بترافيك عالي",
+"خصم 20% للكاش"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503867667/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"years": 5
+},
+{
+"id": "jazb-plaza",
+"name": "جذب بلازا",
+"nameEn": "Jazb Plaza",
+"developer": "الأشراف للتطوير العقاري",
+"city": "العبور الجديدة",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"مول تجاري وإداري وطبي",
+"موقع بحركة زوار دايمة",
+"من أبرز مشاريع العبور الجديدة"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/7136093-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"delivery": 2028
+},
+{
+"id": "step-mall-obour",
+"name": "ستيب مول",
+"nameEn": "Step Mall",
+"developer": "",
+"city": "العبور الجديدة",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"وحدات من المطور مباشرة",
+"في مدينة العبور",
+"فرصة استثمار تجاري"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/6036060",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "turath-mall",
+"name": "تراث مول",
+"nameEn": "Turath Mall",
+"developer": "",
+"city": "العبور الجديدة",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"في قلب مدينة العبور",
+"مساحات تجارية متنوعة",
+"سهولة وصول وحركة"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/5308645",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "waad-kayan",
+"name": "كمبوند وعد",
+"nameEn": "Waad Compound",
+"developer": "كيان",
+"city": "العبور الجديدة",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"22 فدان والمباني 30% بس",
+"بحيرات صناعية ومساحات خضرا",
+"بوابات ذكية"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6766492-for-sale/",
+"date": "2026-11-27"
+},
+{
+"url": "https://aqarmap.com.eg/ar/listing/6724477-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"delivery": 2027
+},
+{
+"id": "moment-obour",
+"name": "كمبوند مومنت",
+"nameEn": "Moment Compound",
+"developer": "",
+"city": "العبور الجديدة",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في العبور الجديدة",
+"مقدم 15% وتقسيط 7 سنين",
+"شقق متوسطة المساحة"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/7104464-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 15,
+"years": 7
+},
+{
+"id": "zayed-yard",
+"name": "زايد يارد مول",
+"nameEn": "Zayed Yard Mall",
+"developer": "مدينة مصر",
+"city": "الشيخ زايد",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"على محور 26 يوليو عند بوابة زايد",
+"تجاري وإداري وطبي في مكان واحد",
+"تصميم مفتوح بمساحات خارجية"
+],
+"sources": [
+{
+"url": "https://www.nawy.com/ar/compound/2757-%D8%B2%D8%A7%D9%8A%D8%AF-%D9%8A%D8%A7%D8%B1%D8%AF/%D8%B7%D8%A8%D9%8A",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "steep-mall",
+"name": "ستيب مول زايد",
+"nameEn": "Steep Mall",
+"developer": "سيفيا للتطوير",
+"city": "الشيخ زايد",
+"types": [
+"طبي",
+"تجاري",
+"إداري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"في المربع الذهبي بقلب زايد",
+"على تلة بفيو بانورامي",
+"عيادات متشطبة بالكامل"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-504396152/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "a-med-mall",
+"name": "إيه ميد مول",
+"nameEn": "A Med Mall",
+"developer": "",
+"city": "الشيخ زايد",
+"types": [
+"طبي",
+"إداري",
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"مركز طبي فيه 10 عيادات متخصصة",
+"شارع الغول قصاد كايرو جيت",
+"محلات ومكاتب وعيادات"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/5752924-projects-amed-mall",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "nal-mall",
+"name": "نال مول",
+"nameEn": "NAL Mall",
+"developer": "ديماند للتطوير",
+"city": "الشيخ زايد",
+"types": [
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"دقيقتين من النادي الأهلي",
+"جنب كمبوند الربوة",
+"مقدم يبدأ من 5%"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/en/property/details-503619500.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5
+},
+{
+"id": "205-arkan-palm",
+"name": "205 أركان بالم",
+"nameEn": "205 Arkan Palm",
+"developer": "",
+"city": "الشيخ زايد",
+"types": [
+"طبي",
+"تجاري",
+"إداري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"قصاد مستشفى الصفا على محور 26 يوليو",
+"مقدم 10%",
+"تقسيط على 8 سنين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/en/property/details-504135191.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 10,
+"years": 8
+},
+{
+"id": "west-mark-mall",
+"name": "ويست مارك مول",
+"nameEn": "West Mark Mall",
+"developer": "",
+"city": "الشيخ زايد",
+"types": [
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"عيادات متشطبة ومتكيفة",
+"في الشيخ زايد",
+"فرصة استثمار طبي"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/en/property/details-503673326.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 25
+},
+{
+"id": "pace-mall",
+"name": "بيس مول",
+"nameEn": "Pace Mall",
+"developer": "",
+"city": "الشيخ زايد",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"في الشيخ زايد",
+"كثافة سكانية وحركة دايمة",
+"لوكيشن مميز"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/en/listing/6725191-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "dejoya-new-zayed",
+"name": "دي جويا",
+"nameEn": "De Joya New Zayed",
+"developer": "تاج مصر",
+"city": "زايد الجديدة",
+"types": [
+"فيلا",
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"فيلات على اللاجون مباشرة",
+"في قلب زايد الجديدة",
+"قريب من أهم الطرق"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6707175-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "sokoon-new-zayed",
+"name": "سكون",
+"nameEn": "Sokoon",
+"developer": "",
+"city": "زايد الجديدة",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في زايد الجديدة",
+"مقدم 10%",
+"تقسيط على 10 سنين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503897488/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 10,
+"years": 10
+},
+{
+"id": "galleria-mall",
+"name": "جاليريا مول",
+"nameEn": "Galleria Mall",
+"developer": "",
+"city": "القاهرة الجديدة",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"على شارع التسعين",
+"استلام فوري",
+"مركز طبي وموقف سيارات"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503735476/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "e-square",
+"name": "إي سكوير",
+"nameEn": "E Square",
+"developer": "",
+"city": "القاهرة الجديدة",
+"types": [
+"تجاري",
+"إداري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"في التجمع الخامس",
+"تصميم معماري عصري",
+"وحدات من المطور"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6583424-projects-e-square",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "vybe-mall",
+"name": "فايب مول",
+"nameEn": "Vybe Mall",
+"developer": "",
+"city": "القاهرة الجديدة",
+"types": [
+"طبي",
+"إداري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"عيادات ومكاتب",
+"في التجمع الخامس",
+"وحدات من المطور"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/6849384",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "fifth-square-mall",
+"name": "فيفث سكوير مول",
+"nameEn": "Fifth Square Mall",
+"developer": "المراسم",
+"city": "القاهرة الجديدة",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"في الجولدن سكوير",
+"من مطور له مشاريع كبيرة",
+"استلام 2026"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6714406-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"delivery": 2026
+},
+{
+"id": "trio-mall",
+"name": "تريو مول",
+"nameEn": "Trio Mall",
+"developer": "إيفرست للتطوير",
+"city": "القاهرة الجديدة",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"مشروع متعدد الأنشطة",
+"في التجمع الخامس",
+"محلات بمساحات صغيرة"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6800147-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"delivery": 2026
+},
+{
+"id": "el-patio-oro",
+"name": "الباتيو أورو",
+"nameEn": "El Patio Oro",
+"developer": "لافيستا",
+"city": "القاهرة الجديدة",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في التجمع الخامس",
+"مقدم 5%",
+"تقسيط لحد 12 سنة"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503858378/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5,
+"years": 12
+},
+{
+"id": "trio-gardens",
+"name": "تريو جاردنز",
+"nameEn": "Trio Gardens",
+"developer": "إم سكويرد",
+"city": "القاهرة الجديدة",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في التجمع الخامس",
+"مساحات خضرا",
+"شقق 3 غرف"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503608560/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "mountain-view-icity",
+"name": "ماونتن فيو آي سيتي",
+"nameEn": "Mountain View iCity",
+"developer": "ماونتن فيو",
+"city": "القاهرة الجديدة",
+"types": [
+"شقة",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في التجمع الخامس",
+"مجتمع متكامل",
+"شقق من غرفتين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503622053/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "n-mall-capital",
+"name": "إن مول",
+"nameEn": "N Mall",
+"developer": "",
+"city": "العاصمة الإدارية",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"مقدم يبدأ من 0%",
+"تقسيط لحد 7 سنين",
+"في العاصمة الإدارية"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/2754362",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 0,
+"years": 5
+},
+{
+"id": "za-mall",
+"name": "ذا مول",
+"nameEn": "Za Mall",
+"developer": "",
+"city": "العاصمة الإدارية",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"جنب حي المال والأعمال",
+"3 دقايق من الحي الحكومي",
+"مقدم 10% وتقسيط 7 سنين"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/2724175",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 10,
+"years": 7
+},
+{
+"id": "bling-capital-center",
+"name": "بلينج كابيتال سنتر",
+"nameEn": "Bling Capital Center",
+"developer": "بروق للتطوير",
+"city": "العاصمة الإدارية",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"مقدم 10% وتقسيط 8 سنين",
+"أنظمة سداد لحد 10 سنين",
+"في العاصمة الإدارية"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6231250-projects-bling-capital-center",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 10,
+"years": 8
+},
+{
+"id": "amaz-mall",
+"name": "أماز مول",
+"nameEn": "Amaz Mall",
+"developer": "",
+"city": "العاصمة الإدارية",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"تقسيط بدون فوايد",
+"مقدم 15% على 9 سنين",
+"في العاصمة الإدارية"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/2851360",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 15,
+"years": 9
+},
+{
+"id": "cubes-mall",
+"name": "كيوبس مول",
+"nameEn": "Cubes Mall",
+"developer": "ماجنا",
+"city": "العاصمة الإدارية",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"3 مباني منفصلة، كل مبنى نشاط واحد",
+"أرضي و10 أدوار",
+"تصميم YBA للاستشارات"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6948722-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "pyramids-mall-capital",
+"name": "بيراميدز مول",
+"nameEn": "Pyramids Mall",
+"developer": "",
+"city": "العاصمة الإدارية",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"في داون تاون العاصمة",
+"محلات تبدأ من 10 متر",
+"مول تجاري كبير"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%B5%D9%81%D8%AD%D8%A9-5/%D9%85%D8%AD%D9%84%D8%A7%D8%AA-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"areaFrom": 10
+},
+{
+"id": "glita-mall",
+"name": "جليتا مول",
+"nameEn": "Glita Mall",
+"developer": "",
+"city": "العاصمة الإدارية",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"في منطقة R3",
+"محلات بمساحة خارجية",
+"في العاصمة الإدارية"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%B5%D9%81%D8%AD%D8%A9-5/%D9%85%D8%AD%D9%84%D8%A7%D8%AA-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "the-islands-capital",
+"name": "ذا آيلاندز",
+"nameEn": "The Islands",
+"developer": "إيجي جاب",
+"city": "العاصمة الإدارية",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"قريب من المطار والكاتدرائية",
+"مقدم يبدأ من 5%",
+"تقسيط لحد 12 سنة"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-501349200/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5,
+"years": 12
+},
+{
+"id": "bleu-vert",
+"name": "بلو فيرت",
+"nameEn": "Bleu Vert",
+"developer": "السعودية المصرية",
+"city": "العاصمة الإدارية",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في الحي السابع R7",
+"شقق بحديقة",
+"في العاصمة الإدارية"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/7081034-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "midtown-condo",
+"name": "ميدتاون كوندو",
+"nameEn": "Midtown Condo",
+"developer": "بتر هوم",
+"city": "العاصمة الإدارية",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في الحي السابع R7",
+"شقق من 120 متر",
+"في العاصمة الإدارية"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/7066027-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"areaFrom": 120
+},
+{
+"id": "2-capital-heights",
+"name": "كابيتال هايتس 2",
+"nameEn": "2 Capital Heights",
+"developer": "",
+"city": "العاصمة الإدارية",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"مقدم 0%",
+"تقسيط على 10 سنين",
+"وحدات جاهزة"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503881695/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 0,
+"years": 10
+},
+{
+"id": "bloomfields",
+"name": "بلوم فيلدز",
+"nameEn": "Bloomfields",
+"developer": "تطوير مصر",
+"city": "مستقبل سيتي",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"قصاد مدينتي مباشرة",
+"استلام فوري",
+"في مستقبل سيتي"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%B5%D9%81%D8%AD%D8%A9-13/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "valda-village",
+"name": "ڤالدا فيلدج",
+"nameEn": "Valda Village",
+"developer": "",
+"city": "مستقبل سيتي",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"شقق بجاردن",
+"شامل الباركينج",
+"أطول فترة سداد"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%B5%D9%81%D8%AD%D8%A9-17/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "hap-town",
+"name": "هاب تاون",
+"nameEn": "Hap Town",
+"developer": "حسن علام",
+"city": "مستقبل سيتي",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"فيو لاجون",
+"شقق أرضي بحديقة",
+"استلام 2026"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%B5%D9%81%D8%AD%D8%A9-17/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"delivery": 2026
+},
+{
+"id": "sarai",
+"name": "سراي",
+"nameEn": "Sarai",
+"developer": "مدينة مصر",
+"city": "مستقبل سيتي",
+"types": [
+"شقة",
+"دوبلكس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في مستقبل سيتي",
+"شقق ودوبلكسات",
+"استلام 2029"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%B5%D9%81%D8%AD%D8%A9-36/%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"delivery": 2029
+},
+{
+"id": "al-burouj",
+"name": "البروج",
+"nameEn": "Al Burouj",
+"developer": "إمكان",
+"city": "الشروق / هليوبوليس الجديدة",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"من أكبر كمبوندات الشروق",
+"مقدم 5% وتقسيط 10 سنين",
+"شقق متشطبة بالكامل"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/7027149-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5,
+"years": 10
+},
+{
+"id": "mayan",
+"name": "مايان",
+"nameEn": "Mayan",
+"developer": "",
+"city": "الشروق / هليوبوليس الجديدة",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"قصاد الرحاب ومدينتي",
+"استلام فوري متشطب",
+"مقدم 10% وتقسيط 10 سنين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503722744/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 10,
+"years": 10
+},
+{
+"id": "maadi-view",
+"name": "المعادي فيو",
+"nameEn": "Maadi View",
+"developer": "",
+"city": "الشروق / هليوبوليس الجديدة",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في الشروق",
+"مقدم 640 ألف",
+"تقسيط على 8 سنين"
+],
+"sources": [
+{
+"url": "https://eg.opensooq.com/ar/search/289706340",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downAmount": 640000,
+"years": 8
+},
+{
+"id": "ikon-mall",
+"name": "أيكون مول",
+"nameEn": "IKON Mall",
+"developer": "ويست واي",
+"city": "6 أكتوبر",
+"types": [
+"إداري",
+"تجاري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"ملتقى 4 محاور في الحي الأول",
+"خطوات من جامعة MSA",
+"مكاتب متشطبة بمقدم 0%"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6498399-for-sale-cairo-6th-of-october-compounds-ikon-mall-west-way/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 0
+},
+{
+"id": "hive-mall",
+"name": "مول هايڤ",
+"nameEn": "Hive Mall",
+"developer": "",
+"city": "6 أكتوبر",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"على محور جمال عبد الناصر",
+"مقدم 10% وتقسيط 5 سنين",
+"استلام 2028"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6277945-projects-hive-mall",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 10,
+"years": 5,
+"delivery": 2028
+},
+{
+"id": "downtown-mall-october",
+"name": "داون تاون مول",
+"nameEn": "Downtown Mall October",
+"developer": "ROI",
+"city": "6 أكتوبر",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"في الحي الأول بأكتوبر",
+"مقدم 10%",
+"عائد إيجاري قوي"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6836387-for-sale-cairo-6th-of-october-compounds-downtown-mall-roi/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 10,
+"delivery": 2026
+},
+{
+"id": "mall-walkn",
+"name": "مول ووكن",
+"nameEn": "Mall WALK'N",
+"developer": "",
+"city": "6 أكتوبر",
+"types": [
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"highlights": [
+"على المحور المركزي مباشرة",
+"مقدم 5%",
+"تقسيط لحد 10 سنين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503869878/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5,
+"years": 10
+},
+{
+"id": "hyde-park-signature",
+"name": "هايد بارك سيجنتشر",
+"nameEn": "Hyde Park Signature October",
+"developer": "هايد بارك",
+"city": "6 أكتوبر",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"قصاد نادي الجزيرة",
+"85% مساحات خضرا",
+"مقدم 5% وتقسيط 10 سنين"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6801059-for-sale/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5,
+"years": 10,
+"delivery": 2030
+},
+{
+"id": "green-6",
+"name": "جرين 6",
+"nameEn": "Green 6",
+"developer": "مباني إدريس",
+"city": "6 أكتوبر",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"كلوب هاوس وحمام سباحة",
+"ملعب وتراك جري",
+"استلام قريب"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503536207/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "that-hadayek",
+"name": "كمبوند ذات",
+"nameEn": "That Compound",
+"developer": "فويا",
+"city": "حدائق أكتوبر",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"على شارع النوادي",
+"قريب من الواحات والفيوم",
+"مقدم 10% وتقسيط 10 سنين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503863836/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 10,
+"years": 10
+},
+{
+"id": "rock-eden",
+"name": "روك إيدن",
+"nameEn": "Rock Eden",
+"developer": "",
+"city": "حدائق أكتوبر",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"قريب من مول مصر",
+"استلام فوري",
+"متشطب بالكامل"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/s/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D8%A8%D8%A7%D9%84%D8%AA%D9%82%D8%B3%D9%8A%D8%B7-%D9%81%D9%8A-%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "vida-residence",
+"name": "ڤيدا ريزيدنس",
+"nameEn": "Vida Residence",
+"developer": "",
+"city": "حدائق أكتوبر",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في حدائق أكتوبر",
+"شقق من غرفة لـ 4 غرف",
+"مقدم يبدأ من 5%"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/s/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D8%A8%D8%A7%D9%84%D8%AA%D9%82%D8%B3%D9%8A%D8%B7-%D9%81%D9%8A-%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1/%D8%B5%D9%81%D8%AD%D8%A9-25/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5
+},
+{
+"id": "seven-residence",
+"name": "سيفن ريزيدنس",
+"nameEn": "Seven Residence",
+"developer": "",
+"city": "حدائق أكتوبر",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في حدائق أكتوبر",
+"أقل مقدم",
+"أطول فترة سداد"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/s/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D8%A8%D8%A7%D9%84%D8%AA%D9%82%D8%B3%D9%8A%D8%B7-%D9%81%D9%8A-%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1/%D8%B5%D9%81%D8%AD%D8%A9-28/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "westra",
+"name": "ويسترا",
+"nameEn": "Westra",
+"developer": "",
+"city": "حدائق أكتوبر",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في حدائق أكتوبر",
+"مقدم 10%",
+"أسعار تنافسية"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/s/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D8%A8%D8%A7%D9%84%D8%AA%D9%82%D8%B3%D9%8A%D8%B7-%D9%81%D9%8A-%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1/%D8%B5%D9%81%D8%AD%D8%A9-28/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 10
+},
+{
+"id": "astoria-park",
+"name": "أستوريا بارك",
+"nameEn": "Astoria Park",
+"developer": "",
+"city": "حدائق أكتوبر",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في المربع الذهبي بحدائق أكتوبر",
+"جنب صن كابيتال",
+"قريب من رحاب أكتوبر"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/s/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D8%A8%D8%A7%D9%84%D8%AA%D9%82%D8%B3%D9%8A%D8%B7-%D9%81%D9%8A-%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1/%D8%B5%D9%81%D8%AD%D8%A9-22/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "fiory",
+"name": "فيوري",
+"nameEn": "Fiory",
+"developer": "زهور للتطوير",
+"city": "حدائق أكتوبر",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"highlights": [
+"في حدائق أكتوبر",
+"مقدم يبدأ من 10%",
+"تقسيط لحد 10 سنين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/s/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D8%A8%D8%A7%D9%84%D8%AA%D9%82%D8%B3%D9%8A%D8%B7-%D9%81%D9%8A-%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1/%D8%B5%D9%81%D8%AD%D8%A9-7/",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "azha-north-coast",
+"name": "أزها الساحل",
+"nameEn": "Azha North Coast",
+"developer": "مدار",
+"city": "الساحل الشمالي",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"جنب لافيستا وماونتن فيو وجيفيرا",
+"شاليهات متشطبة بالتكييفات",
+"مقدم 5% وتقسيط 9 سنين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/en/property/details-198354367.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5,
+"years": 9
+},
+{
+"id": "marina-8",
+"name": "مارينا 8",
+"nameEn": "Marina 8",
+"developer": "",
+"city": "الساحل الشمالي",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"في العلمين",
+"شاطئ خاص ولاجونات",
+"تراك جري وعجل"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/en/property/details-503706584.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "north-code",
+"name": "نورث كود",
+"nameEn": "North Code",
+"developer": "",
+"city": "الساحل الشمالي",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"في العلمين",
+"شاليهات تبدأ من 51 متر",
+"مقدم 10% وتقسيط 8 سنين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/en/property/details-502893272.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"areaFrom": 51,
+"downPct": 10,
+"years": 8
+},
+{
+"id": "seashore",
+"name": "سي شور",
+"nameEn": "Seashore",
+"developer": "",
+"city": "الساحل الشمالي",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"في رأس الحكمة",
+"مقدم 5%",
+"تقسيط 8 سنين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/en/property/details-503281626.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5,
+"years": 8
+},
+{
+"id": "the-med",
+"name": "ذا ميد",
+"nameEn": "The Med",
+"developer": "",
+"city": "الساحل الشمالي",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"في رأس الحكمة",
+"تقسيط لحد 8 سنين",
+"قريب من البحر"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/en/property/details-503320114.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"years": 8
+},
+{
+"id": "cecilia-lagoons",
+"name": "سيسيليا لاجونز",
+"nameEn": "Cecilia Lagoons",
+"developer": "",
+"city": "الساحل الشمالي",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"فندق 5 نجوم بشاطئ خاص",
+"مارينا لليخوت",
+"نادي صحي وسبا"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/en/property/details-200786229.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "la-vista-gardens",
+"name": "لافيستا جاردنز",
+"nameEn": "La Vista Gardens",
+"developer": "لافيستا",
+"city": "العين السخنة",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"في العين السخنة",
+"شاليهات من 59 متر",
+"مقدم 5%"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503864734/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"areaFrom": 59,
+"downPct": 5
+},
+{
+"id": "telal-sokhna",
+"name": "تلال السخنة",
+"nameEn": "Telal Sokhna",
+"developer": "رؤية للتطوير",
+"city": "العين السخنة",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"مقدم 5%",
+"تقسيط لحد 12 سنة",
+"حمامات سباحة وساونا"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503618074/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5,
+"years": 12
+},
+{
+"id": "il-monte-galala",
+"name": "إل مونت جلالة",
+"nameEn": "Il Monte Galala",
+"developer": "تطوير مصر",
+"city": "العين السخنة",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"أول صف على البحر",
+"في جبل الجلالة",
+"شاليهات فاخرة"
+],
+"sources": [
+{
+"url": "https://aqarmap.com.eg/ar/listing/6473905-projects-il-monte-galala",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false
+},
+{
+"id": "jebal-resort",
+"name": "جبال ريزورت",
+"nameEn": "Jebal Resort",
+"developer": "",
+"city": "العين السخنة",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"مقدم 5%",
+"تقسيط لحد 14 سنة",
+"في العين السخنة"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503867482/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5,
+"years": 14
+},
+{
+"id": "galala-city",
+"name": "مدينة الجلالة",
+"nameEn": "Galala City",
+"developer": "",
+"city": "العين السخنة",
+"types": [
+"شقة",
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"highlights": [
+"مدينة متكاملة على البحر",
+"مقدم 5%",
+"تقسيط 6 سنين"
+],
+"sources": [
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503739661/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
+}
+],
+"updatedAt": "2026-11-27",
+"posted": false,
+"sample": false,
+"downPct": 5,
+"years": 6
 }
 ]
