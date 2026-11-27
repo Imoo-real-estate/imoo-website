@@ -104,14 +104,14 @@ dl{{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);background:#
 h2{{color:#0F2340;font-size:24px;margin:30px 0 8px}}ul{{padding-inline-start:20px}}.cta{{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}}
 .vid a{{color:#9C7F57}}.note{{font-size:14px;color:#6b7280}}footer{{text-align:center;padding:24px;color:#6b7280;font-size:14px}}
 </style></head><body>
-<header><a href="../../"><img src="../../assets/IMOO-horizontal-white-transparent.svg" alt="IMOO Real Estate"></a><a class="wa" href="{wa}">واتساب</a></header>
-<main><nav class="bc"><a href="../../">الرئيسية</a> › <a href="../../#all-projects">كل المشروعات</a> › {name}</nav>
+<header><a href="../../index.html"><img src="../../assets/IMOO-horizontal-white-transparent.svg" alt="IMOO Real Estate"></a><a class="wa" href="{wa}">واتساب</a></header>
+<main><nav class="bc"><a href="../../index.html">الرئيسية</a> › <a href="../../index.html#all-projects">كل المشروعات</a> › {name}</nav>
 <h1>{h1}</h1><p>{intro}</p>
 {heroimg}
 <dl>{facts}</dl>
 <h2>ليه {name}؟</h2><ul>{hl}</ul>
 {videos}
-<div class="cta"><a class="wa" href="{wa}">اسأل عن {name} على واتساب</a><a class="wa p" href="../../#contact">سيبلنا رقمك ونكلمك</a></div>
+<div class="cta"><a class="wa" href="{wa}">اسأل عن {name} على واتساب</a><a class="wa p" href="../../index.html#contact">سيبلنا رقمك ونكلمك</a></div>
 <h2>أسئلة عن {name}</h2>{faq}
 <p class="note">{note}</p></main>
 <footer>IMOO Real Estate — استشارات مجانية عشان تلاقي اللي بتدوّر عليه · <a href="tel:+{phone}" dir="ltr">+{phone}</a></footer>
