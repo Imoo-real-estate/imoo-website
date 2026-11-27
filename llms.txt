@@ -22,15 +22,15 @@
 - [ذا إستيتس The Estates](https://imoo-real-estate.github.io/imoo-website/p/the-estates/): شقق وفيلات في زايد الجديدة
 - [باديا Badya](https://imoo-real-estate.github.io/imoo-website/p/badya/): شقق وفيلات في 6 أكتوبر
 - [إل بوسكو سيتي IL Bosco City](https://imoo-real-estate.github.io/imoo-website/p/il-bosco-city/): شقق وفيلات في مستقبل سيتي
-- [إل بوسكو العاصمة IL Bosco New Capital](https://imoo-real-estate.github.io/imoo-website/p/il-bosco-new-capital/): شقق في العاصمة الإدارية
+- [إل بوسكو العاصمة IL Bosco New Capital](https://imoo-real-estate.github.io/imoo-website/p/il-bosco-new-capital/): شقق وفيلات في العاصمة الإدارية
 - [مراسي Marassi](https://imoo-real-estate.github.io/imoo-website/p/marassi/): شاليهات وفيلات في الساحل الشمالي
 - [سيلفر ساندز Silver Sands](https://imoo-real-estate.github.io/imoo-website/p/silver-sands/): شاليهات وفيلات في الساحل الشمالي
 - [هاسيندا حنيش Hacienda Heneish](https://imoo-real-estate.github.io/imoo-website/p/hacienda-heneish/): شاليهات وفيلات في الساحل الشمالي
 - [أزها السخنة Azha Ain Sokhna](https://imoo-real-estate.github.io/imoo-website/p/azha/): شاليهات وفيلات في العين السخنة
 - [إيجيبت مول Egypt Mall](https://imoo-real-estate.github.io/imoo-website/p/egypt-mall-obour/): محلات تجارية في العبور الجديدة
 - [جذب بلازا Jazb Plaza](https://imoo-real-estate.github.io/imoo-website/p/jazb-plaza/): محلات ومكاتب وعيادات في العبور الجديدة
-- [ستيب مول Step Mall](https://imoo-real-estate.github.io/imoo-website/p/step-mall-obour/): محلات تجارية في العبور الجديدة
-- [تراث مول Turath Mall](https://imoo-real-estate.github.io/imoo-website/p/turath-mall/): محلات تجارية في العبور الجديدة
+- [ستيب مول Step Mall](https://imoo-real-estate.github.io/imoo-website/p/step-mall-obour/): محلات ومكاتب وعيادات في العبور الجديدة
+- [تراث مول Turath Mall](https://imoo-real-estate.github.io/imoo-website/p/turath-mall/): محلات ومكاتب وعيادات في العبور الجديدة
 - [كمبوند وعد Waad Compound](https://imoo-real-estate.github.io/imoo-website/p/waad-kayan/): شقق في العبور الجديدة
 - [كمبوند مومنت Moment Compound](https://imoo-real-estate.github.io/imoo-website/p/moment-obour/): شقق في العبور الجديدة
 - [زايد يارد مول Zayed Yard Mall](https://imoo-real-estate.github.io/imoo-website/p/zayed-yard/): محلات ومكاتب وعيادات في الشيخ زايد
@@ -106,6 +106,7 @@
 - [مصر إيطاليا Misr Italia](https://imoo-real-estate.github.io/imoo-website/d/misr-italia/)
 - [مدار ](https://imoo-real-estate.github.io/imoo-website/d/dev-d1b253ee/)
 - [الأشراف للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-65b81812/)
+- [تراث للتطوير العقاري ](https://imoo-real-estate.github.io/imoo-website/d/dev-b0e9dce8/)
 - [كيان ](https://imoo-real-estate.github.io/imoo-website/d/dev-6824a192/)
 - [مدينة مصر Madinet Masr](https://imoo-real-estate.github.io/imoo-website/d/madinet-masr/)
 - [سيفيا للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-45f2ed39/)
