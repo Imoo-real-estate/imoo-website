@@ -1,0 +1,12 @@
+{
+"إعمار مصر": {"en": "Emaar Misr", "slug": "emaar-misr", "logo": "", "website": "https://www.emaarmisr.com/", "about": "الذراع المصري لإعمار العقارية، ومن أكبر المطورين في مصر. من مشاريعها أب تاون كايرو وميڤيدا وميڤيدا جاردنز في شرق القاهرة، ومراسي وسول في الساحل الشمالي، وكايرو جيت وبيل ڤي في غرب القاهرة، ومراسي ريد سي."},
+"بالم هيلز": {"en": "Palm Hills Developments", "slug": "palm-hills", "logo": "https://www.palmhillsdevelopments.com/assets/images/header/Logo.svg", "website": "https://www.palmhillsdevelopments.com/", "about": "مطور عقاري مصري من 1997، عنده 34 مشروع في غرب وشرق القاهرة والإسكندرية والساحل الشمالي. أكبر مشاريعه باديا على 3000 فدان في قلب أكتوبر الجديدة، ومن مشاريعه في الساحل هاسيندا باي وهاسيندا حنيش."},
+"سوديك": {"en": "SODIC", "slug": "sodic", "logo": "", "website": "https://www.sodic.com/", "about": "مطور عقاري مصري بخبرة أكتر من 30 سنة في غرب وشرق القاهرة والساحل الشمالي، وبيعمل مجتمعات متعددة الاستخدامات ساكن فيها أكتر من 30 ألف شخص. من مشاريعه ذا إستيتس في زايد الجديدة وسوديك إيست."},
+"أورا للتطوير": {"en": "ORA Developers", "slug": "ora", "logo": "https://www.oradevelopers.com/_nuxt/img/ora-logo-greyer.52c8cfb.png", "website": "https://www.oradevelopers.com/", "about": "شركة المهندس نجيب ساويرس، وليها مشاريع في مصر والعراق وجرينادا. في مصر من مشاريعها زد الشيخ زايد وزد إيست وسيلفر ساندز في الساحل الشمالي."},
+"هايد بارك للتطوير العقاري": {"en": "Hyde Park Developments", "slug": "hyde-park", "logo": "https://www.hydeparkdevelopments.com/icons/newLogoBlack.webp", "website": "https://www.hydeparkdevelopments.com/", "about": "مطور سكني وتجاري وترفيهي. أشهر مشاريعه هايد بارك القاهرة الجديدة على أكتر من 6 مليون متر مربع، وفي غرب القاهرة جاردن ليكس وتاوني وهايد بارك سيجنتشر."},
+"هايد بارك": {"same": "هايد بارك للتطوير العقاري"},
+"ماونتن فيو": {"en": "Mountain View", "slug": "mountain-view", "logo": "https://www.mountainviewegypt.com/images/MV_Logo_Horizontal_mobile.png", "website": "https://www.mountainviewegypt.com/", "about": "مطور مصري بخبرة أكتر من 20 سنة، بيعمل كمبوندات متكاملة في القاهرة الجديدة وغرب القاهرة والساحل الشمالي والسخنة، وأشهر مشاريعه آي سيتي القاهرة الجديدة وآي سيتي أكتوبر."},
+"تطوير مصر": {"en": "Tatweer Misr", "slug": "tatweer-misr", "logo": "", "website": "", "about": ""},
+"مدينة مصر": {"en": "Madinet Masr", "slug": "madinet-masr", "logo": "", "website": "", "about": ""},
+"مصر إيطاليا": {"en": "Misr Italia", "slug": "misr-italia", "logo": "", "website": "", "about": ""}
+}

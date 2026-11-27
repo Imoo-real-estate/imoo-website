@@ -61,82 +61,102 @@ for k in ['WHATSAPP', 'FACEBOOK', 'INSTAGRAM']:
 t = t.replace('__WEBHOOK__', C.get('LEADS_WEBHOOK', ''))
 open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(t)
 
-# ---------- صفحة لكل مشروع ----------
+# ---------- صفحة لكل مشروع وصفحة لكل مطور ----------
+import urllib.parse, hashlib, re
+D = json.loads(rd('developers.json')) if os.path.exists(os.path.join(d, 'developers.json')) else {}
+def dev_info(name):
+    if not name: return None
+    x = D.get(name, {})
+    if 'same' in x: x = D.get(x['same'], {})
+    slug = x.get('slug') or 'dev-' + hashlib.md5(name.encode()).hexdigest()[:8]
+    return {'name': name, 'en': x.get('en', ''), 'slug': slug, 'logo': x.get('logo', ''), 'about': x.get('about', ''), 'website': x.get('website', '')}
 def fmt(n): return ('%g' % n)
-def price_line(p):
-    if p.get('sample'): return None
-    if p.get('priceFrom'): return 'الأسعار تبدأ من %s مليون جنيه' % fmt(p['priceFrom'])
-    if p.get('ppm'): return 'سعر المتر يبدأ من %s جنيه' % format(p['ppm'], ',')
-    return None
-def facts(p):
-    f = [('المنطقة', p['city'])]
-    if p.get('developer'): f.append(('المطور', p['developer']))
-    f.append(('أنواع الوحدات', '، '.join(p['types'])))
-    if p.get('areaFrom'): f.append(('المساحات', 'من %s م²%s' % (p['areaFrom'], (' لحد %s م²' % p['areaTo']) if p.get('areaTo') else '')))
-    if not p.get('sample'):
-        pl = price_line(p)
-        if pl: f.append(('السعر', pl))
-        if p.get('downAmount'): f.append(('المقدم', 'يبدأ من %s جنيه' % format(p['downAmount'], ',')))
-        elif p.get('downPct') is not None: f.append(('المقدم', 'يبدأ من %s%%' % fmt(p['downPct'])))
-        if p.get('years'): f.append(('التقسيط', 'لحد %s سنين' % p['years']))
-        if p.get('delivery'): f.append(('الاستلام', str(p['delivery'])))
-    else:
-        f.append(('الأسعار ونظام السداد', 'عند التواصل مع مستشار IMOO'))
-    return f
+def money(n): return format(int(n), ',')
 def kind(p):
     ts = p['types']
-    if any(x in ts for x in ['تجاري', 'إداري', 'طبي']): return 'محلات ومكاتب وعيادات' if len(ts) > 1 else {'تجاري': 'محلات تجارية', 'إداري': 'مكاتب إدارية', 'طبي': 'عيادات'}[ts[0]]
+    if any(x in ts for x in ['تجاري', 'إداري', 'طبي']):
+        return 'محلات ومكاتب وعيادات' if len(ts) > 1 else {'تجاري': 'محلات تجارية', 'إداري': 'مكاتب إدارية', 'طبي': 'عيادات'}[ts[0]]
     if p.get('tag') == 'coastal': return 'شاليهات وفيلات'
     return 'شقق وفيلات' if 'فيلا' in ts else 'شقق'
-PAGE = """<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
-<meta property="og:type" content="website"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}"><meta property="og:image" content="{img}">
-<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0F2340">
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
-<script type="application/ld+json">{ld}</script>
-<style>:root{{color-scheme:light}}*{{box-sizing:border-box}}body{{margin:0;font:17px/1.7 Tajawal,sans-serif;background:#F5F1EA;color:#1B1F27}}
-header{{background:#0F2340;padding:12px max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:12px}}header img{{height:38px;display:block}}
-.wa{{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;background:#1FA855;color:#fff;font-weight:700;text-decoration:none}}
-.p{{background:#D8C3A5;color:#0F2340}}main{{max-width:900px;margin:0 auto;padding:28px max(5vw,16px) 60px}}
-nav.bc{{font-size:14px;color:#6b7280}}nav.bc a{{color:#9C7F57}}h1{{font-size:clamp(28px,4vw,40px);line-height:1.2;color:#0F2340;margin:10px 0}}
-.hero{{border-radius:18px;overflow:hidden;background:#0F2340 url(../../assets/IMOO-pattern-tile-navy.svg);background-size:200px;aspect-ratio:16/8;margin:18px 0}}.hero img{{width:100%;height:100%;object-fit:cover;display:block}}
-dl{{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);background:#fff;border-radius:16px;padding:8px 20px;border:1px solid #E4DCCF}}dt,dd{{padding:10px 0;border-bottom:1px solid #EEE7DC;margin:0}}dt{{color:#6b7280}}dd{{font-weight:700}}
-h2{{color:#0F2340;font-size:24px;margin:30px 0 8px}}ul{{padding-inline-start:20px}}.cta{{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}}
-.vid a{{color:#9C7F57}}.gal{{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:18px 0}}.gal img{{flex:0 0 100%;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;scroll-snap-align:center;background:#0F2340}}.ph{{border-radius:18px;background:#0F2340 url(../../assets/IMOO-pattern-tile-navy.svg);background-size:200px;aspect-ratio:16/8;margin:18px 0;display:grid;place-items:center;text-align:center;color:#D8C3A5;padding:20px}}.ph b{{display:block;font-size:20px;color:#fff;margin-bottom:6px}}.ph a{{margin-top:12px}}.note{{font-size:14px;color:#6b7280}}footer{{text-align:center;padding:24px;color:#6b7280;font-size:14px}}
-</style></head><body>
-<header><a href="../../index.html"><img src="../../assets/IMOO-horizontal-white-transparent.svg" alt="IMOO Real Estate"></a><a class="wa" href="{wa}">واتساب</a></header>
-<main><nav class="bc"><a href="../../index.html">الرئيسية</a> › <a href="../../index.html#all-projects">كل المشروعات</a> › {name}</nav>
-<h1>{h1}</h1><p>{intro}</p>
-{heroimg}
-<dl>{facts}</dl>
-<h2>ليه {name}؟</h2><ul>{hl}</ul>
-{videos}
-<div class="cta"><a class="wa" href="{wa}">اسأل عن {name} على واتساب</a><a class="wa p" href="../../index.html#contact">سيبلنا رقمك ونكلمك</a></div>
-<h2>أسئلة عن {name}</h2>{faq}
-<p class="note">{note}</p></main>
-<footer>IMOO Real Estate — استشارات مجانية عشان تلاقي اللي بتدوّر عليه · <a href="tel:+{phone}" dir="ltr">+{phone}</a></footer>
-</body></html>"""
-def gallery_html(name, en, city, imgs):
+def plan(p):
+    if p.get('sample'): return None
+    parts = []
+    if p.get('downAmount'): parts.append('مقدم يبدأ من %s جنيه' % money(p['downAmount']))
+    elif p.get('downPct') is not None: parts.append('مقدم %s%%' % fmt(p['downPct']) if p['downPct'] else 'بدون مقدم')
+    if p.get('years'): parts.append('تقسيط لحد %s سنين' % p['years'])
+    return ' و'.join(parts) or None
+def price_line(p):
+    if p.get('sample'): return None
+    if p.get('priceFrom'): return 'يبدأ من %s مليون جنيه' % fmt(p['priceFrom'])
+    if p.get('ppm'): return 'سعر المتر يبدأ من %s جنيه' % money(p['ppm'])
+    return None
+FEATS = [('ready', 'استلام فوري', 'استلام فوري|جاهز'), ('finished', 'متشطب', 'متشطب|تشطيب كامل'), ('lagoon', 'لاجون وبحيرات', 'لاجون|بحير'),
+         ('sea', 'على البحر', 'البحر|شاطئ'), ('pool', 'حمام سباحة', 'سباحة'), ('club', 'كلوب هاوس ونادي', 'كلوب|نادي صحي|نادي رياضي|Club'), ('green', 'مساحات خضرا', 'خضر|بارك|حديقة|Park')]
+def feats(p):
+    txt = ' '.join(p.get('highlights', []) + p.get('amenities', []))
+    out = [lbl for k, lbl, rx in FEATS if k in p.get('features', []) or re.search(rx, txt) or (k == 'ready' and p.get('delivery') and p['delivery'] <= int(today[:4]))]
+    if p.get('downPct') == 0: out.append('بدون مقدم')
+    if (p.get('years') or 0) >= 10: out.append('تقسيط 10 سنين أو أكتر')
+    if p.get('tag') == 'commercial': out.append('مناسب للاستثمار والإيجار')
+    return out
+def gallery_html(name, city, imgs):
     if imgs:
         return '<div class="gal" aria-label="صور %s">%s</div>' % (e(name), ''.join(
             '<img src="%s" alt="%s %s صورة %d" loading="%s" referrerpolicy="no-referrer" onerror="this.remove()">' % (e(u), e(name), e(city), i + 1, 'eager' if i == 0 else 'lazy') for i, u in enumerate(imgs)))
     return '<div class="ph"><div><b>%s</b>%s</div></div>' % (e(name), e(city))
+def logo_html(dv, cls='dlogo'):
+    ini = e((dv['en'] or dv['name'])[:2].upper())
+    if dv['logo']:
+        return '<span class="%s"><img src="%s" alt="لوجو %s" referrerpolicy="no-referrer" onerror="this.parentNode.textContent=\'%s\'"></span>' % (cls, e(dv['logo']), e(dv['name']), ini)
+    return '<span class="%s">%s</span>' % (cls, ini)
+CSS = """:root{color-scheme:light}*{box-sizing:border-box;min-width:0}body{margin:0;font:17px/1.7 Tajawal,sans-serif;background:#F5F1EA;color:#1B1F27}
+header{background:#0F2340;padding:12px max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:12px}header img{height:38px;display:block}
+.wa{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;background:#1FA855;color:#fff;font-weight:700;text-decoration:none}
+.p{background:#D8C3A5;color:#0F2340}.o{background:none;border:1px solid #0F2340;color:#0F2340}main{max-width:960px;margin:0 auto;padding:24px max(5vw,16px) 60px}
+nav.bc{font-size:14px;color:#6b7280}nav.bc a{color:#9C7F57}h1{font-size:clamp(28px,4vw,40px);line-height:1.2;color:#0F2340;margin:10px 0 4px}.sub{color:#6b7280;margin:0}
+h2{color:#0F2340;font-size:23px;margin:0 0 10px}.box{background:#fff;border:1px solid #E4DCCF;border-radius:18px;padding:18px 20px;margin:18px 0}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:18px 0}.gal img{flex:0 0 100%;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;scroll-snap-align:center;background:#0F2340}
+.ph{border-radius:18px;background:#0F2340 url(../../assets/IMOO-pattern-tile-navy.svg);background-size:200px;aspect-ratio:16/7;margin:18px 0;display:grid;place-items:center;text-align:center;color:#D8C3A5;padding:20px}.ph b{display:block;font-size:24px;color:#fff}
+.dev{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}.dlogo{width:76px;height:76px;border-radius:16px;background:#F5F1EA;border:1px solid #E4DCCF;display:grid;place-items:center;font:800 22px Tajawal;color:#0F2340;overflow:hidden;padding:8px}.dlogo img{max-width:100%;max-height:100%;object-fit:contain}
+.dev h3{margin:0;font-size:19px;color:#0F2340}.dev p{margin:4px 0 0;color:#4b5563;font-size:16px}.dev .wa{margin-top:12px;grid-column:1/-1;width:fit-content}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px}.facts div{background:#F5F1EA;border-radius:12px;padding:10px 14px}.facts span{display:block;color:#6b7280;font-size:14px}.facts b{color:#0F2340}
+ul{padding-inline-start:20px;margin:0}li{margin:4px 0}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:#0F2340;color:#D8C3A5;border-radius:999px;padding:6px 14px;font-size:15px}
+.map{border:0;width:100%;aspect-ratio:16/9;border-radius:14px;background:#E4DCCF}.cta{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}.note{font-size:14px;color:#6b7280}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}.plist a{display:block;background:#fff;border:1px solid #E4DCCF;border-radius:16px;padding:14px 16px;text-decoration:none;color:inherit}.plist b{color:#0F2340;display:block;font-size:18px}.plist span{color:#6b7280;font-size:15px}
+footer{text-align:center;padding:24px;color:#6b7280;font-size:14px}"""
+HEAD = """<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
+<meta property="og:type" content="website"><meta property="og:locale" content="ar_EG"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}"><meta property="og:image" content="{img}">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0F2340">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{ld}</script><style>{css}</style></head><body>
+<header><a href="../../index.html"><img src="../../assets/IMOO-horizontal-white-transparent.svg" alt="IMOO Real Estate"></a><a class="wa" href="{wa}">واتساب</a></header><main>"""
+FOOT = """</main><footer>IMOO Real Estate — استشارات مجانية عشان تلاقي اللي بتدوّر عليه · <a href="https://wa.me/{phone}" dir="ltr">+{phone}</a></footer></body></html>"""
+waq = lambda msg: 'https://wa.me/%s?text=%s' % (C['WHATSAPP'], urllib.parse.quote(msg))
+bydev = {}
+for p in P:
+    dv = dev_info(p.get('developer'))
+    if dv: bydev.setdefault(dv['slug'], (dv, []))[1].append(p)
 pages = []
 for p in P:
-    name = p['name']; en = p['nameEn']; city = p['city']; k = kind(p)
+    name = p['name']; en = p['nameEn']; city = p['city']; k = kind(p); dv = dev_info(p.get('developer'))
     purl = URL + 'p/%s/' % p['id']
-    title = '%s %s %s — %s للبيع بالتقسيط | IMOO' % (k.split(' ')[0] == 'محلات' and 'مول' or 'كمبوند', en, city, k)
-    if p.get('tag') == 'commercial': title = '%s %s في %s — %s للبيع بالتقسيط | IMOO' % (en, name, city, k)
-    else: title = 'كمبوند %s %s في %s — %s للبيع بالتقسيط | IMOO' % (name, en, city, k)
-    fs = facts(p)
-    nums = '، '.join((b if a == 'السعر' else '%s %s' % (a, b)) for a, b in fs[1:] if a in ('المساحات', 'المقدم', 'التقسيط', 'السعر'))
-    desc = '%s (%s) في %s%s: %s للبيع. %s اسأل مستشار IMOO مجانًا.' % (name, en, city, (' من ' + p['developer']) if p.get('developer') else '', '، '.join(p['types']), (nums + '.') if nums else 'اعرف الأسعار وأنظمة السداد.')
+    title = ('%s %s في %s — %s للبيع بالتقسيط | IMOO' % (en, name, city, k)) if p.get('tag') == 'commercial' else ('كمبوند %s %s في %s — %s للبيع بالتقسيط | IMOO' % (name, en, city, k))
+    pl, pr = plan(p), price_line(p)
+    area = ('من %s م²%s' % (p['areaFrom'], (' لحد %s م²' % p['areaTo']) if p.get('areaTo') else '')) if p.get('areaFrom') else None
+    desc = '%s (%s) في %s%s: %s للبيع.%s اسأل مستشار IMOO مجانًا.' % (name, en, city, (' من ' + p['developer']) if p.get('developer') else '', '، '.join(p['types']), ' ' + '، '.join(x for x in [area and 'المساحات ' + area, pr, pl] if x) + '.' if (area or pr or pl) else ' اعرف الأسعار وأنظمة السداد.')
     imgs = [u for u in p.get('images', []) if u.startswith('https://')]
     vids = [u for u in p.get('videos', []) if u.startswith('https://')]
-    qa = [('فين مكان %s؟' % name, '%s في %s.%s' % (name, city, (' ' + p['highlights'][0] + '.') if p.get('highlights') else ''))]
-    if not p.get('sample'):
-        if p.get('downPct') is not None or p.get('downAmount'):
-            qa.append(('مقدم %s كام؟' % name, 'المقدم يبدأ من %s، والتقسيط لحد %s سنين، حسب آخر نظام سداد متاح.' % (('%s جنيه' % format(p['downAmount'], ',')) if p.get('downAmount') else ('%s%%' % fmt(p['downPct'])), p.get('years', '—'))))
+    TBC = 'بيتأكد مع المستشار'
+    facts = [('موعد التسليم', str(p['delivery']) if p.get('delivery') and not p.get('sample') else TBC), ('الموقع', city), ('خطة السداد', pl or TBC),
+             ('عدد الأبنية', str(p['buildings']) if p.get('buildings') else TBC), ('أنواع العقارات', '، '.join(p['types']))]
+    if area: facts.append(('المساحات', area))
+    if pr: facts.append(('السعر', pr))
+    if p.get('rooms'): facts.append(('الغرف', '، '.join(str(x) for x in p['rooms'])))
+    about = p.get('about') or '%s مشروع %s في %s%s. %s' % (name, k, city, (' من ' + p['developer']) if p.get('developer') else '', '، '.join(p.get('highlights', [])) + '.')
+    mapq = p.get('mapQuery') or '%s %s Egypt' % (en, city)
+    qa = [('فين مكان %s؟' % name, '%s في %s.%s' % (name, city, (' ' + '، '.join(p['nearby']) + '.') if p.get('nearby') else ''))]
+    if pl: qa.append(('نظام السداد في %s إيه؟' % name, pl + '، حسب آخر نظام سداد متاح.'))
     qa.append(('إزاي أحجز في %s؟' % name, 'كلم مستشار IMOO على واتساب +%s أو سيب رقمك، والاستشارة مجانية ومن غير عمولة على العميل.' % C['WHATSAPP']))
     ld_p = [{'@context': 'https://schema.org', '@type': 'Place', 'name': '%s — %s' % (en, name), 'description': desc, 'url': purl,
              'address': {'@type': 'PostalAddress', 'addressLocality': city, 'addressCountry': 'EG'}, **({'image': imgs} if imgs else {})},
@@ -145,25 +165,56 @@ for p in P:
                 {'@type': 'ListItem', 'position': 2, 'name': 'كل المشروعات', 'item': URL + '#all-projects'},
                 {'@type': 'ListItem', 'position': 3, 'name': name, 'item': purl}]},
             {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa]}]
-    wa = 'https://wa.me/%s?text=%s' % (C['WHATSAPP'], __import__('urllib.parse').parse.quote('أهلًا IMOO، عايز أعرف تفاصيل وأسعار %s (%s) في %s.' % (name, en, city)))
-    h = PAGE.format(
-        title=e(title), desc=e(desc), url=e(purl), img=e(imgs[0] if imgs else URL + 'assets/og-image_1200x630.png'),
-        ld=json.dumps(ld_p, ensure_ascii=False).replace('<', '\\u003c'), wa=e(wa), name=e(name),
-        h1=e('%s %s في %s' % (name, en, city)),
-        intro=e('%s للبيع بالتقسيط في %s%s. %s' % (k, name, (' من ' + p['developer']) if p.get('developer') else '', '، '.join(p.get('highlights', [])) + '.')),
-        heroimg=gallery_html(name, en, city, imgs),
-        facts=''.join('<dt>%s</dt><dd>%s</dd>' % (e(a), e(str(b))) for a, b in fs),
-        hl=''.join('<li>%s</li>' % e(x) for x in p.get('highlights', [])),
-        videos=('<h2>فيديو %s</h2><p class="vid">%s</p>' % (e(name), ' · '.join('<a href="%s" rel="noopener">شوف الفيديو %d</a>' % (e(u), i + 1) for i, u in enumerate(vids)))) if vids else '',
-        faq=''.join('<h3>%s</h3><p>%s</p>' % (e(q), e(a)) for q, a in qa),
-        note=e(('آخر تحديث للبيانات: ' + p['updatedAt'] + '. ') if p.get('updatedAt') else '') + 'الأسعار وأنظمة السداد بتتغير، وبتتأكد مع المستشار حسب آخر قائمة من المطور.',
-        phone=C['WHATSAPP'])
+    wa = waq('أهلًا IMOO، عايز أعرف تفاصيل وأسعار %s (%s) في %s.' % (name, en, city))
+    h = [HEAD.format(title=e(title), desc=e(desc), url=e(purl), img=e(imgs[0] if imgs else URL + 'assets/og-image_1200x630.png'),
+                     ld=json.dumps(ld_p, ensure_ascii=False).replace('<', '\\u003c'), css=CSS, wa=e(wa))]
+    h.append('<nav class="bc"><a href="../../index.html">الرئيسية</a> › <a href="../../index.html#all-projects">كل المشروعات</a> › %s</nav>' % e(name))
+    h.append('<h1>%s %s</h1><p class="sub">%s · %s</p>' % (e(name), e(en), e(city), e(k)))
+    h.append(gallery_html(name, city, imgs))
+    if dv:
+        n = len(bydev[dv['slug']][1])
+        h.append('<section class="box dev">%s<div><h3>%s%s</h3><p>%s</p></div><a class="wa p" href="../../d/%s/index.html">كل مشاريع %s على IMOO (%d)</a></section>' % (
+            logo_html(dv), e(dv['name']), (' <span style="color:#6b7280;font-weight:400;font-size:15px">%s</span>' % e(dv['en'])) if dv['en'] else '',
+            e(dv['about'] or 'مطور المشروع.'), e(dv['slug']), e(dv['name']), n))
+    h.append('<section class="box"><h2>المعلومات الأساسية</h2><div class="facts">%s</div></section>' % ''.join('<div><span>%s</span><b>%s</b></div>' % (e(a), e(b)) for a, b in facts))
+    h.append('<section class="box"><h2>عن المشروع</h2><p style="margin:0">%s</p></section>' % e(about))
+    h.append('<section class="box"><h2>الموقع والمعالم القريبة</h2>%s</section>' % (('<ul>%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in p['nearby'])) if p.get('nearby') else '<p style="margin:0">%s في %s.</p>' % (e(name), e(city))))
+    h.append('<section class="box"><h2>المزايا الرئيسية</h2><ul>%s</ul></section>' % ''.join('<li>%s</li>' % e(x) for x in p.get('highlights', [])))
+    if p.get('amenities'):
+        h.append('<section class="box"><h2>المرافق والخدمات</h2><ul>%s</ul></section>' % ''.join('<li>%s</li>' % e(x) for x in p['amenities']))
+    h.append('<section class="box"><h2>الموقع على الخريطة</h2><iframe class="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="خريطة %s" src="https://maps.google.com/maps?q=%s&output=embed"></iframe><p class="note"><a href="https://www.google.com/maps/search/?api=1&query=%s" rel="noopener">افتح الموقع في خرايط جوجل</a></p></section>' % (e(name), e(urllib.parse.quote(mapq)), e(urllib.parse.quote(mapq))))
+    fs = feats(p)
+    if fs: h.append('<section class="box"><h2>مزايا</h2><div class="chips">%s</div></section>' % ''.join('<span>%s</span>' % e(x) for x in fs))
+    if vids: h.append('<section class="box"><h2>فيديو %s</h2><p style="margin:0">%s</p></section>' % (e(name), ' · '.join('<a href="%s" rel="noopener">شوف الفيديو %d</a>' % (e(u), i + 1) for i, u in enumerate(vids))))
+    h.append('<div class="cta"><a class="wa" href="%s">اسأل عن %s على واتساب</a><a class="wa p" href="../../index.html#contact">سيبلنا رقمك ونكلمك</a></div>' % (e(wa), e(name)))
+    h.append('<section class="box"><h2>أسئلة عن %s</h2>%s</section>' % (e(name), ''.join('<h3 style="font-size:18px;margin:12px 0 4px">%s</h3><p style="margin:0">%s</p>' % (e(q), e(a)) for q, a in qa)))
+    h.append('<p class="note">%sالأسعار وأنظمة السداد بتتغير، وبتتأكد مع المستشار حسب آخر قائمة من المطور.</p>' % (e('آخر تحديث للبيانات: ' + p['updatedAt'] + '. ') if p.get('updatedAt') else ''))
+    h.append(FOOT.format(phone=C['WHATSAPP']))
     os.makedirs(os.path.join(d, 'p', p['id']), exist_ok=True)
-    open(os.path.join(d, 'p', p['id'], 'index.html'), 'w', encoding='utf-8').write(h)
+    open(os.path.join(d, 'p', p['id'], 'index.html'), 'w', encoding='utf-8').write('\n'.join(h))
     pages.append((purl, p.get('updatedAt') or today, name, en, city, k))
 
-# امسح صفحات مشاريع اتشالت
+# صفحات المطورين
 import shutil
+os.makedirs(os.path.join(d, 'd'), exist_ok=True)
+for x in os.listdir(os.path.join(d, 'd')):
+    if x not in bydev: shutil.rmtree(os.path.join(d, 'd', x))
+for slug, (dv, ps) in bydev.items():
+    durl = URL + 'd/%s/' % slug
+    title = 'مشاريع %s للبيع بالتقسيط | IMOO' % dv['name']
+    desc = 'كل مشاريع %s%s على IMOO: %s.' % (dv['name'], (' (%s)' % dv['en']) if dv['en'] else '', '، '.join(p['name'] for p in ps))
+    ld = {'@context': 'https://schema.org', '@type': 'Organization', 'name': dv['name'], **({'alternateName': dv['en']} if dv['en'] else {}), **({'url': dv['website']} if dv['website'] else {}), **({'logo': dv['logo']} if dv['logo'] else {})}
+    h = [HEAD.format(title=e(title), desc=e(desc), url=e(durl), img=e(URL + 'assets/og-image_1200x630.png'), ld=json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'), css=CSS, wa=e(waq('أهلًا IMOO، عايز أعرف عن مشاريع %s.' % dv['name'])))]
+    h.append('<nav class="bc"><a href="../../index.html">الرئيسية</a> › <a href="../../index.html#all-projects">كل المشروعات</a> › %s</nav>' % e(dv['name']))
+    h.append('<section class="box dev" style="margin-top:14px">%s<div><h1 style="margin:0">%s</h1><p>%s</p></div></section>' % (logo_html(dv), e(dv['name']), e(dv['about'] or '')))
+    h.append('<h2 style="margin-top:24px">مشاريع %s على IMOO (%d)</h2><div class="plist">%s</div>' % (e(dv['name']), len(ps), ''.join(
+        '<a href="../../p/%s/index.html"><b>%s</b><span>%s · %s</span></a>' % (e(p['id']), e(p['name'] + ' ' + p['nameEn']), e(p['city']), e('، '.join(p['types']))) for p in ps)))
+    h.append(FOOT.format(phone=C['WHATSAPP']))
+    os.makedirs(os.path.join(d, 'd', slug), exist_ok=True)
+    open(os.path.join(d, 'd', slug, 'index.html'), 'w', encoding='utf-8').write('\n'.join(h))
+    pages.append((durl, today, dv['name'], dv['en'], '', 'مشاريع المطور'))
+
+# امسح صفحات مشاريع اتشالت
 for x in os.listdir(os.path.join(d, 'p')):
     if x not in {p['id'] for p in P}: shutil.rmtree(os.path.join(d, 'p', x))
 
@@ -178,5 +229,6 @@ open(os.path.join(d, 'llms.txt'), 'w', encoding='utf-8').write(
     '# IMOO Real Estate\n\n> شركة استشارات وتسويق عقاري في مصر. بتساعد العملاء مجانًا ومن غير عمولة يلاقوا شقق وفيلات وشاليهات ومحلات تجارية ومكاتب إدارية وعيادات للبيع بالتقسيط، في مشاريع كل المطورين في المدن الجديدة: '
     + '، '.join(cities) + '. أكتر من 20,000 وحدة متاحة. واتساب: +' + C['WHATSAPP'] + '\n\n'
     + '## الموقع\n- [الرئيسية والمستشار الذكي](%s): مستشار بالذكاء الاصطناعي بيرشّح أنسب 3 مشاريع حسب الميزانية والمنطقة ونوع الوحدة والمقدم.\n- [كل المشروعات](%s#all-projects)\n\n## المشاريع\n' % (URL, URL)
-    + ''.join('- [%s %s](%s): %s في %s\n' % (n, en, u, k, c) for u, m, n, en, c, k in pages))
-print('built', len(P), 'projects +', len(pages), 'project pages')
+    + ''.join('- [%s %s](%s): %s في %s\n' % (n, en, u, k, c) for u, m, n, en, c, k in pages if c)
+    + '\n## المطورين\n' + ''.join('- [%s %s](%s)\n' % (n, en, u) for u, m, n, en, c, k in pages if not c))
+print('built', len(P), 'projects +', len(bydev), 'developer pages')
