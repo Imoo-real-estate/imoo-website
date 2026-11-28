@@ -13,8 +13,8 @@
 - [أوري ORI](https://imoo-real-estate.github.io/imoo-website/p/ori/): شقق في الشيخ زايد
 - [لاجونا مول Laguna Mall](https://imoo-real-estate.github.io/imoo-website/p/laguna-mall/): محلات ومكاتب وعيادات في الشيخ زايد
 - [كريت مول CRE8T Mall](https://imoo-real-estate.github.io/imoo-website/p/cre8t-mall/): محلات تجارية في حدائق أكتوبر
-- [ميڤيدا Mivida](https://imoo-real-estate.github.io/imoo-website/p/mivida/): شقق وفيلات في القاهرة الجديدة
-- [هايد بارك Hyde Park](https://imoo-real-estate.github.io/imoo-website/p/hyde-park/): شقق وفيلات في القاهرة الجديدة
+- [ميڤيدا Mivida](https://imoo-real-estate.github.io/imoo-website/p/mivida/): محلات ومكاتب وعيادات في القاهرة الجديدة
+- [هايد بارك Hyde Park](https://imoo-real-estate.github.io/imoo-website/p/hyde-park/): محلات ومكاتب وعيادات في القاهرة الجديدة
 - [بالم هيلز نيو كايرو Palm Hills New Cairo](https://imoo-real-estate.github.io/imoo-website/p/palm-hills-new-cairo/): شقق وفيلات في القاهرة الجديدة
 - [سوديك إيست SODIC East](https://imoo-real-estate.github.io/imoo-website/p/sodic-east/): شقق وفيلات في الشروق / هليوبوليس الجديدة
 - [تلال إيست Telal East](https://imoo-real-estate.github.io/imoo-website/p/telal-east/): شقق وفيلات في القاهرة الجديدة
@@ -92,6 +92,9 @@
 - [إل مونت جلالة Il Monte Galala](https://imoo-real-estate.github.io/imoo-website/p/il-monte-galala/): شاليهات وفيلات في العين السخنة
 - [جبال ريزورت Jebal Resort](https://imoo-real-estate.github.io/imoo-website/p/jebal-resort/): شاليهات وفيلات في العين السخنة
 - [مدينة الجلالة Galala City](https://imoo-real-estate.github.io/imoo-website/p/galala-city/): شاليهات وفيلات في العين السخنة
+- [جلوري جاردنز Glory Gardens](https://imoo-real-estate.github.io/imoo-website/p/glory-gardens-new-obour/): شقق في العبور الجديدة
+- [تالدا Talda](https://imoo-real-estate.github.io/imoo-website/p/talda-mostakbal-city/): شقق في مستقبل سيتي
+- [كراون ميديكال بارك Crown Medical Park](https://imoo-real-estate.github.io/imoo-website/p/crown-medical-park/): عيادات في الشيخ زايد
 
 ## المطورين
 - [الأماكن للتطوير العقاري Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/d/al-amaken-developments/)
@@ -107,39 +110,41 @@
 - [مدار Madaar Developments](https://imoo-real-estate.github.io/imoo-website/d/madaar-developments/)
 - [الأشراف للتطوير العقاري Al Ashraaf Developments](https://imoo-real-estate.github.io/imoo-website/d/al-ashraaf-developments/)
 - [تراث للتطوير العقاري Turath Developments](https://imoo-real-estate.github.io/imoo-website/d/turath-developments/)
-- [كيان ](https://imoo-real-estate.github.io/imoo-website/d/dev-6824a192/)
+- [كيان Kayan Developments](https://imoo-real-estate.github.io/imoo-website/d/kayan-developments/)
 - [مدينة مصر Madinet Masr](https://imoo-real-estate.github.io/imoo-website/d/madinet-masr/)
 - [سيفيا للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-45f2ed39/)
 - [ديماند للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-7fba1964/)
 - [أركان بالم Arkan Palm Development](https://imoo-real-estate.github.io/imoo-website/d/arkan-palm-development/)
 - [ريل مارك للتطوير Real Mark Developments](https://imoo-real-estate.github.io/imoo-website/d/real-mark-developments/)
 - [ندرة للتطوير Nudra Developments](https://imoo-real-estate.github.io/imoo-website/d/nudra-developments/)
-- [تاج مصر ](https://imoo-real-estate.github.io/imoo-website/d/dev-12c77ff1/)
-- [المراسم ](https://imoo-real-estate.github.io/imoo-website/d/dev-d8f1abc0/)
-- [إيفرست للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-210b2108/)
-- [لافيستا ](https://imoo-real-estate.github.io/imoo-website/d/dev-e1647f8a/)
-- [إم سكويرد ](https://imoo-real-estate.github.io/imoo-website/d/dev-783f63d0/)
+- [تاج مصر Taj Misr Developments](https://imoo-real-estate.github.io/imoo-website/d/taj-misr-developments/)
+- [المراسم Al Marasem Development](https://imoo-real-estate.github.io/imoo-website/d/al-marasem-development/)
+- [إيفرست للتطوير Everest View Developments](https://imoo-real-estate.github.io/imoo-website/d/everest-view-developments/)
+- [لافيستا La Vista Developments](https://imoo-real-estate.github.io/imoo-website/d/la-vista-developments/)
+- [إم سكويرد M Squared Developments](https://imoo-real-estate.github.io/imoo-website/d/m-squared-developments/)
 - [ماونتن فيو Mountain View](https://imoo-real-estate.github.io/imoo-website/d/mountain-view/)
 - [زيتون للتطوير العقاري Zeitoun Developments](https://imoo-real-estate.github.io/imoo-website/d/zeitoun-developments/)
-- [بروق للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-58687033/)
+- [بروق للتطوير Brouq Developments](https://imoo-real-estate.github.io/imoo-website/d/brouq-developments/)
 - [الفتح جروب Al Fath Group](https://imoo-real-estate.github.io/imoo-website/d/al-fath-group/)
-- [ماجنا ](https://imoo-real-estate.github.io/imoo-website/d/dev-9a35dfc7/)
-- [إيجي جاب ](https://imoo-real-estate.github.io/imoo-website/d/dev-cde61c11/)
-- [السعودية المصرية ](https://imoo-real-estate.github.io/imoo-website/d/dev-22c8d133/)
-- [بتر هوم ](https://imoo-real-estate.github.io/imoo-website/d/dev-22e41508/)
+- [ماجنا Magna Developments](https://imoo-real-estate.github.io/imoo-website/d/magna-developments/)
+- [إيجي جاب EGYGAB Developments](https://imoo-real-estate.github.io/imoo-website/d/egygab-developments/)
+- [السعودية المصرية Saudi Egyptian Developers (SED)](https://imoo-real-estate.github.io/imoo-website/d/saudi-egyptian-developers/)
+- [بتر هوم Better Home](https://imoo-real-estate.github.io/imoo-website/d/better-home/)
 - [صفوة للتنمية العمرانية Safwa Urban Development (SUD)](https://imoo-real-estate.github.io/imoo-website/d/safwa-urban-development-sud/)
 - [تطوير مصر Tatweer Misr](https://imoo-real-estate.github.io/imoo-website/d/tatweer-misr/)
-- [حسن علام ](https://imoo-real-estate.github.io/imoo-website/d/dev-6da7e17a/)
-- [إمكان ](https://imoo-real-estate.github.io/imoo-website/d/dev-e86dfb87/)
+- [حسن علام Hassan Allam Properties](https://imoo-real-estate.github.io/imoo-website/d/hassan-allam-properties/)
+- [إمكان IMKAN Misr](https://imoo-real-estate.github.io/imoo-website/d/imkan-misr/)
 - [إس تي إم للتطوير العقاري STM Developments](https://imoo-real-estate.github.io/imoo-website/d/stm-developments/)
 - [ويست واي West Way Developments](https://imoo-real-estate.github.io/imoo-website/d/west-way-developments/)
 - [إيجي ديف EgyDev Developments](https://imoo-real-estate.github.io/imoo-website/d/egydev-developments/)
 - [ROI R.O.I Development](https://imoo-real-estate.github.io/imoo-website/d/r-o-i-development/)
 - [دبي للتطوير العقاري Dubai Development](https://imoo-real-estate.github.io/imoo-website/d/dubai-development/)
-- [مباني إدريس ](https://imoo-real-estate.github.io/imoo-website/d/dev-4b6afc4d/)
-- [فويا ](https://imoo-real-estate.github.io/imoo-website/d/dev-cd1ec7bc/)
+- [مباني إدريس Mabany Edris](https://imoo-real-estate.github.io/imoo-website/d/mabany-edris/)
+- [فويا Voya Development](https://imoo-real-estate.github.io/imoo-website/d/voya-development/)
 - [حربي جروب Harby Group](https://imoo-real-estate.github.io/imoo-website/d/harby-group/)
 - [كاستوريا للتطوير العقاري Castoria Developments](https://imoo-real-estate.github.io/imoo-website/d/castoria-developments/)
 - [إيرا للتطوير العقاري Ira Developments](https://imoo-real-estate.github.io/imoo-website/d/ira-developments/)
-- [زهور للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-50569a1b/)
+- [زهور للتطوير Zhour Developments](https://imoo-real-estate.github.io/imoo-website/d/zhour-developments/)
 - [بايونيرز للتطوير العقاري PRE Developments (Pioneers Real Estate)](https://imoo-real-estate.github.io/imoo-website/d/pre-developments-pioneers-real-estate/)
+- [التعمير والإسكان العقارية Housing & Development Properties (HDP)](https://imoo-real-estate.github.io/imoo-website/d/hdp/)
+- [الريماس للتعمير Al Remas Developments](https://imoo-real-estate.github.io/imoo-website/d/al-remas-developments/)
