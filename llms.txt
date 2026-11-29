@@ -46,7 +46,7 @@
 - [إي سكوير E Square](https://imoo-real-estate.github.io/imoo-website/p/e-square/): محلات ومكاتب وعيادات في القاهرة الجديدة
 - [فايب مول Vybe Mall](https://imoo-real-estate.github.io/imoo-website/p/vybe-mall/): محلات ومكاتب وعيادات في القاهرة الجديدة
 - [فيفث سكوير مول Fifth Square Mall](https://imoo-real-estate.github.io/imoo-website/p/fifth-square-mall/): محلات تجارية في القاهرة الجديدة
-- [تريو مول Trio Mall](https://imoo-real-estate.github.io/imoo-website/p/trio-mall/): محلات تجارية في القاهرة الجديدة
+- [تريو مول Trio Mall](https://imoo-real-estate.github.io/imoo-website/p/trio-mall/): محلات ومكاتب وعيادات في القاهرة الجديدة
 - [الباتيو أورو El Patio Oro](https://imoo-real-estate.github.io/imoo-website/p/el-patio-oro/): شقق وفيلات في القاهرة الجديدة
 - [تريو جاردنز Trio Gardens](https://imoo-real-estate.github.io/imoo-website/p/trio-gardens/): شقق وفيلات في القاهرة الجديدة
 - [ماونتن فيو آي سيتي Mountain View iCity](https://imoo-real-estate.github.io/imoo-website/p/mountain-view-icity/): شقق وفيلات في القاهرة الجديدة
@@ -72,7 +72,7 @@
 - [مول هايڤ Hive Mall](https://imoo-real-estate.github.io/imoo-website/p/hive-mall/): محلات ومكاتب وعيادات في 6 أكتوبر
 - [داون تاون مول Downtown Mall October](https://imoo-real-estate.github.io/imoo-website/p/downtown-mall-october/): محلات ومكاتب وعيادات في 6 أكتوبر
 - [مول ووكن Mall WALK'N](https://imoo-real-estate.github.io/imoo-website/p/mall-walkn/): محلات ومكاتب وعيادات في 6 أكتوبر
-- [هايد بارك سيجنتشر Hyde Park Signature October](https://imoo-real-estate.github.io/imoo-website/p/hyde-park-signature/): شقق في 6 أكتوبر
+- [هايد بارك سيجنتشر Hyde Park Signature October](https://imoo-real-estate.github.io/imoo-website/p/hyde-park-signature/): شقق وفيلات في 6 أكتوبر
 - [جرين 6 Green 6](https://imoo-real-estate.github.io/imoo-website/p/green-6/): شقق في 6 أكتوبر
 - [كمبوند ذات That Compound](https://imoo-real-estate.github.io/imoo-website/p/that-hadayek/): شقق في حدائق أكتوبر
 - [روك إيدن Rock Eden](https://imoo-real-estate.github.io/imoo-website/p/rock-eden/): شقق في حدائق أكتوبر
@@ -95,6 +95,9 @@
 - [جلوري جاردنز Glory Gardens](https://imoo-real-estate.github.io/imoo-website/p/glory-gardens-new-obour/): شقق في العبور الجديدة
 - [تالدا Talda](https://imoo-real-estate.github.io/imoo-website/p/talda-mostakbal-city/): شقق في مستقبل سيتي
 - [كراون ميديكال بارك Crown Medical Park](https://imoo-real-estate.github.io/imoo-website/p/crown-medical-park/): عيادات في الشيخ زايد
+- [روك جرين Rock Green](https://imoo-real-estate.github.io/imoo-website/p/rock-green/): شقق وفيلات في الشروق / هليوبوليس الجديدة
+- [أقمار Aqmar](https://imoo-real-estate.github.io/imoo-website/p/aqmar-hadayek-october/): شقق وفيلات في حدائق أكتوبر
+- [أتراكتا مول Attracta Mall](https://imoo-real-estate.github.io/imoo-website/p/attracta-mall-shorouk/): محلات ومكاتب وعيادات في الشروق / هليوبوليس الجديدة
 
 ## المطورين
 - [الأماكن للتطوير العقاري Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/d/al-amaken-developments/)
@@ -142,9 +145,12 @@
 - [مباني إدريس Mabany Edris](https://imoo-real-estate.github.io/imoo-website/d/mabany-edris/)
 - [فويا Voya Development](https://imoo-real-estate.github.io/imoo-website/d/voya-development/)
 - [حربي جروب Harby Group](https://imoo-real-estate.github.io/imoo-website/d/harby-group/)
-- [كاستوريا للتطوير العقاري Castoria Developments](https://imoo-real-estate.github.io/imoo-website/d/castoria-developments/)
-- [إيرا للتطوير العقاري Ira Developments](https://imoo-real-estate.github.io/imoo-website/d/ira-developments/)
+- [كاستوريا للتطوير العقاري Kastoria Developments](https://imoo-real-estate.github.io/imoo-website/d/kastoria-developments/)
+- [إيرا للتطوير العقاري ERA Developments](https://imoo-real-estate.github.io/imoo-website/d/era-developments/)
 - [زهور للتطوير Zhour Developments](https://imoo-real-estate.github.io/imoo-website/d/zhour-developments/)
 - [بايونيرز للتطوير العقاري PRE Developments (Pioneers Real Estate)](https://imoo-real-estate.github.io/imoo-website/d/pre-developments-pioneers-real-estate/)
 - [التعمير والإسكان العقارية Housing & Development Properties (HDP)](https://imoo-real-estate.github.io/imoo-website/d/hdp/)
 - [الريماس للتعمير Al Remas Developments](https://imoo-real-estate.github.io/imoo-website/d/al-remas-developments/)
+- [روك للتطوير العقاري Rock Developments](https://imoo-real-estate.github.io/imoo-website/d/rock-developments/)
+- [كيان للتطوير العقاري Kayan Real Estate Development](https://imoo-real-estate.github.io/imoo-website/d/kayan-real-estate/)
+- [إيجيبشن ديفيلوبرز Egyptian Developers](https://imoo-real-estate.github.io/imoo-website/d/egyptian-developers/)

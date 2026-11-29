@@ -966,6 +966,7 @@
 "city": "الشيخ زايد",
 "types": [
 "شقة",
+"استوديو",
 "دوبلكس",
 "بنتهاوس"
 ],
@@ -973,18 +974,18 @@
 "سكن",
 "استثمار"
 ],
-"priceFrom": 10,
+"priceFrom": 6.4,
 "downPct": 5,
 "years": 10,
-"delivery": 2028,
+"delivery": 2029,
 "tag": "residential",
 "highlights": [
-"أبراج سكنية فاخرة",
-"بارك رياضي",
-"تشطيب كامل"
+"أكتر من 4,700 وحدة حوالين بارك 65 فدان",
+"مقدم 5% وتقسيط على 10 سنين",
+"تشطيب كامل بالتكييفات والمطبخ"
 ],
 "posted": false,
-"sample": true,
+"sample": false,
 "images": [
 "https://d3lfybzdo3x59a.cloudfront.net/website-assets/zed-el-sheikh-zayed-web.jpg",
 "https://d3lfybzdo3x59a.cloudfront.net/website-assets/Bird%27s-eye-Cluster-m2.jpg",
@@ -995,22 +996,66 @@
 "sources": [
 {
 "url": "https://www.oradevelopers.com/properties/zed-elsheikh-zayed",
-"date": "2026-11-27"
+"date": "2026-11-29"
+},
+{
+"url": "https://www.oradevelopers.com/latest-news/zed-elsheikh-zayed-has-officially-started-delivering!",
+"date": "2023-12-06"
+},
+{
+"url": "https://www.nawy.com/new-launches",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/1637-the-village-views",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/1637-the-village-views/property/93394-apartment-for-sale-in-the-village-views-with-3-bedrooms-in-el-sheikh-zayed-by-ora-developers",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/274-zed/property/80903-apartment-for-sale-in-zed-with-4-bedrooms-in-el-sheikh-zayed-by-ora-developers",
+"date": "2026-11-29"
 },
 {
 "url": "https://www.nawy.com/compound/274-zed",
-"date": "2026-11-27"
+"date": "2026-11-29"
 },
 {
-"url": "https://www.nawy.com/compound/822-zed-tower",
-"date": "2026-11-27"
+"url": "https://www.nawy.com/compound/274-zed-el-sheikh-zayed-ora/Apartment",
+"date": "2026-11-29"
 },
 {
-"url": "https://www.bayut.eg/en/giza/properties-for-sale-in-sheikh-zayed-zed-west/",
-"date": "2026-11-27"
+"url": "https://www.nawy.com/blog/62378-everything-you-need-to-know-about-zed-west-master-plan",
+"date": "2026-08-23"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/2301849-projects-ZED/",
+"date": "2026-07-28"
+},
+{
+"url": "https://www.bayut.eg/en/giza/1-bedroom-apartments-for-sale-in-sheikh-zayed-zed-west/",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.bayut.eg/en/giza/2-bedroom-apartments-for-sale-in-sheikh-zayed-zed-west/",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.bayut.eg/en/giza/3-bedroom-apartments-for-sale-in-sheikh-zayed-zed-west/",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503898711.html",
+"date": "2026-08-06"
+},
+{
+"url": "https://blog.dubizzle.com.eg/compound-of-the-month-zed-west-what-to-know-before-you-move/",
+"date": "2025-11-09"
 }
 ],
-"about": "زد الشيخ زايد مشروع متعدد الاستخدامات من أورا في قلب زايد، حوالين بارك كبير اسمه ZED Park فيه منشآت رياضية، والمشروع بدأ يسلّم.",
+"about": "زد الشيخ زايد (زد ويست) مشروع متكامل من أورا بتاعة نجيب ساويرس على 165 فدان في قلب زايد، منهم 65 فدان بارك كبير اسمه ZED Park فيه ملاعب وتراكات جري. المشروع فيه أكتر من 4,700 شقة في أبراج، وجزء منه اتسلّم من آخر 2023، وأحدث مراحله ذا فيلدج فيوز بتقدم ستوديوهات ولوفتات وشقق ودوبلكسات متشطبة.",
 "nearby": [
 "طريق النزهة في الشيخ زايد",
 "محور 26 يوليو",
@@ -1033,29 +1078,52 @@
 "features": [
 "club",
 "green",
-"pool"
+"pool",
+"finished"
 ],
 "landArea": "165 فدان",
 "district": "الشيخ زايد - طريق النزهة",
-"beds": "2 - 4",
+"beds": "1 - 6",
 "rooms": [
+1,
 2,
 3,
-4
+4,
+5,
+6
 ],
-"areaFrom": 97,
-"areaTo": 242,
+"areaFrom": 56,
+"areaTo": 247,
 "unitTypes": [
 {
+"type": "استوديو",
+"areaFrom": 56,
+"areaTo": 75
+},
+{
 "type": "شقة",
-"beds": "2 - 4",
-"areaFrom": 97,
-"areaTo": 242,
-"priceFrom": 10
+"beds": "1 - 4",
+"areaFrom": 56,
+"areaTo": 247,
+"priceFrom": 6.4
+},
+{
+"type": "دوبلكس",
+"beds": "3 - 6",
+"areaFrom": 195
+},
+{
+"type": "بنتهاوس"
 }
 ],
-"finishing": "متشطب بالكامل",
-"updatedAt": "2026-11-27"
+"finishing": "متشطب بالكامل بالتكييفات والمطبخ",
+"updatedAt": "2026-11-29",
+"priceTo": 35,
+"units": 4700,
+"baths": [
+3,
+4
+]
 },
 {
 "id": "the-estates",
@@ -1071,18 +1139,18 @@
 "purposes": [
 "سكن"
 ],
-"priceFrom": 22,
-"downPct": 5,
-"years": 8,
-"delivery": 2029,
+"priceFrom": 73.2,
+"downPct": 10,
+"years": 10,
+"delivery": 2026,
 "tag": "residential",
 "highlights": [
-"فيلات فقط تقريبًا",
-"خصوصية عالية",
-"موقع على محور 26 يوليو"
+"90% من المساحة خضرا ومفتوحة",
+"المرحلة 1 و2 اتسلموا",
+"مقدم 10% وتقسيط على 10 سنين"
 ],
 "posted": false,
-"sample": true,
+"sample": false,
 "images": [
 "https://cms.sodic.com/uploads/FV_Scene4_Duskt_m1_5a7ef80f9f.jpg",
 "https://cms.sodic.com/uploads/Type_TV_back_amends1_m1_546f4251f9.jpg",
@@ -1093,18 +1161,26 @@
 "sources": [
 {
 "url": "https://www.sodic.com/our-developments/the-estates",
-"date": "2026-11-27"
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/310-the-estates",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/310-the-estates/property/80339-villa-for-sale-in-the-estates-with-1-bedrooms-in-new-zayed-by-sodic",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/310-the-estates/property/79116-townhouse-for-sale-in-the-estates-with-4-bedrooms-in-new-zayed-by-sodic",
+"date": "2026-11-29"
 },
 {
 "url": "https://aqarmap.com.eg/en/listing/2427725-projects-the-estates",
 "date": "2026-11-27"
-},
-{
-"url": "https://www.nawy.com/compound/310-the-estates",
-"date": "2026-11-27"
 }
 ],
-"about": "ذا إستيتس مجتمع سوديك المميز في زايد الجديدة على 150 فدان، والمباني فيه 13% بس من المساحة عشان الخصوصية والمساحات المفتوحة. الوحدات فيلات وتاون وتوين هاوس.",
+"about": "ذا إستيتس مجتمع سوديك الهادي في زايد الجديدة على 150 فدان، والمباني فيه واخدة جزء صغير من الأرض و90% من المخطط مساحات مفتوحة وبحيرات وحدايق. الوحدات فيلات مستقلة وتوين وتاون هاوس، والمرحلتين الأولى والتانية اتسلموا، والمراحل اللي بعدهم قربت تخلص.",
 "nearby": [
 "على طريق مصر إسكندرية الصحراوي مباشرة",
 "3 دقايق من مطار سفنكس",
@@ -1130,25 +1206,37 @@
 ],
 "landArea": "150 فدان",
 "district": "زايد الجديدة - الكيلو 44 طريق مصر إسكندرية الصحراوي",
-"areaFrom": 268,
-"areaTo": 600,
+"areaFrom": 260,
+"areaTo": 631,
 "unitTypes": [
 {
-"type": "فيلا",
-"areaFrom": 314,
-"areaTo": 600,
-"priceFrom": 77.2
-},
-{
 "type": "تاون هاوس",
-"areaFrom": 268
+"beds": "4",
+"areaFrom": 260,
+"areaTo": 268
 },
 {
 "type": "توين هاوس",
 "areaFrom": 291
+},
+{
+"type": "فيلا",
+"beds": "4",
+"areaFrom": 314,
+"areaTo": 631,
+"priceFrom": 73.2
 }
 ],
-"updatedAt": "2026-11-27"
+"updatedAt": "2026-11-29",
+"priceTo": 208.5,
+"finishing": "كور آند شل (الوحدات الجديدة من المطور)",
+"beds": "4",
+"rooms": [
+4
+],
+"baths": [
+5
+]
 },
 {
 "id": "badya",
@@ -1511,35 +1599,59 @@
 "sources": [
 {
 "url": "https://www.emaarmisr.com/our-communities/marassi-north-coast/",
-"date": "2026-11-28"
+"date": "2026-11-29"
 },
 {
 "url": "https://www.emaarmisr.com/properties/one-marina/",
-"date": "2026-11-28"
+"date": "2026-08-01"
+},
+{
+"url": "https://www.emaarmisr.com/wp-content/uploads/2026/08/Emaar-Misr-Marassi-North-Coast-One-Marina-Brochure-AGU26.pdf",
+"date": "2026-08-01"
 },
 {
 "url": "https://www.emaarmisr.com/properties/one-beach/",
-"date": "2026-11-28"
+"date": "2026-08-12"
+},
+{
+"url": "https://www.emaarmisr.com/properties/marina-waterfront-residences/",
+"date": "2026-04-16"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/818939-projects-maraasi",
+"date": "2026-08-12"
 },
 {
 "url": "https://www.nawy.com/compound/5-marassi",
-"date": "2026-11-28"
+"date": "2026-11-29"
 },
 {
-"url": "https://www.bayut.eg/en/matruh/2-bedroom-chalets-for-sale-in-north-coast-sidi-abdel-rahman-marassi/page-7/",
-"date": "2026-11-28"
+"url": "https://www.nawy.com/compound/5-marassi/property/117538-duplex-for-sale-in-marassi-with-3-bedrooms-in-sidi-abdel-rahman-by-emaar-misr",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/5-marassi/property/90131-townhouse-for-sale-in-marassi-with-5-bedrooms-in-sidi-abdel-rahman-by-emaar-misr",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/5-marassi/property/91691-chalet-for-sale-in-marassi-with-3-bedrooms-in-sidi-abdel-rahman-by-emaar-misr",
+"date": "2026-11-29"
 },
 {
 "url": "https://www.nawy.com/compound/5-marassi/property/93199-townhouse-for-sale-marassi",
 "date": "2026-11-28"
 },
 {
-"url": "https://www.nawy.com/compound/5-marassi/property/94920-duplex-for-sale-in-marassi",
-"date": "2026-11-28"
+"url": "https://www.bayut.eg/en/property/details-503906270.html",
+"date": "2026-08-08"
 },
 {
-"url": "https://www.nawy.com/desktop/compound/5-%D9%85%D8%B1%D8%A7%D8%B3%D9%8A",
-"date": "2026-11-27"
+"url": "https://www.bayut.eg/en/property/details-502782997.html",
+"date": "2025-11-04"
+},
+{
+"url": "https://www.bayut.eg/en/matruh/2-bedroom-chalets-for-sale-in-north-coast-sidi-abdel-rahman-marassi/page-7/",
+"date": "2026-11-28"
 }
 ],
 "about": "مراسي هي أشهر وجهة في الساحل الشمالي من إعمار مصر، على حوالي 6.5 مليون متر مربع في سيدي عبد الرحمن، وفيها 23 قرية سكنية و6 شواطئ ومارينا يخوت وملعب جولف. الاختيارات بتبدأ من شاليهات وشقق على المارينا لحد فيلات على البحر في وان بيتش.",
@@ -1567,38 +1679,64 @@
 ],
 "landArea": "6.5 مليون متر مربع",
 "district": "سيدي عبد الرحمن - الكيلو 126 طريق الساحل",
-"updatedAt": "2026-11-28",
+"updatedAt": "2026-11-29",
 "unitTypes": [
 {
 "type": "شاليه",
-"beds": "2",
-"areaFrom": 93,
-"areaTo": 145
+"beds": "2 - 3",
+"areaFrom": 65,
+"areaTo": 210
 },
 {
 "type": "شقة",
-"areaFrom": 84,
-"areaTo": 186
-},
-{
-"type": "تاون هاوس",
-"beds": "3",
-"areaFrom": 185
+"beds": "1 - 3",
+"areaFrom": 74,
+"areaTo": 222
 },
 {
 "type": "دوبلكس",
 "beds": "3",
-"areaFrom": 214
+"areaFrom": 213
+},
+{
+"type": "تاون هاوس",
+"beds": "3 - 5",
+"areaFrom": 185,
+"areaTo": 375
+},
+{
+"type": "توين هاوس",
+"areaFrom": 180,
+"areaTo": 363
 },
 {
 "type": "فيلا",
-"areaFrom": 350,
+"beds": "6",
+"areaFrom": 310,
 "areaTo": 851
 }
 ],
-"areaFrom": 84,
+"areaFrom": 65,
 "areaTo": 851,
-"finishing": "متشطب بالكامل"
+"finishing": "متشطب (من غير مطابخ وتكييفات في وان مارينا)",
+"units": 8000,
+"floors": "4 - 5 أدوار (عمارات وان مارينا)",
+"beds": "1 - 6",
+"rooms": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"baths": [
+2,
+3,
+4,
+6,
+7
+]
 },
 {
 "id": "silver-sands",
@@ -1751,11 +1889,29 @@
 "unitTypes": [
 {
 "type": "شاليه",
+"beds": "2 - 4",
+"areaFrom": 82,
+"areaTo": 194,
 "priceFrom": 17.8
 },
 {
+"type": "كابينة",
+"beds": "2",
+"areaFrom": 84,
+"priceFrom": 28.1
+},
+{
+"type": "تاون هاوس",
+"beds": "4",
+"areaFrom": 196,
+"areaTo": 253,
+"priceFrom": 52
+},
+{
 "type": "فيلا",
-"priceFrom": 61.8
+"areaFrom": 224,
+"areaTo": 278,
+"priceFrom": 65
 }
 ],
 "features": [
@@ -1782,11 +1938,50 @@
 ],
 "sources": [
 {
+"url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/hacienda-heneish",
+"date": "2026-11-29"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/4737267-projects-hacienda-heneish",
+"date": "2026-10-14"
+},
+{
+"url": "https://egyprop.com/en/property/hacienda-sidi-heneish/",
+"date": "2026-08-04"
+},
+{
+"url": "https://www.bayut.eg/en/matruh/3-bedroom-chalets-for-sale-in-north-coast-hacienda-heneish/",
+"date": "2026-11-29"
+},
+{
+"url": "https://blogs.realestate.gov.eg/hacienda-heneish-village-north-coast-palm-hills/",
+"date": "2024-08-19"
+},
+{
+"url": "https://www.palmhillsdevelopments.com/en-us/home",
+"date": "2026-11-29"
+},
+{
 "url": "https://www.nawy.com/compound/1200-hacienda-heneish",
 "date": "2026-11-27"
 }
 ],
-"updatedAt": "2026-11-27"
+"updatedAt": "2026-11-29",
+"priceTo": 77.2,
+"ownership": "تمليك حر",
+"finishing": "متشطب بالكامل",
+"beds": "2 - 4",
+"rooms": [
+2,
+3,
+4
+],
+"baths": [
+3,
+4
+],
+"areaFrom": 82,
+"areaTo": 278
 },
 {
 "id": "azha",
@@ -1845,30 +2040,34 @@
 "sources": [
 {
 "url": "https://www.madaar.com/projects/azha-sokhna",
-"date": "2026-11-28"
+"date": "2026-11-29"
 },
 {
-"url": "https://egyprop.com/en/property/azha-ain-sokhna-2/",
-"date": "2026-07-13"
+"url": "https://www.nawy.com/compound/88-azha",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/ar/compound/1599-%D9%84%D8%A7%D8%B3%D9%8A%D8%B1%D8%AA%D8%A7",
+"date": "2026-11-29"
 },
 {
 "url": "https://www.bayut.eg/en/property/details-503765810.html",
 "date": "2026-10-15"
 },
 {
-"url": "https://www.propertyfinder.eg/blog/en/azha-ain-sokhna/",
-"date": "2022-09-02"
+"url": "https://egyprop.com/en/property/azha-ain-sokhna-2/",
+"date": "2026-07-13"
 },
 {
-"url": "https://www.nawy.com/compound/88-azha",
-"date": "2026-11-27"
+"url": "https://www.propertyfinder.eg/blog/en/azha-ain-sokhna/",
+"date": "2022-09-02"
 },
 {
 "url": "https://www.nawy.com/developer/36-madaar-development",
 "date": "2026-11-27"
 }
 ],
-"updatedAt": "2026-11-28",
+"updatedAt": "2026-11-29",
 "finishing": "متشطب بالكامل",
 "areaFrom": 68,
 "areaTo": 318,
@@ -1906,6 +2105,12 @@
 "https://cdn.prod.website-files.com/6859ea19e0fe32b922f06993/68c5f1e0a35bb17fef9f1e94_standalone_1.avif",
 "https://cdn.prod.website-files.com/6859ea19e0fe32b922f06993/68c5f1e2812d3cb513b6913c_CAM01-LAGOON.avif",
 "https://cdn.prod.website-files.com/6859ea19e0fe32b922f06993/68d190d61660c3b34ca35f7d_Azha%20Sokhna%20Master%20Plan%201.avif"
+],
+"beds": "1 - 3",
+"rooms": [
+1,
+2,
+3
 ]
 },
 {
@@ -2835,27 +3040,86 @@
 "developer": "إيفرست للتطوير",
 "city": "القاهرة الجديدة",
 "types": [
-"تجاري"
+"تجاري",
+"إداري",
+"طبي"
 ],
 "purposes": [
 "استثمار"
 ],
 "tag": "commercial",
 "highlights": [
-"مشروع متعدد الأنشطة",
-"في التجمع الخامس",
-"محلات بمساحات صغيرة"
+"محلات ومكاتب وعيادات",
+"مقدم 25% وتقسيط 5 سنين",
+"دقيقتين من التسعين الجنوبي"
 ],
 "sources": [
+{
+"url": "https://aqarmap.com.eg/en/listing/6935498-projects-trio-mall",
+"date": "2026-08-24"
+},
+{
+"url": "https://aqarmap.com.eg/ar/listing/6714504-for-sale-cairo-new-cairo-compounds-trio-mall-everest",
+"date": "2026-08-02"
+},
+{
+"url": "https://aqarmap.com.eg/4112998",
+"date": "2025-08-22"
+},
+{
+"url": "https://realestate.eg/en/5054067-store-in-new-cairo-for-sale-in-trio-mall-in-140-meters",
+"date": "2026-11-29"
+},
 {
 "url": "https://aqarmap.com.eg/ar/listing/6800147-for-sale/",
 "date": "2026-11-27"
 }
 ],
-"updatedAt": "2026-11-27",
+"updatedAt": "2026-11-29",
 "posted": false,
 "sample": false,
-"delivery": 2026
+"delivery": 2027,
+"district": "التجمع الخامس - منطقة المستثمرين الجنوبية، جنب حي الدفاع الوطني",
+"landArea": "1758 م²",
+"areaFrom": 31,
+"areaTo": 157,
+"downPct": 25,
+"years": 5,
+"finishing": "بدون تشطيب",
+"unitTypes": [
+{
+"type": "تجاري",
+"areaFrom": 31,
+"areaTo": 140
+},
+{
+"type": "إداري",
+"areaFrom": 110,
+"areaTo": 133
+},
+{
+"type": "طبي",
+"areaFrom": 145,
+"areaTo": 157
+}
+],
+"about": "تريو مول من إيفرست للتطوير العقاري، مول متعدد الأنشطة في منطقة المستثمرين الجنوبية بالتجمع الخامس، بيجمع محلات ومكاتب إدارية وعيادات في مبنى واحد بواجهة مميزة. الأدوار متوصلة بأسانسيرات بانوراما وسلالم كهربا، والمساحات بتبدأ من حوالي 31 متر، فمناسب للي عايز يستثمر بميزانية معقولة، والموقع على دقيقتين من التسعين الجنوبي.",
+"nearby": [
+"دقيقتين من شارع التسعين الجنوبي",
+"جنب حي الدفاع الوطني",
+"قريب من كونكورد بلازا",
+"قريب من مستشفى النزهة الدولي",
+"قريب من الجامعة الأمريكية وزد مول",
+"قريب من الدائري ومطار القاهرة"
+],
+"amenities": [
+"جراچ للعربيات",
+"أسانسيرات بانوراما وسلالم كهربا",
+"أمن وحراسة 24 ساعة وكاميرات",
+"أنظمة إطفاء ومولدات احتياطي",
+"صيانة ونظافة يومية",
+"بلازا خارجية ولاندسكيب"
+]
 },
 {
 "id": "el-patio-oro",
@@ -3051,6 +3315,9 @@
 "city": "القاهرة الجديدة",
 "types": [
 "شقة",
+"ستوديو",
+"دوبلكس",
+"بنتهاوس",
 "تاون هاوس",
 "توين هاوس",
 "فيلا"
@@ -3067,8 +3334,36 @@
 ],
 "sources": [
 {
-"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503622053/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
-"date": "2026-11-27"
+"url": "https://www.nawy.com/compound/195-mountain-view-icity-new-cairo/Villa",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/195-mountain-view-icity-new-cairo/Office",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/mountain-view/mountain-view-i-city-the-north-park",
+"date": "2026-11-29"
+},
+{
+"url": "https://gprproperty.com/en/project/mountain-view-icity-new-cairo/",
+"date": "2026-05-18"
+},
+{
+"url": "https://aqarmap.com.eg/en/for-sale/apartment/cairo/new-cairo/compounds/mwntn-fyw-y-syty/",
+"date": "2026-11-29"
+},
+{
+"url": "https://blog.dubizzle.com.eg/compound-of-the-month-mountain-view-icity-new-cairo/",
+"date": "2024-10-22"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503953059.html",
+"date": "2026-11-05"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503619623.html",
+"date": "2026-08-13"
 },
 {
 "url": "https://www.mountainviewegypt.com/projects/icity-new-cairo",
@@ -3077,9 +3372,13 @@
 {
 "url": "https://www.nawy.com/compound/195-mountain-view-icity-new-cairo",
 "date": "2026-11-27"
+},
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503622053/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-11-27"
 }
 ],
-"updatedAt": "2026-11-27",
+"updatedAt": "2026-11-29",
 "posted": false,
 "sample": false,
 "images": [
@@ -3111,7 +3410,70 @@
 "club",
 "green"
 ],
-"landArea": "500 فدان"
+"landArea": "500 فدان",
+"priceFrom": 12.4,
+"priceTo": 73.2,
+"downPct": 5,
+"years": 8,
+"delivery": 2028,
+"district": "التجمع الخامس - على الطريق الدائري الأوسطي قريب من طريق السويس",
+"ownership": "تمليك حر",
+"finishing": "نصف تشطيب",
+"beds": "2 - 4",
+"rooms": [
+2,
+3,
+4
+],
+"baths": [
+2,
+3
+],
+"areaFrom": 60,
+"areaTo": 350,
+"unitTypes": [
+{
+"type": "ستوديو",
+"areaFrom": 60,
+"areaTo": 70
+},
+{
+"type": "شقة",
+"beds": "2 - 4",
+"areaFrom": 110,
+"areaTo": 170,
+"priceFrom": 12.4
+},
+{
+"type": "بنتهاوس",
+"beds": "3",
+"areaFrom": 205,
+"areaTo": 260
+},
+{
+"type": "دوبلكس",
+"beds": "3",
+"areaFrom": 270,
+"areaTo": 295
+},
+{
+"type": "آي فيلا",
+"priceFrom": 17.3
+},
+{
+"type": "فيلا",
+"areaFrom": 280,
+"priceFrom": 73.2
+},
+{
+"type": "تاون هاوس",
+"areaFrom": 290
+},
+{
+"type": "توين هاوس",
+"areaFrom": 350
+}
+]
 },
 {
 "id": "n-mall-capital",
@@ -3806,9 +4168,13 @@
 {
 "url": "https://www.nawy.com/blog/30666-find-the-bloomfields-mostakbal-city-master-plan",
 "date": "2026-11-27"
+},
+{
+"url": "https://tatweermisr.com/destinations/bloomfields/coflow",
+"date": "2026-11-29"
 }
 ],
-"updatedAt": "2026-11-27",
+"updatedAt": "2026-11-29",
 "posted": false,
 "sample": false,
 "landArea": "415 فدان",
@@ -3856,6 +4222,13 @@
 "بحيرات صناعية",
 "داون تاون بمحلات ومطاعم",
 "بيزنس بارك ومساحات كو-ووركينج"
+],
+"images": [
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/image1909202423205610112026101846.webp",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/SEO%20Image%20Bloom%20fields15122024094512.png",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/coflow08102024101007.png",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/Coflow-banner-Mobile28102024152159.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/Masterplan28102024153300.png"
 ]
 },
 {
@@ -3902,7 +4275,8 @@
 "developer": "حسن علام",
 "city": "مستقبل سيتي",
 "types": [
-"شقة"
+"شقة",
+"دوبلكس"
 ],
 "purposes": [
 "سكن",
@@ -3910,25 +4284,94 @@
 ],
 "tag": "residential",
 "highlights": [
-"فيو لاجون",
-"شقق أرضي بحديقة",
-"استلام 2026"
+"مدينة متكاملة على 243 فدان",
+"مقدم 10% وتقسيط 8 سنين",
+"7.5 كيلو مسارات خضرا"
 ],
 "sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/hassan-allam-holding/hap-town",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.hap.com.eg/projects/haptown-mostakbal-city/",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/196-haptown",
+"date": "2026-11-29"
+},
 {
 "url": "https://www.bayut.eg/%D8%B5%D9%81%D8%AD%D8%A9-17/%D8%B4%D9%82%D9%82-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/",
 "date": "2026-11-27"
 }
 ],
-"updatedAt": "2026-11-27",
+"updatedAt": "2026-11-29",
 "posted": false,
 "sample": false,
-"delivery": 2026,
+"delivery": 2028,
 "unitTypes": [
 {
 "type": "شقة",
-"areaFrom": 199
+"beds": "1 - 3",
+"areaFrom": 93,
+"areaTo": 225,
+"priceFrom": 7.95
+},
+{
+"type": "دوبلكس",
+"beds": "3 - 4",
+"areaFrom": 330,
+"areaTo": 348
 }
+],
+"district": "مستقبل سيتي - على محور محمد بن زايد",
+"landArea": "243 فدان",
+"priceFrom": 7.95,
+"areaFrom": 93,
+"areaTo": 348,
+"beds": "1 - 4",
+"rooms": [
+1,
+2,
+3,
+4
+],
+"downPct": 10,
+"years": 8,
+"constructionStart": "2020",
+"ownership": "تمليك حر",
+"about": "هاب تاون من حسن علام للعقارات، مدينة متكاملة على 243 فدان في قلب مستقبل سيتي، مقسمة لأحياء ليها طابعها: سيزنز للفيلات، وبارك فيو بعماراته الواطية حوالين الكورتيارات، وبارك 226 و227 للشقق بفكرة الصحة والراحة. فيه حوالي 176 ألف متر مساحات خضرا وبحيرات هادية، و7.5 كيلو مسارات للمشي والعجل، غير منطقة تجارية وبيزنس بارك جوه المشروع.",
+"nearby": [
+"مدخل مباشر على محور محمد بن زايد",
+"5 دقايق من مدينتي",
+"5 دقايق من العاصمة الإدارية",
+"12 دقيقة من مسجد الفتاح العليم",
+"20 دقيقة من الرحاب وفاميلي بارك",
+"30 دقيقة من مطار القاهرة"
+],
+"amenities": [
+"نادي رياضي بأكاديميات وكلوب هاوس",
+"7.5 كيلو مسارات جري وعجل",
+"حدائق وبحيرات ومساحات خضرا",
+"منطقة تجارية بمحلات ومطاعم وكافيهات",
+"بيزنس بارك ومساحات مكاتب",
+"مركز طبي وصيدلية",
+"جراچات تحت الأرض بكارت ذكي",
+"أمن 24 ساعة وكاميرات",
+"مسجد ومناطق ألعاب للأطفال"
+],
+"features": [
+"club",
+"green"
+],
+"images": [
+"https://hap-medias.lon1.digitaloceanspaces.com/large_0_Haptown_Cover_42921cd558.jpg",
+"https://hap-medias.lon1.digitaloceanspaces.com/large_1_751f8e3ebc.jpg",
+"https://hap-medias.lon1.digitaloceanspaces.com/large_2_1_4be806fdfa.jpg",
+"https://hap-medias.lon1.digitaloceanspaces.com/large_3_2_05949deadc.jpg",
+"https://hap-medias.lon1.digitaloceanspaces.com/large_4_ead3771d81.jpg",
+"https://hap-medias.lon1.digitaloceanspaces.com/large_5_68540aa42d.jpg"
 ]
 },
 {
@@ -3949,24 +4392,41 @@
 ],
 "tag": "residential",
 "highlights": [
-"في مستقبل سيتي",
-"شقق ودوبلكسات",
-"استلام 2029"
+"مقدم 1.5% وتقسيط 12 سنة",
+"لاجون للعوم 10 آلاف متر",
+"5 دقايق من العاصمة"
 ],
 "sources": [
+{
+"url": "https://madinetmasr.com/en/projects/sarai",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/147-sarai",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/madinet-masr/esse-residence",
+"date": "2026-11-29"
+},
+{
+"url": "https://madinetmasr.com/en/news/madinet-masr-launches-esse",
+"date": "2025-01-13"
+},
 {
 "url": "https://www.bayut.eg/%D8%B5%D9%81%D8%AD%D8%A9-36/%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84/%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9/",
 "date": "2026-11-27"
 }
 ],
-"updatedAt": "2026-11-27",
+"updatedAt": "2026-11-29",
 "posted": false,
 "sample": false,
 "delivery": 2029,
-"areaFrom": 127,
-"areaTo": 212,
-"beds": "2 - 4",
+"areaFrom": 55,
+"areaTo": 343,
+"beds": "1 - 4",
 "rooms": [
+1,
 2,
 3,
 4
@@ -3974,15 +4434,17 @@
 "unitTypes": [
 {
 "type": "شقة",
-"beds": "2 - 3",
-"areaFrom": 127,
-"areaTo": 167
+"beds": "1 - 3",
+"areaFrom": 55,
+"areaTo": 220,
+"priceFrom": 3.67
 },
 {
 "type": "دوبلكس",
 "beds": "3",
 "areaFrom": 158,
-"areaTo": 158
+"areaTo": 220,
+"priceFrom": 6.61
 },
 {
 "type": "تاون هاوس",
@@ -3992,10 +4454,50 @@
 },
 {
 "type": "فيلا",
-"beds": "4",
-"areaFrom": 212,
-"areaTo": 212
+"beds": "3 - 4",
+"areaFrom": 175,
+"areaTo": 343,
+"priceFrom": 16.94
 }
+],
+"district": "القاهرة الجديدة - طريق السويس، جنب مدينتي ومستقبل سيتي",
+"landArea": "5.5 مليون م²",
+"priceFrom": 3.67,
+"downPct": 1.5,
+"years": 12,
+"about": "سراي من مدينة مصر، مدينة كاملة على 5.5 مليون متر على طريق السويس، على بعد 5 دقايق من العاصمة الإدارية. المشروع متقسم لمراحل كتير ليها شخصيتها زي إيسي وشيا وإيلان وكلوب فيوز وإلم تري بارك، وفيه شقق واستوديوهات ودوبلكسات ولوفتات وتاون هاوس وفيلات بمساحات من 55 لـ 343 متر. أهم ما يميزه لاجون للعوم مساحته 10 آلاف متر، ونظام سداد طويل لحد 12 سنة.",
+"nearby": [
+"5 دقايق من العاصمة الإدارية",
+"10 دقايق من الجامعة الأمريكية",
+"15 دقيقة من الطريق الدائري",
+"جنب مدينتي ومستقبل سيتي",
+"قريب من محور الأمل والدائري الإقليمي",
+"قريب من الشروق وهليوبوليس الجديدة"
+],
+"amenities": [
+"لاجون للعوم 10 آلاف متر",
+"حمامات سباحة",
+"كلوب هاوس وچيم وسبا",
+"مدارس دولية",
+"مول تجاري ومنطقة بيزنس",
+"مركز طبي",
+"مسارات جري وعجل",
+"مسجد",
+"أمن 24 ساعة وكاميرات وصيانة"
+],
+"features": [
+"lagoon",
+"pool",
+"club",
+"green"
+],
+"images": [
+"https://assets.live.beyond-creation.net/madinet-masr/media/library/Banner%20Desktop%20%281%2922092024170758.jpg",
+"https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project%20%288%29%286%290609202403514113052026151225.webp",
+"https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project%20%288%2921082024151314%20%285%290609202403492113052026151304.webp",
+"https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project%20%288%2921082024151314%20%284%290609202403463913052026151351.webp",
+"https://assets.live.beyond-creation.net/madinet-masr/media/library/1320x1170%20%281%290311202417172413052026151433.webp",
+"https://assets.live.beyond-creation.net/madinet-masr/media/library/sarai1809202402574013052026151003.webp"
 ]
 },
 {
@@ -4399,7 +4901,9 @@
 "developer": "هايد بارك للتطوير العقاري",
 "city": "6 أكتوبر",
 "types": [
-"شقة"
+"شقة",
+"تاون هاوس",
+"فيلا"
 ],
 "purposes": [
 "سكن",
@@ -4413,15 +4917,19 @@
 ],
 "sources": [
 {
-"url": "https://aqarmap.com.eg/ar/listing/6801059-for-sale/",
-"date": "2026-11-27"
+"url": "https://www.propertyfinder.eg/en/new-projects/hyde-park-developments/hyde-park-signature",
+"date": "2026-11-29"
 },
 {
 "url": "https://www.hydeparkdevelopments.com/projects/hydepark-signature",
 "date": "2026-11-27"
+},
+{
+"url": "https://aqarmap.com.eg/ar/listing/6801059-for-sale/",
+"date": "2026-11-27"
 }
 ],
-"updatedAt": "2026-11-27",
+"updatedAt": "2026-11-29",
 "posted": false,
 "sample": false,
 "downPct": 5,
@@ -4433,17 +4941,62 @@
 "about": "هايد بارك سيجنتشر على 57 فدان في غرب القاهرة، والمباني 15% بس، و85% حدائق ومسارات خضرا، وفي النص بارك مركزي 15 فدان، فكل بيت على بعد 1 لـ 5 دقايق مشي من الطبيعة.",
 "nearby": [
 "قصاد نادي الجزيرة بأكتوبر",
-"جنب جاردن ليكس وتاوني"
+"جنب جاردن ليكس وتاوني",
+"5 دقايق من مول مصر",
+"5 دقايق من مول العرب",
+"10 دقايق من المتحف المصري الكبير"
 ],
 "amenities": [
 "بارك مركزي 15 فدان",
+"كلوب هاوس",
 "مسارات جري وعجل",
-"أمن 24 ساعة وكاميرات"
+"جيم مفتوح ومناطق يوجا وتأمل",
+"مساحات شغل مجهزة",
+"بارك للحيوانات الأليفة",
+"منطقة أطفال",
+"منطقة تجارية كبيرة ومطاعم وكافيهات",
+"3 بوابات إلكترونية وأمن 24 ساعة"
 ],
 "features": [
+"club",
 "green"
 ],
-"landArea": "57 فدان"
+"landArea": "57 فدان",
+"district": "6 أكتوبر - قصاد نادي الجزيرة، جنب جاردن ليكس",
+"priceFrom": 6.7,
+"areaFrom": 68,
+"areaTo": 268,
+"beds": "1 - 3",
+"rooms": [
+1,
+2,
+3
+],
+"constructionStart": "2025",
+"ownership": "تمليك حر",
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 68,
+"areaTo": 108,
+"priceFrom": 6.7
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 195,
+"areaTo": 195,
+"priceFrom": 24
+},
+{
+"type": "فيلا",
+"beds": "3",
+"areaFrom": 187,
+"areaTo": 268,
+"priceFrom": 18
+}
+]
 },
 {
 "id": "green-6",
@@ -5491,9 +6044,13 @@
 {
 "url": "https://www.nawy.com/compound/90-il-monte-galala",
 "date": "2026-11-27"
+},
+{
+"url": "https://tatweermisr.com/destinations/il-monte-galala",
+"date": "2026-11-29"
 }
 ],
-"updatedAt": "2026-11-27",
+"updatedAt": "2026-11-29",
 "posted": false,
 "sample": false,
 "district": "العين السخنة - جبل الجلالة",
@@ -5536,6 +6093,14 @@
 "منطقة تجارية",
 "مسار جري",
 "أتوبيسات كهربا وعجل وكاياك"
+],
+"images": [
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/Il%20monte%20Galala%20Banner0412202411585210112026101541.webp",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/SEO%20Image%20il%20mnte%20galala15122024093810.png",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/ELVA28042024094259.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/ISLA28042024094259.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/ELARA28042024094259.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/PHIA28042024094259.jpg"
 ]
 },
 {
@@ -5980,6 +6545,376 @@
 }
 ],
 "updatedAt": "2026-11-28",
+"posted": false,
+"postedAt": null,
+"sample": false
+},
+{
+"id": "rock-green",
+"name": "روك جرين",
+"nameEn": "Rock Green",
+"developer": "روك للتطوير العقاري",
+"city": "الشروق / هليوبوليس الجديدة",
+"types": [
+"شقة",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"district": "هليوبوليس الجديدة - على طريق السويس جنب محور بارون، دقايق من الشروق",
+"ownership": "تمليك حر",
+"constructionStart": "2025",
+"delivery": 2029,
+"downPct": 15,
+"years": 8,
+"priceFrom": 3.7,
+"areaFrom": 116,
+"areaTo": 236,
+"beds": "2 - 3",
+"rooms": [
+2,
+3
+],
+"baths": [
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 125,
+"areaTo": 160,
+"priceFrom": 3.7
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 180,
+"areaTo": 236,
+"priceFrom": 5.8
+},
+{
+"type": "بنتهاوس",
+"beds": "3",
+"areaFrom": 205,
+"areaTo": 236,
+"priceFrom": 6.1
+},
+{
+"type": "فيلا مستقلة"
+}
+],
+"units": 506,
+"landArea": "17 فدان",
+"about": "كمبوند سكني في هليوبوليس الجديدة على حوالي 17 فدان، حوالي 85% منهم لاندسكيب ومساحات خضرا. فيه 6 عمارات بحوالي 466 شقة، وجنبهم حوالي 40 فيلا مستقلة، والشقق بتبدأ من حوالي 3.7 مليون بمقدم 15% وتقسيط لحد 8 سنين. مكانه على طريق السويس على طول، دقيقة من محور بارون وتلات دقايق من الشروق، والمطور روك وراه شغل من آخر السبعينات.",
+"nearby": [
+"طريق السويس (دقيقة)",
+"محور بارون (دقيقة)",
+"مدينة الشروق (حوالي 3 دقايق)",
+"مدينتي (حوالي 7 دقايق)",
+"التجمع الخامس (حوالي ربع ساعة)",
+"مطار القاهرة الدولي (حوالي نص ساعة)",
+"سوديك إيست"
+],
+"amenities": [
+"مساحات خضرا ولاندسكيب وحدايق مفتوحة",
+"مسطحات مايه حوالي 600 م²",
+"أماكن قعدة مضللة",
+"مناطق ألعاب للأطفال",
+"تراكات للمشي والعجل",
+"نوادي وأماكن رياضية",
+"مطاعم وكافيهات",
+"جراجات تحت الأرض وباركينج",
+"شواحن عربيات كهربا",
+"طاقة شمسية",
+"مسجد",
+"ماكينات ATM",
+"بوابات إلكترونية وأمن 24 ساعة وكاميرات مراقبة",
+"خدمات صيانة ونظافة"
+],
+"features": [
+"green"
+],
+"highlights": [
+"شقق تبدأ من حوالي 3.7 مليون",
+"مقدم 15% وتقسيط لحد 8 سنين",
+"85% من الأرض مساحات خضرا"
+],
+"images": [
+"https://rock-developments.com/wp-content/uploads/2025/06/Hero-Section-Top-Banner.jpg",
+"https://rock-developments.com/wp-content/uploads/2025/06/Gallery-Slider-Images1.jpg",
+"https://rock-developments.com/wp-content/uploads/2025/06/Gallery-Slider-Images2.jpg",
+"https://rock-developments.com/wp-content/uploads/2025/06/Gallery-Slider-Images3.jpg",
+"https://rock-developments.com/wp-content/uploads/2025/06/Gallery-Slider-Images4.jpg",
+"https://rock-developments.com/wp-content/uploads/2025/06/Rock-Green-master-plane.webp"
+],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/rock-developments/rock-green",
+"date": "2026-11-29"
+},
+{
+"url": "https://rock-developments.com/portfolio/rock-green/",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.nawy.com/compound/1957-rock-green",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.dailynewsegypt.com/2025/07/06/rock-developments-unveils-rock-green-project-in-new-heliopolis-with-egp-7bn-investment/",
+"date": "2025-07-06"
+}
+],
+"updatedAt": "2026-11-29",
+"posted": false,
+"postedAt": null,
+"sample": false
+},
+{
+"id": "aqmar-hadayek-october",
+"name": "أقمار",
+"nameEn": "Aqmar",
+"developer": "كيان للتطوير العقاري",
+"city": "حدائق أكتوبر",
+"types": [
+"شقة",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"district": "حدائق أكتوبر - على طريق الواحات قدام جامعة MSA",
+"ownership": "تمليك حر",
+"constructionStart": "2025",
+"delivery": 2029,
+"downPct": 10,
+"years": 10,
+"priceFrom": 2.7,
+"areaFrom": 38,
+"areaTo": 287,
+"beds": "1 - 4",
+"rooms": [
+1,
+2,
+3,
+4
+],
+"baths": [
+1,
+2,
+3,
+4,
+5
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1",
+"areaFrom": 38,
+"areaTo": 63,
+"priceFrom": 2.7
+},
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 101,
+"areaTo": 114,
+"priceFrom": 3.2
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 129,
+"areaTo": 230,
+"priceFrom": 4
+},
+{
+"type": "شقة",
+"beds": "4",
+"areaFrom": 201,
+"areaTo": 201,
+"priceFrom": 7.5
+},
+{
+"type": "بنتهاوس",
+"beds": "3",
+"areaFrom": 172,
+"areaTo": 172,
+"priceFrom": 6
+},
+{
+"type": "دوبلكس",
+"beds": "3",
+"areaFrom": 191,
+"areaTo": 191,
+"priceFrom": 5.6
+},
+{
+"type": "فيلا",
+"beds": "3",
+"areaFrom": 239,
+"areaTo": 287,
+"priceFrom": 8.9
+}
+],
+"landArea": "حوالي 41 فدان",
+"finishing": "نص تشطيب",
+"about": "كمبوند سكني مقفول في حدائق أكتوبر على طريق الواحات، مساحته حوالي 41 فدان وفكرته مساحات خضرا كتير ومسافات واسعة بين العمارات عشان التهوية والخصوصية، والمباني كلها بنفس الارتفاع. فيه تشكيلة من استوديوهات وشقق صغيرة لحد دوبلكسات وبنتهاوس وفيلات، والشقق بتبدأ من حوالي 2.7 مليون بمقدم 10% وتقسيط لحد 10 سنين.",
+"nearby": [
+"طريق الواحات",
+"جامعة MSA",
+"مول مصر (حوالي 5 دقايق)",
+"أو ويست (حوالي 3 دقايق)",
+"محور 26 يوليو",
+"وصلة دهشور",
+"نادي وادي دجلة (حوالي 10 دقايق)",
+"مول العرب وميدان جهينة"
+],
+"amenities": [
+"كلوب هاوس ونادي اجتماعي",
+"حمامات سباحة للكبار والأطفال",
+"جيم",
+"بحيرات ونوافير ومساحات خضرا",
+"تراك جري وممرات للعجل",
+"منطقة ألعاب للأطفال",
+"هايبر ماركت ومنطقة تجارية",
+"مطاعم وكافيهات",
+"مسجد",
+"جراجات تحت الأرض",
+"أمن 24 ساعة وكاميرات مراقبة",
+"صيانة دورية"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"highlights": [
+"شقق تبدأ من حوالي 2.7 مليون",
+"مقدم 10% وتقسيط لحد 10 سنين",
+"على طريق الواحات قدام جامعة MSA"
+],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/kayan-real-estate/aqmar",
+"date": "2026-11-29"
+},
+{
+"url": "https://aqarmap.com.eg/ar/listing/7355679-projects-aqmar/",
+"date": "2026-10-21"
+},
+{
+"url": "https://aqarmap.com.eg/ar/listing/6396804-projects-aqmar",
+"date": "2026-06-29"
+},
+{
+"url": "https://www.nawy.com/ar/compound/1829-اقمار",
+"date": "2026-11-29"
+}
+],
+"updatedAt": "2026-11-29",
+"posted": false,
+"postedAt": null,
+"sample": false
+},
+{
+"id": "attracta-mall-shorouk",
+"name": "أتراكتا مول",
+"nameEn": "Attracta Mall",
+"developer": "إيجيبشن ديفيلوبرز",
+"city": "الشروق / هليوبوليس الجديدة",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"district": "الشروق - محور جمال عبد الناصر عند البوابة التالتة، قدام مسجد الفاروق",
+"ownership": "تمليك حر",
+"delivery": 2028,
+"downPct": 5,
+"years": 9,
+"priceFrom": 2.09,
+"ppm": 55000,
+"areaFrom": 27,
+"areaTo": 600,
+"unitTypes": [
+{
+"type": "تجاري",
+"areaFrom": 27,
+"areaTo": 600
+},
+{
+"type": "إداري",
+"areaFrom": 30,
+"priceFrom": 2.09
+},
+{
+"type": "طبي",
+"areaFrom": 31
+}
+],
+"floors": "أرضي + 4",
+"landArea": "حوالي 13,000 م²",
+"finishing": "بدون تشطيب",
+"about": "مول متكامل في الشروق على محور جمال عبد الناصر، مساحته حوالي 13 ألف متر على أرضي و4 أدوار، بواجهة إزاز وبلازا حواليه. الأرضي والأول محلات ومطاعم وصيدلية، ومن التاني للرابع مكاتب وعيادات، والمساحات بتبدأ من حوالي 27 متر. الإدارة والتشغيل مع شركة إن كوميرشال، والسداد بمقدم 5% وتقسيط لحد 9 سنين.",
+"nearby": [
+"محور جمال عبد الناصر",
+"طريق السويس (حوالي 3 دقايق)",
+"طريق مصر الإسماعيلية الصحراوي (دقيقة)",
+"محطة القطار الكهربائي الخفيف LRT (حوالي 5 دقايق)",
+"مدينتي",
+"سوديك إيست",
+"العاصمة الإدارية"
+],
+"amenities": [
+"مداخل إلكترونية وريسيبشن",
+"أسانسيرات وسلالم كهربا",
+"جراجات تحت الأرض",
+"شواحن عربيات كهربا",
+"تكييف مركزي",
+"مولدات كهربا احتياطي",
+"إنترنت سريع",
+"قاعات اجتماعات",
+"فود كورت ومطاعم وكافيهات",
+"هايبر ماركت وصيدليات",
+"ماكينات ATM",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"highlights": [
+"مكاتب وعيادات من حوالي 2.09 مليون",
+"مقدم 5% وتقسيط لحد 9 سنين",
+"تشغيل وإدارة إن كوميرشال"
+],
+"sources": [
+{
+"url": "https://realestate.eg/en/5061427-atracta-el-shorouk-mall-egyptian-developers",
+"date": "2026-11-29"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/7140438-projects-attracta-mall/",
+"date": "2026-09-23"
+},
+{
+"url": "https://www.dailynewsegypt.com/?p=827967",
+"date": "2025-02-09"
+},
+{
+"url": "https://almalnews.com/1953916/شركة-«Egyptian-Developers»-تطلق-مشروع-«Attracta»-بمدينة/",
+"date": "2025-02-04"
+}
+],
+"updatedAt": "2026-11-29",
 "posted": false,
 "postedAt": null,
 "sample": false
