@@ -65,7 +65,7 @@
 - [ڤالدا فيلدج Valda Village](https://imoo-real-estate.github.io/imoo-website/p/valda-village/): شقق في مستقبل سيتي
 - [هاب تاون Hap Town](https://imoo-real-estate.github.io/imoo-website/p/hap-town/): شقق في مستقبل سيتي
 - [سراي Sarai](https://imoo-real-estate.github.io/imoo-website/p/sarai/): شقق وفيلات في مستقبل سيتي
-- [البروج Al Burouj](https://imoo-real-estate.github.io/imoo-website/p/al-burouj/): شقق في الشروق / هليوبوليس الجديدة
+- [البروج Al Burouj](https://imoo-real-estate.github.io/imoo-website/p/al-burouj/): شقق وفيلات في الشروق / هليوبوليس الجديدة
 - [مايان Mayan](https://imoo-real-estate.github.io/imoo-website/p/mayan/): شقق في الشروق / هليوبوليس الجديدة
 - [المعادي فيو Maadi View](https://imoo-real-estate.github.io/imoo-website/p/maadi-view/): شقق في الشروق / هليوبوليس الجديدة
 - [أيكون مول IKON Mall](https://imoo-real-estate.github.io/imoo-website/p/ikon-mall/): محلات ومكاتب وعيادات في 6 أكتوبر
@@ -98,6 +98,9 @@
 - [روك جرين Rock Green](https://imoo-real-estate.github.io/imoo-website/p/rock-green/): شقق وفيلات في الشروق / هليوبوليس الجديدة
 - [أقمار Aqmar](https://imoo-real-estate.github.io/imoo-website/p/aqmar-hadayek-october/): شقق وفيلات في حدائق أكتوبر
 - [أتراكتا مول Attracta Mall](https://imoo-real-estate.github.io/imoo-website/p/attracta-mall-shorouk/): محلات ومكاتب وعيادات في الشروق / هليوبوليس الجديدة
+- [كيو هيلز Q Hills](https://imoo-real-estate.github.io/imoo-website/p/q-hills/): شقق وفيلات في زايد الجديدة
+- [ليڤلز بيزنس تاور Levels Business Tower](https://imoo-real-estate.github.io/imoo-website/p/levels-business-tower/): محلات ومكاتب وعيادات في العاصمة الإدارية
+- [سيتاليا Citalia](https://imoo-real-estate.github.io/imoo-website/p/citalia-new-obour/): شقق في العبور الجديدة
 
 ## المطورين
 - [الأماكن للتطوير العقاري Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/d/al-amaken-developments/)
@@ -154,3 +157,6 @@
 - [روك للتطوير العقاري Rock Developments](https://imoo-real-estate.github.io/imoo-website/d/rock-developments/)
 - [كيان للتطوير العقاري Kayan Real Estate Development](https://imoo-real-estate.github.io/imoo-website/d/kayan-real-estate/)
 - [إيجيبشن ديفيلوبرز Egyptian Developers](https://imoo-real-estate.github.io/imoo-website/d/egyptian-developers/)
+- [كيو للتطوير العقاري Q Developments](https://imoo-real-estate.github.io/imoo-website/d/q-developments/)
+- [أوربن لينز للتطوير العقاري Urbnlanes Development](https://imoo-real-estate.github.io/imoo-website/d/urbnlanes-development/)
+- [ڤاليرو للتطوير العقاري Valero Developments](https://imoo-real-estate.github.io/imoo-website/d/valero-developments/)
