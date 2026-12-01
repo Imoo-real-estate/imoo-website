@@ -27,7 +27,8 @@ jobs:
           else
             while read -r id idx; do
               [ -z "$id" ] && continue
-              if [ "$idx" = "sheet" ]; then python3 social/contact.py "$id" || true
+              if [ "$id" = "greet" ]; then python3 social/render_greeting.py "$idx" || true
+              elif [ "$idx" = "sheet" ]; then python3 social/contact.py "$id" || true
               else python3 social/render_photo.py "$id" "${idx:-carousel}" || true; fi
             done < social/queue.txt
           fi
