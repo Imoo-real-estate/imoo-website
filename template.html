@@ -18,6 +18,7 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0F2340">
+__ALT__
 <script type="application/ld+json">__JSONLD__</script>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -61,8 +62,16 @@ nav a{text-decoration:none;font-weight:500;opacity:.85}nav a:hover{opacity:1;col
 .soc a{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid #ffffff30;color:var(--off)}
 .soc a:hover{background:var(--champ);color:var(--navy);border-color:var(--champ)}
 .soc svg{width:18px;height:18px}
-@media(max-width:860px){nav{display:none}.hd .soc{margin-inline-start:auto}}
-@media(max-width:420px){.hd .btn-wa span{display:none}.hd .btn-wa{padding:0 12px}}
+header .lang{display:inline-flex;align-items:center;justify-content:center;min-height:40px;min-width:44px;padding:0 12px;border-radius:999px;border:1px solid #ffffff40;color:var(--off);text-decoration:none;font-weight:700;font-size:14px}
+header .lang:hover{background:var(--champ);color:var(--navy)}
+.menu{display:none;width:44px;height:44px;border-radius:12px;border:1px solid #ffffff30;background:none;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.menu span{display:block;width:20px;height:2px;background:var(--off);border-radius:2px}
+@media(max-width:860px){.menu{display:inline-flex}.hd{flex-wrap:wrap}.hd .lang{margin-inline-start:auto}
+ nav{display:none;order:9;width:100%;flex-direction:column;gap:0;margin:6px 0 4px;border-top:1px solid #ffffff1a}
+ nav.open{display:flex}nav a{padding:12px 4px;border-bottom:1px solid #ffffff12;font-size:17px}
+ .hd .soc{display:none}}
+@media(max-width:420px){.hd{gap:10px}.hd .logo img{height:32px}}
+@media(max-width:520px){.hd .btn-wa span{display:none}.hd .btn-wa{padding:0 12px;min-width:44px}}
 /* hero */
 .hero{background:var(--navy) url(assets/IMOO-pattern-tile-navy.svg);background-size:240px;color:var(--off)}
 .hero-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
@@ -182,6 +191,10 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 .rng{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .fchips .chip{border-color:var(--line);color:var(--ink)}.fchips .chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--champ)}
 .fend{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}#fcount{color:var(--mute);font-weight:500}
+.ftog{display:none;color:var(--ink)}
+@media(max-width:600px){.ftog{display:inline-flex;width:100%}.filters:not(.open) .fmore{display:none}
+ .bar,.seg{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%;width:auto}.bar .chip,.seg button{flex:none}
+ .filters{padding:12px}}
 .gsep{grid-column:1/-1;padding:14px 16px;border-radius:14px;background:light-dark(#EDE6DA,#0E2140);color:var(--ink)}
 .gsep b{color:light-dark(var(--navy),var(--champ))}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
@@ -203,7 +216,9 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 <header>
 <div class="hd">
 <a class="logo" href="#top" aria-label="IMOO Real Estate"><img src="assets/IMOO-horizontal-white-transparent.svg" alt="IMOO Real Estate"></a>
-<nav aria-label="القائمة"><a href="#advisor">المستشار الذكي</a><a href="#all-projects">كل المشروعات</a><a href="#compare">قارن</a><a href="#ask">اسأل IMOO</a><a href="#contact">كلمني</a></nav>
+<nav aria-label="القائمة" id="mnav"><a href="#advisor">المستشار الذكي</a><a href="#all-projects">كل المشروعات</a><a href="#compare">قارن</a><a href="#ask">اسأل IMOO</a><a href="#contact">كلمني</a></nav>
+__LANGSW__
+<button type="button" class="menu" id="menub" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 <div class="soc"><a class="js-fb" href="#" target="_blank" rel="noopener" aria-label="فيسبوك"><svg><use href="#fb"/></svg></a><a class="js-ig" href="#" target="_blank" rel="noopener" aria-label="إنستجرام"><svg><use href="#ig"/></svg></a></div>
 <a class="btn btn-wa btn-sm js-wa" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg><span>واتساب</span></a>
 </div>
@@ -243,18 +258,19 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 <div class="bar" id="fbar" role="group" aria-label="فلتر المدينة"></div>
 <div class="pv-only filters" id="filters">
 <div class="seg" id="fcat" role="group" aria-label="الفئة"><button type="button" data-v="" aria-pressed="true">الكل</button><button type="button" data-v="residential" aria-pressed="false">سكني</button><button type="button" data-v="commercial" aria-pressed="false">تجاري وإداري وطبي</button><button type="button" data-v="coastal" aria-pressed="false">مصايف</button></div>
-<div class="fg">
+<button type="button" class="btn btn-o btn-sm ftog" id="ftog" aria-expanded="false">فلترة متقدمة</button>
+<div class="fg fmore">
 <div><label for="ftype">نوع العقار</label><select id="ftype"><option value="">كل الأنواع</option></select></div>
 <div><label for="frooms">الغرف</label><select id="frooms"><option value="">أي عدد</option><option>1</option><option>2</option><option>3</option><option>4</option><option value="5">5+</option></select></div>
 <div><label for="fbaths">الحمامات</label><select id="fbaths"><option value="">أي عدد</option><option>1</option><option>2</option><option>3</option><option value="4">4+</option></select></div>
 <div><label>السعر (مليون جنيه)</label><div class="rng"><input id="fpmin" type="number" inputmode="decimal" min="0" placeholder="من"><input id="fpmax" type="number" inputmode="decimal" min="0" placeholder="إلى"></div></div>
 <div><label>المساحة (متر مربع)</label><div class="rng"><input id="famin" type="number" inputmode="numeric" min="0" placeholder="من"><input id="famax" type="number" inputmode="numeric" min="0" placeholder="إلى"></div></div>
-<div><label for="fdown">أقصى مقدم</label><select id="fdown"><option value="">أي مقدم</option><option value="0">0%</option><option value="5">لحد 5%</option><option value="10">لحد 10%</option><option value="15">لحد 15%</option><option value="20">لحد 20%</option></select></div>
+<div><label for="fdown">المقدم</label><select id="fdown"><option value="">أي مقدم</option><option value="0">0%</option><option value="5">لحد 5%</option><option value="10">لحد 10%</option><option value="15">لحد 15%</option><option value="20">لحد 20%</option></select></div>
 <div><label for="fyears">التقسيط</label><select id="fyears"><option value="">أي مدة</option><option value="5">5 سنين أو أكتر</option><option value="7">7 سنين أو أكتر</option><option value="8">8 سنين أو أكتر</option><option value="10">10 سنين أو أكتر</option></select></div>
 <div><label for="fsort">الترتيب</label><select id="fsort"><option value="">الأنسب</option><option value="price">الأقل سعرًا</option><option value="down">الأقل مقدمًا</option><option value="years">الأطول تقسيطًا</option><option value="new">الأحدث تحديثًا</option></select></div>
 </div>
-<div><label>مزايا</label><div class="chips fchips" id="ffeat"></div></div>
-<div class="fend"><span id="fcount"></span><button type="button" class="btn btn-o btn-sm" id="freset">امسح الفلاتر</button></div>
+<div class="fmore"><label>مزايا</label><div class="chips fchips" id="ffeat"></div></div>
+<div class="fend"><button type="button" class="btn btn-p" id="fsearch" style="flex:1;min-width:160px">بحث</button><button type="button" class="btn btn-o btn-sm" id="freset">امسح الفلاتر</button><span id="fcount" hidden></span></div>
 </div>
 <div class="hv-only"><a class="btn btn-p" href="#all-projects">تصفّح كل المشروعات</a></div>
 <div class="grid pv-only" id="grid"></div>
@@ -376,6 +392,8 @@ const waLink = msg => 'https://wa.me/' + CONFIG.WHATSAPP + '?text=' + encodeURIC
 const WA_DEFAULT = 'أهلًا IMOO، عايز استشارة عقارية من فضلك.';
 
 $$('.js-wa').forEach(a => a.href = waLink(WA_DEFAULT));
+$('#menub').addEventListener('click', () => { const o = $('#mnav').classList.toggle('open'); $('#menub').setAttribute('aria-expanded', o); });
+$$('#mnav a').forEach(a => a.addEventListener('click', () => { $('#mnav').classList.remove('open'); $('#menub').setAttribute('aria-expanded', 'false'); }));
 $$('.js-fb').forEach(a => a.href = CONFIG.FACEBOOK);
 $$('.js-ig').forEach(a => a.href = CONFIG.INSTAGRAM);
 $$('.js-wanum').forEach(s => s.textContent = CONFIG.WHATSAPP ? '+' + CONFIG.WHATSAPP : 'هيتضاف قريب');
@@ -429,7 +447,7 @@ $('#mf').addEventListener('submit', async e => {
   const top = P.map(p => score(p, q)).sort((a, b) => b.pct - a.pct).slice(0, 3);
   $('#res').innerHTML = top.map(m => `
     <div class="match"><div class="ring" style="--p:${m.pct}"><span>${m.pct}%</span></div>
-    <div><b>${esc(m.p.name)} · ${esc(m.p.city)}</b><small>${esc(priceL(m.p))} · ${esc(m.why.slice(0, 3).join(' · ') || 'أقرب اختيار متاح')}</small></div>
+    <div><b><a href="p/${esc(m.p.id)}/index.html" style="color:inherit">${esc(m.p.name)}</a> · ${esc(m.p.city)}</b><small>${esc(priceL(m.p))} · ${esc(m.why.slice(0, 3).join(' · ') || 'أقرب اختيار متاح')}</small></div>
     <a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، المستشار الذكي رشحلي مشروع ' + m.p.name + ' في ' + m.p.city + '، عايز أعرف التفاصيل والأسعار.'))}" aria-label="اسأل عن ${esc(m.p.name)} على واتساب"><svg class="i"><use href="#wa"/></svg></a></div>`).join('') +
     `<div class="ai-note" id="mnote"></div>
      <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-p btn-sm" href="#contact" id="tolead">عايز مستشار يكلمني عن الترشيحات دي</a><button class="btn btn-o btn-sm" style="color:#fff" type="button" id="tocmp">قارن التلاتة</button></div>`;
@@ -458,11 +476,11 @@ let city = 'الكل';
 $('#fbar').innerHTML = ['الكل', ...cities].map(c => `<button type="button" class="chip" aria-pressed="${c === 'الكل'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
 $('#fbar').addEventListener('click', e => {
   const b = e.target.closest('.chip'); if (!b) return;
-  city = b.dataset.c; $$('#fbar .chip').forEach(x => x.setAttribute('aria-pressed', x === b)); renderGrid();
-  if (location.hash !== '#all-projects') location.hash = 'all-projects';
+  city = b.dataset.c; $$('#fbar .chip').forEach(x => x.setAttribute('aria-pressed', x === b));
+  if (location.hash !== '#all-projects') { renderGrid(); location.hash = 'all-projects'; }
 });
 types.forEach(tp => $('#ftype').insertAdjacentHTML('beforeend', `<option>${esc(tp)}</option>`));
-const FEATS = [['ready', 'استلام فوري', /استلام فوري|جاهز/], ['finished', 'متشطب', /متشطب|تشطيب كامل/], ['lagoon', 'لاجون وبحيرات', /لاجون|بحير/], ['sea', 'على البحر', /البحر|شاطئ/], ['pool', 'حمام سباحة', /سباحة/], ['club', 'كلوب هاوس ونادي', /كلوب|نادي صحي|نادي رياضي/], ['green', 'مساحات خضرا', /خضر|بارك|حديقة/], ['nopay', 'بدون مقدم', null]];
+const FEATS = [['ready', 'استلام فوري', /استلام فوري|جاهز/], ['finished', 'متشطب', /متشطب|تشطيب كامل/], ['lagoon', 'لاجون وبحيرات', /لاجون|بحير/], ['sea', 'على البحر', /البحر|شاطئ/], ['pool', 'حمام سباحة', /سباحة/], ['club', 'كلوب هاوس ونادي', /كلوب|نادي صحي|نادي رياضي/], ['green', 'مساحات خضرا', /خضر|بارك|حديقة/]];
 const hasFeat = (p, k) => {
   if (k === 'nopay') return p.downPct === 0 ? true : null;
   if (k === 'long') return p.years >= 10 ? true : (p.years ? false : null);
@@ -472,10 +490,11 @@ const hasFeat = (p, k) => {
 };
 $('#ffeat').innerHTML = FEATS.map(f => `<button type="button" class="chip" aria-pressed="false" data-f="${f[0]}">${f[1]}</button>`).join('');
 const fsel = new Set(); let fcat = '';
-$('#ffeat').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; const k = b.dataset.f; fsel.has(k) ? fsel.delete(k) : fsel.add(k); b.setAttribute('aria-pressed', fsel.has(k)); renderGrid(); });
-$('#fcat').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; fcat = b.dataset.v; $$('#fcat button').forEach(x => x.setAttribute('aria-pressed', x === b)); renderGrid(); });
-['ftype', 'frooms', 'fbaths', 'fdown', 'fyears', 'fsort'].forEach(id => $('#' + id).addEventListener('change', renderGrid));
-['fpmin', 'fpmax', 'famin', 'famax'].forEach(id => $('#' + id).addEventListener('input', renderGrid));
+$('#ffeat').addEventListener('click', e => { const b = e.target.closest('.chip'); if (!b) return; const k = b.dataset.f; fsel.has(k) ? fsel.delete(k) : fsel.add(k); b.setAttribute('aria-pressed', fsel.has(k)); });
+$('#fcat').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; fcat = b.dataset.v; $$('#fcat button').forEach(x => x.setAttribute('aria-pressed', x === b)); });
+$('#fsearch').onclick = () => { renderGrid(); $('#filters').classList.remove('open'); $('#grid').scrollIntoView({ behavior: 'smooth', block: 'start' }); };
+$$('#filters input').forEach(x => x.addEventListener('keydown', ev => { if (ev.key === 'Enter') $('#fsearch').click(); }));
+$('#ftog').onclick = () => { const o = $('#filters').classList.toggle('open'); $('#ftog').setAttribute('aria-expanded', o); };
 $('#freset').onclick = () => { $$('#filters select, #filters input').forEach(x => x.value = ''); fsel.clear(); $$('#ffeat .chip').forEach(b => b.setAttribute('aria-pressed', 'false')); fcat = ''; $$('#fcat button').forEach((x, i) => x.setAttribute('aria-pressed', i === 0)); city = 'الكل'; $$('#fbar .chip').forEach((x, i) => x.setAttribute('aria-pressed', i === 0)); renderGrid(); };
 const cat = p => p.tag === 'commercial' || p.types.some(x => ['تجاري', 'إداري', 'طبي'].includes(x)) ? 'commercial' : p.tag === 'coastal' ? 'coastal' : 'residential';
 /* كل شرط بيرجّع true (مطابق) أو false (مش مطابق) أو null (البيانات مش متاحة) */
@@ -523,7 +542,7 @@ function renderGrid() {
 function card(p) {
   return `
   <article class="pc"><div class="art">${art(p, P.indexOf(p))}${imgs(p)[0] ? `<img src="${esc(imgs(p)[0])}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="city">${esc(p.city)}</span>${imgs(p).length || vids(p).length ? `<div class="media">${imgs(p).length ? `<button type="button" data-gal="${esc(p.id)}">صور ${imgs(p).length}</button>` : ''}${vids(p).length ? `<button type="button" data-gal="${esc(p.id)}" data-v="1">▶ فيديو</button>` : ''}</div>` : ''}</div>
-  <div class="body"><h3>${esc(p.name)} <span class="en" style="font-size:14px;color:var(--mute);font-weight:400">${esc(p.nameEn)}</span></h3>
+  <div class="body"><h3><a href="p/${esc(p.id)}/index.html" style="color:inherit;text-decoration:none">${esc(p.name)}</a> <span class="en" style="font-size:14px;color:var(--mute);font-weight:400">${esc(p.nameEn)}</span></h3>
   <div class="dev">${esc(p.developer || areaL(p) || '')}</div>
   ${(() => { const c = [(p.priceFrom || p.ppm) && !p.sample ? `<div>${p.priceFrom ? 'يبدأ من' : 'السعر'}<b>${esc(priceL(p))}</b></div>` : '', downL(p) && !p.sample ? `<div>مقدم<b>${esc(downL(p))}</b></div>` : '', p.years && !p.sample ? `<div>تقسيط<b>${p.years} سنين</b></div>` : '', p.delivery && !p.sample ? `<div>التسليم<b>${p.delivery}</b></div>` : '', areaL(p) ? `<div>المساحات<b>${esc(areaL(p).replace('من ', ''))}</b></div>` : ''].filter(Boolean).slice(0, 3); return c.length ? `<div class="kv">${c.join('')}</div>` : ''; })()}
   <ul>${p.highlights.map(h => `<li>${esc(h)}</li>`).join('')}</ul>${p.updatedAt ? `<div class="upd">آخر تحديث للبيانات: ${esc(p.updatedAt)}</div>` : ''}
@@ -565,7 +584,7 @@ function renderCmp() {
   $('#cmpnote').classList.add('hide');
   if (!ps.length) { $('#ctbl').innerHTML = '<a class="empty" href="#all-projects" style="display:block;text-decoration:none;color:inherit;cursor:pointer">لسه ماختارتش مشاريع للمقارنة.<br><span class="btn btn-p" style="margin-top:12px">اختار مشاريع للمقارنة</span></a>'; return; }
   const rows = [['المطور', p => p.developer || '—'], ['المنطقة', p => p.city], ['المساحات', p => areaL(p) || '—'], ['السعر', p => p.priceFrom ? 'يبدأ من ' + fmt(p.priceFrom) + ' مليون' : priceL(p)], ['المقدم', p => downL(p) + (total(p) && !p.downAmount ? ' (≈ ' + fmt(needDpOf(p)) + ' م)' : '')], ['القسط السنوي التقريبي', p => total(p) ? fmt((total(p) - needDpOf(p)) / p.years) + ' م' : 'عند التواصل'], ['مدة التقسيط', p => p.years + ' سنين'], ['الاستلام', p => p.delivery || 'عند التواصل'], ['أنواع الوحدات', p => p.types.join('، ')], ['الغرض', p => p.purposes.join('، ')], ['أهم مميزات', p => p.highlights.join('، ')]];
-  $('#ctbl').innerHTML = `<table><thead><tr><th></th>${ps.map(p => `<th>${esc(p.name)}</th>`).join('')}</tr></thead><tbody>${rows.map(([k, f]) => `<tr><th>${k}</th>${ps.map(p => `<td>${esc(f(p))}</td>`).join('')}</tr>`).join('')}<tr><th></th>${ps.map(p => `<td><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، بقارن بين ' + ps.map(x => x.name).join(' و ') + ' وعايز رأيكم في ' + p.name + '.'))}"><svg class="i"><use href="#wa"/></svg>اسأل</a></td>`).join('')}</tr></tbody></table>`;
+  $('#ctbl').innerHTML = `<table><thead><tr><th></th>${ps.map(p => `<th><a href="p/${esc(p.id)}/index.html" style="color:inherit">${esc(p.name)}</a></th>`).join('')}</tr></thead><tbody>${rows.map(([k, f]) => `<tr><th>${k}</th>${ps.map(p => `<td>${esc(f(p))}</td>`).join('')}</tr>`).join('')}<tr><th></th>${ps.map(p => `<td><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، بقارن بين ' + ps.map(x => x.name).join(' و ') + ' وعايز رأيكم في ' + p.name + '.'))}"><svg class="i"><use href="#wa"/></svg>اسأل</a></td>`).join('')}</tr></tbody></table>`;
 }
 $('#cmpclr').onclick = () => { cmp.clear(); renderGrid(); renderCmp(); };
 function renderBar() {

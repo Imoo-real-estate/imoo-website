@@ -67,6 +67,14 @@
 - الـ id لازم يفضل ثابت للمشروع (لينك صفحته بيعتمد عليه).
 - اكتب name و nameEn و city و types بدقة، لأنهم بيطلعوا في قائمة المشاريع وفي بيانات جوجل (JSON-LD) أوتوماتيك عن طريق build.py.
 
+## النسخة الإنجليزي (en/)
+- build.py بيعمل نسخة إنجليزي كاملة في en/ من نفس البيانات. أي كلام عربي مالوش ترجمة بيتخفي في النسخة الإنجليزي، فلازم كل مشروع يبقى فيه الحقول دي بالإنجليزي:
+  highlights_en، about_en، nearby_en، amenities_en، وكمان district_en و landArea_en و floors_en و finishing_en و ownership_en و beds_en لو قيمتهم بالعربي.
+- أسماء المدن وأنواع الوحدات (types وunitTypes[].type) والمطورين ترجمتها في i18n_en.json تحت "strings". لو ضفت مدينة أو نوع وحدة جديد، ضيف ترجمته هناك.
+- لكل مطور في developers.json ضيف about_en.
+- build.py بيطبع عدد النصوص اللي مالهاش ترجمة؛ هدفنا يبقى صفر.
+- كلام الواجهة نفسه (template.html) ترجمته في i18n_ui_en.py؛ ماتعدلوش إلا لو غيّرت template.html.
+
 ## المطورين (developers.json)
 - لكل مطور: en و slug (إنجليزي صغير بشرطات) و logo (لينك https للوجو من موقعه الرسمي) و website و about (سطرين عن المطور: خبرته وأشهر مشاريعه).
 - اسم المطور في projects.json لازم يطابق المفتاح في developers.json بالظبط. لو المطور جديد، ضيفه.

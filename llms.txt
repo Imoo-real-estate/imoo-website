@@ -1,172 +1,172 @@
 # IMOO Real Estate
 
-> شركة استشارات وتسويق عقاري في مصر. بتساعد العملاء مجانًا ومن غير عمولة يلاقوا شقق وفيلات وشاليهات ومحلات تجارية ومكاتب إدارية وعيادات للبيع بالتقسيط، في مشاريع كل المطورين في المدن الجديدة: 6 أكتوبر، الساحل الشمالي، الشروق / هليوبوليس الجديدة، الشيخ زايد، العاصمة الإدارية، العبور الجديدة، العين السخنة، القاهرة الجديدة، حدائق أكتوبر، زايد الجديدة، مستقبل سيتي. أكتر من 20,000 وحدة متاحة. واتساب: +201110507369
+> Real estate advisory and marketing company in Egypt. Helps buyers, free and with no commission, find apartments, villas, chalets, shops, offices and clinics for sale in installments across projects from every developer in Egypt's new cities: 6th of October, Ain Sokhna, El Shorouk / New Heliopolis, Hadayek October, Mostakbal City, New Cairo, New Capital, New Obour, New Zayed, North Coast, Sheikh Zayed. 20,000+ units available. WhatsApp: +201110507369. Site in Arabic (https://imoo-real-estate.github.io/imoo-website/) and English (https://imoo-real-estate.github.io/imoo-website/en/).
 
-## الموقع
-- [الرئيسية والمستشار الذكي](https://imoo-real-estate.github.io/imoo-website/): مستشار بالذكاء الاصطناعي بيرشّح أنسب 3 مشاريع حسب الميزانية والمنطقة ونوع الوحدة والمقدم.
-- [كل المشروعات](https://imoo-real-estate.github.io/imoo-website/#all-projects)
+## Site
+- [Home & AI advisor](https://imoo-real-estate.github.io/imoo-website/en/): an AI advisor that recommends the top 3 projects by budget, area, unit type and down payment.
+- [All projects](https://imoo-real-estate.github.io/imoo-website/en/#all-projects)
 
-## المشاريع
-- [جينيستا Genista](https://imoo-real-estate.github.io/imoo-website/p/genista/): شقق في الشيخ زايد
-- [ريزا Riza](https://imoo-real-estate.github.io/imoo-website/p/riza/): شقق في الشيخ زايد
-- [ڤيا VIA](https://imoo-real-estate.github.io/imoo-website/p/via/): شقق في الشيخ زايد
-- [أوري ORI](https://imoo-real-estate.github.io/imoo-website/p/ori/): شقق في الشيخ زايد
-- [لاجونا مول Laguna Mall](https://imoo-real-estate.github.io/imoo-website/p/laguna-mall/): محلات ومكاتب وعيادات في الشيخ زايد
-- [كريت مول CRE8T Mall](https://imoo-real-estate.github.io/imoo-website/p/cre8t-mall/): محلات تجارية في حدائق أكتوبر
-- [ميڤيدا Mivida](https://imoo-real-estate.github.io/imoo-website/p/mivida/): محلات ومكاتب وعيادات في القاهرة الجديدة
-- [هايد بارك Hyde Park](https://imoo-real-estate.github.io/imoo-website/p/hyde-park/): محلات ومكاتب وعيادات في القاهرة الجديدة
-- [بالم هيلز نيو كايرو Palm Hills New Cairo](https://imoo-real-estate.github.io/imoo-website/p/palm-hills-new-cairo/): شقق وفيلات في القاهرة الجديدة
-- [سوديك إيست SODIC East](https://imoo-real-estate.github.io/imoo-website/p/sodic-east/): شقق وفيلات في الشروق / هليوبوليس الجديدة
-- [تلال إيست Telal East](https://imoo-real-estate.github.io/imoo-website/p/telal-east/): شقق وفيلات في القاهرة الجديدة
-- [زد ويست ZED West](https://imoo-real-estate.github.io/imoo-website/p/zed-west/): شقق في الشيخ زايد
-- [ذا إستيتس The Estates](https://imoo-real-estate.github.io/imoo-website/p/the-estates/): شقق وفيلات في زايد الجديدة
-- [باديا Badya](https://imoo-real-estate.github.io/imoo-website/p/badya/): شقق وفيلات في 6 أكتوبر
-- [إل بوسكو سيتي IL Bosco City](https://imoo-real-estate.github.io/imoo-website/p/il-bosco-city/): شقق وفيلات في مستقبل سيتي
-- [إل بوسكو العاصمة IL Bosco New Capital](https://imoo-real-estate.github.io/imoo-website/p/il-bosco-new-capital/): شقق وفيلات في العاصمة الإدارية
-- [مراسي Marassi](https://imoo-real-estate.github.io/imoo-website/p/marassi/): شاليهات وفيلات في الساحل الشمالي
-- [سيلفر ساندز Silver Sands](https://imoo-real-estate.github.io/imoo-website/p/silver-sands/): شاليهات وفيلات في الساحل الشمالي
-- [هاسيندا حنيش Hacienda Heneish](https://imoo-real-estate.github.io/imoo-website/p/hacienda-heneish/): شاليهات وفيلات في الساحل الشمالي
-- [أزها السخنة Azha Ain Sokhna](https://imoo-real-estate.github.io/imoo-website/p/azha/): شاليهات وفيلات في العين السخنة
-- [إيجيبت مول Egypt Mall](https://imoo-real-estate.github.io/imoo-website/p/egypt-mall-obour/): محلات تجارية في العبور الجديدة
-- [جذب بلازا Jazb Plaza](https://imoo-real-estate.github.io/imoo-website/p/jazb-plaza/): محلات ومكاتب وعيادات في العبور الجديدة
-- [ستيب مول Step Mall](https://imoo-real-estate.github.io/imoo-website/p/step-mall-obour/): محلات ومكاتب وعيادات في العبور الجديدة
-- [تراث مول Turath Mall](https://imoo-real-estate.github.io/imoo-website/p/turath-mall/): محلات ومكاتب وعيادات في العبور الجديدة
-- [كمبوند وعد Waad Compound](https://imoo-real-estate.github.io/imoo-website/p/waad-kayan/): شقق في العبور الجديدة
-- [كمبوند مومنت Moment Compound](https://imoo-real-estate.github.io/imoo-website/p/moment-obour/): شقق في العبور الجديدة
-- [زايد يارد مول Zayed Yard Mall](https://imoo-real-estate.github.io/imoo-website/p/zayed-yard/): محلات ومكاتب وعيادات في الشيخ زايد
-- [ستيب مول زايد Steep Mall](https://imoo-real-estate.github.io/imoo-website/p/steep-mall/): محلات ومكاتب وعيادات في الشيخ زايد
-- [إيه ميد مول A Med Mall](https://imoo-real-estate.github.io/imoo-website/p/a-med-mall/): محلات ومكاتب وعيادات في الشيخ زايد
-- [نال مول NAL Mall](https://imoo-real-estate.github.io/imoo-website/p/nal-mall/): عيادات في الشيخ زايد
-- [205 أركان بالم 205 Arkan Palm](https://imoo-real-estate.github.io/imoo-website/p/205-arkan-palm/): محلات ومكاتب وعيادات في الشيخ زايد
-- [ويست مارك مول West Mark Mall](https://imoo-real-estate.github.io/imoo-website/p/west-mark-mall/): عيادات في الشيخ زايد
-- [بيس مول Pace Mall](https://imoo-real-estate.github.io/imoo-website/p/pace-mall/): محلات ومكاتب وعيادات في الشيخ زايد
-- [دي جويا De Joya New Zayed](https://imoo-real-estate.github.io/imoo-website/p/dejoya-new-zayed/): شقق وفيلات في زايد الجديدة
-- [سكون Sokoon](https://imoo-real-estate.github.io/imoo-website/p/sokoon-new-zayed/): شقق في زايد الجديدة
-- [جاليريا مول Galleria Mall](https://imoo-real-estate.github.io/imoo-website/p/galleria-mall/): محلات ومكاتب وعيادات في القاهرة الجديدة
-- [إي سكوير E Square](https://imoo-real-estate.github.io/imoo-website/p/e-square/): محلات ومكاتب وعيادات في القاهرة الجديدة
-- [فايب مول Vybe Mall](https://imoo-real-estate.github.io/imoo-website/p/vybe-mall/): محلات ومكاتب وعيادات في القاهرة الجديدة
-- [فيفث سكوير مول Fifth Square Mall](https://imoo-real-estate.github.io/imoo-website/p/fifth-square-mall/): محلات تجارية في القاهرة الجديدة
-- [تريو مول Trio Mall](https://imoo-real-estate.github.io/imoo-website/p/trio-mall/): محلات ومكاتب وعيادات في القاهرة الجديدة
-- [الباتيو أورو El Patio Oro](https://imoo-real-estate.github.io/imoo-website/p/el-patio-oro/): شقق وفيلات في القاهرة الجديدة
-- [تريو جاردنز Trio Gardens](https://imoo-real-estate.github.io/imoo-website/p/trio-gardens/): شقق وفيلات في القاهرة الجديدة
-- [ماونتن فيو آي سيتي Mountain View iCity](https://imoo-real-estate.github.io/imoo-website/p/mountain-view-icity/): شقق وفيلات في القاهرة الجديدة
-- [إن مول N Mall](https://imoo-real-estate.github.io/imoo-website/p/n-mall-capital/): محلات ومكاتب وعيادات في العاصمة الإدارية
-- [ذا مول Za Mall](https://imoo-real-estate.github.io/imoo-website/p/za-mall/): محلات ومكاتب وعيادات في العاصمة الإدارية
-- [بلينج كابيتال سنتر Bling Capital Center](https://imoo-real-estate.github.io/imoo-website/p/bling-capital-center/): محلات ومكاتب وعيادات في العاصمة الإدارية
-- [أماز مول Amaz Mall](https://imoo-real-estate.github.io/imoo-website/p/amaz-mall/): محلات ومكاتب وعيادات في العاصمة الإدارية
-- [كيوبس مول Cubes Mall](https://imoo-real-estate.github.io/imoo-website/p/cubes-mall/): محلات ومكاتب وعيادات في العاصمة الإدارية
-- [بيراميدز مول Pyramids Mall](https://imoo-real-estate.github.io/imoo-website/p/pyramids-mall-capital/): محلات تجارية في العاصمة الإدارية
-- [جليتا مول Glita Mall](https://imoo-real-estate.github.io/imoo-website/p/glita-mall/): محلات تجارية في العاصمة الإدارية
-- [ذا آيلاندز The Islands](https://imoo-real-estate.github.io/imoo-website/p/the-islands-capital/): شقق في العاصمة الإدارية
-- [بلو فيرت Bleu Vert](https://imoo-real-estate.github.io/imoo-website/p/bleu-vert/): شقق في العاصمة الإدارية
-- [ميدتاون كوندو Midtown Condo](https://imoo-real-estate.github.io/imoo-website/p/midtown-condo/): شقق في العاصمة الإدارية
-- [كابيتال هايتس 2 2 Capital Heights](https://imoo-real-estate.github.io/imoo-website/p/2-capital-heights/): شقق في العاصمة الإدارية
-- [بلوم فيلدز Bloomfields](https://imoo-real-estate.github.io/imoo-website/p/bloomfields/): شقق في مستقبل سيتي
-- [ڤالدا فيلدج Valda Village](https://imoo-real-estate.github.io/imoo-website/p/valda-village/): شقق في مستقبل سيتي
-- [هاب تاون Hap Town](https://imoo-real-estate.github.io/imoo-website/p/hap-town/): شقق في مستقبل سيتي
-- [سراي Sarai](https://imoo-real-estate.github.io/imoo-website/p/sarai/): شقق وفيلات في مستقبل سيتي
-- [البروج Al Burouj](https://imoo-real-estate.github.io/imoo-website/p/al-burouj/): شقق وفيلات في الشروق / هليوبوليس الجديدة
-- [مايان Mayan](https://imoo-real-estate.github.io/imoo-website/p/mayan/): شقق في الشروق / هليوبوليس الجديدة
-- [المعادي فيو Maadi View](https://imoo-real-estate.github.io/imoo-website/p/maadi-view/): شقق في الشروق / هليوبوليس الجديدة
-- [أيكون مول IKON Mall](https://imoo-real-estate.github.io/imoo-website/p/ikon-mall/): محلات ومكاتب وعيادات في 6 أكتوبر
-- [مول هايڤ Hive Mall](https://imoo-real-estate.github.io/imoo-website/p/hive-mall/): محلات ومكاتب وعيادات في 6 أكتوبر
-- [داون تاون مول Downtown Mall October](https://imoo-real-estate.github.io/imoo-website/p/downtown-mall-october/): محلات ومكاتب وعيادات في 6 أكتوبر
-- [مول ووكن Mall WALK'N](https://imoo-real-estate.github.io/imoo-website/p/mall-walkn/): محلات ومكاتب وعيادات في 6 أكتوبر
-- [هايد بارك سيجنتشر Hyde Park Signature October](https://imoo-real-estate.github.io/imoo-website/p/hyde-park-signature/): شقق وفيلات في 6 أكتوبر
-- [جرين 6 Green 6](https://imoo-real-estate.github.io/imoo-website/p/green-6/): شقق في 6 أكتوبر
-- [كمبوند ذات That Compound](https://imoo-real-estate.github.io/imoo-website/p/that-hadayek/): شقق في حدائق أكتوبر
-- [روك إيدن Rock Eden](https://imoo-real-estate.github.io/imoo-website/p/rock-eden/): شقق وفيلات في حدائق أكتوبر
-- [ڤيدا ريزيدنس Vida Residence](https://imoo-real-estate.github.io/imoo-website/p/vida-residence/): شقق في حدائق أكتوبر
-- [سيفن ريزيدنس Seven Residence](https://imoo-real-estate.github.io/imoo-website/p/seven-residence/): شقق في حدائق أكتوبر
-- [ويسترا Westra](https://imoo-real-estate.github.io/imoo-website/p/westra/): شقق في حدائق أكتوبر
-- [أستوريا بارك Astoria Park](https://imoo-real-estate.github.io/imoo-website/p/astoria-park/): شقق وفيلات في حدائق أكتوبر
-- [فيوري Fiory](https://imoo-real-estate.github.io/imoo-website/p/fiory/): شقق في حدائق أكتوبر
-- [أزها الساحل Azha North Coast](https://imoo-real-estate.github.io/imoo-website/p/azha-north-coast/): شاليهات وفيلات في الساحل الشمالي
-- [مارينا 8 Marina 8](https://imoo-real-estate.github.io/imoo-website/p/marina-8/): شاليهات وفيلات في الساحل الشمالي
-- [نورث كود North Code](https://imoo-real-estate.github.io/imoo-website/p/north-code/): شاليهات وفيلات في الساحل الشمالي
-- [سي شور Seashore](https://imoo-real-estate.github.io/imoo-website/p/seashore/): شاليهات وفيلات في الساحل الشمالي
-- [ذا ميد The Med](https://imoo-real-estate.github.io/imoo-website/p/the-med/): شاليهات وفيلات في الساحل الشمالي
-- [سيسيليا لاجونز Cecilia Lagoons](https://imoo-real-estate.github.io/imoo-website/p/cecilia-lagoons/): شاليهات وفيلات في الساحل الشمالي
-- [لافيستا جاردنز La Vista Gardens](https://imoo-real-estate.github.io/imoo-website/p/la-vista-gardens/): شاليهات وفيلات في العين السخنة
-- [تلال السخنة Telal Sokhna](https://imoo-real-estate.github.io/imoo-website/p/telal-sokhna/): شاليهات وفيلات في العين السخنة
-- [إل مونت جلالة Il Monte Galala](https://imoo-real-estate.github.io/imoo-website/p/il-monte-galala/): شاليهات وفيلات في العين السخنة
-- [جبال ريزورت Jebal Resort](https://imoo-real-estate.github.io/imoo-website/p/jebal-resort/): شاليهات وفيلات في العين السخنة
-- [مدينة الجلالة Galala City](https://imoo-real-estate.github.io/imoo-website/p/galala-city/): شاليهات وفيلات في العين السخنة
-- [جلوري جاردنز Glory Gardens](https://imoo-real-estate.github.io/imoo-website/p/glory-gardens-new-obour/): شقق في العبور الجديدة
-- [تالدا Talda](https://imoo-real-estate.github.io/imoo-website/p/talda-mostakbal-city/): شقق في مستقبل سيتي
-- [كراون ميديكال بارك Crown Medical Park](https://imoo-real-estate.github.io/imoo-website/p/crown-medical-park/): عيادات في الشيخ زايد
-- [روك جرين Rock Green](https://imoo-real-estate.github.io/imoo-website/p/rock-green/): شقق وفيلات في الشروق / هليوبوليس الجديدة
-- [أقمار Aqmar](https://imoo-real-estate.github.io/imoo-website/p/aqmar-hadayek-october/): شقق وفيلات في حدائق أكتوبر
-- [أتراكتا مول Attracta Mall](https://imoo-real-estate.github.io/imoo-website/p/attracta-mall-shorouk/): محلات ومكاتب وعيادات في الشروق / هليوبوليس الجديدة
-- [كيو هيلز Q Hills](https://imoo-real-estate.github.io/imoo-website/p/q-hills/): شقق وفيلات في زايد الجديدة
-- [ليڤلز بيزنس تاور Levels Business Tower](https://imoo-real-estate.github.io/imoo-website/p/levels-business-tower/): محلات ومكاتب وعيادات في العاصمة الإدارية
-- [سيتاليا Citalia](https://imoo-real-estate.github.io/imoo-website/p/citalia-new-obour/): شقق في العبور الجديدة
-- [بيجينينجز زايد الجديدة Beginnings New Zayed](https://imoo-real-estate.github.io/imoo-website/p/beginnings-new-zayed/): شقق في زايد الجديدة
-- [ليفين الشروق Livyn El Shorouk](https://imoo-real-estate.github.io/imoo-website/p/livyn-shorouk/): شقق في الشروق / هليوبوليس الجديدة
-- [صافية رأس الحكمة Safia Ras El Hekma](https://imoo-real-estate.github.io/imoo-website/p/safia-ras-el-hekma/): شاليهات وفيلات في الساحل الشمالي
+## Projects
+- [Genista](https://imoo-real-estate.github.io/imoo-website/en/p/genista/): apartments in Sheikh Zayed
+- [Riza](https://imoo-real-estate.github.io/imoo-website/en/p/riza/): apartments in Sheikh Zayed
+- [VIA](https://imoo-real-estate.github.io/imoo-website/en/p/via/): apartments in Sheikh Zayed
+- [ORI](https://imoo-real-estate.github.io/imoo-website/en/p/ori/): apartments in Sheikh Zayed
+- [Laguna Mall](https://imoo-real-estate.github.io/imoo-website/en/p/laguna-mall/): shops, offices & clinics in Sheikh Zayed
+- [CRE8T Mall](https://imoo-real-estate.github.io/imoo-website/en/p/cre8t-mall/): retail shops in Hadayek October
+- [Mivida](https://imoo-real-estate.github.io/imoo-website/en/p/mivida/): shops, offices & clinics in New Cairo
+- [Hyde Park](https://imoo-real-estate.github.io/imoo-website/en/p/hyde-park/): shops, offices & clinics in New Cairo
+- [Palm Hills New Cairo](https://imoo-real-estate.github.io/imoo-website/en/p/palm-hills-new-cairo/): apartments & villas in New Cairo
+- [SODIC East](https://imoo-real-estate.github.io/imoo-website/en/p/sodic-east/): apartments & villas in El Shorouk / New Heliopolis
+- [Telal East](https://imoo-real-estate.github.io/imoo-website/en/p/telal-east/): apartments & villas in New Cairo
+- [ZED West](https://imoo-real-estate.github.io/imoo-website/en/p/zed-west/): apartments in Sheikh Zayed
+- [The Estates](https://imoo-real-estate.github.io/imoo-website/en/p/the-estates/): apartments & villas in New Zayed
+- [Badya](https://imoo-real-estate.github.io/imoo-website/en/p/badya/): apartments & villas in 6th of October
+- [IL Bosco City](https://imoo-real-estate.github.io/imoo-website/en/p/il-bosco-city/): apartments & villas in Mostakbal City
+- [IL Bosco New Capital](https://imoo-real-estate.github.io/imoo-website/en/p/il-bosco-new-capital/): apartments & villas in New Capital
+- [Marassi](https://imoo-real-estate.github.io/imoo-website/en/p/marassi/): chalets & villas in North Coast
+- [Silver Sands](https://imoo-real-estate.github.io/imoo-website/en/p/silver-sands/): chalets & villas in North Coast
+- [Hacienda Heneish](https://imoo-real-estate.github.io/imoo-website/en/p/hacienda-heneish/): chalets & villas in North Coast
+- [Azha Ain Sokhna](https://imoo-real-estate.github.io/imoo-website/en/p/azha/): chalets & villas in Ain Sokhna
+- [Egypt Mall](https://imoo-real-estate.github.io/imoo-website/en/p/egypt-mall-obour/): retail shops in New Obour
+- [Jazb Plaza](https://imoo-real-estate.github.io/imoo-website/en/p/jazb-plaza/): shops, offices & clinics in New Obour
+- [Step Mall](https://imoo-real-estate.github.io/imoo-website/en/p/step-mall-obour/): shops, offices & clinics in New Obour
+- [Turath Mall](https://imoo-real-estate.github.io/imoo-website/en/p/turath-mall/): shops, offices & clinics in New Obour
+- [Waad Compound](https://imoo-real-estate.github.io/imoo-website/en/p/waad-kayan/): apartments in New Obour
+- [Moment Compound](https://imoo-real-estate.github.io/imoo-website/en/p/moment-obour/): apartments in New Obour
+- [Zayed Yard Mall](https://imoo-real-estate.github.io/imoo-website/en/p/zayed-yard/): shops, offices & clinics in Sheikh Zayed
+- [Steep Mall](https://imoo-real-estate.github.io/imoo-website/en/p/steep-mall/): shops, offices & clinics in Sheikh Zayed
+- [A Med Mall](https://imoo-real-estate.github.io/imoo-website/en/p/a-med-mall/): shops, offices & clinics in Sheikh Zayed
+- [NAL Mall](https://imoo-real-estate.github.io/imoo-website/en/p/nal-mall/): clinics in Sheikh Zayed
+- [205 Arkan Palm](https://imoo-real-estate.github.io/imoo-website/en/p/205-arkan-palm/): shops, offices & clinics in Sheikh Zayed
+- [West Mark Mall](https://imoo-real-estate.github.io/imoo-website/en/p/west-mark-mall/): clinics in Sheikh Zayed
+- [Pace Mall](https://imoo-real-estate.github.io/imoo-website/en/p/pace-mall/): shops, offices & clinics in Sheikh Zayed
+- [De Joya New Zayed](https://imoo-real-estate.github.io/imoo-website/en/p/dejoya-new-zayed/): apartments & villas in New Zayed
+- [Sokoon](https://imoo-real-estate.github.io/imoo-website/en/p/sokoon-new-zayed/): apartments in New Zayed
+- [Galleria Mall](https://imoo-real-estate.github.io/imoo-website/en/p/galleria-mall/): shops, offices & clinics in New Cairo
+- [E Square](https://imoo-real-estate.github.io/imoo-website/en/p/e-square/): shops, offices & clinics in New Cairo
+- [Vybe Mall](https://imoo-real-estate.github.io/imoo-website/en/p/vybe-mall/): shops, offices & clinics in New Cairo
+- [Fifth Square Mall](https://imoo-real-estate.github.io/imoo-website/en/p/fifth-square-mall/): retail shops in New Cairo
+- [Trio Mall](https://imoo-real-estate.github.io/imoo-website/en/p/trio-mall/): shops, offices & clinics in New Cairo
+- [El Patio Oro](https://imoo-real-estate.github.io/imoo-website/en/p/el-patio-oro/): apartments & villas in New Cairo
+- [Trio Gardens](https://imoo-real-estate.github.io/imoo-website/en/p/trio-gardens/): apartments & villas in New Cairo
+- [Mountain View iCity](https://imoo-real-estate.github.io/imoo-website/en/p/mountain-view-icity/): apartments & villas in New Cairo
+- [N Mall](https://imoo-real-estate.github.io/imoo-website/en/p/n-mall-capital/): shops, offices & clinics in New Capital
+- [Za Mall](https://imoo-real-estate.github.io/imoo-website/en/p/za-mall/): shops, offices & clinics in New Capital
+- [Bling Capital Center](https://imoo-real-estate.github.io/imoo-website/en/p/bling-capital-center/): shops, offices & clinics in New Capital
+- [Amaz Mall](https://imoo-real-estate.github.io/imoo-website/en/p/amaz-mall/): shops, offices & clinics in New Capital
+- [Cubes Mall](https://imoo-real-estate.github.io/imoo-website/en/p/cubes-mall/): shops, offices & clinics in New Capital
+- [Pyramids Mall](https://imoo-real-estate.github.io/imoo-website/en/p/pyramids-mall-capital/): retail shops in New Capital
+- [Glita Mall](https://imoo-real-estate.github.io/imoo-website/en/p/glita-mall/): retail shops in New Capital
+- [The Islands](https://imoo-real-estate.github.io/imoo-website/en/p/the-islands-capital/): apartments in New Capital
+- [Bleu Vert](https://imoo-real-estate.github.io/imoo-website/en/p/bleu-vert/): apartments in New Capital
+- [Midtown Condo](https://imoo-real-estate.github.io/imoo-website/en/p/midtown-condo/): apartments in New Capital
+- [2 Capital Heights](https://imoo-real-estate.github.io/imoo-website/en/p/2-capital-heights/): apartments in New Capital
+- [Bloomfields](https://imoo-real-estate.github.io/imoo-website/en/p/bloomfields/): apartments in Mostakbal City
+- [Valda Village](https://imoo-real-estate.github.io/imoo-website/en/p/valda-village/): apartments in Mostakbal City
+- [Hap Town](https://imoo-real-estate.github.io/imoo-website/en/p/hap-town/): apartments in Mostakbal City
+- [Sarai](https://imoo-real-estate.github.io/imoo-website/en/p/sarai/): apartments & villas in Mostakbal City
+- [Al Burouj](https://imoo-real-estate.github.io/imoo-website/en/p/al-burouj/): apartments & villas in El Shorouk / New Heliopolis
+- [Mayan](https://imoo-real-estate.github.io/imoo-website/en/p/mayan/): apartments in El Shorouk / New Heliopolis
+- [Maadi View](https://imoo-real-estate.github.io/imoo-website/en/p/maadi-view/): apartments in El Shorouk / New Heliopolis
+- [IKON Mall](https://imoo-real-estate.github.io/imoo-website/en/p/ikon-mall/): shops, offices & clinics in 6th of October
+- [Hive Mall](https://imoo-real-estate.github.io/imoo-website/en/p/hive-mall/): shops, offices & clinics in 6th of October
+- [Downtown Mall October](https://imoo-real-estate.github.io/imoo-website/en/p/downtown-mall-october/): shops, offices & clinics in 6th of October
+- [Mall WALK'N](https://imoo-real-estate.github.io/imoo-website/en/p/mall-walkn/): shops, offices & clinics in 6th of October
+- [Hyde Park Signature October](https://imoo-real-estate.github.io/imoo-website/en/p/hyde-park-signature/): apartments & villas in 6th of October
+- [Green 6](https://imoo-real-estate.github.io/imoo-website/en/p/green-6/): apartments in 6th of October
+- [That Compound](https://imoo-real-estate.github.io/imoo-website/en/p/that-hadayek/): apartments in Hadayek October
+- [Rock Eden](https://imoo-real-estate.github.io/imoo-website/en/p/rock-eden/): apartments & villas in Hadayek October
+- [Vida Residence](https://imoo-real-estate.github.io/imoo-website/en/p/vida-residence/): apartments in Hadayek October
+- [Seven Residence](https://imoo-real-estate.github.io/imoo-website/en/p/seven-residence/): apartments in Hadayek October
+- [Westra](https://imoo-real-estate.github.io/imoo-website/en/p/westra/): apartments in Hadayek October
+- [Astoria Park](https://imoo-real-estate.github.io/imoo-website/en/p/astoria-park/): apartments & villas in Hadayek October
+- [Fiory](https://imoo-real-estate.github.io/imoo-website/en/p/fiory/): apartments in Hadayek October
+- [Azha North Coast](https://imoo-real-estate.github.io/imoo-website/en/p/azha-north-coast/): chalets & villas in North Coast
+- [Marina 8](https://imoo-real-estate.github.io/imoo-website/en/p/marina-8/): chalets & villas in North Coast
+- [North Code](https://imoo-real-estate.github.io/imoo-website/en/p/north-code/): chalets & villas in North Coast
+- [Seashore](https://imoo-real-estate.github.io/imoo-website/en/p/seashore/): chalets & villas in North Coast
+- [The Med](https://imoo-real-estate.github.io/imoo-website/en/p/the-med/): chalets & villas in North Coast
+- [Cecilia Lagoons](https://imoo-real-estate.github.io/imoo-website/en/p/cecilia-lagoons/): chalets & villas in North Coast
+- [La Vista Gardens](https://imoo-real-estate.github.io/imoo-website/en/p/la-vista-gardens/): chalets & villas in Ain Sokhna
+- [Telal Sokhna](https://imoo-real-estate.github.io/imoo-website/en/p/telal-sokhna/): chalets & villas in Ain Sokhna
+- [Il Monte Galala](https://imoo-real-estate.github.io/imoo-website/en/p/il-monte-galala/): chalets & villas in Ain Sokhna
+- [Jebal Resort](https://imoo-real-estate.github.io/imoo-website/en/p/jebal-resort/): chalets & villas in Ain Sokhna
+- [Galala City](https://imoo-real-estate.github.io/imoo-website/en/p/galala-city/): chalets & villas in Ain Sokhna
+- [Glory Gardens](https://imoo-real-estate.github.io/imoo-website/en/p/glory-gardens-new-obour/): apartments in New Obour
+- [Talda](https://imoo-real-estate.github.io/imoo-website/en/p/talda-mostakbal-city/): apartments in Mostakbal City
+- [Crown Medical Park](https://imoo-real-estate.github.io/imoo-website/en/p/crown-medical-park/): clinics in Sheikh Zayed
+- [Rock Green](https://imoo-real-estate.github.io/imoo-website/en/p/rock-green/): apartments & villas in El Shorouk / New Heliopolis
+- [Aqmar](https://imoo-real-estate.github.io/imoo-website/en/p/aqmar-hadayek-october/): apartments & villas in Hadayek October
+- [Attracta Mall](https://imoo-real-estate.github.io/imoo-website/en/p/attracta-mall-shorouk/): shops, offices & clinics in El Shorouk / New Heliopolis
+- [Q Hills](https://imoo-real-estate.github.io/imoo-website/en/p/q-hills/): apartments & villas in New Zayed
+- [Levels Business Tower](https://imoo-real-estate.github.io/imoo-website/en/p/levels-business-tower/): shops, offices & clinics in New Capital
+- [Citalia](https://imoo-real-estate.github.io/imoo-website/en/p/citalia-new-obour/): apartments in New Obour
+- [Beginnings New Zayed](https://imoo-real-estate.github.io/imoo-website/en/p/beginnings-new-zayed/): apartments in New Zayed
+- [Livyn El Shorouk](https://imoo-real-estate.github.io/imoo-website/en/p/livyn-shorouk/): apartments in El Shorouk / New Heliopolis
+- [Safia Ras El Hekma](https://imoo-real-estate.github.io/imoo-website/en/p/safia-ras-el-hekma/): chalets & villas in North Coast
 
-## المطورين
-- [الأماكن للتطوير العقاري Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/d/al-amaken-developments/)
-- [إيجلز للتطوير العقاري Eagles Developments](https://imoo-real-estate.github.io/imoo-website/d/eagles-developments/)
-- [الأولى للتطوير العقاري Al-Oula Developments](https://imoo-real-estate.github.io/imoo-website/d/al-oula-developments/)
-- [إعمار مصر Emaar Misr](https://imoo-real-estate.github.io/imoo-website/d/emaar-misr/)
-- [هايد بارك للتطوير العقاري Hyde Park Developments](https://imoo-real-estate.github.io/imoo-website/d/hyde-park/)
-- [بالم هيلز Palm Hills Developments](https://imoo-real-estate.github.io/imoo-website/d/palm-hills/)
-- [سوديك SODIC](https://imoo-real-estate.github.io/imoo-website/d/sodic/)
-- [رؤية للتطوير Roya Developments](https://imoo-real-estate.github.io/imoo-website/d/roya-developments/)
-- [أورا للتطوير ORA Developers](https://imoo-real-estate.github.io/imoo-website/d/ora/)
-- [مصر إيطاليا Misr Italia](https://imoo-real-estate.github.io/imoo-website/d/misr-italia/)
-- [مدار Madaar Developments](https://imoo-real-estate.github.io/imoo-website/d/madaar-developments/)
-- [الأشراف للتطوير العقاري Al Ashraaf Developments](https://imoo-real-estate.github.io/imoo-website/d/al-ashraaf-developments/)
-- [تراث للتطوير العقاري Turath Developments](https://imoo-real-estate.github.io/imoo-website/d/turath-developments/)
-- [كيان Kayan Developments](https://imoo-real-estate.github.io/imoo-website/d/kayan-developments/)
-- [ريفلكت للتطوير العقاري Reflect Developments](https://imoo-real-estate.github.io/imoo-website/d/reflect-developments/)
-- [مدينة مصر Madinet Masr](https://imoo-real-estate.github.io/imoo-website/d/madinet-masr/)
-- [سيفيليا للتطوير العقاري Civilia Developments](https://imoo-real-estate.github.io/imoo-website/d/civilia-developments/)
-- [ديماند للتطوير Demand Developments](https://imoo-real-estate.github.io/imoo-website/d/demand-developments/)
-- [أركان بالم Arkan Palm Development](https://imoo-real-estate.github.io/imoo-website/d/arkan-palm-development/)
-- [ريل مارك للتطوير Real Mark Developments](https://imoo-real-estate.github.io/imoo-website/d/real-mark-developments/)
-- [ندرة للتطوير Nudra Developments](https://imoo-real-estate.github.io/imoo-website/d/nudra-developments/)
-- [تاج مصر Taj Misr Developments](https://imoo-real-estate.github.io/imoo-website/d/taj-misr-developments/)
-- [إيجي تاورز للتطوير العقاري EG Towers Developments](https://imoo-real-estate.github.io/imoo-website/d/eg-towers/)
-- [المراسم Al Marasem Development](https://imoo-real-estate.github.io/imoo-website/d/al-marasem-development/)
-- [إيفرست للتطوير Everest View Developments](https://imoo-real-estate.github.io/imoo-website/d/everest-view-developments/)
-- [لافيستا La Vista Developments](https://imoo-real-estate.github.io/imoo-website/d/la-vista-developments/)
-- [إم سكويرد M Squared Developments](https://imoo-real-estate.github.io/imoo-website/d/m-squared-developments/)
-- [ماونتن فيو Mountain View](https://imoo-real-estate.github.io/imoo-website/d/mountain-view/)
-- [زيتون للتطوير العقاري Zeitoun Developments](https://imoo-real-estate.github.io/imoo-website/d/zeitoun-developments/)
-- [بروق للتطوير Brouq Developments](https://imoo-real-estate.github.io/imoo-website/d/brouq-developments/)
-- [الفتح جروب Al Fath Group](https://imoo-real-estate.github.io/imoo-website/d/al-fath-group/)
-- [ماجنا Magna Developments](https://imoo-real-estate.github.io/imoo-website/d/magna-developments/)
-- [إيجي جاب EGYGAB Developments](https://imoo-real-estate.github.io/imoo-website/d/egygab-developments/)
-- [السعودية المصرية Saudi Egyptian Developers (SED)](https://imoo-real-estate.github.io/imoo-website/d/saudi-egyptian-developers/)
-- [بتر هوم Better Home](https://imoo-real-estate.github.io/imoo-website/d/better-home/)
-- [صفوة للتنمية العمرانية Safwa Urban Development (SUD)](https://imoo-real-estate.github.io/imoo-website/d/safwa-urban-development-sud/)
-- [تطوير مصر Tatweer Misr](https://imoo-real-estate.github.io/imoo-website/d/tatweer-misr/)
-- [حسن علام Hassan Allam Properties](https://imoo-real-estate.github.io/imoo-website/d/hassan-allam-properties/)
-- [إمكان IMKAN Misr](https://imoo-real-estate.github.io/imoo-website/d/imkan-misr/)
-- [إس تي إم للتطوير العقاري STM Developments](https://imoo-real-estate.github.io/imoo-website/d/stm-developments/)
-- [ويست واي West Way Developments](https://imoo-real-estate.github.io/imoo-website/d/west-way-developments/)
-- [إيجي ديف EgyDev Developments](https://imoo-real-estate.github.io/imoo-website/d/egydev-developments/)
-- [ROI R.O.I Development](https://imoo-real-estate.github.io/imoo-website/d/r-o-i-development/)
-- [دبي للتطوير العقاري Dubai Development](https://imoo-real-estate.github.io/imoo-website/d/dubai-development/)
-- [مباني إدريس Mabany Edris](https://imoo-real-estate.github.io/imoo-website/d/mabany-edris/)
-- [فويا Voya Development](https://imoo-real-estate.github.io/imoo-website/d/voya-development/)
-- [روك للتطوير العقاري Rock Developments](https://imoo-real-estate.github.io/imoo-website/d/rock-developments/)
-- [كيان للتطوير العقاري Kayan Real Estate Development](https://imoo-real-estate.github.io/imoo-website/d/kayan-real-estate/)
-- [حربي جروب Harby Group](https://imoo-real-estate.github.io/imoo-website/d/harby-group/)
-- [كاستوريا للتطوير العقاري Kastoria Developments](https://imoo-real-estate.github.io/imoo-website/d/kastoria-developments/)
-- [إيرا للتطوير العقاري ERA Developments](https://imoo-real-estate.github.io/imoo-website/d/era-developments/)
-- [زهور للتطوير Zhour Developments](https://imoo-real-estate.github.io/imoo-website/d/zhour-developments/)
-- [كود للتطوير العقاري Code Development](https://imoo-real-estate.github.io/imoo-website/d/code-development/)
-- [بيبول آند بليسز People & Places Developments](https://imoo-real-estate.github.io/imoo-website/d/people-and-places/)
-- [بايونيرز للتطوير العقاري PRE Developments (Pioneers Real Estate)](https://imoo-real-estate.github.io/imoo-website/d/pre-developments-pioneers-real-estate/)
-- [التعمير والإسكان العقارية Housing & Development Properties (HDP)](https://imoo-real-estate.github.io/imoo-website/d/hdp/)
-- [الريماس للتعمير Al Remas Developments](https://imoo-real-estate.github.io/imoo-website/d/al-remas-developments/)
-- [إيجيبشن ديفيلوبرز Egyptian Developers](https://imoo-real-estate.github.io/imoo-website/d/egyptian-developers/)
-- [كيو للتطوير العقاري Q Developments](https://imoo-real-estate.github.io/imoo-website/d/q-developments/)
-- [أوربن لينز للتطوير العقاري Urbnlanes Development](https://imoo-real-estate.github.io/imoo-website/d/urbnlanes-development/)
-- [ڤاليرو للتطوير العقاري Valero Developments](https://imoo-real-estate.github.io/imoo-website/d/valero-developments/)
-- [تي بي كيه للتطوير TBK Developments](https://imoo-real-estate.github.io/imoo-website/d/tbk-developments/)
-- [نخيل للتطوير Nakheel Developments](https://imoo-real-estate.github.io/imoo-website/d/nakheel-developments/)
-- [إل كازار للتطوير IL Cazar Developments](https://imoo-real-estate.github.io/imoo-website/d/il-cazar-developments/)
+## Developers
+- [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
+- [Eagles Developments](https://imoo-real-estate.github.io/imoo-website/en/d/eagles-developments/)
+- [Al-Oula Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-oula-developments/)
+- [Emaar Misr](https://imoo-real-estate.github.io/imoo-website/en/d/emaar-misr/)
+- [Hyde Park Developments](https://imoo-real-estate.github.io/imoo-website/en/d/hyde-park/)
+- [Palm Hills Developments](https://imoo-real-estate.github.io/imoo-website/en/d/palm-hills/)
+- [SODIC](https://imoo-real-estate.github.io/imoo-website/en/d/sodic/)
+- [Roya Developments](https://imoo-real-estate.github.io/imoo-website/en/d/roya-developments/)
+- [ORA Developers](https://imoo-real-estate.github.io/imoo-website/en/d/ora/)
+- [Misr Italia](https://imoo-real-estate.github.io/imoo-website/en/d/misr-italia/)
+- [Madaar Developments](https://imoo-real-estate.github.io/imoo-website/en/d/madaar-developments/)
+- [Al Ashraaf Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-ashraaf-developments/)
+- [Turath Developments](https://imoo-real-estate.github.io/imoo-website/en/d/turath-developments/)
+- [Kayan Developments](https://imoo-real-estate.github.io/imoo-website/en/d/kayan-developments/)
+- [Reflect Developments](https://imoo-real-estate.github.io/imoo-website/en/d/reflect-developments/)
+- [Madinet Masr](https://imoo-real-estate.github.io/imoo-website/en/d/madinet-masr/)
+- [Civilia Developments](https://imoo-real-estate.github.io/imoo-website/en/d/civilia-developments/)
+- [Demand Developments](https://imoo-real-estate.github.io/imoo-website/en/d/demand-developments/)
+- [Arkan Palm Development](https://imoo-real-estate.github.io/imoo-website/en/d/arkan-palm-development/)
+- [Real Mark Developments](https://imoo-real-estate.github.io/imoo-website/en/d/real-mark-developments/)
+- [Nudra Developments](https://imoo-real-estate.github.io/imoo-website/en/d/nudra-developments/)
+- [Taj Misr Developments](https://imoo-real-estate.github.io/imoo-website/en/d/taj-misr-developments/)
+- [EG Towers Developments](https://imoo-real-estate.github.io/imoo-website/en/d/eg-towers/)
+- [Al Marasem Development](https://imoo-real-estate.github.io/imoo-website/en/d/al-marasem-development/)
+- [Everest View Developments](https://imoo-real-estate.github.io/imoo-website/en/d/everest-view-developments/)
+- [La Vista Developments](https://imoo-real-estate.github.io/imoo-website/en/d/la-vista-developments/)
+- [M Squared Developments](https://imoo-real-estate.github.io/imoo-website/en/d/m-squared-developments/)
+- [Mountain View](https://imoo-real-estate.github.io/imoo-website/en/d/mountain-view/)
+- [Zeitoun Developments](https://imoo-real-estate.github.io/imoo-website/en/d/zeitoun-developments/)
+- [Brouq Developments](https://imoo-real-estate.github.io/imoo-website/en/d/brouq-developments/)
+- [Al Fath Group](https://imoo-real-estate.github.io/imoo-website/en/d/al-fath-group/)
+- [Magna Developments](https://imoo-real-estate.github.io/imoo-website/en/d/magna-developments/)
+- [EGYGAB Developments](https://imoo-real-estate.github.io/imoo-website/en/d/egygab-developments/)
+- [Saudi Egyptian Developers (SED)](https://imoo-real-estate.github.io/imoo-website/en/d/saudi-egyptian-developers/)
+- [Better Home](https://imoo-real-estate.github.io/imoo-website/en/d/better-home/)
+- [Safwa Urban Development (SUD)](https://imoo-real-estate.github.io/imoo-website/en/d/safwa-urban-development-sud/)
+- [Tatweer Misr](https://imoo-real-estate.github.io/imoo-website/en/d/tatweer-misr/)
+- [Hassan Allam Properties](https://imoo-real-estate.github.io/imoo-website/en/d/hassan-allam-properties/)
+- [IMKAN Misr](https://imoo-real-estate.github.io/imoo-website/en/d/imkan-misr/)
+- [STM Developments](https://imoo-real-estate.github.io/imoo-website/en/d/stm-developments/)
+- [West Way Developments](https://imoo-real-estate.github.io/imoo-website/en/d/west-way-developments/)
+- [EgyDev Developments](https://imoo-real-estate.github.io/imoo-website/en/d/egydev-developments/)
+- [R.O.I Development](https://imoo-real-estate.github.io/imoo-website/en/d/r-o-i-development/)
+- [Dubai Development](https://imoo-real-estate.github.io/imoo-website/en/d/dubai-development/)
+- [Mabany Edris](https://imoo-real-estate.github.io/imoo-website/en/d/mabany-edris/)
+- [Voya Development](https://imoo-real-estate.github.io/imoo-website/en/d/voya-development/)
+- [Rock Developments](https://imoo-real-estate.github.io/imoo-website/en/d/rock-developments/)
+- [Kayan Real Estate Development](https://imoo-real-estate.github.io/imoo-website/en/d/kayan-real-estate/)
+- [Harby Group](https://imoo-real-estate.github.io/imoo-website/en/d/harby-group/)
+- [Kastoria Developments](https://imoo-real-estate.github.io/imoo-website/en/d/kastoria-developments/)
+- [ERA Developments](https://imoo-real-estate.github.io/imoo-website/en/d/era-developments/)
+- [Zhour Developments](https://imoo-real-estate.github.io/imoo-website/en/d/zhour-developments/)
+- [Code Development](https://imoo-real-estate.github.io/imoo-website/en/d/code-development/)
+- [People & Places Developments](https://imoo-real-estate.github.io/imoo-website/en/d/people-and-places/)
+- [PRE Developments (Pioneers Real Estate)](https://imoo-real-estate.github.io/imoo-website/en/d/pre-developments-pioneers-real-estate/)
+- [Housing & Development Properties (HDP)](https://imoo-real-estate.github.io/imoo-website/en/d/hdp/)
+- [Al Remas Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-remas-developments/)
+- [Egyptian Developers](https://imoo-real-estate.github.io/imoo-website/en/d/egyptian-developers/)
+- [Q Developments](https://imoo-real-estate.github.io/imoo-website/en/d/q-developments/)
+- [Urbnlanes Development](https://imoo-real-estate.github.io/imoo-website/en/d/urbnlanes-development/)
+- [Valero Developments](https://imoo-real-estate.github.io/imoo-website/en/d/valero-developments/)
+- [TBK Developments](https://imoo-real-estate.github.io/imoo-website/en/d/tbk-developments/)
+- [Nakheel Developments](https://imoo-real-estate.github.io/imoo-website/en/d/nakheel-developments/)
+- [IL Cazar Developments](https://imoo-real-estate.github.io/imoo-website/en/d/il-cazar-developments/)
