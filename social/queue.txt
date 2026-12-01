@@ -1,4 +1,2 @@
 zed-west 0
 the-estates 0
-sodic-east 0
-beginnings-new-zayed 0

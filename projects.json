@@ -1135,7 +1135,9 @@
 "baths": [
 3,
 4
-]
+],
+"projectLogo": "https://d3lfybzdo3x59a.cloudfront.net/website-assets/zed%20sz.png",
+"brandName": "ZED"
 },
 {
 "id": "the-estates",
@@ -1248,7 +1250,9 @@
 ],
 "baths": [
 5
-]
+],
+"projectLogo": "https://cms.sodic.com/uploads/The_Estates_c844b1f35b.png",
+"brandName": "The Estates"
 },
 {
 "id": "badya",

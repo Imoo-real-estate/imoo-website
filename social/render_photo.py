@@ -21,6 +21,16 @@ for u in tried:
     except Exception as ex: print('skip', u, ex)
     data = None
 if not data: sys.exit('could not download any image for ' + pid)
+brand = p.get('brandName') or p.get('nameEn') or p['name']
+latin = not any('\u0600' <= ch <= '\u06FF' for ch in brand)
+plogo = ''
+if p.get('projectLogo', '').startswith('https://'):
+    try:
+        lr = urllib.request.urlopen(urllib.request.Request(p['projectLogo'], headers={'User-Agent': 'Mozilla/5.0'}), timeout=30)
+        lm = lr.headers.get_content_type() or 'image/png'; ld = lr.read()
+        if lm.startswith('image/') and len(ld) > 500:
+            plogo = '<img class="plogo" src="data:%s;base64,%s">' % (lm, base64.b64encode(ld).decode())
+    except Exception as ex: print('logo skip', ex)
 phone = '0' + C['WHATSAPP'][2:] if C['WHATSAPP'].startswith('20') else C['WHATSAPP']
 b64 = lambda f: base64.b64encode(open(f, 'rb').read()).decode()
 font = lambda n: 'url(data:font/woff2;base64,%s) format("woff2")' % b64(os.path.join(d, 'fonts', n))
@@ -32,17 +42,19 @@ doc = '''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><s
 @font-face{font-family:M;font-weight:700;src:%s}
 *{box-sizing:border-box;margin:0}body{width:%dpx;height:%dpx;overflow:hidden;position:relative;background:#0F2340}
 .ph{position:absolute;inset:0;background:url(data:%s;base64,%s) center/cover no-repeat}
-.shade{position:absolute;inset:0;background:linear-gradient(to bottom,#0F234099 0,#0F234000 22%%,#0F234000 70%%,#0F2340cc 100%%)}
-.frame{position:absolute;inset:26px;border:3px solid #D8C3A5;border-radius:28px;pointer-events:none}
-.logo{position:absolute;top:58px;right:58px;height:70px}
-.bar{position:absolute;left:58px;right:58px;bottom:58px;height:100px;display:flex;align-items:center;justify-content:space-between;background:#D8C3A5;border-radius:22px;padding:0 30px}
-.ph2{font-family:M;font-size:50px;font-weight:700;color:#0F2340;direction:ltr;display:flex;align-items:center;gap:14px}.ph2 svg{width:52px;height:52px}
-.nm{font-family:T;font-size:34px;font-weight:800;color:#0F2340}
+.shade{position:absolute;inset:0;background:linear-gradient(to bottom,#0F2340aa 0,#0F234000 25%%,#0F234000 68%%,#0F2340d9 100%%)}
+.frame{position:absolute;inset:0;border:30px solid #0F2340;pointer-events:none}.frame:after{content:"";position:absolute;inset:10px;border:2px solid #D8C3A5;border-radius:6px}
+.logo{position:absolute;top:66px;right:66px;height:104px;filter:drop-shadow(0 3px 10px #0008)}
+.plogo{position:absolute;top:62px;left:66px;max-height:120px;max-width:300px;object-fit:contain;filter:drop-shadow(0 3px 10px #0008)}
+.bot{position:absolute;left:66px;right:66px;bottom:66px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
+.nm{font-size:52px;font-weight:800;color:#fff;text-shadow:0 2px 14px #000a;line-height:1.1;max-width:560px}.nm.lat{font-family:M;font-weight:700}.nm.ar{font-family:T}
+.pill{display:flex;align-items:center;gap:14px;background:#0F2340e6;border:2px solid #D8C3A5;border-radius:999px;padding:14px 30px 14px 24px;direction:ltr}
+.pill svg{width:48px;height:48px}.pill b{font-family:M;font-size:46px;color:#D8C3A5;letter-spacing:.5px}
 </style></head><body><div class="ph"></div><div class="shade"></div><div class="frame"></div>
 <img class="logo" src="data:image/svg+xml;base64,%s">
-<div class="bar"><span class="nm">%s</span><span class="ph2"><svg viewBox="0 0 24 24">%s</svg>%s</span></div>
+%s<div class="bot"><span class="nm %s">%s</span><span class="pill"><svg viewBox="0 0 24 24">%s</svg><b>%s</b></span></div>
 </body></html>''' % (font('tajawal-arabic-800-normal.woff2'), font('tajawal-latin-800-normal.woff2'), font('montserrat-latin-700-normal.woff2'),
-    W, H, mime, base64.b64encode(data).decode(), logo, e(p['name']), wa, e(phone))
+    W, H, mime, base64.b64encode(data).decode(), logo, plogo, 'lat' if latin else 'ar', e(brand), wa.replace('#0F2340', '#D8C3A5'), e(phone))
 tmp = os.path.join(d, '_post.html'); open(tmp, 'w', encoding='utf-8').write(doc)
 os.makedirs(os.path.join(d, 'posts'), exist_ok=True)
 out = os.path.join(d, 'posts', '%s-%s.jpg' % (datetime.date.today().isoformat(), pid))
