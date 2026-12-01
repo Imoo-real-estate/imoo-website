@@ -1,1 +1,1 @@
-zed-west carousel
+zed-west 0
