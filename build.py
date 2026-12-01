@@ -125,7 +125,7 @@ L = {
    pFrom='يبدأ من %s مليون جنيه', ppm='سعر المتر يبدأ من %s جنيه',
    fl={'ready': 'استلام فوري', 'finished': 'متشطب', 'lagoon': 'لاجون وبحيرات', 'sea': 'على البحر', 'pool': 'حمام سباحة', 'club': 'كلوب هاوس ونادي', 'green': 'مساحات خضرا', 'nopay': 'بدون مقدم', 'inv': 'مناسب للاستثمار والإيجار'},
    gal='صور %s', img='%s %s صورة %d', logo='لوجو %s',
-   cmpIn='✓ في قائمة المقارنة (اضغط للشيل)', cmpFull='قائمة المقارنة مليانة (3)', cmpAdd='+ أضف للمقارنة', cmpGo='قارن الآن',
+   soldOut='سولد أوت', soldNote='المشروع ده اتباع بالكامل ومعروض كمرجع لأعمال المطور. كلمنا ونرشحلك مشروع شبهه متاح دلوقتي.', cmpIn='✓ في قائمة المقارنة (اضغط للشيل)', cmpFull='قائمة المقارنة مليانة (3)', cmpAdd='+ أضف للمقارنة', cmpGo='قارن الآن',
    tC='%s%s في %s — %s للبيع بالتقسيط | IMOO', tR='كمبوند %s%s في %s — %s للبيع بالتقسيط | IMOO',
    area='من %s م²%s', areaTo=' لحد %s م²', sizes='المساحات ', descP='%s (%s) في %s%s: %s للبيع.%s اسأل مستشار IMOO مجانًا.', fromDev=' من %s', descNo=' اعرف الأسعار وأنظمة السداد.', sep='، ',
    f_del='موعد التسليم', f_loc='الموقع', f_plan='خطة السداد', f_units='عدد الوحدات', units='%s وحدة', f_floors='عدد الأدوار', f_land='مساحة المشروع', f_types='أنواع العقارات', f_beds='غرف النوم', f_price='السعر', f_own='نوع الملكية', f_fin='التشطيب',
@@ -141,7 +141,7 @@ L = {
    pFrom='from EGP %s million', ppm='from EGP %s per m²',
    fl={'ready': 'Ready to move', 'finished': 'Finished', 'lagoon': 'Lagoons & lakes', 'sea': 'Sea view', 'pool': 'Swimming pool', 'club': 'Clubhouse', 'green': 'Green spaces', 'nopay': 'No down payment', 'inv': 'Good for investment & rental'},
    gal='%s photos', img='%s %s photo %d', logo='%s logo',
-   cmpIn='✓ In compare list (tap to remove)', cmpFull='Compare list is full (3)', cmpAdd='+ Add to compare', cmpGo='Compare now',
+   soldOut='Sold out', soldNote='This project is fully sold and shown as a reference for the developer’s work. Contact us and we’ll suggest a similar project that is available now.', cmpIn='✓ In compare list (tap to remove)', cmpFull='Compare list is full (3)', cmpAdd='+ Add to compare', cmpGo='Compare now',
    tC='%s%s, %s — %s for sale in installments | IMOO', tR='%s%s compound, %s — %s for sale in installments | IMOO',
    area='%s m²%s', areaTo=' – %s m²', sizes='Sizes ', descP='%s (%s) in %s%s: %s for sale.%s Ask an IMOO advisor for free.', fromDev=' by %s', descNo=' Get prices and payment plans.', sep=', ',
    f_del='Delivery', f_loc='Location', f_plan='Payment plan', f_units='Units', units='%s units', f_floors='Floors', f_land='Project area', f_types='Property types', f_beds='Bedrooms', f_price='Price', f_own='Ownership', f_fin='Finishing',
@@ -155,7 +155,7 @@ L = {
 CSS = """:root{color-scheme:light}*{box-sizing:border-box;min-width:0}body{margin:0;font:17px/1.7 Tajawal,sans-serif;background:#F5F1EA;color:#1B1F27}
 header{background:#0F2340;padding:12px max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:12px}header img{height:38px;display:block}
 .wa{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;background:#1FA855;color:#fff;font-weight:700;text-decoration:none}
-.p{background:#D8C3A5;color:#0F2340}[hidden]{display:none!important}button{font-family:inherit}
+.p{background:#D8C3A5;color:#0F2340}[hidden]{display:none!important}.so{display:inline-block;background:#9C7F57;color:#fff;font-weight:700;font-size:13px;padding:3px 12px;border-radius:999px}.so-note{background:#F5F1EA;border:1px solid #D8C3A5;border-radius:12px;padding:10px 14px;margin:14px 0 0}button{font-family:inherit}
 .lang{display:inline-flex;align-items:center;justify-content:center;min-height:40px;min-width:44px;padding:0 12px;border-radius:999px;border:1px solid #ffffff55;color:#fff;text-decoration:none;font-weight:700}
 .o{background:#fff;border:1px solid #0F2340;color:#0F2340;cursor:pointer;font:700 16px Tajawal}main{max-width:960px;margin:0 auto;padding:24px max(5vw,16px) 60px}
 nav.bc{font-size:14px;color:#6b7280}nav.bc a{color:#9C7F57}h1{font-size:clamp(28px,4vw,40px);line-height:1.2;color:#0F2340;margin:10px 0 4px}.sub{color:#6b7280;margin:0}
@@ -279,7 +279,9 @@ def build_pages(lang):
         h = [head(title, desc, purl, imgs[0] if imgs else URL + 'assets/og-image_1200x630.png', ld, wa, other)]
         h.append('<nav class="bc"><a href="../../index.html">%s</a> › <a href="../../index.html#all-projects">%s</a> › %s</nav>' % (l['home'], l['all'], e(name)))
         h.append('<h1>%s <span style="font-weight:500;font-size:.6em;color:#6b7280">%s</span></h1><p class="sub">%s · %s</p>' % (e(name), e(sub), e(city), e(k)))
-        h.append('<div class="cta" style="margin:14px 0 0"><button type="button" class="wa o js-cmp" data-id="%s" data-in="%s" data-full="%s" data-add="%s" data-go="%s">%s</button><a class="wa p js-cmpgo" href="../../index.html#compare" hidden>%s</a></div>' % (e(p['id']), e(l['cmpIn']), e(l['cmpFull']), e(l['cmpAdd']), e(l['cmpGo']), e(l['cmpAdd']), e(l['cmpGo'])))
+        if p.get('soldOut'): h.append('<p class="so-note"><span class="so">%s</span> %s</p>' % (e(l['soldOut']), e(l['soldNote'])))
+        else:
+            h.append('<div class="cta" style="margin:14px 0 0"><button type="button" class="wa o js-cmp" data-id="%s" data-in="%s" data-full="%s" data-add="%s" data-go="%s">%s</button><a class="wa p js-cmpgo" href="../../index.html#compare" hidden>%s</a></div>' % (e(p['id']), e(l['cmpIn']), e(l['cmpFull']), e(l['cmpAdd']), e(l['cmpGo']), e(l['cmpAdd']), e(l['cmpGo'])))
         if imgs: h.append('<div class="gal" aria-label="%s">%s</div>' % (e(l['gal'] % name), ''.join('<img src="%s" alt="%s" loading="%s" referrerpolicy="no-referrer" onerror="this.remove()">' % (e(u), e(l['img'] % (name, city, i + 1)), 'eager' if i == 0 else 'lazy') for i, u in enumerate(imgs))))
         else: h.append('<div class="ph"><div><b>%s</b>%s</div></div>' % (e(name), e(city)))
         if dv:

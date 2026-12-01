@@ -110,6 +110,7 @@ input[type=range]{padding:0;min-height:30px;accent-color:var(--champ);background
 .pc{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 8px 30px #0F234014;display:flex;flex-direction:column;border:1px solid var(--line)}
 .pc .art{height:150px;position:relative;background:var(--navy) url(assets/IMOO-pattern-tile-navy.svg);background-size:160px}
 .pc .art svg{position:absolute;inset:auto 0 0 0;width:100%;height:100%}
+.pc .art .so{position:absolute;top:12px;inset-inline-end:12px;background:#9C7F57;color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}.pc.sold .art img{filter:grayscale(.5)}
 .pc .art .city{position:absolute;top:12px;inset-inline-start:12px;background:#0F2340cc;color:var(--champ);font-size:13px;padding:4px 12px;border-radius:999px}
 .pc .body{padding:16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
 .pc h3{font-size:20px;color:light-dark(var(--navy),#fff)}
@@ -398,6 +399,7 @@ $$('.js-fb').forEach(a => a.href = CONFIG.FACEBOOK);
 $$('.js-ig').forEach(a => a.href = CONFIG.INSTAGRAM);
 $$('.js-wanum').forEach(s => s.textContent = CONFIG.WHATSAPP ? '+' + CONFIG.WHATSAPP : 'هيتضاف قريب');
 
+const LIVE = P.filter(p => !p.soldOut);
 const cities = [...new Set(P.map(p => p.city))];
 const types = [...new Set(P.flatMap(p => p.types))];
 types.forEach(t => $('#typ').insertAdjacentHTML('beforeend', `<option>${esc(t)}</option>`));
@@ -444,7 +446,7 @@ const ADVISOR_RULES = 'إنت مستشار عقاري في شركة IMOO Real Es
 $('#mf').addEventListener('submit', async e => {
   e.preventDefault();
   const q = query();
-  const top = P.map(p => score(p, q)).sort((a, b) => b.pct - a.pct).slice(0, 3);
+  const top = LIVE.map(p => score(p, q)).sort((a, b) => b.pct - a.pct).slice(0, 3);
   $('#res').innerHTML = top.map(m => `
     <div class="match"><div class="ring" style="--p:${m.pct}"><span>${m.pct}%</span></div>
     <div><b><a href="p/${esc(m.p.id)}/index.html" style="color:inherit">${esc(m.p.name)}</a> · ${esc(m.p.city)}</b><small>${esc(priceL(m.p))} · ${esc(m.why.slice(0, 3).join(' · ') || 'أقرب اختيار متاح')}</small></div>
@@ -469,7 +471,7 @@ $('#mf').addEventListener('submit', async e => {
 
 /* ---- المشاريع ---- */
 const CK = 'imoo_cmp';
-const loadCmp = () => { try { return JSON.parse(localStorage.getItem(CK) || '[]').filter(id => P.some(p => p.id === id)).slice(0, 3); } catch (x) { return []; } };
+const loadCmp = () => { try { return JSON.parse(localStorage.getItem(CK) || '[]').filter(id => LIVE.some(p => p.id === id)).slice(0, 3); } catch (x) { return []; } };
 const cmp = new Set(loadCmp());
 addEventListener('pageshow', () => { const s = loadCmp(); if (s.join() !== [...cmp].join()) { cmp.clear(); s.forEach(x => cmp.add(x)); renderGrid(); renderCmp(); } });
 let city = 'الكل';
@@ -523,6 +525,7 @@ function sortList(l) {
   if (s === 'down') l.sort((a, b) => (a.downPct ?? big) - (b.downPct ?? big));
   if (s === 'years') l.sort((a, b) => (b.years || 0) - (a.years || 0));
   if (s === 'new') l.sort((a, b) => (b.updatedAt || '').localeCompare(a.updatedAt || ''));
+  l.sort((a, b) => !!a.soldOut - !!b.soldOut);
   return l;
 }
 $$('.js-pc').forEach(s => s.textContent = P.length);
@@ -541,14 +544,14 @@ function renderGrid() {
 }
 function card(p) {
   return `
-  <article class="pc"><div class="art">${art(p, P.indexOf(p))}${imgs(p)[0] ? `<img src="${esc(imgs(p)[0])}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="city">${esc(p.city)}</span>${imgs(p).length || vids(p).length ? `<div class="media">${imgs(p).length ? `<button type="button" data-gal="${esc(p.id)}">صور ${imgs(p).length}</button>` : ''}${vids(p).length ? `<button type="button" data-gal="${esc(p.id)}" data-v="1">▶ فيديو</button>` : ''}</div>` : ''}</div>
+  <article class="pc${p.soldOut ? ' sold' : ''}"><div class="art">${art(p, P.indexOf(p))}${imgs(p)[0] ? `<img src="${esc(imgs(p)[0])}" alt="${esc(p.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}<span class="city">${esc(p.city)}</span>${p.soldOut ? '<span class="so">سولد أوت</span>' : ''}${imgs(p).length || vids(p).length ? `<div class="media">${imgs(p).length ? `<button type="button" data-gal="${esc(p.id)}">صور ${imgs(p).length}</button>` : ''}${vids(p).length ? `<button type="button" data-gal="${esc(p.id)}" data-v="1">▶ فيديو</button>` : ''}</div>` : ''}</div>
   <div class="body"><h3><a href="p/${esc(p.id)}/index.html" style="color:inherit;text-decoration:none">${esc(p.name)}</a> <span class="en" style="font-size:14px;color:var(--mute);font-weight:400">${esc(p.nameEn)}</span></h3>
   <div class="dev">${esc(p.developer || areaL(p) || '')}</div>
   ${(() => { const c = [(p.priceFrom || p.ppm) && !p.sample ? `<div>${p.priceFrom ? 'يبدأ من' : 'السعر'}<b>${esc(priceL(p))}</b></div>` : '', downL(p) && !p.sample ? `<div>مقدم<b>${esc(downL(p))}</b></div>` : '', p.years && !p.sample ? `<div>تقسيط<b>${p.years} سنين</b></div>` : '', p.delivery && !p.sample ? `<div>التسليم<b>${p.delivery}</b></div>` : '', areaL(p) ? `<div>المساحات<b>${esc(areaL(p).replace('من ', ''))}</b></div>` : ''].filter(Boolean).slice(0, 3); return c.length ? `<div class="kv">${c.join('')}</div>` : ''; })()}
   <ul>${p.highlights.map(h => `<li>${esc(h)}</li>`).join('')}</ul>${p.updatedAt ? `<div class="upd">آخر تحديث للبيانات: ${esc(p.updatedAt)}</div>` : ''}
   <div class="act"><a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink('أهلًا IMOO، عايز أعرف تفاصيل وأسعار مشروع ' + p.name + ' (' + p.nameEn + ') في ' + p.city + '.'))}"><svg class="i"><use href="#wa"/></svg>اسأل عنه</a>
   <a class="btn btn-o btn-sm" href="p/${esc(p.id)}/index.html">التفاصيل</a>
-  <label class="cmpchk"><input type="checkbox" data-id="${esc(p.id)}" ${cmp.has(p.id) ? 'checked' : ''}>ضيف للمقارنة</label></div></div></article>`;
+  ${p.soldOut ? '' : `<label class="cmpchk"><input type="checkbox" data-id="${esc(p.id)}" ${cmp.has(p.id) ? 'checked' : ''}>ضيف للمقارنة</label>`}</div></div></article>`;
 }
 $('#grid').addEventListener('change', e => {
   const c = e.target.closest('input[data-id]'); if (!c) return;
@@ -619,7 +622,7 @@ $('#cf').addEventListener('submit', async e => {
   if (!sample) { addMsg('a', 'سؤال مهم! خليني أوصّلك بمستشار من فريقنا على واتساب يرد عليك بالتفصيل.'); $('#chatoff').classList.remove('hide'); return; }
   hist.push({ role: 'user', content: t });
   const d = addMsg('a', '…');
-  const sys = `${ADVISOR_RULES}\nالمشاريع المتاحة عندنا:\n${P.map(projectBrief).join('\n')}\nرد في 90 كلمة بالكتير. لو العميل باين إنه جاد، اقترح عليه يسيب رقمه في فورم "كلّموني" أو يكلمنا واتساب.`;
+  const sys = `${ADVISOR_RULES}\nالمشاريع المتاحة عندنا:\n${LIVE.map(projectBrief).join('\n')}\nرد في 90 كلمة بالكتير. لو العميل باين إنه جاد، اقترح عليه يسيب رقمه في فورم "كلّموني" أو يكلمنا واتساب.`;
   const msgs = [{ role: 'user', content: sys + '\n\nأول سؤال من العميل: ' + hist[0].content }, ...hist.slice(1)];
   try {
     const r = await sample(msgs.length > 1 ? msgs : msgs[0].content, { modelTier: 'quick', cache: false, onText: ({ text }) => { d.textContent = text; $('#msgs').scrollTop = 1e6; } });

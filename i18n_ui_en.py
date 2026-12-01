@@ -1,6 +1,7 @@
 # ترجمة واجهة الموقع للإنجليزي — build.py بيستخدمها عشان يعمل en/index.html
 # لو ضفتي كلام عربي جديد في template.html لازم تضيفي ترجمته هنا (build.py هيطبع تحذير)
 UI = {
+    'سولد أوت': 'Sold out',
 "شقق وفيلات ومحلات ومكاتب وعيادات للبيع بالتقسيط في مصر": "Apartments, Villas, Shops, Offices & Clinics for Sale in Installments in Egypt",
 "عقارات للبيع بالتقسيط في التجمع الخامس والشيخ زايد و6 أكتوبر والعاصمة الإدارية والساحل الشمالي: شقق وفيلات وشاليهات، محلات تجارية ومكاتب إدارية وعيادات. مستشار ذكي يرشّحلك الأنسب لميزانيتك، ومقدم يبدأ من 0%.": "Properties for sale in installments in New Cairo, Sheikh Zayed, 6th of October, the New Capital and the North Coast: apartments, villas, chalets, shops, offices and clinics. An AI advisor matches you to the best fit for your budget, with down payments from 0%.",
 "شقق للبيع بالتقسيط, شقق للبيع في التجمع الخامس, فيلات للبيع في الشيخ زايد, كمبوندات الشيخ زايد, كمبوندات التجمع الخامس, محلات للبيع بالتقسيط, مكاتب إدارية للبيع, عيادات للبيع, وحدات طبية للبيع, شاليهات للبيع في الساحل الشمالي, شقق للبيع في العاصمة الإدارية, عقارات للبيع في 6 أكتوبر, حدائق أكتوبر, العين السخنة, مقدم 0%, تقسيط 10 سنوات, استلام فوري": "apartments for sale in installments Egypt, apartments for sale New Cairo, villas for sale Sheikh Zayed, Sheikh Zayed compounds, New Cairo compounds, shops for sale Egypt, offices for sale New Capital, clinics for sale, chalets for sale North Coast, New Capital apartments, 6th of October properties, Hadayek October, Ain Sokhna, 0% down payment, 10 years installments, ready to move",
