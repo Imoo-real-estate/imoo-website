@@ -2,25 +2,31 @@
 # بيشتغل على GitHub Actions (عشان يقدر ينزّل صور المطورين): python3 social/render_photo.py <project-id> [image-index] [size: post|story]
 import json, os, sys, html, datetime, base64, urllib.request, mimetypes
 d = os.path.dirname(os.path.abspath(__file__)); root = os.path.dirname(d)
-pid = sys.argv[1]; idx = int(sys.argv[2]) if len(sys.argv) > 2 else 0
+pid = sys.argv[1]; arg = sys.argv[2] if len(sys.argv) > 2 else 'carousel'
 P = {p['id']: p for p in json.load(open(os.path.join(root, 'projects.json'), encoding='utf-8'))}
 C = json.load(open(os.path.join(root, 'config.json'), encoding='utf-8'))
 p = P[pid]; e = html.escape
 imgs = [u for u in p.get('images', []) if u.startswith('https://')]
 if not imgs: sys.exit('no images for ' + pid)
-tried = imgs[idx:] + imgs[:idx]
-data = mime = None
-for u in tried:
+def fetch(u):
     try:
         r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0', 'Referer': u.split('/')[0] + '//' + u.split('/')[2] + '/'}), timeout=30)
         data = r.read(); mime = r.headers.get_content_type() or ''
         if not mime.startswith('image/'): mime = mimetypes.guess_type(u.split('?')[0])[0] or ''
         print('got', u, r.status, len(data), mime)
         if len(data) > 15000 and (mime.startswith('image/') or data[:3] in (b'\xff\xd8\xff', b'\x89PN', b'RIF')):
-            mime = mime if mime.startswith('image/') else 'image/jpeg'; break
+            return data, (mime if mime.startswith('image/') else 'image/jpeg')
     except Exception as ex: print('skip', u, ex)
-    data = None
-if not data: sys.exit('could not download any image for ' + pid)
+    return None, None
+# carousel = أول 5 صور بالترتيب (ماستر بلان، منظر عام، واجهات، خدمات، داخلي) ؛ أو أرقام محددة "0,3,5"
+want = list(range(len(imgs))) if arg == 'carousel' else [int(x) for x in arg.split(',') if x.strip().isdigit()]
+slides = []
+for k in want:
+    if k >= len(imgs): continue
+    dt, mm = fetch(imgs[k])
+    if dt: slides.append((dt, mm))
+    if len(slides) == 5: break
+if not slides: sys.exit('could not download any image for ' + pid)
 brand = p.get('brandName') or p.get('nameEn') or p['name']
 latin = not any('\u0600' <= ch <= '\u06FF' for ch in brand)
 plogo = ''
@@ -64,14 +70,16 @@ doc = '''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><s
 <img class="logo" src="data:image/svg+xml;base64,%s">
 %s<div class="bot"><span class="nm %s">%s</span><span class="pill"><svg viewBox="0 0 24 24">%s</svg><b>%s</b></span></div>
 </body></html>''' % (font('tajawal-arabic-800-normal.woff2'), font('tajawal-latin-800-normal.woff2'), font('montserrat-latin-700-normal.woff2'),
-    W, H, mime, base64.b64encode(data).decode(), logo, plogo, 'lat' if latin else 'ar', e(brand), wa.replace('#0F2340', '#D8C3A5'), e(phone))
-tmp = os.path.join(d, '_post.html'); open(tmp, 'w', encoding='utf-8').write(doc)
+    W, H, '@@MIME@@', '@@B64@@', logo, plogo, 'lat' if latin else 'ar', e(brand), wa.replace('#0F2340', '#D8C3A5'), e(phone))
+tmp = os.path.join(d, '_post.html')
 os.makedirs(os.path.join(d, 'posts'), exist_ok=True)
-out = os.path.join(d, 'posts', '%s-%s.jpg' % (datetime.date.today().isoformat(), pid))
 from playwright.sync_api import sync_playwright
 with sync_playwright() as pw:
     b = pw.chromium.launch(); pg = b.new_page(viewport={'width': W, 'height': H})
-    pg.goto('file://' + tmp); pg.wait_for_timeout(800); pg.screenshot(path=out, type='jpeg', quality=90); b.close()
+    for n, (dt, mm) in enumerate(slides, 1):
+        open(tmp, 'w', encoding='utf-8').write(doc.replace('@@MIME@@', mm).replace('@@B64@@', base64.b64encode(dt).decode()))
+        out = os.path.join(d, 'posts', '%s-%s-%d.jpg' % (datetime.date.today().isoformat(), pid, n))
+        pg.goto('file://' + tmp); pg.wait_for_timeout(800); pg.screenshot(path=out, type='jpeg', quality=90)
+        print(out); print(C['SITE_URL'].rstrip('/') + '/social/posts/' + os.path.basename(out))
+    b.close()
 os.remove(tmp)
-print(out)
-print(C['SITE_URL'].rstrip('/') + '/social/posts/' + os.path.basename(out))

@@ -7,7 +7,7 @@ on:
         required: true
       image:
         description: image index
-        default: "0"
+        default: "carousel"
   push:
     paths: ["social/queue.txt"]
 permissions:
@@ -25,10 +25,14 @@ jobs:
           if [ -n "${{ github.event.inputs.project }}" ]; then
             python3 social/render_photo.py "${{ github.event.inputs.project }}" "${{ github.event.inputs.image }}"
           else
-            while read -r id idx; do [ -n "$id" ] && python3 social/render_photo.py "$id" "${idx:-0}" || true; done < social/queue.txt
+            while read -r id idx; do
+              [ -z "$id" ] && continue
+              if [ "$idx" = "sheet" ]; then python3 social/contact.py "$id" || true
+              else python3 social/render_photo.py "$id" "${idx:-carousel}" || true; fi
+            done < social/queue.txt
           fi
       - name: commit
         run: |
           git config user.name "imoo-bot"; git config user.email "actions@users.noreply.github.com"
-          git add social/posts && git commit -m "صورة بوست: ${{ github.event.inputs.project }}$(cat social/queue.txt 2>/dev/null | tr '\n' ' ')" || exit 0
+          git add social/posts social/sheets 2>/dev/null; git add social/posts; git commit -m "صورة بوست: ${{ github.event.inputs.project }}$(cat social/queue.txt 2>/dev/null | tr '\n' ' ')" || exit 0
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
