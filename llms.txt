@@ -75,7 +75,7 @@
 - [هايد بارك سيجنتشر Hyde Park Signature October](https://imoo-real-estate.github.io/imoo-website/p/hyde-park-signature/): شقق وفيلات في 6 أكتوبر
 - [جرين 6 Green 6](https://imoo-real-estate.github.io/imoo-website/p/green-6/): شقق في 6 أكتوبر
 - [كمبوند ذات That Compound](https://imoo-real-estate.github.io/imoo-website/p/that-hadayek/): شقق في حدائق أكتوبر
-- [روك إيدن Rock Eden](https://imoo-real-estate.github.io/imoo-website/p/rock-eden/): شقق في حدائق أكتوبر
+- [روك إيدن Rock Eden](https://imoo-real-estate.github.io/imoo-website/p/rock-eden/): شقق وفيلات في حدائق أكتوبر
 - [ڤيدا ريزيدنس Vida Residence](https://imoo-real-estate.github.io/imoo-website/p/vida-residence/): شقق في حدائق أكتوبر
 - [سيفن ريزيدنس Seven Residence](https://imoo-real-estate.github.io/imoo-website/p/seven-residence/): شقق في حدائق أكتوبر
 - [ويسترا Westra](https://imoo-real-estate.github.io/imoo-website/p/westra/): شقق في حدائق أكتوبر
@@ -101,6 +101,9 @@
 - [كيو هيلز Q Hills](https://imoo-real-estate.github.io/imoo-website/p/q-hills/): شقق وفيلات في زايد الجديدة
 - [ليڤلز بيزنس تاور Levels Business Tower](https://imoo-real-estate.github.io/imoo-website/p/levels-business-tower/): محلات ومكاتب وعيادات في العاصمة الإدارية
 - [سيتاليا Citalia](https://imoo-real-estate.github.io/imoo-website/p/citalia-new-obour/): شقق في العبور الجديدة
+- [بيجينينجز زايد الجديدة Beginnings New Zayed](https://imoo-real-estate.github.io/imoo-website/p/beginnings-new-zayed/): شقق في زايد الجديدة
+- [ليفين الشروق Livyn El Shorouk](https://imoo-real-estate.github.io/imoo-website/p/livyn-shorouk/): شقق في الشروق / هليوبوليس الجديدة
+- [صافية رأس الحكمة Safia Ras El Hekma](https://imoo-real-estate.github.io/imoo-website/p/safia-ras-el-hekma/): شاليهات وفيلات في الساحل الشمالي
 
 ## المطورين
 - [الأماكن للتطوير العقاري Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/d/al-amaken-developments/)
@@ -117,13 +120,15 @@
 - [الأشراف للتطوير العقاري Al Ashraaf Developments](https://imoo-real-estate.github.io/imoo-website/d/al-ashraaf-developments/)
 - [تراث للتطوير العقاري Turath Developments](https://imoo-real-estate.github.io/imoo-website/d/turath-developments/)
 - [كيان Kayan Developments](https://imoo-real-estate.github.io/imoo-website/d/kayan-developments/)
+- [ريفلكت للتطوير العقاري Reflect Developments](https://imoo-real-estate.github.io/imoo-website/d/reflect-developments/)
 - [مدينة مصر Madinet Masr](https://imoo-real-estate.github.io/imoo-website/d/madinet-masr/)
-- [سيفيا للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-45f2ed39/)
-- [ديماند للتطوير ](https://imoo-real-estate.github.io/imoo-website/d/dev-7fba1964/)
+- [سيفيليا للتطوير العقاري Civilia Developments](https://imoo-real-estate.github.io/imoo-website/d/civilia-developments/)
+- [ديماند للتطوير Demand Developments](https://imoo-real-estate.github.io/imoo-website/d/demand-developments/)
 - [أركان بالم Arkan Palm Development](https://imoo-real-estate.github.io/imoo-website/d/arkan-palm-development/)
 - [ريل مارك للتطوير Real Mark Developments](https://imoo-real-estate.github.io/imoo-website/d/real-mark-developments/)
 - [ندرة للتطوير Nudra Developments](https://imoo-real-estate.github.io/imoo-website/d/nudra-developments/)
 - [تاج مصر Taj Misr Developments](https://imoo-real-estate.github.io/imoo-website/d/taj-misr-developments/)
+- [إيجي تاورز للتطوير العقاري EG Towers Developments](https://imoo-real-estate.github.io/imoo-website/d/eg-towers/)
 - [المراسم Al Marasem Development](https://imoo-real-estate.github.io/imoo-website/d/al-marasem-development/)
 - [إيفرست للتطوير Everest View Developments](https://imoo-real-estate.github.io/imoo-website/d/everest-view-developments/)
 - [لافيستا La Vista Developments](https://imoo-real-estate.github.io/imoo-website/d/la-vista-developments/)
@@ -147,16 +152,21 @@
 - [دبي للتطوير العقاري Dubai Development](https://imoo-real-estate.github.io/imoo-website/d/dubai-development/)
 - [مباني إدريس Mabany Edris](https://imoo-real-estate.github.io/imoo-website/d/mabany-edris/)
 - [فويا Voya Development](https://imoo-real-estate.github.io/imoo-website/d/voya-development/)
+- [روك للتطوير العقاري Rock Developments](https://imoo-real-estate.github.io/imoo-website/d/rock-developments/)
+- [كيان للتطوير العقاري Kayan Real Estate Development](https://imoo-real-estate.github.io/imoo-website/d/kayan-real-estate/)
 - [حربي جروب Harby Group](https://imoo-real-estate.github.io/imoo-website/d/harby-group/)
 - [كاستوريا للتطوير العقاري Kastoria Developments](https://imoo-real-estate.github.io/imoo-website/d/kastoria-developments/)
 - [إيرا للتطوير العقاري ERA Developments](https://imoo-real-estate.github.io/imoo-website/d/era-developments/)
 - [زهور للتطوير Zhour Developments](https://imoo-real-estate.github.io/imoo-website/d/zhour-developments/)
+- [كود للتطوير العقاري Code Development](https://imoo-real-estate.github.io/imoo-website/d/code-development/)
+- [بيبول آند بليسز People & Places Developments](https://imoo-real-estate.github.io/imoo-website/d/people-and-places/)
 - [بايونيرز للتطوير العقاري PRE Developments (Pioneers Real Estate)](https://imoo-real-estate.github.io/imoo-website/d/pre-developments-pioneers-real-estate/)
 - [التعمير والإسكان العقارية Housing & Development Properties (HDP)](https://imoo-real-estate.github.io/imoo-website/d/hdp/)
 - [الريماس للتعمير Al Remas Developments](https://imoo-real-estate.github.io/imoo-website/d/al-remas-developments/)
-- [روك للتطوير العقاري Rock Developments](https://imoo-real-estate.github.io/imoo-website/d/rock-developments/)
-- [كيان للتطوير العقاري Kayan Real Estate Development](https://imoo-real-estate.github.io/imoo-website/d/kayan-real-estate/)
 - [إيجيبشن ديفيلوبرز Egyptian Developers](https://imoo-real-estate.github.io/imoo-website/d/egyptian-developers/)
 - [كيو للتطوير العقاري Q Developments](https://imoo-real-estate.github.io/imoo-website/d/q-developments/)
 - [أوربن لينز للتطوير العقاري Urbnlanes Development](https://imoo-real-estate.github.io/imoo-website/d/urbnlanes-development/)
 - [ڤاليرو للتطوير العقاري Valero Developments](https://imoo-real-estate.github.io/imoo-website/d/valero-developments/)
+- [تي بي كيه للتطوير TBK Developments](https://imoo-real-estate.github.io/imoo-website/d/tbk-developments/)
+- [نخيل للتطوير Nakheel Developments](https://imoo-real-estate.github.io/imoo-website/d/nakheel-developments/)
+- [إل كازار للتطوير IL Cazar Developments](https://imoo-real-estate.github.io/imoo-website/d/il-cazar-developments/)
