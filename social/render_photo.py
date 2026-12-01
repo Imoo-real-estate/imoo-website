@@ -56,9 +56,9 @@ wa = '<path fill="#0F2340" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.4
 doc = '''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{font-family:T;font-weight:800;src:%s}@font-face{font-family:T;font-weight:800;src:%s;unicode-range:U+0000-00FF}
 @font-face{font-family:M;font-weight:700;src:%s}
-*{box-sizing:border-box;margin:0}body{width:%dpx;height:%dpx;overflow:hidden;position:relative;background:#0F2340}
+*{box-sizing:border-box;margin:0}html,body{overflow:hidden}body{width:%dpx;height:%dpx;overflow:hidden;position:relative;background:#0F2340}
 .ph{position:absolute;inset:0;background:url(data:%s;base64,%s) center/cover no-repeat}
-.fit{position:absolute;left:30px;right:30px;top:50%%;transform:translateY(-50%%);width:calc(100%% - 60px);max-height:900px;object-fit:contain;box-shadow:0 10px 40px #0009}
+.fit{position:absolute;left:30px;top:50%%;transform:translateY(-50%%);width:1020px;max-height:900px;object-fit:contain;box-shadow:0 10px 40px #0009}
 .shade{position:absolute;inset:0;background:linear-gradient(to bottom,#0F2340aa 0,#0F234000 25%%,#0F234000 68%%,#0F2340d9 100%%)}
 .frame{position:absolute;inset:0;border:30px solid #0F2340;pointer-events:none}.frame:after{content:"";position:absolute;inset:10px;border:2px solid #D8C3A5;border-radius:6px}
 .logo{position:absolute;top:66px;right:66px;height:104px;filter:drop-shadow(0 3px 10px #0008)}
@@ -80,7 +80,15 @@ with sync_playwright() as pw:
     for n, (dt, mm, fit) in enumerate(slides, 1):
         src = 'data:%s;base64,%s' % (mm, base64.b64encode(dt).decode())
         dd = doc.replace('@@MIME@@', mm).replace('@@B64@@', base64.b64encode(dt).decode())
-        if fit: dd = dd.replace('<div class="ph"></div>', '<div class="ph" style="filter:blur(28px) brightness(.55);transform:scale(1.15)"></div><img class="fit" src="%s">' % src)
+        if fit:
+            try:
+                from PIL import Image, ImageChops; import io
+                im = Image.open(io.BytesIO(dt)).convert('RGB'); bg = Image.new('RGB', im.size, (0, 0, 0))
+                bb = ImageChops.difference(im, bg).convert('L').point(lambda v: 255 if v > 18 else 0).getbbox()
+                if bb: im = im.crop(bb)
+                bf = io.BytesIO(); im.save(bf, 'JPEG', quality=92); src = 'data:image/jpeg;base64,' + base64.b64encode(bf.getvalue()).decode(); print('fit trimmed', im.size)
+            except Exception as ex: print('fit trim skip', ex)
+        if fit: dd = dd.replace('<div class="ph"></div>', '<div class="ph" style="inset:-60px;filter:blur(28px) brightness(.55)"></div><img class="fit" src="%s">' % src)
         open(tmp, 'w', encoding='utf-8').write(dd)
         out = os.path.join(d, 'posts', '%s-%s-%d.jpg' % (datetime.date.today().isoformat(), pid, n))
         pg.goto('file://' + tmp); pg.wait_for_timeout(800); pg.screenshot(path=out, type='jpeg', quality=90)
