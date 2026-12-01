@@ -1,0 +1,34 @@
+name: post-image
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: project id
+        required: true
+      image:
+        description: image index
+        default: "0"
+  push:
+    paths: ["social/queue.txt"]
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - name: render
+        run: |
+          if [ -n "${{ github.event.inputs.project }}" ]; then
+            python3 social/render_photo.py "${{ github.event.inputs.project }}" "${{ github.event.inputs.image }}"
+          else
+            while read -r id idx; do [ -n "$id" ] && python3 social/render_photo.py "$id" "${idx:-0}" || true; done < social/queue.txt
+          fi
+      - name: commit
+        run: |
+          git config user.name "imoo-bot"; git config user.email "actions@users.noreply.github.com"
+          git add social/posts && git commit -m "صورة بوست: ${{ github.event.inputs.project }}$(cat social/queue.txt 2>/dev/null | tr '\n' ' ')" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
