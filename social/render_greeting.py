@@ -97,7 +97,7 @@ T = {
                   art=lambda: confetti(120, ['#E76F51', '#2A9D8F', '#E9C46A', '#F4A261', '#264653', '#D8C3A5']) + lantern(170, 250, 1, '#C9A227', '#FFF1C1') + lantern(910, 230, .9, '#2A9D8F', '#D9F2EE')),
  'eid-adha':  dict(bg='linear-gradient(180deg,#0F3B3A 0%,#155E5A 100%)', ink='#F1D18A', sub='#F5F1EA', font='ruqaa', logo='white',
                   art=lambda: stars(50, '#F1D18A', 0, 600) + lantern(180, 240, 1, '#F1D18A', '#FFF1C1') + lantern(900, 200, .85, '#F1D18A', '#FFF1C1') + crescent(540, 200, 70, '#F1D18A', '#103f3d') + mosque(1350, '#F1D18A', .12)),
- 'arafat':    dict(bg='linear-gradient(180deg,#F9D29D 0%,#F6B17A 45%,#E98C5A 100%)', ink='#4a2511', sub='#4a2511', font='ruqaa', logo='navy',
+ 'arafat':    dict(bg='linear-gradient(180deg,#F9D29D 0%,#F6B17A 45%,#E98C5A 100%)', ink='#4a2511', sub='#4a2511', font='ruqaa', logo='white', ftc='#FFE9B8',
                   art=lambda: '<circle cx="540" cy="430" r="160" fill="#FFE9B8" opacity=".9"/>' + mountains(1180, '#B5643A', '#8B4A2A')),
  'hijri-new-year': dict(bg='linear-gradient(180deg,#081428 0%,#173a5e 100%)', ink='#F1D18A', sub='#F5F1EA', font='ruqaa', logo='white',
                   art=lambda: stars(90, '#FFE8A3', 0, 900) + crescent(540, 300, 140, '#F1D18A', '#0c1d37') + mosque(1350, '#F1D18A', .14)),
@@ -133,7 +133,7 @@ svg{{position:absolute;inset:0}}
 h1{{font-family:{ff};font-weight:400;font-size:{fsize}px;color:{th['ink']};line-height:1.35}}
 p{{font-size:42px;color:{th['sub']};margin-top:22px;line-height:1.6}}
 .ft{{position:absolute;bottom:60px;left:70px;right:70px;display:flex;align-items:center;justify-content:space-between;direction:ltr}}
-.ft img{{height:74px}}.ft b{{font-family:M;font-size:34px;color:{th['ink']};opacity:.9}}
+.ft img{{height:74px}}.ft b{{font-family:M;font-size:34px;color:{th.get('ftc', th['ink'])};opacity:.9}}
 </style></head><body><svg viewBox="0 0 {W} {H}" width="{W}" height="{H}">{th['art']()}</svg>
 <div class="c">{big}<h1>{e(S['title'])}</h1><p>{e(S['sub'])}</p></div>
 <div class="ft"><img src="data:image/svg+xml;base64,{logo}"><b>{e(phone)}</b></div></body></html>'''
