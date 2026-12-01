@@ -1,1 +1,15 @@
-
+greet new-year
+greet police-day
+greet ramadan
+greet eid-fitr
+greet mothers-day
+greet sinai
+greet labour-day
+greet sham-el-nessim
+greet arafat
+greet eid-adha
+greet hijri-new-year
+greet june-30
+greet july-23
+greet mawlid
+greet october-6

@@ -213,9 +213,32 @@ p{{font-size:42px;color:{th['sub']};margin-top:22px;line-height:1.6}}
 </style></head><body><svg viewBox="0 0 {W} {H}" width="{W}" height="{H}">{th['art']()}</svg>
 <div class="c">{big}<h1>{e(S['title'])}</h1><p>{e(S['sub'])}</p></div>
 <div class="ft"><img src="data:image/svg+xml;base64,{logo}"><b>{e(phone)}</b></div></body></html>'''
+photo = None
+if S.get('photo') and '--no-photo' not in sys.argv:
+    import urllib.request
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(S['photo'], headers={'User-Agent': 'Mozilla/5.0'}), timeout=40); pd = r.read()
+        if len(pd) > 20000: photo = 'data:image/jpeg;base64,' + base64.b64encode(pd).decode(); print('photo ok', len(pd))
+    except Exception as ex: print('photo skip', ex)
+if photo:
+    wl = b64(os.path.join(root, 'assets', 'IMOO-horizontal-white-transparent.svg'))
+    doc = f'''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>
+@font-face{{font-family:{ff};src:{font(ffile)}}}@font-face{{font-family:T;font-weight:500;src:{font('tajawal-arabic-500-normal.woff2')}}}@font-face{{font-family:M;font-weight:700;src:{font('montserrat-latin-700-normal.woff2')}}}
+*{{margin:0;box-sizing:border-box}}html,body{{overflow:hidden}}body{{width:{W}px;height:{H}px;position:relative;background:#000 url({photo}) center/cover no-repeat;font-family:T}}
+.sh{{position:absolute;inset:0;background:linear-gradient(to bottom,#0008 0,#0000 22%,#0000 45%,#000c 78%,#000e 100%)}}
+.c{{position:absolute;left:70px;right:70px;bottom:190px;text-align:center}}
+.big{{font-family:M;font-size:150px;color:#fff;letter-spacing:6px;line-height:1;margin-bottom:6px;text-shadow:0 4px 30px #000a}}
+h1{{font-family:{ff};font-weight:400;font-size:{fsize}px;color:#fff;line-height:1.3;text-shadow:0 4px 24px #000a}}
+p{{font-size:40px;color:#F5F1EA;margin-top:16px;line-height:1.6;text-shadow:0 2px 12px #000a}}
+.ft{{position:absolute;bottom:60px;left:70px;right:70px;display:flex;align-items:center;justify-content:space-between;direction:ltr}}
+.ft img{{height:70px}}.ft b{{font-family:M;font-size:34px;color:#D8C3A5}}
+.bar{{position:absolute;top:70px;left:50%;transform:translateX(-50%);width:120px;height:4px;background:#D8C3A5;border-radius:2px}}
+</style></head><body><div class="sh"></div><div class="bar"></div>
+<div class="c">{big}<h1>{e(S['title'])}</h1><p>{e(S['sub'])}</p></div>
+<div class="ft"><img src="data:image/svg+xml;base64,{wl}"><b>{e(phone)}</b></div></body></html>'''
 tmp = os.path.join(d, '_greet_%s.html' % key); open(tmp, 'w', encoding='utf-8').write(doc)
 os.makedirs(os.path.join(d, 'posts'), exist_ok=True)
-out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(d, 'posts', '%s-greet-%s.jpg' % (datetime.date.today().isoformat(), key))
+out = sys.argv[2] if len(sys.argv) > 2 and sys.argv[2].endswith(".jpg") else os.path.join(d, 'posts', '%s-greet-%s.jpg' % (datetime.date.today().isoformat(), key))
 from playwright.sync_api import sync_playwright
 with sync_playwright() as pw:
     b = pw.chromium.launch(); pg = b.new_page(viewport={'width': W, 'height': H})
