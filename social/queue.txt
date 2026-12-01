@@ -1,2 +1,1 @@
-greet new-year
-greet eid-fitr
+
