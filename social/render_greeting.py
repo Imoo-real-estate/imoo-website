@@ -89,46 +89,122 @@ def mosque(y, color, op=.25):
             f'<rect x="886" y="{y - 330}" width="44" height="330"/><path d="M882 {y - 330} L908 {y - 400} L934 {y - 330} Z"/>'
             f'<rect x="0" y="{y}" width="{W}" height="{H - y}"/></g>')
 
+
+def star8(cx, cy, r, color, sw=3, fill='none'):
+    pts = []
+    for i in range(16):
+        a = math.pi * i / 8 - math.pi / 2; rr = r if i % 2 == 0 else r * .72
+        pts.append('%.1f,%.1f' % (cx + math.cos(a) * rr, cy + math.sin(a) * rr))
+    return f'<polygon points="{" ".join(pts)}" fill="{fill}" stroke="{color}" stroke-width="{sw}"/>'
+
+def islamic_pattern(color, op=.18, step=120):
+    return f'<g opacity="{op}">' + ''.join(star8(x, y, 46, color, 3) for y in range(0, H + step, step) for x in range(0, W + step, step)) + '</g>'
+
+def sheep(x, y, s=1):
+    wool = ''.join(f'<circle cx="{cx}" cy="{cy}" r="34" fill="#FFFFFF"/>' for cx, cy in [(-60, 0), (-20, -24), (24, -24), (62, 0), (30, 22), (-24, 22), (0, 0)])
+    return (f'<g transform="translate({x},{y}) scale({s})"><rect x="-50" y="30" width="14" height="60" rx="6" fill="#3b2f2f"/><rect x="34" y="30" width="14" height="60" rx="6" fill="#3b2f2f"/>'
+            f'{wool}<ellipse cx="92" cy="-6" rx="30" ry="24" fill="#3b2f2f"/><ellipse cx="106" cy="-30" rx="12" ry="7" fill="#3b2f2f" transform="rotate(-30 106 -30)"/><circle cx="100" cy="-10" r="4" fill="#fff"/></g>')
+
+def balloon(x, y, c, s=1):
+    return (f'<g transform="translate({x},{y}) scale({s})"><path d="M0 70 Q 12 140 -6 220" stroke="#8a7a5a" stroke-width="2" fill="none"/>'
+            f'<ellipse cx="0" cy="0" rx="52" ry="66" fill="{c}"/><path d="M-6 64 L6 64 L0 76 Z" fill="{c}"/><ellipse cx="-18" cy="-24" rx="10" ry="18" fill="#fff" opacity=".35"/></g>')
+
+def kahk(x, y, r):
+    dots = ''.join(f'<circle cx="{x + math.cos(a) * r * .55:.0f}" cy="{y + math.sin(a) * r * .55:.0f}" r="{r * .08:.1f}" fill="#E8D8B8"/>' for a in [i * math.pi / 4 for i in range(8)])
+    return f'<circle cx="{x}" cy="{y}" r="{r}" fill="#F3E6CC" stroke="#E0CBA3" stroke-width="3"/>{dots}<circle cx="{x}" cy="{y}" r="{r * .18:.0f}" fill="#E8D8B8"/>'
+
+def arch(color, op=1):
+    return (f'<path d="M150 {H} L150 520 Q 150 170 540 120 Q 930 170 930 520 L930 {H}" fill="none" stroke="{color}" stroke-width="10" opacity="{op}"/>'
+            f'<path d="M190 {H} L190 530 Q 190 215 540 165 Q 890 215 890 530 L890 {H}" fill="none" stroke="{color}" stroke-width="3" opacity="{op * .7}"/>')
+
+def mandala(cx, cy, r, color):
+    out = [f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{color}" stroke-width="3"/>', f'<circle cx="{cx}" cy="{cy}" r="{r * .8:.0f}" fill="none" stroke="{color}" stroke-width="2"/>']
+    for i in range(24):
+        a = 2 * math.pi * i / 24
+        out.append(f'<ellipse cx="{cx + math.cos(a) * r * .9:.0f}" cy="{cy + math.sin(a) * r * .9:.0f}" rx="{r * .1:.0f}" ry="{r * .05:.0f}" fill="{color}" transform="rotate({math.degrees(a):.0f} {cx + math.cos(a) * r * .9:.0f} {cy + math.sin(a) * r * .9:.0f})"/>')
+    for i in range(12):
+        a = 2 * math.pi * i / 12
+        out.append(f'<circle cx="{cx + math.cos(a) * r * .65:.0f}" cy="{cy + math.sin(a) * r * .65:.0f}" r="{r * .12:.0f}" fill="none" stroke="{color}" stroke-width="2"/>')
+    return f'<g opacity=".7">{"".join(out)}{star8(cx, cy, r * .45, color, 3)}</g>'
+
+def shield(cx, cy, s, c1, c2):
+    return (f'<g transform="translate({cx},{cy}) scale({s})"><path d="M0 -150 L120 -105 L110 40 Q 90 120 0 165 Q -90 120 -110 40 L-120 -105 Z" fill="{c1}" stroke="{c2}" stroke-width="10"/>'
+            f'<path d="M0 -70 L20 -18 L76 -18 L31 14 L48 68 L0 36 L-48 68 L-31 14 L-76 -18 L-20 -18 Z" fill="{c2}"/></g>')
+
+def laurel(cx, cy, r, color):
+    out = []
+    for side in (-1, 1):
+        for i in range(11):
+            a = math.radians(110 + i * 13)
+            x, y = cx + side * math.cos(a) * -r, cy + math.sin(a) * r
+            rot = (math.degrees(a) + 90) * side
+            out.append(f'<ellipse cx="{x:.0f}" cy="{y:.0f}" rx="16" ry="38" fill="{color}" transform="rotate({rot:.0f} {x:.0f} {y:.0f})"/>')
+    return ''.join(out)
+
+def sunburst(cx, cy, colors, rays=36):
+    out = []
+    for i in range(rays):
+        a1, a2 = 2 * math.pi * i / rays, 2 * math.pi * (i + .5) / rays
+        out.append(f'<path d="M{cx} {cy} L{cx + math.cos(a1) * 1600:.0f} {cy + math.sin(a1) * 1600:.0f} L{cx + math.cos(a2) * 1600:.0f} {cy + math.sin(a2) * 1600:.0f} Z" fill="{colors[i % len(colors)]}"/>')
+    return ''.join(out)
+
+def flagpole(x, y, s=1):
+    return (f'<g transform="translate({x},{y}) scale({s})"><rect x="-4" y="-260" width="8" height="260" fill="#555"/>'
+            f'<path d="M4 -258 Q 60 -270 120 -250 Q 180 -232 230 -248 L230 -218 Q 180 -202 120 -220 Q 60 -238 4 -228 Z" fill="#CE1126"/>'
+            f'<path d="M4 -228 Q 60 -238 120 -220 Q 180 -202 230 -218 L230 -188 Q 180 -172 120 -190 Q 60 -208 4 -198 Z" fill="#fff"/>'
+            f'<path d="M4 -198 Q 60 -208 120 -190 Q 180 -172 230 -188 L230 -158 Q 180 -142 120 -160 Q 60 -178 4 -168 Z" fill="#000"/>'
+            f'<circle cx="118" cy="-204" r="7" fill="#C09300"/></g>')
+
+def gear(cx, cy, r, color):
+    teeth = ''.join(f'<rect x="{cx - 14}" y="{cy - r - 22}" width="28" height="40" fill="{color}" transform="rotate({i * 30} {cx} {cy})"/>' for i in range(12))
+    return f'<g opacity=".25">{teeth}<circle cx="{cx}" cy="{cy}" r="{r}" fill="{color}"/><circle cx="{cx}" cy="{cy}" r="{r * .45:.0f}" fill="#C41E33"/></g>'
+
 # ---------- ثيمات المناسبات ----------
 T = {
+ 'new-year':  dict(bg='radial-gradient(ellipse at 50% 35%,#1d2f55 0%,#0b1529 75%)', ink='#F1D18A', sub='#F5F1EA', font='ruqaa', logo='white', big='2027', top=520,
+                  art=lambda: fireworks(220, 260, 140, '#F1D18A') + fireworks(860, 200, 110, '#E76F51') + fireworks(760, 470, 80, '#8EC5FF') + fireworks(300, 560, 70, '#F4A261') + confetti(70, ['#F1D18A', '#D8C3A5', '#ffffff'], 0, 1350)),
+ 'police-day': dict(bg='linear-gradient(180deg,#0A2A6B 0%,#06173D 100%)', ink='#FFFFFF', sub='#D6E2FF', font='kufi', logo='white', top=640,
+                  art=lambda: '<circle cx="540" cy="360" r="230" fill="#1E4BA8" opacity=".35"/>' + shield(540, 360, 1.2, '#123B8C', '#E9C46A') + '<rect x="0" y="1150" width="1080" height="10" fill="#CE1126"/><rect x="0" y="1160" width="1080" height="10" fill="#fff"/><rect x="0" y="1170" width="1080" height="10" fill="#000"/>'),
  'ramadan':   dict(bg='linear-gradient(180deg,#0b1a33 0%,#12345a 60%,#1d4e6b 100%)', ink='#F1D18A', sub='#F5F1EA', font='ruqaa', logo='white',
                   art=lambda: stars(70, '#FFE8A3', 0, 760) + crescent(820, 230, 110, '#F1D18A', '#0f2440') + lantern(200, 260, 1.1) + lantern(330, 150, .8) + lantern(900, 520, .7, rope=300) + mosque(1350, '#F1D18A', .12)),
- 'eid-fitr':  dict(bg='linear-gradient(180deg,#FFF6E5 0%,#FDE8C8 100%)', ink='#0F2340', sub='#7a5a2e', font='ruqaa', logo='navy',
-                  art=lambda: confetti(120, ['#E76F51', '#2A9D8F', '#E9C46A', '#F4A261', '#264653', '#D8C3A5']) + lantern(170, 250, 1, '#C9A227', '#FFF1C1') + lantern(910, 230, .9, '#2A9D8F', '#D9F2EE')),
- 'eid-adha':  dict(bg='linear-gradient(180deg,#0F3B3A 0%,#155E5A 100%)', ink='#F1D18A', sub='#F5F1EA', font='ruqaa', logo='white',
-                  art=lambda: stars(50, '#F1D18A', 0, 600) + lantern(180, 240, 1, '#F1D18A', '#FFF1C1') + lantern(900, 200, .85, '#F1D18A', '#FFF1C1') + crescent(540, 200, 70, '#F1D18A', '#103f3d') + mosque(1350, '#F1D18A', .12)),
- 'arafat':    dict(bg='linear-gradient(180deg,#F9D29D 0%,#F6B17A 45%,#E98C5A 100%)', ink='#4a2511', sub='#4a2511', font='ruqaa', logo='white', ftc='#FFE9B8',
-                  art=lambda: '<circle cx="540" cy="430" r="160" fill="#FFE9B8" opacity=".9"/>' + mountains(1180, '#B5643A', '#8B4A2A')),
- 'hijri-new-year': dict(bg='linear-gradient(180deg,#081428 0%,#173a5e 100%)', ink='#F1D18A', sub='#F5F1EA', font='ruqaa', logo='white',
-                  art=lambda: stars(90, '#FFE8A3', 0, 900) + crescent(540, 300, 140, '#F1D18A', '#0c1d37') + mosque(1350, '#F1D18A', .14)),
- 'mawlid':    dict(bg='linear-gradient(180deg,#FBF7EF 0%,#F1E8D6 100%)', ink='#1F6F5C', sub='#6b5a3a', font='ruqaa', logo='navy',
-                  art=lambda: lantern(220, 240, 1, '#C9A227', '#FFF1C1') + lantern(540, 160, .8, '#1F6F5C', '#D9F2EE') + lantern(860, 240, 1, '#C9A227', '#FFF1C1') + mosque(1350, '#1F6F5C', .10)),
  'mothers-day': dict(bg='linear-gradient(180deg,#FDE2E4 0%,#FAD0D6 100%)', ink='#8E2C48', sub='#8E2C48', font='ruqaa', logo='navy',
                   art=lambda: ''.join(flower(rnd.randint(60, 1020), rnd.choice([rnd.randint(60, 380), rnd.randint(1000, 1180)]), rnd.uniform(.8, 1.6), rnd.choice(['#F28FA6', '#E5677F', '#FFFFFF', '#F7B2C2'])) for _ in range(16))),
- 'new-year':  dict(bg='radial-gradient(ellipse at 50% 35%,#1d2f55 0%,#0b1529 75%)', ink='#F1D18A', sub='#F5F1EA', font='ruqaa', logo='white', big='2027',
-                  art=lambda: fireworks(220, 260, 140, '#F1D18A') + fireworks(860, 200, 110, '#E76F51') + fireworks(760, 470, 80, '#8EC5FF') + fireworks(300, 560, 70, '#F4A261') + confetti(70, ['#F1D18A', '#D8C3A5', '#ffffff'], 0, 1350)),
+ 'eid-fitr':  dict(bg='linear-gradient(180deg,#FFF6E5 0%,#FDE8C8 100%)', ink='#0F2340', sub='#7a5a2e', font='ruqaa', logo='navy', top=470,
+                  art=lambda: balloon(170, 210, '#E76F51') + balloon(300, 150, '#2A9D8F', .85) + balloon(800, 170, '#E9C46A') + balloon(920, 250, '#264653', .8) + confetti(60, ['#E76F51', '#2A9D8F', '#E9C46A'], 0, 450)
+                      + '<ellipse cx="540" cy="1080" rx="360" ry="70" fill="#E9D8B4"/><ellipse cx="540" cy="1060" rx="330" ry="56" fill="#F7EEDB"/>' + ''.join(kahk(x, y, r) for x, y, r in [(400, 1030, 62), (540, 1010, 70), (680, 1030, 62), (470, 1060, 54), (610, 1060, 54)])),
+ 'sinai':     dict(bg='linear-gradient(180deg,#FFE3B0 0%,#F7C98B 100%)', ink='#5a3410', sub='#5a3410', font='kufi', logo='navy', top=420,
+                  art=lambda: '<circle cx="820" cy="230" r="90" fill="#FFF3D6"/>' + mountains(1350, '#D9A066', '#B9783F') + flagpole(500, 990, 1.1)),
+ 'labour-day': dict(bg='linear-gradient(180deg,#D7263D 0%,#B5172B 100%)', ink='#FFFFFF', sub='#FFE8E8', font='kufi', logo='white',
+                  art=lambda: gear(540, 330, 170, '#ffffff') + helmet(540, 330, 1.3)),
  'sham-el-nessim': dict(bg='linear-gradient(180deg,#E8F6EF 0%,#CDEBD8 100%)', ink='#1F6F3F', sub='#2f5a3d', font='messiri', logo='navy',
                   art=lambda: ''.join(egg(x, 1120 + rnd.randint(-30, 30), rnd.uniform(1, 1.4), c1, c2) for x, c1, c2 in [(160, '#F4A261', '#E76F51'), (360, '#8EC5FF', '#3A86FF'), (560, '#F7B2C2', '#E5677F'), (760, '#B9E769', '#2A9D8F'), (940, '#FFD166', '#F4A261')]) + ''.join(flower(rnd.randint(60, 1020), rnd.randint(60, 300), rnd.uniform(.7, 1.2), rnd.choice(['#FFD166', '#F7B2C2', '#ffffff'])) for _ in range(10))),
- 'labour-day': dict(bg='linear-gradient(180deg,#D7263D 0%,#B5172B 100%)', ink='#FFFFFF', sub='#FFE8E8', font='kufi', logo='white',
-                  art=lambda: helmet(540, 330, 1.3)),
+ 'arafat':    dict(bg='linear-gradient(180deg,#F9D29D 0%,#F6B17A 45%,#E98C5A 100%)', ink='#4a2511', sub='#4a2511', font='ruqaa', logo='white', ftc='#FFE9B8', top=640,
+                  art=lambda: '<circle cx="540" cy="430" r="160" fill="#FFE9B8" opacity=".9"/>' + mountains(1180, '#B5643A', '#8B4A2A')),
+ 'eid-adha':  dict(bg='linear-gradient(180deg,#0F3B3A 0%,#155E5A 100%)', ink='#F1D18A', sub='#F5F1EA', font='ruqaa', logo='white', top=380,
+                  art=lambda: islamic_pattern('#F1D18A', .14) + '<ellipse cx="540" cy="1140" rx="560" ry="140" fill="#2E7D4F"/>' + sheep(380, 1010, 1.2) + sheep(720, 1040, .95)),
+ 'hijri-new-year': dict(bg='linear-gradient(180deg,#081428 0%,#173a5e 100%)', ink='#F1D18A', sub='#F5F1EA', font='ruqaa', logo='white', top=640,
+                  art=lambda: stars(60, '#FFE8A3', 0, 1300) + arch('#F1D18A', .8) + crescent(540, 380, 120, '#F1D18A', '#0d1f3a')),
+ 'june-30':   dict(bg='#FFFFFF', ink='#111111', sub='#222222', font='kufi', logo='navy', top=560, panel=True,
+                  art=lambda: sunburst(540, 640, ['#CE1126', '#FFFFFF', '#111111'], 48) + '<rect x="0" y="1220" width="1080" height="130" fill="#fff"/>'),
+ 'july-23':   dict(bg='linear-gradient(180deg,#7A1020 0%,#4A0812 100%)', ink='#F1D18A', sub='#F5E6C8', font='kufi', logo='white', top=700, big='23',
+                  art=lambda: laurel(540, 380, 230, '#C9A227') + '<text x="540" y="455" text-anchor="middle" font-family="M" font-size="230" fill="#F1D18A">23</text>'),
+ 'mawlid':    dict(bg='linear-gradient(180deg,#FBF7EF 0%,#F1E8D6 100%)', ink='#1F6F5C', sub='#6b5a3a', font='ruqaa', logo='navy', top=640,
+                  art=lambda: mandala(540, 330, 230, '#C9A227') + mandala(540, 330, 150, '#1F6F5C') + '<path d="M0 1180 Q 540 1080 1080 1180 L1080 1350 L0 1350 Z" fill="#1F6F5C" opacity=".12"/>'),
+ 'october-6': dict(bg='linear-gradient(180deg,#BFE3F5 0%,#E8F4FA 55%,#E7CF9E 55%,#D9B77A 100%)', ink='#1b2a3a', sub='#1b2a3a', font='kufi', logo='navy', top=170, big='1973',
+                  art=lambda: '<path d="M0 742 Q 135 722 270 742 T 540 742 T 810 742 T 1080 742 L1080 860 L0 860 Z" fill="#2F7FB5"/><path d="M0 790 Q 135 770 270 790 T 540 790 T 810 790 T 1080 790" stroke="#BFE3F5" stroke-width="5" fill="none"/>' + flagpole(620, 1060, 1.5)),
 }
-for k in ('police-day', 'sinai', 'june-30', 'july-23', 'october-6'):
-    T[k] = dict(bg='linear-gradient(180deg,#FFFFFF 0%,#F4F4F4 100%)', ink='#111111', sub='#333333', font='kufi', logo='navy',
-                art=(lambda kk: (lambda: flag_wave(90, 330) + (mountains(1350, '#E9D3B0', '#D9BC8C') if kk == 'sinai' else '')))(k))
 th = T[key]
 fonts = {'ruqaa': ('R', 'aref-ruqaa-arabic-700-normal.woff2', 128), 'kufi': ('K', 'reem-kufi-arabic-700-normal.woff2', 112), 'messiri': ('E', 'el-messiri-arabic-700-normal.woff2', 112)}
 ff, ffile, fsize = fonts[th['font']]
 logo = b64(os.path.join(root, 'assets', 'IMOO-horizontal-%s-transparent.svg' % th['logo']))
 phone = '0' + C['WHATSAPP'][2:] if C['WHATSAPP'].startswith('20') else C['WHATSAPP']
-big = ('<div class="big">%s</div>' % th['big']) if th.get('big') else ''
-top = 560 if key not in ('police-day', 'sinai', 'june-30', 'july-23', 'october-6', 'labour-day') else 600
-if key == 'arafat': top = 640
-if key == 'new-year': top = 520
+big = ('<div class="big">%s</div>' % th['big']) if th.get('big') and key != 'july-23' else ''
+top = th.get('top', 600 if key == 'labour-day' else 560)
 doc = f'''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{{font-family:{ff};src:{font(ffile)}}}@font-face{{font-family:T;font-weight:500;src:{font('tajawal-arabic-500-normal.woff2')}}}@font-face{{font-family:M;font-weight:700;src:{font('montserrat-latin-700-normal.woff2')}}}
 *{{margin:0;box-sizing:border-box}}html,body{{overflow:hidden}}body{{width:{W}px;height:{H}px;position:relative;background:{th['bg']};font-family:T}}
 svg{{position:absolute;inset:0}}
-.c{{position:absolute;left:70px;right:70px;top:{top}px;text-align:center}}
+.c{{position:absolute;left:70px;right:70px;top:{top}px;text-align:center;{'background:#fffffff2;border-radius:28px;padding:40px 20px;box-shadow:0 10px 40px #0003' if th.get('panel') else ''}}}
 .big{{font-family:M;font-size:190px;color:{th['ink']};letter-spacing:6px;line-height:1;margin-bottom:10px;text-shadow:0 4px 30px #0006}}
 h1{{font-family:{ff};font-weight:400;font-size:{fsize}px;color:{th['ink']};line-height:1.35}}
 p{{font-size:42px;color:{th['sub']};margin-top:22px;line-height:1.6}}
