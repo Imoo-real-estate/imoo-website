@@ -13,8 +13,11 @@ data = mime = None
 for u in tried:
     try:
         r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0', 'Referer': u.split('/')[0] + '//' + u.split('/')[2] + '/'}), timeout=30)
-        data = r.read(); mime = r.headers.get_content_type() or mimetypes.guess_type(u)[0] or 'image/jpeg'
-        if len(data) > 20000 and mime.startswith('image/'): break
+        data = r.read(); mime = r.headers.get_content_type() or ''
+        if not mime.startswith('image/'): mime = mimetypes.guess_type(u.split('?')[0])[0] or ''
+        print('got', u, r.status, len(data), mime)
+        if len(data) > 15000 and (mime.startswith('image/') or data[:3] in (b'\xff\xd8\xff', b'\x89PN', b'RIF')):
+            mime = mime if mime.startswith('image/') else 'image/jpeg'; break
     except Exception as ex: print('skip', u, ex)
     data = None
 if not data: sys.exit('could not download any image for ' + pid)
