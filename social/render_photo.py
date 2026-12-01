@@ -28,6 +28,9 @@ if p.get('projectLogo', '').startswith('https://'):
     try:
         lr = urllib.request.urlopen(urllib.request.Request(p['projectLogo'], headers={'User-Agent': 'Mozilla/5.0'}), timeout=30)
         lm = lr.headers.get_content_type() or 'image/png'; ld = lr.read()
+        if not lm.startswith('image/'):
+            lm = 'image/svg+xml' if ld.lstrip()[:5] in (b'<svg ', b'<?xml') else 'image/png' if ld[:4] == b'\x89PNG' else 'image/jpeg' if ld[:2] == b'\xff\xd8' else 'image/webp' if ld[8:12] == b'WEBP' else lm
+        print('logo', lr.status, len(ld), lm)
         if lm.startswith('image/') and len(ld) > 500:
             plogo = '<img class="plogo" src="data:%s;base64,%s">' % (lm, base64.b64encode(ld).decode())
     except Exception as ex: print('logo skip', ex)
@@ -45,7 +48,7 @@ doc = '''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><s
 .shade{position:absolute;inset:0;background:linear-gradient(to bottom,#0F2340aa 0,#0F234000 25%%,#0F234000 68%%,#0F2340d9 100%%)}
 .frame{position:absolute;inset:0;border:30px solid #0F2340;pointer-events:none}.frame:after{content:"";position:absolute;inset:10px;border:2px solid #D8C3A5;border-radius:6px}
 .logo{position:absolute;top:66px;right:66px;height:104px;filter:drop-shadow(0 3px 10px #0008)}
-.plogo{position:absolute;top:62px;left:66px;max-height:120px;max-width:300px;object-fit:contain;filter:drop-shadow(0 3px 10px #0008)}
+.plogo{position:absolute;top:60px;left:62px;width:300px;height:120px;object-fit:contain;object-position:left center;padding:14px 22px;box-sizing:border-box;background:#0F2340b3;border:2px solid #D8C3A5;border-radius:18px}
 .bot{position:absolute;left:66px;right:66px;bottom:66px;display:flex;align-items:flex-end;justify-content:space-between;gap:20px}
 .nm{font-size:52px;font-weight:800;color:#fff;text-shadow:0 2px 14px #000a;line-height:1.1;max-width:560px}.nm.lat{font-family:M;font-weight:700}.nm.ar{font-family:T}
 .pill{display:flex;align-items:center;gap:14px;background:#0F2340e6;border:2px solid #D8C3A5;border-radius:999px;padding:14px 30px 14px 24px;direction:ltr}
