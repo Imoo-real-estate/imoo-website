@@ -104,6 +104,10 @@
 - [Beginnings New Zayed](https://imoo-real-estate.github.io/imoo-website/en/p/beginnings-new-zayed/): apartments in New Zayed
 - [Livyn El Shorouk](https://imoo-real-estate.github.io/imoo-website/en/p/livyn-shorouk/): apartments in El Shorouk / New Heliopolis
 - [Safia Ras El Hekma](https://imoo-real-estate.github.io/imoo-website/en/p/safia-ras-el-hekma/): chalets & villas in North Coast
+- [VX Golden Square](https://imoo-real-estate.github.io/imoo-website/en/p/vx-golden-square/): shops, offices & clinics in New Cairo
+- [ZAHA Residence](https://imoo-real-estate.github.io/imoo-website/en/p/zaha-residence/): apartments in 6th of October
+- [Youd El Bahr](https://imoo-real-estate.github.io/imoo-website/en/p/youd-el-bahr/): chalets & villas in North Coast
+- [Cityzen](https://imoo-real-estate.github.io/imoo-website/en/p/cityzen-mostakbal-city/): apartments & villas in Mostakbal City
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -170,3 +174,7 @@
 - [TBK Developments](https://imoo-real-estate.github.io/imoo-website/en/d/tbk-developments/)
 - [Nakheel Developments](https://imoo-real-estate.github.io/imoo-website/en/d/nakheel-developments/)
 - [IL Cazar Developments](https://imoo-real-estate.github.io/imoo-website/en/d/il-cazar-developments/)
+- [Mercon Developments](https://imoo-real-estate.github.io/imoo-website/en/d/mercon-developments/)
+- [AlWaheed Developments](https://imoo-real-estate.github.io/imoo-website/en/d/alwaheed-developments/)
+- [Al Ahly Sabbour Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-ahly-sabbour-developments/)
+- [Al Qamzi Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-qamzi-developments/)
