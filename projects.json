@@ -2175,15 +2175,15 @@
 "brandName": "IL BOSCO City",
 "soldOut": false,
 "images": [
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe408b964e945007177.jpg",
 "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe406adef2270966612.jpg",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe4086d705763982184.jpg",
 "https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe407812d8907102669.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe40893eb9761812198.jpeg",
 "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe407af175292935275.jpg",
 "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe407e0964705490256.jpg",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe4081b22a586140580.jpg",
-"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe40845ddd020873562.jpg",
-"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe4086d705763982184.jpg",
-"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe40893eb9761812198.jpeg",
-"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe408b964e945007177.jpg"
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe40845ddd020873562.jpg"
 ]
 },
 {
@@ -8542,16 +8542,16 @@
 "brandName": "FioRI",
 "soldOut": false,
 "images": [
+"https://zhour.net/wp-content/uploads/2026/10/Golden-Hour-Courtyard-with-Fountains-and-Families-1024x576.png",
 "https://zhour.net/wp-content/uploads/2026/10/fiori-render-4-1024x576.png",
 "https://zhour.net/wp-content/uploads/2026/10/Fiori-Render-22-768x1024.png",
-"https://zhour.net/wp-content/uploads/2026/10/Golden-Hour-Courtyard-with-Fountains-and-Families-1024x576.png",
 "https://zhour.net/wp-content/uploads/2026/09/Landscape-1024x1024.png",
 "https://zhour.net/wp-content/uploads/2026/09/usp-1-1-1024x1024.png",
 "https://zhour.net/wp-content/uploads/2026/09/usp-1-2-1024x1024.png",
 "https://zhour.net/wp-content/uploads/2026/09/usp-1-3-1024x1024.png",
-"https://zhour.net/wp-content/uploads/2026/09/padel-683x1024.png",
 "https://zhour.net/wp-content/uploads/2026/09/seats-683x1024.png",
-"https://zhour.net/wp-content/uploads/2026/09/gym-768x1024.png"
+"https://zhour.net/wp-content/uploads/2026/09/gym-768x1024.png",
+"https://zhour.net/wp-content/uploads/2026/09/padel-683x1024.png"
 ]
 },
 {
@@ -11338,13 +11338,13 @@
 "عمارات واطية أرضي + 4 على 19.5 فدان"
 ],
 "images": [
-"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2604/69e3ce33c2e37291738063.jpg",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2604/69e3ce3475c96035562893.jpg",
 "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2604/69e3ce34a1e91337644759.jpg",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2604/69e3ce33c2e37291738063.jpg",
 "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2604/69f35e9e28c00469284737.png",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2604/69f35ec5a7ac8173037012.png",
 "https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2604/69f35eb042683264687094.png",
-"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2604/69f35eb824de5682946735.png",
-"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2604/69f35ec5a7ac8173037012.png"
+"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2604/69f35eb824de5682946735.png"
 ],
 "sources": [
 {
@@ -12228,11 +12228,7 @@
 "https://egyprop.com/wp-content/uploads/2026/01/high-2026-01-14T094426.095.webp",
 "https://egyprop.com/wp-content/uploads/2026/01/high-2026-01-14T094423.464.webp",
 "https://egyprop.com/wp-content/uploads/2026/01/high-2026-01-14T094417.519.webp",
-"https://egyprop.com/wp-content/uploads/2026/01/high-2026-01-14T094414.539.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/11363/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/11364/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/11365/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/11366/default.webp"
+"https://egyprop.com/wp-content/uploads/2026/01/high-2026-01-14T094414.539.webp"
 ],
 "sources": [
 {
@@ -12362,13 +12358,7 @@
 ],
 "mapQuery": "HOM Zaya Developments October Gardens",
 "launchDate": "2025-12",
-"images": [
-"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220648/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220631/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220704/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220719/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220605/high.webp"
-],
+"images": [],
 "sources": [
 {
 "url": "https://www.nawy.com/compound/1944-hom",
@@ -12521,16 +12511,7 @@
 ],
 "mapQuery": "Vie Collective Middle Ring Road New Cairo",
 "launchDate": "2026-04",
-"images": [
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121244/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121117/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121436/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121307/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121338/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121458/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20124226/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20124043/high.webp"
-],
+"images": [],
 "sources": [
 {
 "url": "https://www.nawy.com/compound/2098-vie-collective",
@@ -12659,16 +12640,7 @@
 ],
 "mapQuery": "Sadaf New Plan North Coast Km 68",
 "launchDate": "2026-07",
-"images": [
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165048/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165313/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165254/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165111/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165219/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165428/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165352/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165237/high.webp"
-],
+"images": [],
 "sources": [
 {
 "url": "https://www.nawy.com/compound/2348-sadaf",
