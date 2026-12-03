@@ -41,7 +41,7 @@
 - [West Mark Mall](https://imoo-real-estate.github.io/imoo-website/en/p/west-mark-mall/): clinics in Sheikh Zayed
 - [Pace Mall](https://imoo-real-estate.github.io/imoo-website/en/p/pace-mall/): shops, offices & clinics in Sheikh Zayed
 - [De Joya New Zayed](https://imoo-real-estate.github.io/imoo-website/en/p/dejoya-new-zayed/): apartments & villas in New Zayed
-- [Sokoon](https://imoo-real-estate.github.io/imoo-website/en/p/sokoon-new-zayed/): apartments in New Zayed
+- [Sokoon](https://imoo-real-estate.github.io/imoo-website/en/p/sokoon-new-zayed/): apartments & villas in New Zayed
 - [Galleria Mall](https://imoo-real-estate.github.io/imoo-website/en/p/galleria-mall/): shops, offices & clinics in New Cairo
 - [E Square](https://imoo-real-estate.github.io/imoo-website/en/p/e-square/): shops, offices & clinics in New Cairo
 - [Vybe Mall](https://imoo-real-estate.github.io/imoo-website/en/p/vybe-mall/): shops, offices & clinics in New Cairo
@@ -55,8 +55,8 @@
 - [Bling Capital Center](https://imoo-real-estate.github.io/imoo-website/en/p/bling-capital-center/): shops, offices & clinics in New Capital
 - [Amaz Mall](https://imoo-real-estate.github.io/imoo-website/en/p/amaz-mall/): shops, offices & clinics in New Capital
 - [Cubes Mall](https://imoo-real-estate.github.io/imoo-website/en/p/cubes-mall/): shops, offices & clinics in New Capital
-- [Pyramids Mall](https://imoo-real-estate.github.io/imoo-website/en/p/pyramids-mall-capital/): retail shops in New Capital
-- [Glita Mall](https://imoo-real-estate.github.io/imoo-website/en/p/glita-mall/): retail shops in New Capital
+- [Pyramids Mall](https://imoo-real-estate.github.io/imoo-website/en/p/pyramids-mall-capital/): shops, offices & clinics in New Capital
+- [Glitz Mall](https://imoo-real-estate.github.io/imoo-website/en/p/glita-mall/): retail shops in New Capital
 - [The Islands](https://imoo-real-estate.github.io/imoo-website/en/p/the-islands-capital/): apartments in New Capital
 - [Bleu Vert](https://imoo-real-estate.github.io/imoo-website/en/p/bleu-vert/): apartments in New Capital
 - [Midtown Condo](https://imoo-real-estate.github.io/imoo-website/en/p/midtown-condo/): apartments in New Capital
@@ -108,6 +108,10 @@
 - [ZAHA Residence](https://imoo-real-estate.github.io/imoo-website/en/p/zaha-residence/): apartments in 6th of October
 - [Youd El Bahr](https://imoo-real-estate.github.io/imoo-website/en/p/youd-el-bahr/): chalets & villas in North Coast
 - [Cityzen](https://imoo-real-estate.github.io/imoo-website/en/p/cityzen-mostakbal-city/): apartments & villas in Mostakbal City
+- [Blue Walk](https://imoo-real-estate.github.io/imoo-website/en/p/blue-walk-new-cairo/): shops, offices & clinics in New Cairo
+- [HOM](https://imoo-real-estate.github.io/imoo-website/en/p/hom-hadayek-october/): apartments in Hadayek October
+- [Vie Collective](https://imoo-real-estate.github.io/imoo-website/en/p/vie-collective-new-cairo/): apartments & villas in New Cairo
+- [Sadaf](https://imoo-real-estate.github.io/imoo-website/en/p/sadaf-north-coast/): chalets & villas in North Coast
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -127,29 +131,37 @@
 - [Reflect Developments](https://imoo-real-estate.github.io/imoo-website/en/d/reflect-developments/)
 - [Madinet Masr](https://imoo-real-estate.github.io/imoo-website/en/d/madinet-masr/)
 - [Civilia Developments](https://imoo-real-estate.github.io/imoo-website/en/d/civilia-developments/)
+- [AD Developments](https://imoo-real-estate.github.io/imoo-website/en/d/ad-developments/)
 - [Demand Developments](https://imoo-real-estate.github.io/imoo-website/en/d/demand-developments/)
 - [Arkan Palm Development](https://imoo-real-estate.github.io/imoo-website/en/d/arkan-palm-development/)
 - [Real Mark Developments](https://imoo-real-estate.github.io/imoo-website/en/d/real-mark-developments/)
 - [Nudra Developments](https://imoo-real-estate.github.io/imoo-website/en/d/nudra-developments/)
 - [Taj Misr Developments](https://imoo-real-estate.github.io/imoo-website/en/d/taj-misr-developments/)
+- [Arabia Holding](https://imoo-real-estate.github.io/imoo-website/en/d/arabia-holding/)
 - [EG Towers Developments](https://imoo-real-estate.github.io/imoo-website/en/d/eg-towers/)
+- [Slvr Communities](https://imoo-real-estate.github.io/imoo-website/en/d/slvr-communities/)
 - [Al Marasem Development](https://imoo-real-estate.github.io/imoo-website/en/d/al-marasem-development/)
 - [Everest View Developments](https://imoo-real-estate.github.io/imoo-website/en/d/everest-view-developments/)
 - [La Vista Developments](https://imoo-real-estate.github.io/imoo-website/en/d/la-vista-developments/)
 - [M Squared Developments](https://imoo-real-estate.github.io/imoo-website/en/d/m-squared-developments/)
 - [Mountain View](https://imoo-real-estate.github.io/imoo-website/en/d/mountain-view/)
+- [Olive Tree Development](https://imoo-real-estate.github.io/imoo-website/en/d/olive-tree-development/)
 - [Zeitoun Developments](https://imoo-real-estate.github.io/imoo-website/en/d/zeitoun-developments/)
 - [Brouq Developments](https://imoo-real-estate.github.io/imoo-website/en/d/brouq-developments/)
 - [Al Fath Group](https://imoo-real-estate.github.io/imoo-website/en/d/al-fath-group/)
 - [Magna Developments](https://imoo-real-estate.github.io/imoo-website/en/d/magna-developments/)
+- [Pyramids Developments](https://imoo-real-estate.github.io/imoo-website/en/d/pyramids-developments/)
+- [Rayn Developments](https://imoo-real-estate.github.io/imoo-website/en/d/rayn-developments/)
 - [EGYGAB Developments](https://imoo-real-estate.github.io/imoo-website/en/d/egygab-developments/)
 - [Saudi Egyptian Developers (SED)](https://imoo-real-estate.github.io/imoo-website/en/d/saudi-egyptian-developers/)
 - [Better Home](https://imoo-real-estate.github.io/imoo-website/en/d/better-home/)
 - [Safwa Urban Development (SUD)](https://imoo-real-estate.github.io/imoo-website/en/d/safwa-urban-development-sud/)
 - [Tatweer Misr](https://imoo-real-estate.github.io/imoo-website/en/d/tatweer-misr/)
+- [VALDA Developments](https://imoo-real-estate.github.io/imoo-website/en/d/valda-developments/)
 - [Hassan Allam Properties](https://imoo-real-estate.github.io/imoo-website/en/d/hassan-allam-properties/)
 - [IMKAN Misr](https://imoo-real-estate.github.io/imoo-website/en/d/imkan-misr/)
 - [STM Developments](https://imoo-real-estate.github.io/imoo-website/en/d/stm-developments/)
+- [AGEC Developments](https://imoo-real-estate.github.io/imoo-website/en/d/agec-developments/)
 - [West Way Developments](https://imoo-real-estate.github.io/imoo-website/en/d/west-way-developments/)
 - [EgyDev Developments](https://imoo-real-estate.github.io/imoo-website/en/d/egydev-developments/)
 - [R.O.I Development](https://imoo-real-estate.github.io/imoo-website/en/d/r-o-i-development/)
@@ -164,6 +176,7 @@
 - [Zhour Developments](https://imoo-real-estate.github.io/imoo-website/en/d/zhour-developments/)
 - [Code Development](https://imoo-real-estate.github.io/imoo-website/en/d/code-development/)
 - [People & Places Developments](https://imoo-real-estate.github.io/imoo-website/en/d/people-and-places/)
+- [Ibn Sina for Hotels and Tourist Villages](https://imoo-real-estate.github.io/imoo-website/en/d/ibn-sina/)
 - [PRE Developments (Pioneers Real Estate)](https://imoo-real-estate.github.io/imoo-website/en/d/pre-developments-pioneers-real-estate/)
 - [Housing & Development Properties (HDP)](https://imoo-real-estate.github.io/imoo-website/en/d/hdp/)
 - [Al Remas Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-remas-developments/)
@@ -178,3 +191,7 @@
 - [AlWaheed Developments](https://imoo-real-estate.github.io/imoo-website/en/d/alwaheed-developments/)
 - [Al Ahly Sabbour Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-ahly-sabbour-developments/)
 - [Al Qamzi Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-qamzi-developments/)
+- [SKY AD. Developments](https://imoo-real-estate.github.io/imoo-website/en/d/sky-ad-developments/)
+- [ZAYA Developments](https://imoo-real-estate.github.io/imoo-website/en/d/zaya-developments/)
+- [VIE Communities](https://imoo-real-estate.github.io/imoo-website/en/d/vie-communities/)
+- [New Plan Developments](https://imoo-real-estate.github.io/imoo-website/en/d/new-plan-developments/)
