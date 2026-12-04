@@ -2412,18 +2412,21 @@
 "ownership_en": "Freehold",
 "beds_en": "1 - 3",
 "images": [
-"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2102/602d57630b346676550514.jpg",
-"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2004/5e848a9c317f4009015076.jpg",
-"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2102/602d56d63a50b843454381.jpg",
-"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2102/602d56d66bb62202693826.jpg",
-"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2102/602d56d697ea3424648934.jpg",
-"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2102/602d56d6b80d7852011583.jpg",
-"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2102/602d56d6e50aa463857972.jpg",
 "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2102/602d5762794ab115292616.jpg",
+"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2102/602d56d697ea3424648934.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2102/602d56d6e50aa463857972.jpg",
 "https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2102/602d5762d07a4223178774.jpg",
+"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2004/5e848a9c317f4009015076.jpg",
+"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2102/602d56d66bb62202693826.jpg",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2102/602d5762ec184166764470.jpg",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2102/602d58793ec95273708017.jpg",
-"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2004/5e848a9cd3d9b242980715.jpg"
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2004/5e848a9cd3d9b242980715.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2102/602d56d63a50b843454381.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2102/602d57630b346676550514.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2102/602d56d6b80d7852011583.jpg"
+],
+"imageFit": [
+0
 ]
 },
 {
@@ -2678,12 +2681,11 @@
 "posted": false,
 "sample": false,
 "images": [
-"https://d3lfybzdo3x59a.cloudfront.net/website-assets/SS-north-coast1.png",
+"https://egyprop.com/wp-content/uploads/2025/03/Map-of-Silversands-North-Coast.webp",
 "https://d3lfybzdo3x59a.cloudfront.net/website-assets/WATG04_Silvertown_CGI01_03.jpg",
+"https://egyprop.com/wp-content/uploads/2025/03/Chalets-in-Silversands-Village.webp",
 "https://d3lfybzdo3x59a.cloudfront.net/website-assets/2B-Back-Dusk-m4-FINAL.jpg",
 "https://d3lfybzdo3x59a.cloudfront.net/website-assets/1B-back-Final-amends-m3.jpg",
-"https://egyprop.com/wp-content/uploads/2025/03/Map-of-Silversands-North-Coast.webp",
-"https://egyprop.com/wp-content/uploads/2025/03/Chalets-in-Silversands-Village.webp",
 "https://egyprop.com/wp-content/uploads/2025/03/3B-Villa-North-Coast.webp"
 ],
 "sources": [
@@ -2805,6 +2807,9 @@
 "1.2 km beach and lagoons",
 "Fully finished",
 "5% down payment over 6 years"
+],
+"imageFit": [
+0
 ]
 },
 {
@@ -2974,12 +2979,11 @@
 "brandName": "Hacienda Heneish",
 "soldOut": false,
 "images": [
-"https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/68993edd-6afe-400c-b19a-5277a1dc66fb/35%20400x520.jpg",
 "https://egyprop.com/wp-content/uploads/2025/04/%D9%87%D8%A7%D8%B3%D9%8A%D9%86%D8%AF%D8%A7-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%AD%D9%86%D9%8A%D8%B4.jpg",
-"https://egyprop.com/wp-content/uploads/2025/04/%D9%82%D8%B1%D9%8A%D8%A9-%D9%87%D8%A7%D8%B3%D9%8A%D9%86%D8%AF%D8%A7-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%AD%D9%86%D9%8A%D8%B4-.webp",
+"https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/68993edd-6afe-400c-b19a-5277a1dc66fb/35%20400x520.jpg",
+"https://egyprop.com/wp-content/uploads/2025/01/%D9%81%D9%84%D9%84-%D9%87%D8%A7%D8%B3%D9%8A%D9%86%D8%AF%D8%A7-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%AD%D9%86%D9%8A%D8%B4.jpg",
 "https://egyprop.com/wp-content/uploads/2025/04/Hacienda-Heneish-Sidi-Heneish45.webp",
-"https://egyprop.com/wp-content/uploads/2025/01/%D9%87%D8%A7%D8%B3%D9%8A%D9%86%D8%AF%D8%A7-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%AD%D9%86%D9%8A%D8%B4.jpeg",
-"https://egyprop.com/wp-content/uploads/2025/01/%D9%81%D9%84%D9%84-%D9%87%D8%A7%D8%B3%D9%8A%D9%86%D8%AF%D8%A7-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%AD%D9%86%D9%8A%D8%B4.jpg"
+"https://egyprop.com/wp-content/uploads/2025/04/%D9%82%D8%B1%D9%8A%D8%A9-%D9%87%D8%A7%D8%B3%D9%8A%D9%86%D8%AF%D8%A7-%D8%B3%D9%8A%D8%AF%D9%8A-%D8%AD%D9%86%D9%8A%D8%B4-.webp"
 ],
 "district_en": "Sidi Heneish - Km 247, North Coast Road",
 "landArea_en": "420 feddans",
@@ -10986,10 +10990,13 @@
 "brandName": "Talda",
 "soldOut": false,
 "images": [
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2311/654b8792306d7742704972.jpeg",
 "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2311/654b879084979378978571.png",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2311/654b8791654a1933293293.png",
-"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2311/654b8791d097e945631084.png",
-"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2311/654b8792306d7742704972.jpeg"
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2311/654b8791d097e945631084.png"
+],
+"imageFit": [
+0
 ]
 },
 {
@@ -13734,20 +13741,16 @@
 "mapQuery": "Town Center 2 Mall El Shorouk Gamal Abdel Nasser Axis",
 "launchDate": "2026-04",
 "images": [
-"https://images.bayut.eg/thumbnails/49372570-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/49372580-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/49372571-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/49372572-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49372573-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/49372574-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49372575-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/49372576-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/49372573-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/49372575-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/49372579-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/49372577-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/49372578-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49372579-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49372580-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/51684775-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/51684798-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/51684776-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/51684777-800x600.jpeg"
 ],
 "sources": [
