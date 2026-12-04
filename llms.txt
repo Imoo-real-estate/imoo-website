@@ -112,6 +112,10 @@
 - [HOM](https://imoo-real-estate.github.io/imoo-website/en/p/hom-hadayek-october/): apartments in Hadayek October
 - [Vie Collective](https://imoo-real-estate.github.io/imoo-website/en/p/vie-collective-new-cairo/): apartments & villas in New Cairo
 - [Sadaf](https://imoo-real-estate.github.io/imoo-website/en/p/sadaf-north-coast/): chalets & villas in North Coast
+- [Windora](https://imoo-real-estate.github.io/imoo-website/en/p/windora-ain-sokhna/): chalets & villas in Ain Sokhna
+- [Town Center 2](https://imoo-real-estate.github.io/imoo-website/en/p/town-center-2-shorouk/): shops, offices & clinics in El Shorouk / New Heliopolis
+- [Town Ten](https://imoo-real-estate.github.io/imoo-website/en/p/town-ten-obour/): apartments in New Obour
+- [Citra Residence](https://imoo-real-estate.github.io/imoo-website/en/p/citra-residence-new-zayed/): apartments & villas in New Zayed
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -195,3 +199,7 @@
 - [ZAYA Developments](https://imoo-real-estate.github.io/imoo-website/en/d/zaya-developments/)
 - [VIE Communities](https://imoo-real-estate.github.io/imoo-website/en/d/vie-communities/)
 - [New Plan Developments](https://imoo-real-estate.github.io/imoo-website/en/d/new-plan-developments/)
+- [Lasirena Group](https://imoo-real-estate.github.io/imoo-website/en/d/lasirena-group/)
+- [VRE Developments](https://imoo-real-estate.github.io/imoo-website/en/d/vre-developments/)
+- [Mazaya Developments](https://imoo-real-estate.github.io/imoo-website/en/d/mazaya-developments/)
+- [Wealth Holding](https://imoo-real-estate.github.io/imoo-website/en/d/wealth-holding/)
