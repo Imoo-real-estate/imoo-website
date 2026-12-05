@@ -116,6 +116,10 @@
 - [Town Center 2](https://imoo-real-estate.github.io/imoo-website/en/p/town-center-2-shorouk/): shops, offices & clinics in El Shorouk / New Heliopolis
 - [Town Ten](https://imoo-real-estate.github.io/imoo-website/en/p/town-ten-obour/): apartments in New Obour
 - [Citra Residence](https://imoo-real-estate.github.io/imoo-website/en/p/citra-residence-new-zayed/): apartments & villas in New Zayed
+- [The Hillage](https://imoo-real-estate.github.io/imoo-website/en/p/the-hillage-sheikh-zayed/): apartments & villas in Sheikh Zayed
+- [Layal Residence](https://imoo-real-estate.github.io/imoo-website/en/p/layal-residence-new-capital/): apartments in New Capital
+- [Prime Plaza Mall October](https://imoo-real-estate.github.io/imoo-website/en/p/prime-plaza-mall-october/): shops, offices & clinics in 6th of October
+- [Horya](https://imoo-real-estate.github.io/imoo-website/en/p/horya-north-coast/): chalets & villas in North Coast
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -203,3 +207,6 @@
 - [VRE Developments](https://imoo-real-estate.github.io/imoo-website/en/d/vre-developments/)
 - [Mazaya Developments](https://imoo-real-estate.github.io/imoo-website/en/d/mazaya-developments/)
 - [Wealth Holding](https://imoo-real-estate.github.io/imoo-website/en/d/wealth-holding/)
+- [New Event Developments](https://imoo-real-estate.github.io/imoo-website/en/d/new-event-developments/)
+- [Prime Hills Developments](https://imoo-real-estate.github.io/imoo-website/en/d/prime-hills-developments/)
+- [Reportage Egypt](https://imoo-real-estate.github.io/imoo-website/en/d/reportage-egypt/)
