@@ -12170,15 +12170,6 @@
 "images": [
 "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/master_plan/image/n2HpGp33HxOE6x3UgKMlryC8t0YtO6TO_Mw3XEYqYiY=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/ibW2TbPxjc_cLCf-DVeuaCQI8WyrpCfqxB_nYISNeq0=/big.webp"
-],
-"candidateImages": [
-"https://prod-images.nawy.com/processed/compound_image/image/10080/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/10081/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/10082/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/10083/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/10084/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/10085/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/10086/default.webp"
 ]
 },
 {
@@ -13760,14 +13751,7 @@
 ],
 "units": 400,
 "floors": "أرضي + 5",
-"floors_en": "Ground + 5",
-"candidateImages": [
-"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220605/high.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220631/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220648/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220704/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220719/default.webp"
-]
+"floors_en": "Ground + 5"
 },
 {
 "updatedAt": "2026-12-05",
@@ -13917,15 +13901,8 @@
 }
 ],
 "delivery": 2028,
-"candidateImages": [
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20124043/high.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121117/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121244/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121307/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121338/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121436/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20121458/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2098/gallery/Screenshot%202026-06-04%20124226/default.webp"
+"imageFit": [
+0
 ]
 },
 {
@@ -14059,16 +14036,6 @@
 "url": "https://www.dailynewsegypt.com/2026/09/20/new-plan-developments-targets-delivery-of-1700-units-in-2026/",
 "date": "2026-09-20"
 }
-],
-"candidateImages": [
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165237/high.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165048/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165111/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165219/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165254/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165313/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165352/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2348/gallery/Screenshot%202026-07-26%20165428/default.webp"
 ]
 },
 {
@@ -14746,16 +14713,6 @@
 "updatedAt": "2026-12-05",
 "posted": false,
 "sample": false,
-"candidateImages": [
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140326/high.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20135944/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20135928/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140400/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140343/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140508/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140432/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140416/default.webp"
-],
 "postedAt": null
 },
 {
@@ -14889,17 +14846,17 @@
 "launchDate": "2026-05",
 "soldOut": false,
 "images": [
-"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4b225dd599147019.jpg",
 "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c49b29d7221516630.jpg",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c48dbfda343235485.jpg",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c49e9745830691084.jpg",
-"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4a1171f547767451.jpg",
-"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4a33277884013895.jpg",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4a63ec6644398710.jpg",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4a33277884013895.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4a1171f547767451.jpg",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4b225dd599147019.jpg",
 "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4a8eaee143357015.jpg",
 "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4ab2503846320015.jpg",
 "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4ad9610859134417.jpg",
-"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4b01f12870993190.jpg",
-"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c48dbfda343235485.jpg"
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2606/6a404c4b01f12870993190.jpg"
 ],
 "sources": [
 {
@@ -15037,21 +14994,18 @@
 "mapQuery": "Prime Plaza Mall Central Axis 6th of October Monorail station",
 "launchDate": "2026-06",
 "images": [
-"https://images.bayut.eg/thumbnails/44315238-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44315239-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/49945891-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/49945890-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/44315243-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/49945892-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/44315240-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/49945868-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/44315238-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/49945893-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/44315244-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/44315241-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/44315242-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44315243-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44315244-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44315245-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49945868-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49945890-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49945891-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49945892-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49945893-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49945894-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/49945895-800x600.jpeg"
+"https://images.bayut.eg/thumbnails/44315239-800x600.jpeg"
 ],
 "sources": [
 {
@@ -15191,21 +15145,6 @@
 ],
 "mapQuery": "Horya Reportage Sidi Heneish North Coast KM 246",
 "launchDate": "2026-05",
-"images": [
-"https://images.bayut.eg/thumbnails/44996134-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996135-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996136-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996137-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996138-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996139-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996140-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996141-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996142-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996143-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996144-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996145-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/44996146-800x600.jpeg"
-],
 "sources": [
 {
 "url": "https://amwalalghad.com/2ik6",
