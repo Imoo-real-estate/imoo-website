@@ -120,6 +120,10 @@
 - [Layal Residence](https://imoo-real-estate.github.io/imoo-website/en/p/layal-residence-new-capital/): apartments in New Capital
 - [Prime Plaza Mall October](https://imoo-real-estate.github.io/imoo-website/en/p/prime-plaza-mall-october/): shops, offices & clinics in 6th of October
 - [Horya](https://imoo-real-estate.github.io/imoo-website/en/p/horya-north-coast/): chalets & villas in North Coast
+- [Safa Medi Plex](https://imoo-real-estate.github.io/imoo-website/en/p/safa-medi-plex-new-cairo/): clinics in New Cairo
+- [Hacienda Ras El Hekma](https://imoo-real-estate.github.io/imoo-website/en/p/hacienda-ras-el-hekma/): chalets & villas in North Coast
+- [The Central Gate](https://imoo-real-estate.github.io/imoo-website/en/p/the-central-gate-hadayek-october/): apartments in Hadayek October
+- [Ranches](https://imoo-real-estate.github.io/imoo-website/en/p/ranches-new-zayed/): apartments & villas in New Zayed
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -210,3 +214,5 @@
 - [New Event Developments](https://imoo-real-estate.github.io/imoo-website/en/d/new-event-developments/)
 - [Prime Hills Developments](https://imoo-real-estate.github.io/imoo-website/en/d/prime-hills-developments/)
 - [Reportage Egypt](https://imoo-real-estate.github.io/imoo-website/en/d/reportage-egypt/)
+- [Marsoum Developments](https://imoo-real-estate.github.io/imoo-website/en/d/marsoum-developments/)
+- [Dorra Group](https://imoo-real-estate.github.io/imoo-website/en/d/dorra-group/)

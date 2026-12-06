@@ -89,7 +89,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-03",
+"updatedAt": "2026-12-06",
 "brandName": "Genista",
 "soldOut": false,
 "images": [
@@ -120,7 +120,8 @@
 "Close to Al Ahly Club and Hyper One",
 "Fully serviced compound",
 "Compact units from 51 m²"
-]
+],
+"launchDate": "2024-06"
 },
 {
 "id": "riza",
@@ -509,9 +510,13 @@
 {
 "url": "https://www.bayut.eg/en/giza/apartments-for-sale-in-sheikh-zayed-ori/",
 "date": "2026-12-02"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/aloula-group/ori",
+"date": "2026-12-06"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "launchDate": "2025-10",
 "brandName": "Ori",
 "soldOut": false,
@@ -542,7 +547,11 @@
 "landArea_en": "5 feddans",
 "floors_en": "Ground + 6",
 "finishing_en": "Semi-finished",
-"beds_en": "Studio - 3"
+"beds_en": "Studio - 3",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/fee10dad-8c05-4847-8723-5d0247c8faa0/master_plan/image/LrIXsVClkcEbpsS26D1xrjdMGNgY_3lZq_egSX6F6Ys=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/fee10dad-8c05-4847-8723-5d0247c8faa0/gallery/image/Z1i-DSXekjQiu3oRvBqiFMrdTKJj_T2H8UVZAx6h18I=/big.webp"
+]
 },
 {
 "id": "laguna-mall",
@@ -1474,13 +1483,37 @@
 {
 "url": "https://www.nawy.com/compound/939-تلال-ايست",
 "date": "2026-12-02"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/6988192-projects-telal-east",
+"date": "2026-12-06"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/6988189-projects-telal-east",
+"date": "2026-12-06"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "launchDate": "2023-05",
 "brandName": "Telal East",
 "soldOut": false,
-"images": [],
+"images": [
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9afd0aaf662306534.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9ad4f186661425252.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9ad8af71821628368.jpg",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9adcaebd524875151.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9ae1de3c393940104.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9ae4aee0302228420.jpg",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9ae89852477279012.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9aeb1c04080295978.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9aeead8d340094584.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9af363db626967213.jpg",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9af6103d766434591.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9af955bf976835437.jpg",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9ac67a85092598248.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9b010263630714670.jpg",
+"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2309/6501a9b04f260701658483.jpg"
+],
 "about_en": "Telal East is one of Roya Developments' largest projects in New Cairo, on about 184 feddans between the Fifth Settlement and the New Capital. The whole concept is built around nature, with water features, waterfalls and green islands, and it offers apartments, townhouses and villas. Expected delivery is 2029.",
 "highlights_en": [
 "Installments up to 10 years",
@@ -1504,7 +1537,10 @@
 ],
 "district_en": "Fifth Settlement - between New Cairo and the New Capital",
 "landArea_en": "184 feddans",
-"beds_en": "1 - 4"
+"beds_en": "1 - 4",
+"videos": [
+"https://www.youtube.com/watch?v=H7_KuKwJCv8"
+]
 },
 {
 "id": "zed-west",
@@ -2718,6 +2754,10 @@
 {
 "url": "https://egyprop.com/en/property/silver-sands/",
 "date": "2026-12-04"
+},
+{
+"url": "https://invest-gate.me/?p=37982",
+"date": "2021-06-30"
 }
 ],
 "about": "سيلفر ساندز مشروع ساحلي من أورا على حوالي 506 فدان، بشاطئ أكتر من كيلو متر، وفيه فيلات وتاون وتوين هاوس وشاليهات وشقق، وفندق.",
@@ -2746,7 +2786,7 @@
 ],
 "landArea": "506 فدان",
 "district": "سيدي حنيش - الكيلو 247 طريق الساحل",
-"updatedAt": "2026-12-04",
+"updatedAt": "2026-12-06",
 "constructionStart": "2024",
 "ownership": "تمليك حر",
 "finishing": "متشطب بالكامل",
@@ -2816,7 +2856,8 @@
 ],
 "imageFit": [
 0
-]
+],
+"launchDate": "2021-07"
 },
 {
 "id": "hacienda-heneish",
@@ -3110,9 +3151,13 @@
 {
 "url": "https://www.nawy.com/blog/462-azha-ain-al-sokhna-madaar-development",
 "date": "2026-12-02"
+},
+{
+"url": "https://www.dailynewsegypt.com/?p=402038",
+"date": "2016-01-21"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "finishing": "متشطب بالكامل",
 "areaFrom": 68,
 "areaTo": 318,
@@ -3201,7 +3246,8 @@
 ],
 "district_en": "Ain Sokhna - Km 34",
 "landArea_en": "1.6 million m² (about 380 feddans)",
-"finishing_en": "Fully finished"
+"finishing_en": "Fully finished",
+"launchDate": "2016-01"
 },
 {
 "id": "egypt-mall-obour",
@@ -4692,9 +4738,13 @@
 {
 "url": "https://www.propertyfinder.eg/en/new-projects/taj-misr-development/dejoya",
 "date": "2026-12-05"
+},
+{
+"url": "https://www.zawya.com/en/projects/construction/taj-misr-developments-starts-enabling-works-for-dejoya-zayed-in-west-cairo-sgmwbafb",
+"date": "2026-12-06"
 }
 ],
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "district": "زايد الجديدة - طريق مصر إسكندرية الصحراوي (الكيلو 43)",
@@ -4702,25 +4752,34 @@
 "downPct": 5,
 "years": 15,
 "delivery": 2030,
-"beds": "1 - 3",
+"beds": "1 - 5",
 "rooms": [
 1,
 2,
-3
+3,
+4,
+5
 ],
 "unitTypes": [
 {
 "type": "شقة",
 "beds": "1 - 3",
 "areaFrom": 74,
+"areaTo": 170,
 "priceFrom": 7.86
 },
 {
 "type": "فيلا",
-"areaFrom": 200
+"beds": "4 - 5",
+"areaFrom": 275,
+"areaTo": 505
 },
 {
-"type": "تاون هاوس"
+"type": "تاون هاوس",
+"beds": "4",
+"areaFrom": 275,
+"areaTo": 275,
+"priceFrom": 13
 },
 {
 "type": "توين هاوس"
@@ -4778,8 +4837,10 @@
 ],
 "district_en": "New Zayed - Cairo–Alex Desert Road (KM 43)",
 "landArea_en": "132 feddans",
-"beds_en": "1 - 3",
-"brandName": "DeJoya"
+"beds_en": "1 - 5",
+"brandName": "DeJoya",
+"units": 2845,
+"areaTo": 505
 },
 {
 "id": "sokoon-new-zayed",
@@ -6550,9 +6611,13 @@
 {
 "url": "https://aqarmap.com.eg/en/listing/7051500-projects-glitz-mall/",
 "date": "2026-06-18"
+},
+{
+"url": "https://amwalalghad.com/sh9c",
+"date": "2025-04-27"
 }
 ],
-"updatedAt": "2026-12-03",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "soldOut": false,
@@ -6620,7 +6685,8 @@
 "24/7 security and CCTV"
 ],
 "mapQuery": "Glitz Mall R3 New Administrative Capital",
-"brandName": "Glitz Mall"
+"brandName": "Glitz Mall",
+"launchDate": "2025-04"
 },
 {
 "id": "the-islands-capital",
@@ -6991,16 +7057,20 @@
 {
 "url": "https://www.nawy.com/compound/445-midtown-condo/Retail",
 "date": "2026-12-02"
+},
+{
+"url": "https://aqarmap.com.eg/ar/listing/7214460-projects-midtown-condo",
+"date": "2026-10-27"
 }
 ],
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "areaFrom": 120,
 "district": "العاصمة الإدارية - الحي السابع R7",
 "landArea": "60 فدان",
 "downPct": 10,
-"areaTo": 210,
+"areaTo": 250,
 "beds": "3 - 4",
 "rooms": [
 3,
@@ -7014,7 +7084,7 @@
 "type": "شقة",
 "beds": "3 - 4",
 "areaFrom": 120,
-"areaTo": 210
+"areaTo": 250
 }
 ],
 "about": "ميدتاون كوندو من بتر هوم في الحي السابع بالعاصمة الإدارية، على مساحة حوالي 60 فدان. المباني واخدة جزء صغير بس من الأرض والباقي لاندسكيب وبحيرات، وفيه شقق وبنتهاوس بمساحات واسعة وجزء منه اتسلم.",
@@ -7058,7 +7128,12 @@
 ],
 "district_en": "New Capital - R7 district",
 "landArea_en": "60 feddans",
-"beds_en": "3 - 4"
+"beds_en": "3 - 4",
+"years": 4,
+"floors": "أرضي + 7",
+"floors_en": "Ground + 7",
+"finishing": "نصف تشطيب",
+"finishing_en": "Semi-finished"
 },
 {
 "id": "2-capital-heights",
@@ -7104,9 +7179,13 @@
 {
 "url": "https://www.nawy.com/compound/998-capital-heights-2/property/81813-apartment-for-sale-in-capital-heights-2-with-21-bedrooms-in-new-capital-city-by-safwa-urban-developments-sud",
 "date": "2026-12-02"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/7336616-projects-capital-heights-2/",
+"date": "2026-10-13"
 }
 ],
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "downPct": 0,
@@ -7118,6 +7197,7 @@
 "unitTypes": [
 {
 "type": "شقة",
+"beds": "2 - 3",
 "areaFrom": 107,
 "areaTo": 216
 },
@@ -7188,7 +7268,13 @@
 ],
 "district_en": "New Capital - Investors District",
 "landArea_en": "57 feddans",
-"finishing_en": "Fully finished"
+"finishing_en": "Fully finished",
+"rooms": [
+2,
+3
+],
+"beds": "2 - 3",
+"beds_en": "2 - 3"
 },
 {
 "id": "bloomfields",
@@ -8015,9 +8101,17 @@
 {
 "url": "https://www.bayut.eg/en/property/details-503866302.html",
 "date": "2026-10-05"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/stm-developments/mayan-el-sherouk",
+"date": "2026-11-16"
+},
+{
+"url": "https://realestate.eg/en/5063814-mayan-el-shorouk",
+"date": "2026-12-06"
 }
 ],
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "downPct": 10,
@@ -8034,15 +8128,21 @@
 "unitTypes": [
 {
 "type": "شقة",
+"beds": "1",
+"areaFrom": 74,
+"areaTo": 74
+},
+{
+"type": "شقة",
 "beds": "2",
 "areaFrom": 93,
-"areaTo": 110
+"areaTo": 160
 },
 {
 "type": "شقة",
 "beds": "3",
-"areaFrom": 126,
-"areaTo": 126
+"areaFrom": 121,
+"areaTo": 180
 }
 ],
 "nearby": [
@@ -8057,18 +8157,20 @@
 "units": 1820,
 "floors": "أرضي + 6",
 "priceFrom": 7.105,
-"areaFrom": 93,
-"areaTo": 126,
+"areaFrom": 74,
+"areaTo": 180,
 "rooms": [
+1,
 2,
 3
 ],
-"beds": "2 - 3",
+"beds": "1 - 3",
 "baths": [
+1,
 2,
 3
 ],
-"about": "مايان كمبوند سكني من إس تي إم للتطوير العقاري في مدخل الشروق على طريق السويس ومحور محمد نجيب، قصاد بوابة 13 بتاعة الرحاب ودقايق من مدينتي. الكمبوند على حوالي 36 فدان فيه حوالي 67 عمارة أرضي + 6 أدوار وحوالي 1800 وحدة، والماستر بلان معمول حوالين لاندسكيب ومسطحات مية عشان أغلب الشقق تبص على خضرة. الشقق من غرفتين لـ 3 غرف وبتتسلم متشطبة، وفيه وحدات جاهزة للاستلام الفوري.",
+"about": "مايان كمبوند سكني من إس تي إم للتطوير العقاري في مدخل الشروق على طريق السويس ومحور محمد نجيب، قصاد بوابة 13 بتاعة الرحاب ودقايق من مدينتي. الكمبوند على حوالي 36 فدان فيه حوالي 67 عمارة أرضي + 6 أدوار وحوالي 1800 وحدة، والماستر بلان معمول حوالين لاندسكيب ومسطحات مية عشان أغلب الشقق تبص على خضرة. الشقق من غرفة لـ 3 غرف بمساحات من 74 لـ 180 متر وبتتسلم متشطبة، وفيه وحدات جاهزة للاستلام الفوري.",
 "amenities": [
 "كلوب هاوس ونادي اجتماعي",
 "حمامات سباحة وجاكوزي وساونا وستيم",
@@ -8088,7 +8190,7 @@
 "Ready to move, fully finished",
 "10% down payment over 10 years"
 ],
-"about_en": "Mayan is a residential compound by STM Developments at the entrance of El Shorouk on Suez Road and Mohamed Naguib Axis, opposite Gate 13 of El Rehab and minutes from Madinaty. It covers about 36 feddans with around 67 ground-plus-6 buildings and about 1,800 units, and the master plan wraps around landscaping and water features so most apartments overlook greenery. Apartments range from two to three bedrooms, delivered fully finished, with ready-to-move units available.",
+"about_en": "Mayan is a residential compound by STM Developments at the entrance of El Shorouk on Suez Road and Mohamed Naguib Axis, opposite Gate 13 of El Rehab and minutes from Madinaty. It covers about 36 feddans with around 67 ground-plus-6 buildings and about 1,800 units, and the master plan wraps around landscaping and water features so most apartments overlook greenery. Apartments range from one to three bedrooms and 74 to 180 m², delivered fully finished, with ready-to-move units available.",
 "nearby_en": [
 "El Rehab (opposite Gate 13)",
 "Madinaty",
@@ -8112,7 +8214,16 @@
 "landArea_en": "36 feddans",
 "floors_en": "Ground + 6",
 "finishing_en": "Fully finished",
-"beds_en": "2 - 3"
+"beds_en": "1 - 3",
+"delivery": 2027,
+"images": [
+"https://new-projects-media.propertyfinder.com/project/b61aea76-843e-4868-81c4-12cc9dd731c6/master_plan/image/QgLvEt5w2Q0a8GSG9eBZlDZybnHQcP3NuxU25x0Rbp8=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/b61aea76-843e-4868-81c4-12cc9dd731c6/gallery/image/1SyQFU49sMJAWlr4YjorzNW9vLUlQ7tNRJeD4j2KhIo=/big.webp",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2607/6a5e10074431c393917488.webp",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2607/6a5abb89e164b177531899.jpg",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2607/6a5abb8a1f329117253520.jpg",
+"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2607/6a5abb8973e1d430255737.jpg"
+]
 },
 {
 "id": "maadi-view",
@@ -8599,7 +8710,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "downPct": 10,
@@ -8638,7 +8749,29 @@
 ],
 "launchDate": "2026-07",
 "brandName": "Walk’n",
-"soldOut": false
+"soldOut": false,
+"district_en": "1st District - Old Central Axis, near El Nagda Square",
+"landArea_en": "10 feddans",
+"floors_en": "Ground + 5",
+"finishing_en": "Shops and offices delivered core & shell; clinics and serviced apartments fully finished",
+"about_en": "Walk'n is a mixed-use development by Dubai Development on the Old Central Axis in 6th of October's 1st District, spread over about 10 feddans. The ground-plus-five building brings together retail shops, offices, clinics and serviced apartments, alongside a UFC GYM and an entertainment zone operated by Reco.",
+"highlights_en": [
+"Directly on the Central Axis",
+"5% down payment",
+"Installments up to 10 years"
+],
+"nearby_en": [
+"3 min from 26th of July Axis, El Hosary Mosque and the Monorail",
+"5 min from MSA University",
+"7 min from Mall of Egypt",
+"12 min from Mall of Arabia"
+],
+"amenities_en": [
+"UFC GYM",
+"Entertainment zone operated by Reco",
+"Smart infrastructure with Vodafone",
+"Fully finished serviced apartments"
+]
 },
 {
 "id": "hyde-park-signature",
@@ -9007,7 +9140,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "downPct": 10,
@@ -9081,7 +9214,40 @@
 "green"
 ],
 "brandName": "Zat",
-"soldOut": false
+"soldOut": false,
+"district_en": "Hadayek October - Golden Square, El Nawady Street opposite Isola Compound",
+"landArea_en": "10 feddans",
+"finishing_en": "Unfinished (core & shell)",
+"about_en": "Zat is the debut project from Voya Development: a fully integrated residential compound on 10 feddans in the Golden Square of Hadayek October, on El Nawady Street opposite Isola and two minutes from Sun Capital. Its modern design carries a European touch, with buildings offering a wide range of sizes from 58 m² studios up to 188 m² apartments, complemented by a commercial walkway, a clubhouse and smart services. The project received its ministerial decree in January 2026 and is supervised by consultant Hafez.",
+"highlights_en": [
+"10% down payment, installments over 7 years",
+"Studios from 58 m², apartments up to 188 m²",
+"On El Nawady Street in Hadayek October's Golden Square"
+],
+"nearby_en": [
+"Opposite Isola Compound, 2 min from Sun Capital",
+"About 10 min from Zewail City",
+"Close to the Pyramids and the Grand Egyptian Museum",
+"Wahat Road, the Ring Road and the Middle Ring Road",
+"15 min from Mall of Egypt",
+"Close to Mall of Arabia"
+],
+"amenities_en": [
+"Clubhouse",
+"Swimming pool",
+"Jogging track",
+"Kids' play area",
+"Gym and spa",
+"Commercial walkway and mall",
+"Restaurants and cafés",
+"Medical care",
+"EV charging stations",
+"Underground parking",
+"Pet park",
+"Co-working spaces",
+"Meditation and gathering areas",
+"24/7 security"
+]
 },
 {
 "id": "rock-eden",
@@ -9300,6 +9466,7 @@
 4
 ],
 "baths": [
+1,
 2,
 3
 ],
@@ -9310,18 +9477,21 @@
 "type": "استوديو",
 "beds": "1",
 "areaFrom": 55,
-"areaTo": 55
+"areaTo": 55,
+"priceFrom": 2.316
 },
 {
 "type": "شقة",
-"beds": "2 - 4",
-"areaFrom": 88,
-"areaTo": 190
+"beds": "1 - 4",
+"areaFrom": 73,
+"areaTo": 190,
+"priceFrom": 3.1425
 },
 {
 "type": "دوبلكس",
 "areaFrom": 170,
-"areaTo": 170
+"areaTo": 170,
+"priceFrom": 6.104
 }
 ],
 "downPct": 5,
@@ -9381,13 +9551,70 @@
 {
 "url": "https://www.propertyfinder.eg/en/new-projects/kayan-real-estate/vida-residence",
 "date": "2026-12-01"
+},
+{
+"url": "https://aqarmap.com.eg/ar/listing/5558316-projects-vida-residence",
+"date": "2026-03-04"
+},
+{
+"url": "https://propertypluseg.com/?p=136361",
+"date": "2025-02-20"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/elaf-developments/vida-resdince",
+"date": "2026-12-06"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "brandName": "Vida Residence",
-"soldOut": false
+"soldOut": false,
+"district_en": "Hadayek October - next to Petroleum Square and the Italian District",
+"landArea_en": "24 feddans",
+"floors_en": "34 buildings × 3 floors",
+"ownership_en": "Freehold",
+"about_en": "Vida Residence is an integrated compound in the heart of Hadayek October by Kayan Real Estate, on about 24 feddans where buildings take up only a quarter of the land and the rest is green space and services. The project has 34 buildings of 3 floors each, offering studios, one- to four-bedroom apartments and duplexes. It sits a minute from Petroleum Square, close to Zewail University and O West, and includes a clubhouse, swimming pools and a full-service mall. Payment plans are flexible, starting from 5% down with installments up to 8 years.",
+"highlights_en": [
+"24 feddans with only 25% built",
+"A minute from Petroleum Square",
+"5% down payment and up to 8 years"
+],
+"nearby_en": [
+"Petroleum Square (1 minute)",
+"Italian District Street",
+"Zewail University (5 minutes)",
+"O West (5 minutes)",
+"Police Club and Zamalek Club land (10 minutes)",
+"Mall of Egypt (15 minutes)",
+"Al Wahat Road and Dahshur Link",
+"26th of July Axis and the Ring Road"
+],
+"amenities_en": [
+"Clubhouse",
+"Indoor and outdoor pools, including a ladies' pool",
+"Man-made lakes and green spaces",
+"Gym and spa",
+"Kids' area and kids' pool",
+"Jogging, cycling and walking tracks",
+"Private residents' parking",
+"Commercial mall with medical center, clinics, restaurants, cafés, pharmacies and a hypermarket",
+"Mosque",
+"24/7 security and CCTV",
+"Maintenance and cleaning services"
+],
+"launchDate": "2025-02",
+"delivery": 2029,
+"priceFrom": 2.316,
+"beds_en": "1 - 4",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/dad10be6-a3d0-4d10-b214-1cae1b68fae1/master_plan/image/cXL8Ch6ZGbTb7YFKhIOLTU66Y3iU0Y7CnA4G1_kv9YA=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/dad10be6-a3d0-4d10-b214-1cae1b68fae1/gallery/image/mtMNeBd-lHBcWK567DxvQ0HbkcKItxv-_51MrOHnVqo=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/f042a031-59bc-41f1-94f3-0465b232f4bd/gallery/image/T2qWIq4CDJQ2Ld93TGe4LebIfTdzebzMynrak-Z3kGA=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/dad10be6-a3d0-4d10-b214-1cae1b68fae1/gallery/image/I1O7Abpqov0TucJCWfuAUHDOSN2U2BmMs3TKXwL6Ldc=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/f042a031-59bc-41f1-94f3-0465b232f4bd/gallery/image/dCZ2Yo6H7AS0FESGZMiAd4q3yui7IfrrBEucpIMn8R8=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/f042a031-59bc-41f1-94f3-0465b232f4bd/master_plan/image/-zR37Ij3XGAfEnwrGZCXEGcOKS1z8FGDHus08rxeNGo=/original.webp"
+]
 },
 {
 "id": "seven-residence",
@@ -9562,9 +9789,13 @@
 {
 "url": "https://www.bayut.eg/en/property/details-504092469.html",
 "date": "2026-11-15"
+},
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503815856/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-07-20"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "downPct": 10,
@@ -9618,7 +9849,34 @@
 "baths": [
 1,
 2
-]
+],
+"district_en": "Hadayek October - Zewail Axis near Al Wahat Road",
+"landArea_en": "11 feddans",
+"about_en": "Westra is Castoria Developments' first project in Hadayek October, on 11 feddans with investments of about EGP 7 billion. It is a low-density compound with only 17 buildings, and more than 80% of the land is green and open space. Apartments range from 81 to 212 m² to suit different budgets.",
+"highlights_en": [
+"In Hadayek October",
+"10% down payment",
+"Competitive prices"
+],
+"nearby_en": [
+"Al Wahat Road (about 800 m)",
+"Zewail University",
+"Magdi Yacoub Heart Hospital",
+"Sheikh Zayed",
+"Mall of Egypt",
+"Sphinx International Airport",
+"Grand Egyptian Museum"
+],
+"amenities_en": [
+"One-feddan entertainment area",
+"Commercial mall",
+"Clubhouse",
+"Swimming pools",
+"Two panoramic elevators in every building",
+"Private garages",
+"Kids' play areas"
+],
+"beds_en": "1 - 4"
 },
 {
 "id": "astoria-park",
@@ -9668,7 +9926,7 @@
 "date": "2026-11-24"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "district": "حدائق أكتوبر - منطقة النوادي والفيلات",
@@ -9729,7 +9987,35 @@
 "areaTo": 616
 }
 ],
-"mapQuery": "Astoria Park Compound Hadayek October"
+"mapQuery": "Astoria Park Compound Hadayek October",
+"district_en": "Hadayek October - Clubs and Villas area",
+"landArea_en": "12.5 feddans",
+"floors_en": "Ground + 5",
+"about_en": "Astoria Park is a quiet compound by Ira Developments in Hadayek October on about 12.5 feddans. It has 7 ground-plus-5 buildings and 16 villas split between townhouses, twin houses and standalone villas, with buildings covering only about 20% of the land and the rest given to greenery and man-made lakes.",
+"highlights_en": [
+"In Hadayek October's golden square",
+"Next to Sun Capital",
+"Close to Rehab October"
+],
+"nearby_en": [
+"Zamalek Club October branch",
+"Zewail City",
+"Smart Village (El Qarya El Kawneya)",
+"El Remaya Square (about 10 minutes)",
+"Sun Capital"
+],
+"amenities_en": [
+"Gardens, man-made lakes and fountains",
+"Swimming pools",
+"Mall, hypermarket and restaurants",
+"Gym, jogging and cycling track",
+"Kids' play area",
+"Pharmacy and ATM",
+"Fence, electronic gates, CCTV and 24/7 security",
+"Parking",
+"Solar-powered lighting"
+],
+"beds_en": "2 - 6"
 },
 {
 "id": "fiory",
@@ -9792,7 +10078,7 @@
 "date": "2026-12-03"
 }
 ],
-"updatedAt": "2026-12-03",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "district": "حدائق أكتوبر - قريب من المحور المركزي",
@@ -9848,6 +10134,25 @@
 "https://zhour.net/wp-content/uploads/2026/09/seats-683x1024.png",
 "https://zhour.net/wp-content/uploads/2026/09/gym-768x1024.png",
 "https://zhour.net/wp-content/uploads/2026/09/padel-683x1024.png"
+],
+"district_en": "Hadayek October - near the Central Axis",
+"finishing_en": "Semi-finished",
+"about_en": "FioRI is a residential compound by Zhour Developments in Hadayek October, close to the Central Axis and Misr University. Apartments are delivered semi-finished so you can complete them to your own taste, ground-floor units come with private gardens, and delivery is expected in 2028.",
+"highlights_en": [
+"In Hadayek October",
+"Down payment from 10%",
+"Installments up to 10 years"
+],
+"nearby_en": [
+"Central Axis",
+"Misr University for Science and Technology (about 15 min)",
+"Schools and shopping centers"
+],
+"amenities_en": [
+"Gym",
+"BBQ area",
+"Cafeteria",
+"Security"
 ]
 },
 {
@@ -10015,7 +10320,10 @@
 "developer": "السعودية المصرية",
 "city": "الساحل الشمالي",
 "types": [
-"شاليه"
+"شاليه",
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
 ],
 "purposes": [
 "مصيف",
@@ -10039,9 +10347,13 @@
 {
 "url": "https://www.propertyfinder.eg/en/new-projects/saudi-egyptian-developers-sed/marina-8",
 "date": "2026-12-02"
+},
+{
+"url": "https://intlbm.com/2023/06/14/sed-and-nuca-to-launch-m8-phase-in-marina-el-alamein/",
+"date": "2023-06-14"
 }
 ],
-"updatedAt": "2026-12-04",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "unitTypes": [
@@ -10050,6 +10362,15 @@
 "beds": "2",
 "areaFrom": 140,
 "areaTo": 140
+},
+{
+"type": "تاون هاوس"
+},
+{
+"type": "توين هاوس"
+},
+{
+"type": "فيلا"
 }
 ],
 "rooms": [
@@ -10058,7 +10379,7 @@
 "baths": [
 2
 ],
-"about": "مارينا 8 مشروع شاليهات في العلمين وسط منطقة المارينا، قريب من مارينا 2 و3 و4 وبورتو مارينا. المشروع قايم على شاطئ خاص ولاجونات صناعية ومساحات خضرا واسعة.",
+"about": "مارينا 8 (M8) المرحلة التامنة من مارينا العلمين، والسعودية المصرية للتعمير ماسكة تسويقها بالتعاون مع هيئة المجتمعات العمرانية. المشروع فيه حوالي 669 وحدة ما بين فيلات وتوين هاوس وتاون هاوس وشاليهات، وقريب من مارينا 2 و3 و4 وبورتو مارينا. قايم على شاطئ خاص ولاجونات صناعية ومساحات خضرا واسعة، والتسليم مخطط له آخر 2028. حسب Property Finder المشروع اتباع بالكامل.",
 "nearby": [
 "مارينا 2",
 "مارينا 3",
@@ -10076,9 +10397,36 @@
 "أمن وكاميرات 24 ساعة"
 ],
 "brandName": "M8",
-"soldOut": false,
+"soldOut": true,
 "units": 669,
-"mapQuery": "Marina 8 Marina El Alamein North Coast"
+"mapQuery": "Marina 8 Marina El Alamein North Coast",
+"about_en": "Marina 8 (M8) is the eighth phase of Marina El Alamein, marketed by Saudi Egyptian Developers in partnership with the New Urban Communities Authority. It has about 669 units across villas, twin houses, townhouses and chalets, close to Marina 2, 3, 4 and Porto Marina. The project is built around a private beach, man-made lagoons and wide green spaces, with delivery planned for late 2028. According to Property Finder, the project is fully sold out.",
+"highlights_en": [
+"In Alamein",
+"Private beach and lagoons",
+"Jogging and cycling track"
+],
+"nearby_en": [
+"Marina 2",
+"Marina 3",
+"Marina 4",
+"Porto Marina"
+],
+"amenities_en": [
+"Private beach",
+"Man-made lagoons",
+"Swimming pools",
+"Jogging and cycling track",
+"Multi-purpose courts",
+"Commercial area with restaurants and cafés",
+"Kids' play area",
+"24/7 security and CCTV"
+],
+"launchDate": "2023-06",
+"delivery": 2028,
+"downPct": 10,
+"years": 7,
+"priceFrom": 5
 },
 {
 "id": "north-code",
@@ -10128,7 +10476,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "areaFrom": 42,
@@ -10193,7 +10541,33 @@
 "club"
 ],
 "brandName": "North Code",
-"soldOut": false
+"soldOut": false,
+"district_en": "El Alamein - Km 94, opposite Marina 1",
+"finishing_en": "Fully finished (super lux)",
+"about_en": "North Code is a new coastal village by Code Development at Km 94 in El Alamein, opposite Marina 1 and about 5 minutes from New Alamein City. It offers studios, one- to three-bedroom chalets and loft villas with private gardens, all with super-lux finishing. Highlights include a private beach, a large clubhouse and swimming pools, with delivery expected in 2028. A great choice if you're looking for a summer home with an accessible entry price and a long payment plan.",
+"highlights_en": [
+"In El Alamein, opposite Marina 1",
+"10% down payment, installments over 8 years",
+"Delivery in 2028"
+],
+"nearby_en": [
+"Marina 1 and the marina harbor",
+"New Alamein City (5 min)",
+"The sea (about 800 m)",
+"Alexandria-Matrouh Coastal Road"
+],
+"amenities_en": [
+"Private beach",
+"3-feddan clubhouse",
+"Swimming pools, jacuzzi and sauna",
+"Gym and health club",
+"Kids' play area and nursery",
+"BBQ area",
+"Covered parking",
+"24/7 security",
+"Roman-style amphitheater",
+"First-aid center"
+]
 },
 {
 "id": "seashore",
@@ -10243,7 +10617,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "downPct": 5,
@@ -10333,7 +10707,29 @@
 "sea",
 "pool"
 ],
-"mapQuery": "Seashore Hyde Park Ras El Hekma North Coast"
+"mapQuery": "Seashore Hyde Park Ras El Hekma North Coast",
+"district_en": "North Coast - Ras El Hekma",
+"finishing_en": "Fully finished",
+"about_en": "Seashore is a coastal project by Hyde Park Developments in Ras El Hekma, also known as Hyde Park North. Chalets are delivered fully finished with air conditioning and a fitted kitchen, and the project is close to Safia, Caly Coast and Aqua View.",
+"highlights_en": [
+"In Ras El Hekma",
+"5% down payment",
+"Installments over 8 years"
+],
+"nearby_en": [
+"Safia",
+"Caly Coast",
+"Aqua View",
+"Sea View"
+],
+"amenities_en": [
+"Swimming pools",
+"Jacuzzi, sauna and steam room",
+"Gym",
+"Kids' play area",
+"BBQ area and cafeteria",
+"Covered parking"
+]
 },
 {
 "id": "the-med",
@@ -10539,6 +10935,7 @@
 "شاليه",
 "استوديو",
 "شقة",
+"بنتهاوس",
 "توين هاوس",
 "فيلا"
 ],
@@ -10564,21 +10961,33 @@
 {
 "url": "https://aqarmap.com.eg/en/listing/7235551-projects-cecilia-lagoons/",
 "date": "2026-09-01"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/6944420-projects-cecilia-lagoons",
+"date": "2026-07-06"
 }
 ],
-"updatedAt": "2026-12-03",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "unitTypes": [
 {
 "type": "استوديو",
 "areaFrom": 55,
-"areaTo": 55
+"areaTo": 55,
+"priceFrom": 3.6
 },
 {
 "type": "شقة",
 "areaFrom": 88,
-"areaTo": 88
+"areaTo": 88,
+"priceFrom": 7.0
+},
+{
+"type": "بنتهاوس",
+"areaFrom": 88,
+"areaTo": 88,
+"priceFrom": 6.7
 },
 {
 "type": "شاليه",
@@ -10666,7 +11075,11 @@
 "Medical center",
 "Jogging track"
 ],
-"mapQuery": "Cecilia Lagoons Marsa Matrouh"
+"mapQuery": "Cecilia Lagoons Marsa Matrouh",
+"delivery": 2028,
+"downPct": 15,
+"years": 8,
+"priceFrom": 3.6
 },
 {
 "id": "la-vista-gardens",
@@ -10708,7 +11121,7 @@
 "date": "2026-11-27"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "areaFrom": 110,
@@ -10771,7 +11184,37 @@
 "brandName": "La Vista Gardens",
 "soldOut": false,
 "downPct": 5,
-"years": 8
+"years": 8,
+"district_en": "Ain Sokhna - near Galala Road and Zafarana Road",
+"landArea_en": "180 feddans",
+"finishing_en": "Fully finished",
+"about_en": "La Vista Gardens is one of La Vista's oldest and best-known resorts in Ain Sokhna, covering about 180 feddans. Units are arranged in 6 terraced rows stepping down toward the Red Sea so that most enjoy open views, and most chalets are already delivered, fully finished and ready for you to spend the summer right away.",
+"highlights_en": [
+"In Ain Sokhna",
+"Chalets from 59 m²",
+"5% down payment"
+],
+"nearby_en": [
+"Galala Road",
+"Zafarana Road",
+"La Vista 1",
+"La Vista 7",
+"Laguna Bay",
+"Galala City",
+"About 1.5 hours from Cairo"
+],
+"amenities_en": [
+"Swimming pools for all ages",
+"Wide sandy beach and beach bar",
+"Waterfalls and water features",
+"Commercial area with restaurants and cafés",
+"Gym",
+"Kids' play area",
+"Walking and cycling paths",
+"Medical services",
+"24/7 security and CCTV",
+"Maintenance"
+]
 },
 {
 "id": "telal-sokhna",
@@ -10829,7 +11272,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "downPct": 5,
@@ -10906,7 +11349,38 @@
 3
 ],
 "finishing": "متشطب بالكامل",
-"landArea": "600 فدان"
+"landArea": "600 فدان",
+"district_en": "Ain Sokhna - Zafarana Road, next to Porto Sokhna",
+"landArea_en": "600 feddans",
+"finishing_en": "Fully finished",
+"about_en": "Telal Sokhna is a large resort terraced into the mountainside, rising from about 7 to 84 meters above sea level, so almost every unit enjoys an open sea view. It offers around 2,000 units spanning chalets, twin houses, townhouses and villas, along with a beach stretching about 6 km, while buildings take up only a small share of the land and the rest is green space and water.",
+"highlights_en": [
+"5% down payment",
+"Installments up to 12 years",
+"Swimming pools and sauna"
+],
+"nearby_en": [
+"Porto Sokhna (5 min)",
+"Zafarana Road",
+"Galala City (10 min)",
+"Mövenpick Sokhna",
+"La Vista 6",
+"Laguna Bay",
+"New Administrative Capital (about 45 min)"
+],
+"amenities_en": [
+"5-star hotel",
+"Yacht marina",
+"Aqua park",
+"Around 24 swimming pools",
+"Clubhouse, spa, jacuzzi and sauna",
+"Football, basketball and tennis courts",
+"Cycling and jogging tracks",
+"Medical clinics",
+"Commercial area with restaurants and cafés",
+"Mosque",
+"24/7 security and surveillance"
+]
 },
 {
 "id": "il-monte-galala",
@@ -11111,7 +11585,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "downPct": 5,
@@ -11167,7 +11641,34 @@
 "صيانة ونظافة"
 ],
 "brandName": "Jebal El Sokhna",
-"soldOut": false
+"soldOut": false,
+"district_en": "Ain Sokhna - Km 50, Sokhna-Zafarana Road",
+"landArea_en": "71 feddans",
+"finishing_en": "Fully finished",
+"about_en": "Jebal El Sokhna (Jebal Resort) is a PRE Developments project in Ain Sokhna, spread over about 71 feddans and set roughly 125 meters above sea level for panoramic sea views. Around 80% of the land is green space, all units come fully finished, and the project is being delivered in phases, with a private beach about 300 meters long.",
+"highlights_en": [
+"5% down payment",
+"Installments up to 14 years",
+"In Ain Sokhna"
+],
+"nearby_en": [
+"IL Monte Galala (3 km)",
+"Marina Galala",
+"Porto Sokhna",
+"Mövenpick Sokhna",
+"Galala Mountains",
+"New Administrative Capital (about 30 min)"
+],
+"amenities_en": [
+"More than 25 swimming pools",
+"Clubhouse with hotel-style service",
+"Private beach and beach pool",
+"Gym, jacuzzi and sauna",
+"Kids' play area",
+"Commercial area with restaurants and shops",
+"24/7 security and CCTV",
+"Maintenance and cleaning"
+]
 },
 {
 "id": "galala-city",
@@ -11375,12 +11876,42 @@
 "date": "2025-09-23"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "postedAt": null,
 "sample": false,
 "brandName": "Glory Gardens",
-"soldOut": false
+"soldOut": false,
+"district_en": "New Obour - Line 10 extension, next to the Regional Middle Ring Road",
+"ownership_en": "Freehold",
+"about_en": "Glory Gardens by Eagles Developments is a quiet residential compound in New Obour with European-inspired design and low density, where most of the land is green space and walkways between the buildings. The idea is to offer an apartment in a fully integrated compound at a price within reach of a wide range of buyers, with sizes starting from about 73 m² and a down payment of just 10%.",
+"highlights_en": [
+"Apartments from about EGP 1.7 million",
+"10% down payment, installments up to 7 years",
+"Delivery by end of 2028"
+],
+"nearby_en": [
+"Regional Middle Ring Road",
+"Cairo-Ismailia Desert Road",
+"Suez Road",
+"Golf City Obour",
+"Cairo International Airport (about 15 min)",
+"Nasr City and Heliopolis",
+"Fifth Settlement and the New Administrative Capital"
+],
+"amenities_en": [
+"Swimming pools for all ages",
+"Clubhouse with a cinema and billiards",
+"Sports club, gym, football and basketball courts",
+"Spa, sauna and jacuzzi",
+"Restaurants and cafés",
+"Commercial area",
+"Kids' play areas",
+"Walking and cycling tracks",
+"Underground parking and shaded parking",
+"24/7 security and CCTV",
+"Maintenance and cleaning services"
+]
 },
 {
 "id": "talda-mostakbal-city",
@@ -11499,7 +12030,7 @@
 "date": "2026-12-04"
 }
 ],
-"updatedAt": "2026-12-04",
+"updatedAt": "2026-12-06",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -11514,6 +12045,35 @@
 ],
 "imageFit": [
 0
+],
+"district_en": "Mostakbal City - between New Cairo and the New Administrative Capital",
+"landArea_en": "30 feddans",
+"finishing_en": "Apartments semi-finished; townhouses delivered as red-brick shell",
+"ownership_en": "Freehold",
+"about_en": "Talda is the first East Cairo project from HDP, the real estate arm of the Housing & Development Bank, set on about 30 feddans in Mostakbal City. The compound offers practically sized apartments and townhouses, with construction underway by El Hazek Contracting and delivery targeted for 2027, making it a mid-priced choice backed by a well-known banking name.",
+"highlights_en": [
+"By the Housing & Development Bank (HDP)",
+"10% down payment, installments over 9 years",
+"Delivery in 2027"
+],
+"nearby_en": [
+"New Cairo and Fifth Settlement",
+"New Administrative Capital",
+"Suez Road",
+"Regional Ring Road"
+],
+"amenities_en": [
+"Clubhouse",
+"Swimming pools",
+"Artificial lakes and green spaces",
+"Walking and cycling paths",
+"Shopping mall",
+"Mosque",
+"Gym and spa",
+"Medical clinics",
+"Kids' play area",
+"Parking",
+"24/7 security and CCTV"
 ]
 },
 {
@@ -11593,7 +12153,7 @@
 "date": "2026-11-30"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -11604,7 +12164,35 @@
 "https://alremasdev.com/wp-content/uploads/2025/01/Sq-park-3-1024x1024.jpg"
 ],
 "brandName": "Crown Medical Park",
-"soldOut": false
+"soldOut": false,
+"district_en": "Sheikh Zayed - 7th District",
+"landArea_en": "About 3,500 m²",
+"floors_en": "Ground + 2",
+"finishing_en": "Fully finished (extra super lux)",
+"about_en": "Crown Medical Park by Al Remas Developments is a compact, focused medical mall in Sheikh Zayed's 7th District, rising just ground plus two floors on about 3,500 m², with most of the land left as plazas and green space. Its clinics come in small sizes ideal for doctors starting out or investors seeking rental income, with prices varying by floor.",
+"highlights_en": [
+"Clinics from 32 m²",
+"15% down over 4 years (or 20% over 5, 25% over 6)",
+"Only ground + 2 floors"
+],
+"nearby_en": [
+"7th District, Sheikh Zayed",
+"Sheikh Zayed's main axes"
+],
+"amenities_en": [
+"Medical services",
+"Central air conditioning",
+"Meeting rooms",
+"Restaurants and cafés",
+"Kids' area",
+"Gym",
+"Parking",
+"ATMs",
+"Power generators",
+"Green spaces and landscaping",
+"Building management and maintenance",
+"24/7 security"
+]
 },
 {
 "id": "rock-green",
@@ -11911,14 +12499,55 @@
 {
 "url": "https://www.nawy.com/ar/compound/1829-اقمار",
 "date": "2026-11-29"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/7380973-projects-aqmar/",
+"date": "2026-12-06"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "postedAt": null,
 "sample": false,
 "brandName": "Aqmar",
-"soldOut": false
+"soldOut": false,
+"images": [
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2510/68e9c598a6bd9386644430.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2510/68e9c59979245362055012.jpg"
+],
+"videos": [
+"https://www.youtube.com/watch?v=ByS5VpMzPLY"
+],
+"about_en": "A gated residential compound in Hadayek October on the Wahat Road, spread over about 41 feddans and designed around generous green space and wide gaps between buildings for airflow and privacy, with every building kept at the same height. It offers a mix of studios and compact apartments up to duplexes, penthouses and villas. Apartments start from about EGP 2.7 million with a 10% down payment and installments up to 10 years.",
+"highlights_en": [
+"Apartments from about EGP 2.7M",
+"10% down, installments up to 10 years",
+"On the Wahat Road opposite MSA University"
+],
+"nearby_en": [
+"Wahat Road",
+"MSA University",
+"Mall of Egypt (about 5 min)",
+"O West (about 3 min)",
+"26th of July Axis",
+"Dahshur Link",
+"Wadi Degla Club (about 10 min)",
+"Mall of Arabia and Juhayna Square"
+],
+"amenities_en": [
+"Clubhouse and social club",
+"Adult and kids' swimming pools",
+"Gym",
+"Lakes, fountains and green spaces",
+"Jogging track and cycling lanes",
+"Kids' play area",
+"Hypermarket and commercial area",
+"Restaurants and cafés",
+"Mosque",
+"Underground parking",
+"24/7 security and CCTV",
+"Regular maintenance"
+]
 },
 {
 "id": "attracta-mall-shorouk",
@@ -12028,7 +12657,36 @@
 ],
 "launchDate": "2025-02",
 "brandName": "Attracta",
-"soldOut": false
+"soldOut": false,
+"about_en": "An integrated mall in El Shorouk on the Gamal Abdel Nasser Axis, with about 13,000 m² across ground plus four floors, a glass façade and a surrounding plaza. The ground and first floors hold shops, restaurants and a pharmacy, while floors two to four are offices and clinics, with units starting from about 27 m². It is managed and operated by In Commercial, with a 5% down payment and installments up to 9 years.",
+"highlights_en": [
+"Offices and clinics from about EGP 2.09M",
+"5% down, installments up to 9 years",
+"Managed and operated by In Commercial"
+],
+"nearby_en": [
+"Gamal Abdel Nasser Axis",
+"Suez Road (about 3 min)",
+"Cairo-Ismailia Desert Road (1 min)",
+"LRT station (about 5 min)",
+"Madinaty",
+"SODIC East",
+"New Administrative Capital"
+],
+"amenities_en": [
+"Smart entrances and reception",
+"Elevators and escalators",
+"Underground parking",
+"EV chargers",
+"Central air conditioning",
+"Backup generators",
+"High-speed internet",
+"Meeting rooms",
+"Food court, restaurants and cafés",
+"Hypermarket and pharmacies",
+"ATMs",
+"24/7 security and CCTV"
+]
 },
 {
 "id": "q-hills",
@@ -12170,6 +12828,31 @@
 "images": [
 "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/master_plan/image/n2HpGp33HxOE6x3UgKMlryC8t0YtO6TO_Mw3XEYqYiY=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/ibW2TbPxjc_cLCf-DVeuaCQI8WyrpCfqxB_nYISNeq0=/big.webp"
+],
+"about_en": "Q Hills is Q Developments' first project in West Cairo, set on 24 feddans in New Zayed directly on the Dabaa Axis. The masterplan combines apartment buildings with units from 80 to 150 m² and underground parking alongside standalone villas, twin houses and townhouses, with about 83% of the land given over to greenery and water. There is also a commercial and services zone with shops, restaurants, a hypermarket and a pharmacy, and the company builds through its own contracting arm.",
+"highlights_en": [
+"83% of the land is green space and water",
+"10% down, installments up to 10 years",
+"Apartments and villas in one compound on the Dabaa Axis"
+],
+"nearby_en": [
+"Directly on the Dabaa Axis",
+"Opposite VYE SODIC, next to Solana and SODIC West",
+"Cairo-Alexandria Desert Road and 26th of July Axis",
+"Dahshur Link and the Central Axis",
+"About 15 min from Sphinx Airport, Al Ahly Club and Mall of Arabia",
+"Close to Arkan Plaza and Hyper One"
+],
+"amenities_en": [
+"Clubhouse with jacuzzi and sauna",
+"Swimming pools",
+"Sports club and gym",
+"Commercial area, mall and supermarket",
+"Walking, jogging and cycling trails",
+"Kids' areas and yoga spaces",
+"Underground parking",
+"Elevators in every building",
+"Smart gates, 24/7 security and CCTV"
 ]
 },
 {
@@ -12276,7 +12959,32 @@
 "postedAt": null,
 "sample": false,
 "brandName": "Levels Business Tower",
-"soldOut": false
+"soldOut": false,
+"about_en": "Levels Business Tower is a mixed-use tower by Urban Lens in the New Capital's Downtown towers district, on the front row of the northern Mohamed Bin Zayed Axis overlooking the Green River. The tower rises 36 floors above five underground levels of parking and storage, and is zoned by floor: retail on the lower levels, then offices, administrative units and clinics, with a sky lounge and serviced apartments at the top. Units are delivered fully finished.",
+"highlights_en": [
+"Front row on Bin Zayed Axis facing the Green River",
+"10% down, installments over 8 years",
+"Fully finished offices and clinics"
+],
+"nearby_en": [
+"Front row on the northern Bin Zayed Axis with Green River views",
+"3 min from Al Masa Hotel, the monorail and LRT stations",
+"4 min from the Government District and Misr Mosque",
+"5 min from the Iconic Tower",
+"Al Amal Axis, Suez Road and the Regional Ring Road"
+],
+"amenities_en": [
+"5 underground parking levels",
+"Infinity pool",
+"Gym and spa",
+"Food court and cafés",
+"Medical center",
+"Meeting rooms and VIP lounge",
+"Sky lounge",
+"Kids' club and bowling",
+"24/7 security and CCTV",
+"Central AC and fire-fighting systems"
+]
 },
 {
 "id": "citalia-new-obour",
@@ -12398,14 +13106,43 @@
 {
 "url": "https://invest-gate.me/news/valero-developments-to-begin-unit-allocation-for-citalias-first-phase-on-24-may/",
 "date": "2026-12-02"
+},
+{
+"url": "https://propertypluseg.com/?p=138086",
+"date": "2025-03-20"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-06",
 "posted": false,
 "postedAt": null,
 "sample": false,
 "brandName": "CITALIA",
-"soldOut": false
+"soldOut": false,
+"launchDate": "2025-03",
+"about_en": "Citalia is Valero Developments' first residential compound, set on 13 feddans in New Obour on 90th Street with a wide frontage onto the Green Belt. Buildings cover only 20% of the land, leaving the rest to services and landscaping; the design is by DSC with engineering supervision by Hussein Sabbour's office. The first phase sold out in two days, and prices are among the lowest in East Cairo, with a 15% down payment and installments up to 6 years.",
+"highlights_en": [
+"Price per m² around EGP 25,000",
+"15% down, installments up to 6 years",
+"80% of the land is services and green space"
+],
+"nearby_en": [
+"1 min from the New Obour City Authority",
+"5 min from the Middle Ring Road",
+"5 min from the Obour Axis",
+"Close to the Cairo-Ismailia Desert Road",
+"10-12 min from Golf City Mall and Carrefour Obour"
+],
+"amenities_en": [
+"Clubhouse",
+"Swimming pools",
+"Gym and sports courts",
+"Shopping mall",
+"Walking and cycling paths",
+"Kids' areas",
+"Residents' and visitors' parking",
+"Backup generators",
+"24/7 security and CCTV"
+]
 },
 {
 "id": "beginnings-new-zayed",
@@ -12741,7 +13478,35 @@
 "sample": false,
 "launchDate": "2026-03",
 "brandName": "LIVYN",
-"soldOut": false
+"soldOut": false,
+"about_en": "Livyn is Nakheel Developments' first project in El Shorouk, launched in March 2026 directly on the Suez Road across about 19.5 feddans. Low-rise ground-plus-four buildings designed by DCI+ hold apartments from one to four bedrooms starting at 77 m², with a phase of larger units from 160 to 196 m². What sets it apart is a down payment of just 5% with installments up to 10 years, making it an accessible entry point to East Cairo, with serviced apartments, a commercial strip and medical services inside.",
+"highlights_en": [
+"5% down, installments up to 10 years",
+"On the Suez Road opposite Madinaty",
+"Low-rise G+4 buildings on 19.5 feddans"
+],
+"nearby_en": [
+"Directly on the Suez Road",
+"Opposite Madinaty Gate 3",
+"Next to El Patio Sola",
+"About 15-20 min from the New Capital",
+"About 20-30 min from New Cairo"
+],
+"amenities_en": [
+"Swimming pools",
+"Clubhouse",
+"Gym and wellness center",
+"Medical center",
+"Schools",
+"Commercial strip",
+"Serviced apartments",
+"Underground parking",
+"Kids' play area",
+"Walking, jogging and cycling paths",
+"EV chargers",
+"24/7 security and CCTV",
+"Maintenance and cleaning"
+]
 },
 {
 "id": "safia-ras-el-hekma",
@@ -13906,7 +14671,7 @@
 ]
 },
 {
-"updatedAt": "2026-12-03",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "soldOut": false,
@@ -14018,7 +14783,23 @@
 ],
 "mapQuery": "Sadaf New Plan North Coast Km 68",
 "launchDate": "2026-07",
-"images": [],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/d3319168-241f-42ff-88e5-5b97d42c6573/master_plan/image/dghrpTD-Gyf3XghGRw-wLSfuCBH2ApjD7lDmD_Gwx3o=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/d3319168-241f-42ff-88e5-5b97d42c6573/gallery/image/LQPjpnajU1IU4A-o7MeyVj8AKOluc9qh9I5mp5kIYPw=/big.webp",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2606/6a29587a85ff3539392056.jpg",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2606/6a29587b5c056789719226.jpg",
+"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2606/6a29587b09fc6838230635.jpg",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2606/6a29587b43d25728525577.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2608/6a7db65879ca4567775399.webp",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2608/6a7db659284de158156354.webp",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2608/6a7db6595b4a6897807017.webp",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2608/6a7db659860c7022866450.webp",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2608/6a7db6599fbd5344614443.webp",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2608/6a7db659c419b548853629.webp",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2608/6a7db659e5271232120659.webp",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2608/6a7db65a0f3d6361128542.webp",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2608/6a7db65a2d51f002817415.webp"
+],
 "sources": [
 {
 "url": "https://www.nawy.com/compound/2348-sadaf",
@@ -14035,7 +14816,18 @@
 {
 "url": "https://www.dailynewsegypt.com/2026/09/20/new-plan-developments-targets-delivery-of-1700-units-in-2026/",
 "date": "2026-09-20"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/new-plan-developments/sadaf",
+"date": "2026-12-06"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/7183054-projects-sadaf",
+"date": "2026-12-06"
 }
+],
+"videos": [
+"https://www.youtube.com/watch?v=2ZFilYwvtJg"
 ]
 },
 {
@@ -14679,7 +15471,12 @@
 "mapQuery": "The Hillage Madaar Sheikh Zayed",
 "launchDate": "2026-04",
 "soldOut": false,
-"images": [],
+"images": [
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2605/69f6a73b9b6b0170179438.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2605/69f6a77f18eba925818731.jpg",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2605/69f6a77f344d7401534753.jpg",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2605/69f6a77f51c69006651910.jpg"
+],
 "sources": [
 {
 "url": "https://www.dailynewsegypt.com/2026/04/19/madaar-developments-unveils-the-hillage-in-sheikh-zayed-with-egp-15bn-investments/",
@@ -14708,12 +15505,21 @@
 {
 "url": "https://www.bayut.eg/en/property/details-503401468.html",
 "date": "2026-08-03"
+},
+{
+"url": "https://invest-gate.me/?p=82695",
+"date": "2026-05-24"
+},
+{
+"url": "https://aqarmap.com.eg/6939640",
+"date": "2026-12-06"
 }
 ],
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
-"postedAt": null
+"postedAt": null,
+"delivery": 2030
 },
 {
 "id": "layal-residence-new-capital",
@@ -15036,7 +15842,7 @@
 "postedAt": null
 },
 {
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-06",
 "posted": false,
 "sample": false,
 "soldOut": false,
@@ -15048,6 +15854,7 @@
 "city": "الساحل الشمالي",
 "types": [
 "شاليه",
+"تاون هاوس",
 "فيلا"
 ],
 "purposes": [
@@ -15056,13 +15863,17 @@
 ],
 "tag": "coastal",
 "areaFrom": 55,
-"areaTo": 89,
+"areaTo": 338,
 "rooms": [
 1,
-2
+2,
+3,
+5
 ],
 "baths": [
-1
+1,
+4,
+5
 ],
 "district": "سيدي حنيش - الكيلو 246 طريق الإسكندرية مطروح",
 "district_en": "Sidi Heneish - KM 246, Alexandria–Matrouh Road",
@@ -15078,11 +15889,22 @@
 "areaTo": 89
 },
 {
-"type": "فيلا"
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 225,
+"areaTo": 225,
+"priceFrom": 18
+},
+{
+"type": "فيلا",
+"beds": "5",
+"areaFrom": 338,
+"areaTo": 338,
+"priceFrom": 35
 }
 ],
-"about": "حورية مصيف جديد من ريبورتاج إيجيبت، الذراع المصري لمجموعة ريبورتاج الإماراتية، في سيدي حنيش عند الكيلو 246 على البحر مباشرة، على مساحة 65 فدان. الفكرة قايمة على مساحات مفتوحة: المباني حوالي 20% بس من الأرض والباقي لاندسكيب ومياه، ومن ضمنها لاجونات للعوم على أكتر من 35 ألف متر. المشروع فيه شاليهات وفيلات، والشاليهات من حوالي 55 متر بغرفة لحد 89 متر بغرفتين وبتتسلم متشطبة، والمكان على بعد حوالي ربع ساعة من مطار رأس الحكمة.",
-"about_en": "Horya is a new beach destination by Reportage Egypt, the Egyptian arm of the UAE's Reportage group, directly on the sea at KM 246 in Sidi Heneish on 65 feddans. The plan is built around open space: buildings cover only about 20% of the land, with the rest given to landscaping and water, including more than 35,000 m² of swimmable lagoons. The project offers chalets and villas; chalets run from about 55 m² with one bedroom to 89 m² with two, delivered finished, and the site is about 15 minutes from Ras El Hekma airport.",
+"about": "حورية مصيف جديد من ريبورتاج إيجيبت، الذراع المصري لمجموعة ريبورتاج الإماراتية، في سيدي حنيش عند الكيلو 246 على البحر مباشرة، على مساحة 65 فدان وفيه حوالي 1717 وحدة. الفكرة قايمة على مساحات مفتوحة: المباني حوالي 20% بس من الأرض والباقي لاندسكيب ومياه، ومن ضمنها لاجونات للعوم على أكتر من 35 ألف متر. المشروع فيه شاليهات من حوالي 55 متر بغرفة لحد 89 متر بغرفتين وبتتسلم متشطبة، وتاون هاوس 225 متر بـ 3 غرف، وفيلات 338 متر بـ 5 غرف. المكان على بعد حوالي ربع ساعة من مطار رأس الحكمة، والسداد بمقدم 10% والتسليم مخطط له 2030.",
+"about_en": "Horya is a new beach destination by Reportage Egypt, the Egyptian arm of the UAE's Reportage group, directly on the sea at KM 246 in Sidi Heneish on 65 feddans with about 1,717 units. The plan is built around open space: buildings cover only about 20% of the land, with the rest given to landscaping and water, including more than 35,000 m² of swimmable lagoons. It offers finished chalets from about 55 m² with one bedroom to 89 m² with two, 225 m² three-bedroom townhouses and 338 m² five-bedroom villas. The site is about 15 minutes from Ras El Hekma airport, with a 10% down payment and delivery planned for 2030.",
 "highlights": [
 "على البحر مباشرة في سيدي حنيش",
 "لاجونات للعوم على أكتر من 35 ألف متر",
@@ -15165,8 +15987,634 @@
 {
 "url": "https://www.bayut.eg/en/property/details-503783794.html",
 "date": "2026-10-30"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/reportage-egypt/horya",
+"date": "2026-11-15"
+},
+{
+"url": "https://aqarmap.com.eg/7122843",
+"date": "2026-12-06"
 }
 ],
-"postedAt": null
+"postedAt": null,
+"units": 1717,
+"delivery": 2030,
+"downPct": 10,
+"images": [
+"https://new-projects-media.propertyfinder.com/project/ee878aec-1463-4504-af8c-5374ffe69705/master_plan/image/0OuuM-hLbz6W7BeUge5uuagvut5Bu4NtlaPYj7J1pz8=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/ee878aec-1463-4504-af8c-5374ffe69705/gallery/image/BdhBrmF3rpRWpl9sIhWyHRveJuu80GwjyLDB7i9O46o=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/ee878aec-1463-4504-af8c-5374ffe69705/gallery/image/Wb7A7qrvpdUjeNbcyMN-eFfJClCnxC1tAtP3yCGnp10=/big.webp",
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2605/69fe2d754ad15150151979.jpg",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2605/69fe2d7602ff3820579960.jpg",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2605/69fe2d7639cf4797964674.jpg",
+"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2605/69fe2d76581db256463119.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2605/69fe2d7674afc781745301.jpg",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2605/69fe2d7699adc887052892.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2605/69fe2d76bcc74231099906.jpg"
+],
+"videos": [
+"https://www.youtube.com/watch?v=POsBTx0SBG8"
+]
+},
+{
+"id": "safa-medi-plex-new-cairo",
+"name": "صفا ميدي بليكس",
+"nameEn": "Safa Medi Plex",
+"brandName": "SAFA MEDI.PLEX",
+"developer": "هايد بارك للتطوير العقاري",
+"city": "القاهرة الجديدة",
+"district": "التجمع الخامس - جوه كمبوند هايد بارك القاهرة الجديدة على شارع التسعين",
+"district_en": "Fifth Settlement - inside Hyde Park New Cairo on 90th Street",
+"types": [
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"areaFrom": 30,
+"areaTo": 157,
+"unitTypes": [
+{
+"type": "عيادة",
+"areaFrom": 30,
+"areaTo": 157
+}
+],
+"downPct": 10,
+"years": 8,
+"delivery": 2027,
+"about": "صفا ميدي بليكس مجمع طبي جديد عملته هايد بارك للتطوير العقاري بالشراكة مع مستشفيات الصفا، جوه كمبوند هايد بارك القاهرة الجديدة على شارع التسعين في قلب التجمع الخامس. المجمع على حوالي 16 ألف متر مربع، وفيه مستشفى يوم واحد، ومركزين أشعة وتحاليل بيشغلهم ألفا سكان ومعامل ألفا، وجنبهم عيادات خاصة للدكاترة. التشغيل والإدارة هتبقى مع SAFA MEDI.PLEX التابعة لمستشفيات الصفا، وده معناه إن العيادة بتبقى جوه منظومة طبية شغالة وبتجيب مرضى من أول يوم. العيادات بمساحات بتبدأ من حوالي 30 متر في المرحلة التانية ولحد 157 متر. السداد بمقدم 10% وتقسيط على 8 سنين، والتسليم بيبدأ في 2027، وده يخليه فرصة مناسبة للدكتور اللي عايز عيادة باسم قوي أو للمستثمر اللي بيدور على عائد إيجاري.",
+"about_en": "Safa Medi Plex is a new medical complex by Hyde Park Developments in partnership with El Safa Hospitals, set inside Hyde Park New Cairo on 90th Street in the heart of the Fifth Settlement. The complex covers about 16,000 m² and brings together a one-day hospital, two radiology and laboratory centres run with Alfa Scan and Alfa Laboratories, and private clinics for doctors. It will be operated and managed by SAFA MEDI.PLEX, El Safa Hospitals' affiliate, so clinics sit inside a working medical ecosystem that draws patients from day one. Clinics start from about 30 m² in phase two and go up to 157 m². Payment is a 10% down payment with installments over 8 years, and handover starts in 2027, making it a fit for doctors wanting a clinic under a strong name or investors seeking rental yield.",
+"highlights": [
+"مجمع طبي بتشغيل مستشفيات الصفا",
+"مستشفى يوم واحد وأشعة وتحاليل ألفا",
+"مقدم 10% وتقسيط على 8 سنين"
+],
+"highlights_en": [
+"Medical complex operated by El Safa Hospitals",
+"One-day hospital plus Alfa Scan and Alfa Labs",
+"10% down, 8-year installments"
+],
+"nearby": [
+"شارع التسعين",
+"الطريق الدائري",
+"الطريق الإقليمي (حوالي 9 دقايق)",
+"مطار القاهرة الدولي (حوالي 20 دقيقة)",
+"العاصمة الإدارية (حوالي 20 دقيقة)",
+"الجامعة الأمريكية بالقاهرة"
+],
+"nearby_en": [
+"90th Street",
+"Ring Road",
+"Regional Ring Road (about 9 min)",
+"Cairo International Airport (about 20 min)",
+"New Capital (about 20 min)",
+"American University in Cairo"
+],
+"amenities": [
+"مستشفى يوم واحد",
+"مركز أشعة ألفا سكان",
+"معامل ألفا للتحاليل",
+"مناطق انتظار واسعة",
+"لاندسكيب وممرات مشاة",
+"جراجات",
+"أمن 24 ساعة وكاميرات"
+],
+"amenities_en": [
+"One-day hospital",
+"Alfa Scan radiology centre",
+"Alfa Laboratories",
+"Spacious waiting areas",
+"Landscaping and pedestrian paths",
+"Parking",
+"24/7 security and CCTV"
+],
+"features": [
+"green"
+],
+"mapQuery": "Hyde Park New Cairo 90th Street Fifth Settlement",
+"launchDate": "2026-07",
+"soldOut": false,
+"images": [
+"https://prod-images.nawy.com/processed/inventory/compounds/2521/gallery/Screenshot%202026-09-09%20192538/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2521/gallery/Screenshot%202026-09-09%20192517/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2521/gallery/Screenshot%202026-09-09%20192718/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2521/gallery/Screenshot%202026-09-09%20192739/default.webp"
+],
+"sources": [
+{
+"url": "https://amwalalghad.com/2026/07/08/%D9%87%D8%A7%D9%8A%D8%AF-%D8%A8%D8%A7%D8%B1%D9%83-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81/",
+"date": "2026-07-08"
+},
+{
+"url": "https://www.zawya.com/en/press-release/companies-news/hyde-park-developments-and-el-safa-hospitals-launch-safa-mediplex-to-expand-healthcare-services-at-hyde-park-new-cairo-dlohw8s0",
+"date": "2026-07-08"
+},
+{
+"url": "https://www.nawy.com/compound/2491-safa-medi-plex-hyde-park",
+"date": "2026-11-21"
+},
+{
+"url": "https://www.nawy.com/compound/2521-safa-medi-plex-phase-2",
+"date": "2026-11-21"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503745236.html",
+"date": "2026-07-06"
+}
+],
+"updatedAt": "2026-12-06",
+"posted": false,
+"postedAt": null,
+"sample": false
+},
+{
+"id": "hacienda-ras-el-hekma",
+"name": "هاسيندا رأس الحكمة",
+"nameEn": "Hacienda Ras El Hekma",
+"brandName": "Hacienda Ras El Hekma",
+"developer": "بالم هيلز",
+"city": "الساحل الشمالي",
+"district": "رأس الحكمة - الكيلو 238 طريق إسكندرية مطروح الساحلي",
+"district_en": "Ras El Hekma - Km 238, Alexandria-Marsa Matrouh Coastal Road",
+"types": [
+"شاليه",
+"شقة",
+"دوبلكس",
+"تاون هاوس",
+"توين هاوس",
+"فيلا",
+"شقة فندقية"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"areaFrom": 65,
+"areaTo": 1150,
+"rooms": [
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"unitTypes": [
+{
+"type": "شاليه",
+"beds": "1 - 3",
+"areaFrom": 65,
+"areaTo": 153
+},
+{
+"type": "شقة",
+"beds": "1",
+"areaFrom": 70
+},
+{
+"type": "دوبلكس",
+"beds": "3",
+"areaFrom": 141
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 318
+},
+{
+"type": "توين هاوس",
+"areaFrom": 280
+},
+{
+"type": "فيلا مستقلة",
+"beds": "4 - 7",
+"areaFrom": 280,
+"areaTo": 1150
+},
+{
+"type": "شقة فندقية"
+}
+],
+"downPct": 5,
+"years": 10,
+"delivery": 2030,
+"landArea": "1400 فدان",
+"landArea_en": "1,400 feddans",
+"finishing": "متشطب بالكامل بالتكييفات والمطبخ",
+"finishing_en": "Fully finished with ACs and kitchen cabinets",
+"about": "هاسيندا رأس الحكمة أحدث وأكبر مشاريع بالم هيلز في الساحل الشمالي، بالشراكة مع ميران هيلز الإماراتية صاحبة الأرض، على حوالي 1400 فدان قلب خليج رأس الحكمة وبواجهة بحر 4.8 كيلو. المباني واخدة حوالي 14% بس من الأرض، والباقي لاندسكيب وكريستال لاجونات ومسطحات مية، ومعظم الوحدات ليها فيو مباشر على البحر أو الخضرة. ده أول مشروع ساحلي لبالم هيلز من غير كبائن في الصف الأول، فأول أربع صفوف سكنية فاضل ليهم فيو البحر مفتوح، والمخطط معمول بحيث الخدمات والمطاعم والرياضة على مسافة مشي قصيرة. الوحدات متنوعة بين شقق وشاليهات بتبدأ من حوالي 65 متر ودوبلكسات وتاون هاوس وتوين هاوس وفيلات مستقلة لحد أكتر من 1100 متر، ومعاهم وحدات فندقية براندد. الوحدات بتتسلم متشطبة بالتكييفات والمطبخ، والسداد بمقدم 5% وتقسيط لحد 10 سنين (و8 سنين لبعض الفيلات). المشروع حقق مبيعات 75 مليار جنيه في أول أسبوعين من الإطلاق في أغسطس 2026، والمرحلة الأولى متوقع تتسلم خلال حوالي 4 سنين.",
+"about_en": "Hacienda Ras El Hekma is Palm Hills Developments' latest and largest North Coast project, developed with UAE-based Miran Hills (the landowner) on about 1,400 feddans in the heart of Ras El Hekma bay with 4.8 km of beachfront. Buildings cover only about 14% of the land, with the rest given to landscaping, crystal lagoons and water features, and most homes enjoy direct sea or green views. It is Palm Hills' first coastal project without front-row cabins, so the first four residential rows keep open sea views, and the masterplan places services, dining and sports within a short walk. Units range from apartments and chalets starting around 65 m² to duplexes, townhouses, twin houses and standalone villas of over 1,100 m², alongside branded hotel residences. Homes are delivered fully finished with ACs and kitchen cabinets, and payment starts with a 5% down payment and installments up to 10 years (8 years for some villas). The project recorded EGP 75 billion in sales in the first two weeks after its August 2026 launch, and the first phase is expected to be delivered within about four years.",
+"highlights": [
+"واجهة بحر 4.8 كيلو على 1400 فدان",
+"مقدم يبدأ من 5% وتقسيط لحد 10 سنين",
+"متشطب بالكامل بالتكييفات"
+],
+"highlights_en": [
+"4.8 km beachfront on 1,400 feddans",
+"Down payment from 5%, installments up to 10 years",
+"Fully finished with ACs"
+],
+"nearby": [
+"طريق إسكندرية مطروح الساحلي",
+"طريق وادي النطرون العلمين",
+"طريق فوكة الجديد",
+"سيدي عبد الرحمن",
+"مدينة العلمين الجديدة",
+"مرسى مطروح",
+"مطار العلمين الدولي"
+],
+"nearby_en": [
+"Alexandria-Marsa Matrouh Coastal Road",
+"Wadi El Natrun-El Alamein Road",
+"New Fouka Road",
+"Sidi Abdel Rahman",
+"New Alamein City",
+"Marsa Matrouh",
+"El Alamein International Airport"
+],
+"amenities": [
+"شاطئ خاص 4.8 كيلو",
+"كريستال لاجونات",
+"3 فنادق عالمية 5 نجوم",
+"بيتش كلابز",
+"أكوا بارك",
+"مسرح مكشوف على البحر",
+"نادي بالم هيلز الرياضي",
+"ملاعب تنس وبادل",
+"سبا وويلنس وجيم",
+"حمامات سباحة",
+"تراكات مشي وجري وعجل",
+"رياضات مائية",
+"ملاعب أطفال",
+"منطقة تجارية ومطاعم وكافيهات",
+"أمن 24 ساعة وكاميرات"
+],
+"amenities_en": [
+"4.8 km private beach",
+"Crystal lagoons",
+"3 international five-star hotels",
+"Beach clubs",
+"Water park",
+"Seafront amphitheatre",
+"Palm Hills Sporting Club",
+"Tennis and padel courts",
+"Spa, wellness and gym",
+"Swimming pools",
+"Walking, running and cycling trails",
+"Water sports",
+"Kids' play areas",
+"Retail zone, restaurants and cafés",
+"24/7 security and CCTV"
+],
+"features": [
+"sea",
+"lagoon",
+"pool",
+"club",
+"green",
+"finished"
+],
+"mapQuery": "Hacienda Ras El Hekma Palm Hills North Coast",
+"launchDate": "2026-08",
+"soldOut": false,
+"images": [
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182744/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182641/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182612/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183125/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183016/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183049/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182919/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183327/default.webp"
+],
+"sources": [
+{
+"url": "https://invest-gate.me/ar/?p=102204",
+"date": "2026-08-18"
+},
+{
+"url": "https://waya.media/how-palm-hills-is-positioning-hacienda-ras-el-hekma-for-egypts-next-tourism-chapter/",
+"date": "2026-07-13"
+},
+{
+"url": "https://www.palmhillsdevelopments.com/en-us/media/hillstoday",
+"date": "2026-08-15"
+},
+{
+"url": "https://www.nawy.com/compound/2310-hacienda-ras-el-hekma",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/hacienda-ras-el-hekma",
+"date": "2026-12-06"
+},
+{
+"url": "https://www.bayut.eg/en/matruh/properties-for-sale-in-north-coast-hacienda-ras-elhekma-north-coast/",
+"date": "2026-12-06"
+},
+{
+"url": "https://english.ahram.org.eg/News/566320.aspx",
+"date": "2026-04-20"
+}
+],
+"updatedAt": "2026-12-06",
+"posted": false,
+"postedAt": null,
+"sample": false
+},
+{
+"id": "the-central-gate-hadayek-october",
+"name": "ذا سنترال جيت",
+"nameEn": "The Central Gate",
+"brandName": "The Central Gate",
+"developer": "مرسوم للتطوير العقاري",
+"city": "حدائق أكتوبر",
+"district": "حدائق أكتوبر - على الطريق الدائري الأوسطي قريب من طريق الواحات وميدان جهينة",
+"district_en": "Hadayek October - on the Middle Ring Road near Al Wahat Road and Juhayna Square",
+"types": [
+"شقة",
+"دوبلكس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 1.8,
+"areaFrom": 74,
+"areaTo": 219,
+"rooms": [
+1,
+2,
+3,
+4
+],
+"baths": [
+1,
+2
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 74,
+"areaTo": 133,
+"priceFrom": 1.8
+},
+{
+"type": "دوبلكس",
+"beds": "4",
+"areaFrom": 197,
+"areaTo": 219
+}
+],
+"downPct": 5,
+"years": 12,
+"landArea": "80 فدان",
+"landArea_en": "80 feddans",
+"floors": "أرضي + 4",
+"floors_en": "Ground + 4",
+"about": "ذا سنترال جيت أول مشروع لمرسوم للتطوير العقاري في القاهرة بعد مشروعها سموحة جيت في إسكندرية، في حدائق أكتوبر على الطريق الدائري الأوسطي مباشرة وقريب من طريق الواحات وميدان جهينة ومحور 26 يوليو. المشروع متعدد الاستخدامات على حوالي 80 فدان، نصه تقريبًا سكني بعمارات أرضي + 4 بمدخل منفصل، والنص التاني تجاري وإداري وخدمي فيه مدرسة دولية وفندق ومستشفى وستريب مول. الشقق بتبدأ من حوالي 74 متر بغرفة واحدة لحد شقق 3 غرف، ومعاهم دوبلكسات لحد حوالي 219 متر. الأسعار بتبدأ من 1.8 مليون جنيه بمقدم يبدأ من 5% وتقسيط لحد 12 سنة، وده يخليه من أنسب المداخل للسكن في غرب القاهرة لميزانية محدودة. والمشروع اتطلق في سبتمبر 2026 في حفلة في المتحف المصري الكبير.",
+"about_en": "The Central Gate is Marsoum Developments' first Cairo project after Smouha Gate in Alexandria, located in Hadayek October directly on the Middle Ring Road, close to Al Wahat Road, Juhayna Square and the 26th of July Axis. The mixed-use development spans about 80 feddans: roughly half is residential, with ground-plus-four buildings behind separate gates, and the other half is commercial, office and service space including an international school, a hotel, a hospital and a strip mall. Apartments start from about 74 m² with one bedroom and go up to three-bedroom units, alongside duplexes of up to about 219 m². Prices start from EGP 1.8 million with a down payment from 5% and installments up to 12 years, making it one of the most accessible entry points to West Cairo living. The project was launched in September 2026 at an event at the Grand Egyptian Museum.",
+"highlights": [
+"أسعار تبدأ من 1.8 مليون جنيه",
+"مقدم يبدأ من 5% وتقسيط لحد 12 سنة",
+"على الدائري الأوسطي مباشرة"
+],
+"highlights_en": [
+"Prices from EGP 1.8M",
+"Down payment from 5%, installments up to 12 years",
+"Directly on the Middle Ring Road"
+],
+"nearby": [
+"الطريق الدائري الأوسطي",
+"طريق الواحات",
+"ميدان جهينة",
+"محور 26 يوليو"
+],
+"nearby_en": [
+"Middle Ring Road",
+"Al Wahat Road",
+"Juhayna Square",
+"26th of July Axis"
+],
+"amenities": [
+"مدرسة دولية وحضانة",
+"كلوب هاوس",
+"حمام سباحة",
+"جيم",
+"ملاعب أطفال",
+"لاندسكيب وبحيرات ومسطحات مية",
+"ممرات مشي",
+"ستريب مول",
+"فندق",
+"مستشفى",
+"وحدات تجارية وإدارية وطبية",
+"بوابات منفصلة للمنطقة السكنية",
+"أمن 24 ساعة وكاميرات"
+],
+"amenities_en": [
+"International school and nursery",
+"Clubhouse",
+"Swimming pool",
+"Gym",
+"Kids' play areas",
+"Landscaping, lakes and water features",
+"Walking paths",
+"Strip mall",
+"Hotel",
+"Hospital",
+"Retail, office and medical units",
+"Separate gates for the residential zone",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "The Central Gate Marsoum Hadayek October Middle Ring Road",
+"launchDate": "2026-09",
+"soldOut": false,
+"images": [],
+"sources": [
+{
+"url": "https://www.dailynewsegypt.com/2026/09/13/marsoum-developments-launches-the-central-gate-in-west-cairo/",
+"date": "2026-09-13"
+},
+{
+"url": "https://amwalalghad.com/ht3y",
+"date": "2026-09-10"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/marsoum-developments/central-gate",
+"date": "2026-12-06"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-504300620.html",
+"date": "2026-11-16"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-504089841.html",
+"date": "2026-09-14"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-504135246.html",
+"date": "2026-09-22"
+}
+],
+"updatedAt": "2026-12-06",
+"posted": false,
+"postedAt": null,
+"sample": false
+},
+{
+"id": "ranches-new-zayed",
+"name": "رانشز",
+"nameEn": "Ranches",
+"brandName": "Ranches",
+"developer": "درة جروب",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة - قصاد مطار سفنكس الدولي جنب مشروعات سوديك",
+"district_en": "New Zayed - opposite Sphinx International Airport, next to SODIC projects",
+"types": [
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"areaFrom": 250,
+"areaTo": 500,
+"rooms": [
+3,
+4,
+5,
+6
+],
+"baths": [
+3,
+4,
+5,
+6
+],
+"unitTypes": [
+{
+"type": "تاون هاوس",
+"beds": "3 - 5",
+"areaFrom": 285,
+"areaTo": 320
+},
+{
+"type": "توين هاوس",
+"beds": "3 - 5",
+"areaFrom": 250,
+"areaTo": 340
+},
+{
+"type": "فيلا مستقلة",
+"beds": "4 - 6",
+"areaFrom": 290,
+"areaTo": 500
+}
+],
+"downPct": 5,
+"years": 9,
+"about": "رانشز أحدث مشروع لدرة جروب في زايد الجديدة، ودرة من أقدم المطورين في الشيخ زايد وصاحبة زايد 2000 وفيليدج ويست وجرينز وذا كورت يارد. المشروع كمبوند فيلات بس من غير عمارات، قصاد مطار سفنكس الدولي وجنب مشروعات سوديك، وفكرته حياة الرانش والفروسية جوه مجتمع متكامل. فيه نادي وأكاديمية فروسية بتشغيل SID، ومركز صحة وويلنس من Premedion، وفندق بوتيك من مجموعة JAZ، غير النادي الرياضي والكلوب هاوس والسبا ومدرسة دولية وحضانة ومنطقة تجارية. الوحدات تاون هاوس من حوالي 285 متر، وتوين هاوس منها دور واحد من حوالي 250 متر، وفيلات مستقلة لحد حوالي 500 متر، بين 3 و6 غرف. السداد بمقدم يبدأ من 5% وتقسيط على 9 سنين، والمشروع لسه في مرحلة الإطلاق الأولى من أواخر 2026.",
+"about_en": "Ranches is the newest project from Dorra Group in New Zayed; Dorra is one of Sheikh Zayed's oldest developers, behind Zayed 2000, Village West, Greens and The Courtyard. It is a villas-only community with no apartment buildings, opposite Sphinx International Airport and next to SODIC projects, built around ranch-style and equestrian living within an integrated community. It includes an equestrian club and academy operated by SID, a health and wellness centre by Premedion and a boutique hotel by JAZ Hotel Group, plus a sports club, clubhouse and spa, an international school and nursery, and a commercial area. Homes include townhouses from about 285 m², twin houses (some single-storey) from about 250 m², and standalone villas up to about 500 m², with 3 to 6 bedrooms. Payment starts with a 5% down payment and installments over 9 years, and the project is in its first launch phase from late 2026.",
+"highlights": [
+"نادي وأكاديمية فروسية جوه الكمبوند",
+"فيلات بس قصاد مطار سفنكس",
+"مقدم يبدأ من 5% وتقسيط على 9 سنين"
+],
+"highlights_en": [
+"Equestrian club and academy on site",
+"Villas only, opposite Sphinx Airport",
+"Down payment from 5%, 9-year installments"
+],
+"nearby": [
+"مطار سفنكس الدولي",
+"طريق مصر إسكندرية الصحراوي",
+"مشروعات سوديك في زايد الجديدة",
+"المتحف المصري الكبير"
+],
+"nearby_en": [
+"Sphinx International Airport",
+"Cairo-Alexandria Desert Road",
+"SODIC projects in New Zayed",
+"Grand Egyptian Museum"
+],
+"amenities": [
+"نادي وأكاديمية فروسية",
+"مركز صحة وويلنس",
+"فندق بوتيك",
+"نادي رياضي",
+"كلوب هاوس وسبا",
+"حمام سباحة وجيم",
+"مدرسة دولية وحضانة",
+"منطقة تجارية وخدمات",
+"مساحات خضرا",
+"أمن 24 ساعة وكاميرات"
+],
+"amenities_en": [
+"Equestrian club and academy",
+"Health and wellness centre",
+"Boutique hotel",
+"Sports club",
+"Clubhouse and spa",
+"Swimming pool and gym",
+"International school and nursery",
+"Commercial and services area",
+"Green spaces",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Ranches Dorra New Zayed Sphinx Airport",
+"soldOut": false,
+"images": [
+"https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ad4dd1e116ba9a54e643409/Dorra%20Ranches.png"
+],
+"sources": [
+{
+"url": "https://www.nawy.com/compound/1095-ranches",
+"date": "2026-12-05"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/dorra-group/ranches",
+"date": "2026-12-06"
+},
+{
+"url": "https://www.bayut.eg/mybayut/en/top-15-new-projects-in-egypt-from-north-coast-to-new-capital/",
+"date": "2026-11-29"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-504396148.html",
+"date": "2026-11-09"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-504308778.html",
+"date": "2026-10-26"
+},
+{
+"url": "https://www.dubizzle.com.eg/ranches-new-zayed/",
+"date": "2026-12-06"
+}
+],
+"updatedAt": "2026-12-06",
+"posted": false,
+"postedAt": null,
+"sample": false
 }
 ]
