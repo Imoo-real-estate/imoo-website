@@ -5655,17 +5655,17 @@
 "beds_en": "2 - 4",
 "brandName": "El Patio Oro",
 "images": [
-"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113f9ab75681643165.jpg",
-"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113f10e86861585689.jpg",
-"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113fbca94650992044.jpg",
-"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113fe24ae951366594.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e1140e8dd8715722548.jpg",
 "https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2305/646e114005bad170382439.jpg",
-"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e114044ece454400761.jpg",
-"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2305/646e114062701708701204.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113fbca94650992044.jpg",
+"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113f10e86861585689.jpg",
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113fe24ae951366594.jpg",
 "https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2305/646e11408a17c664781508.jpg",
-"https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2305/646e1140a50d4843043798.jpg",
-"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2305/646e1140c6542386445533.jpg",
-"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e1140e8dd8715722548.jpg"
+"https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e114044ece454400761.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113f9ab75681643165.jpg"
+],
+"imageFit": [
+0
 ]
 },
 {
@@ -10464,15 +10464,18 @@
 "years": 7,
 "priceFrom": 5,
 "images": [
+"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2306/64970e175675d711023022.jpg",
 "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2306/64970e15cccc8357856494.jpg",
 "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2306/64970e16906f9581157784.jpg",
 "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2306/64970e1716506376267960.jpg",
-"https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2306/64970e175675d711023022.jpg",
+"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2306/649710e324817276633724.jpg",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2306/649710e21fd83299050288.jpg",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2306/649710e2dba7a096231796.jpg",
-"https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2306/649710e324817276633724.jpg",
 "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2306/649710e348b25358309145.jpg",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2306/649710e373ce1310063365.jpg"
+],
+"imageFit": [
+0
 ]
 },
 {
