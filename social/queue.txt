@@ -1,11 +1,8 @@
-telal-east sheet
-sadaf-north-coast sheet
-horya-north-coast sheet
-vida-residence sheet
-mayan sheet
-the-hillage-sheikh-zayed sheet
-ori sheet
-aqmar-hadayek-october sheet
+kinz-new-zayed sheet
+vallis-new-cairo sheet
+palencia-plaza-shorouk sheet
 hacienda-ras-el-hekma sheet
 safa-medi-plex-new-cairo sheet
-ranches-new-zayed sheet
+hom-hadayek-october sheet
+marina-8 sheet
+cecilia-lagoons sheet

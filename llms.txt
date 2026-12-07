@@ -124,6 +124,9 @@
 - [Hacienda Ras El Hekma](https://imoo-real-estate.github.io/imoo-website/en/p/hacienda-ras-el-hekma/): chalets & villas in North Coast
 - [The Central Gate](https://imoo-real-estate.github.io/imoo-website/en/p/the-central-gate-hadayek-october/): apartments in Hadayek October
 - [Ranches](https://imoo-real-estate.github.io/imoo-website/en/p/ranches-new-zayed/): apartments & villas in New Zayed
+- [Kinz](https://imoo-real-estate.github.io/imoo-website/en/p/kinz-new-zayed/): apartments & villas in New Zayed
+- [Vallis](https://imoo-real-estate.github.io/imoo-website/en/p/vallis-new-cairo/): apartments & villas in New Cairo
+- [Palencia Plaza](https://imoo-real-estate.github.io/imoo-website/en/p/palencia-plaza-shorouk/): shops, offices & clinics in El Shorouk / New Heliopolis
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -216,3 +219,4 @@
 - [Reportage Egypt](https://imoo-real-estate.github.io/imoo-website/en/d/reportage-egypt/)
 - [Marsoum Developments](https://imoo-real-estate.github.io/imoo-website/en/d/marsoum-developments/)
 - [Dorra Group](https://imoo-real-estate.github.io/imoo-website/en/d/dorra-group/)
+- [K Developments](https://imoo-real-estate.github.io/imoo-website/en/d/k-developments/)
