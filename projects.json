@@ -8806,17 +8806,7 @@
 ],
 "images": [
 "https://images.bayut.eg/thumbnails/46770265-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770277-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770278-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770279-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770280-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770281-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770282-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770283-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770284-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770285-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770286-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/46770287-800x600.jpeg"
+"https://images.bayut.eg/thumbnails/46770281-800x600.jpeg"
 ]
 },
 {
@@ -8870,18 +8860,18 @@
 "delivery": 2030,
 "images": [
 "https://images.bayut.eg/thumbnails/55305048-800x600.jpeg",
-"https://assets.live.beyond-creation.net/hydepark/home_desk_b867571d24.webp",
-"https://images.bayut.eg/thumbnails/55305026-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/55305028-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/55305030-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55305032-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305028-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305046-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305030-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305026-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55305034-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55305036-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55305039-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55305040-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55305042-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55305044-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/55305046-800x600.jpeg"
+"https://assets.live.beyond-creation.net/hydepark/home_desk_b867571d24.webp"
 ],
 "about": "هايد بارك سيجنتشر على 57 فدان في غرب القاهرة، والمباني 15% بس، و85% حدائق ومسارات خضرا، وفي النص بارك مركزي 15 فدان، فكل بيت على بعد 1 لـ 5 دقايق مشي من الطبيعة.",
 "nearby": [
@@ -8971,6 +8961,9 @@
 "Opposite Gezira Club",
 "85% green spaces",
 "5% down payment over 10 years"
+],
+"imageFit": [
+0
 ]
 },
 {
@@ -16850,20 +16843,20 @@
 "mapQuery": "Kinz Madaar New Zayed",
 "images": [
 "https://images.bayut.eg/thumbnails/55310191-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/55310111-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/55310118-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55310122-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310111-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55310124-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/55310126-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310118-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55310129-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310126-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55310131-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55310134-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/55310137-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/55310139-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/55310142-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55310147-800x600.jpeg",
 "https://images.bayut.eg/thumbnails/55310151-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/55310155-800x600.jpeg"
+"https://images.bayut.eg/thumbnails/55310155-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310137-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310139-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310142-800x600.jpeg"
 ],
 "sources": [
 {
@@ -16882,6 +16875,9 @@
 "url": "https://www.bayut.eg/en/giza/properties-for-sale-in-sheikh-zayed-new-zayed-kinz/",
 "date": "2026-12-08"
 }
+],
+"imageFit": [
+0
 ]
 },
 {
@@ -17289,8 +17285,8 @@
 ],
 "mapQuery": "Beit Al Watan District 8 Golden Square New Cairo",
 "images": [
-"https://new-projects-media.propertyfinder.com/project/6543e458-c050-4f75-8d4f-4bc8fd6ce4eb/master_plan/image/_CX717jjg9KApWHk6ukEmLJjOVpcUeegkG9meYkcgLU=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/6543e458-c050-4f75-8d4f-4bc8fd6ce4eb/gallery/image/zXIFCztkZ-E7PT7d4yQ8IZUNNfmwz3963zpO3SxiNuk=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/6543e458-c050-4f75-8d4f-4bc8fd6ce4eb/master_plan/image/_CX717jjg9KApWHk6ukEmLJjOVpcUeegkG9meYkcgLU=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/6543e458-c050-4f75-8d4f-4bc8fd6ce4eb/gallery/image/YzudtIcPRj_ljc6fiBJ3c1vMyNDgdlYyvNpdvyXTnHE=/medium.webp"
 ],
 "sources": [
@@ -17415,18 +17411,7 @@
 "green"
 ],
 "mapQuery": "R8 New Administrative Capital",
-"images": [
-"https://images.bayut.eg/thumbnails/48014564-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/48014565-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/48014566-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/48014567-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/48014568-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/48014569-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/48014570-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/48014571-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/48014572-800x600.jpeg",
-"https://images.bayut.eg/thumbnails/48014573-800x600.jpeg"
-],
+"images": [],
 "sources": [
 {
 "url": "https://www.dailynewsegypt.com/2026/06/07/jadeer-developments-launches-egp-10bn-chapters-residential-project-in-new-capital/",
