@@ -8736,9 +8736,13 @@
 {
 "url": "https://www.zawya.com/en/business/real-estate/dubai-development-launches-walkn-mixed-use-project-in-west-cairo-329285",
 "date": "2026-12-02"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503860972.html",
+"date": "2026-07-29"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-08",
 "posted": false,
 "sample": false,
 "downPct": 10,
@@ -8799,6 +8803,20 @@
 "Entertainment zone operated by Reco",
 "Smart infrastructure with Vodafone",
 "Fully finished serviced apartments"
+],
+"images": [
+"https://images.bayut.eg/thumbnails/46770265-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770277-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770278-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770279-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770280-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770281-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770282-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770283-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770284-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770285-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770286-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/46770287-800x600.jpeg"
 ]
 },
 {
@@ -8838,16 +8856,32 @@
 {
 "url": "https://invest-gate.me/?p=76346",
 "date": "2026-12-02"
+},
+{
+"url": "https://www.bayut.eg/en/giza/apartments-for-sale-in-6th-of-october-hyde-park-signature/",
+"date": "2026-12-08"
 }
 ],
-"updatedAt": "2026-12-03",
+"updatedAt": "2026-12-08",
 "posted": false,
 "sample": false,
 "downPct": 5,
 "years": 10,
 "delivery": 2030,
 "images": [
-"https://assets.live.beyond-creation.net/hydepark/home_desk_b867571d24.webp"
+"https://images.bayut.eg/thumbnails/55305048-800x600.jpeg",
+"https://assets.live.beyond-creation.net/hydepark/home_desk_b867571d24.webp",
+"https://images.bayut.eg/thumbnails/55305026-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305028-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305030-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305032-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305034-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305036-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305039-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305040-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305042-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305044-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55305046-800x600.jpeg"
 ],
 "about": "هايد بارك سيجنتشر على 57 فدان في غرب القاهرة، والمباني 15% بس، و85% حدائق ومسارات خضرا، وفي النص بارك مركزي 15 فدان، فكل بيت على بعد 1 لـ 5 دقايق مشي من الطبيعة.",
 "nearby": [
@@ -12578,7 +12612,7 @@
 "date": "2026-12-06"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-08",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -12620,7 +12654,11 @@
 "Underground parking",
 "24/7 security and CCTV",
 "Regular maintenance"
-]
+],
+"district_en": "Hadayek October - on Al Wahat Road opposite MSA University",
+"landArea_en": "About 41 acres",
+"finishing_en": "Semi-finished",
+"ownership_en": "Freehold"
 },
 {
 "id": "attracta-mall-shorouk",
@@ -12720,7 +12758,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-08",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -12759,7 +12797,12 @@
 "Hypermarket and pharmacies",
 "ATMs",
 "24/7 security and CCTV"
-]
+],
+"district_en": "Shorouk City - Gamal Abdel Nasser Axis at Gate 3, opposite Al Farouk Mosque",
+"landArea_en": "About 13,000 sqm",
+"floors_en": "Ground + 4",
+"finishing_en": "Unfinished",
+"ownership_en": "Freehold"
 },
 {
 "id": "q-hills",
@@ -12891,7 +12934,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-08",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -12926,7 +12969,10 @@
 "Underground parking",
 "Elevators in every building",
 "Smart gates, 24/7 security and CCTV"
-]
+],
+"district_en": "New Zayed - on Dabaa Axis opposite VYE SODIC",
+"landArea_en": "24 acres",
+"finishing_en": "Flexi finishing, with the buyer choosing the final finish"
 },
 {
 "id": "levels-business-tower",
@@ -13027,7 +13073,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-08",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -13057,7 +13103,11 @@
 "Kids' club and bowling",
 "24/7 security and CCTV",
 "Central AC and fire-fighting systems"
-]
+],
+"district_en": "New Capital - Downtown towers area (G35), first row on North Bin Zayed Axis",
+"landArea_en": "18,000 sqm total project area",
+"floors_en": "5 basements + 36 floors",
+"finishing_en": "Fully finished"
 },
 {
 "id": "citalia-new-obour",
@@ -13185,7 +13235,7 @@
 "date": "2025-03-20"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-08",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -13215,7 +13265,11 @@
 "Residents' and visitors' parking",
 "Backup generators",
 "24/7 security and CCTV"
-]
+],
+"district_en": "New Obour - on 90th Street with a 400 m frontage on the Green Belt",
+"landArea_en": "13 acres",
+"floors_en": "5 floors",
+"finishing_en": "Semi-finished, with full finishing available by agreement with the developer"
 },
 {
 "id": "beginnings-new-zayed",
@@ -13545,7 +13599,7 @@
 "date": "2026-12-03"
 }
 ],
-"updatedAt": "2026-12-03",
+"updatedAt": "2026-12-08",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -13579,7 +13633,12 @@
 "EV chargers",
 "24/7 security and CCTV",
 "Maintenance and cleaning"
-]
+],
+"district_en": "Shorouk City - Suez Road opposite Madinaty Gate 3",
+"landArea_en": "19.5 acres",
+"floors_en": "Ground + 4",
+"finishing_en": "Core and shell",
+"ownership_en": "Freehold"
 },
 {
 "id": "safia-ras-el-hekma",
@@ -16651,7 +16710,8 @@
 "mapQuery": "Ranches Dorra New Zayed Sphinx Airport",
 "soldOut": false,
 "images": [
-"https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ad4dd1e116ba9a54e643409/Dorra%20Ranches.png"
+"https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ad4dd1e116ba9a54e643409/Dorra%20Ranches.png",
+"https://images.bayut.eg/thumbnails/55313924-800x600.jpeg"
 ],
 "sources": [
 {
@@ -16677,9 +16737,13 @@
 {
 "url": "https://www.dubizzle.com.eg/ranches-new-zayed/",
 "date": "2026-12-06"
+},
+{
+"url": "https://www.bayut.eg/en/giza/villas-for-sale-in-sheikh-zayed-new-zayed-ranches-new-zayed/",
+"date": "2026-12-08"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-08",
 "posted": false,
 "postedAt": null,
 "sample": false
@@ -16689,7 +16753,7 @@
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-07",
+"updatedAt": "2026-12-08",
 "id": "kinz-new-zayed",
 "name": "كنز",
 "nameEn": "Kinz",
@@ -16784,7 +16848,23 @@
 "club"
 ],
 "mapQuery": "Kinz Madaar New Zayed",
-"images": [],
+"images": [
+"https://images.bayut.eg/thumbnails/55310191-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310111-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310118-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310122-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310124-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310126-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310129-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310131-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310134-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310137-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310139-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310142-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310147-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310151-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/55310155-800x600.jpeg"
+],
 "sources": [
 {
 "url": "https://www.madaar.com/experiences/madaar-developments-launches-new-residential-project-kinz-in-new-zayed-with-egp-30-billion-investments",
@@ -16797,6 +16877,10 @@
 {
 "url": "https://www.nawy.com/compound/1428-kinz",
 "date": "2026-12-07"
+},
+{
+"url": "https://www.bayut.eg/en/giza/properties-for-sale-in-sheikh-zayed-new-zayed-kinz/",
+"date": "2026-12-08"
 }
 ]
 },
@@ -16805,7 +16889,7 @@
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-07",
+"updatedAt": "2026-12-08",
 "id": "vallis-new-cairo",
 "name": "فاليس",
 "nameEn": "Vallis",
@@ -16927,7 +17011,8 @@
 ],
 "mapQuery": "Vallis Sky AD 6th Settlement New Cairo",
 "images": [
-"https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ad9b1287358d722b6446912/Villas.png"
+"https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ad9b1287358d722b6446912/Villas.png",
+"https://images.bayut.eg/thumbnails/55306689-800x600.jpeg"
 ],
 "sources": [
 {
@@ -16945,6 +17030,10 @@
 {
 "url": "https://www.nawy.com/compound/2138-vallis/property/125822-duplex-for-sale-in-vallis-with-3-bedrooms-in-6th-settlement-by-sky-ad-developments",
 "date": "2026-12-07"
+},
+{
+"url": "https://www.bayut.eg/en/cairo/villas-for-sale-in-new-cairo-6th-settlement-vallis-6th-settlement/",
+"date": "2026-12-08"
 }
 ]
 },
@@ -17080,6 +17169,525 @@
 {
 "url": "https://www.dailynewsegypt.com/2026/05/03/k-developments-launches-egp-1-5bn-palencia-plaza-in-shorouk-city/",
 "date": "2026-05-03"
+}
+]
+},
+{
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"updatedAt": "2026-12-08",
+"id": "refad-new-cairo",
+"name": "ريفاد",
+"nameEn": "Refad",
+"brandName": "REFAD",
+"developer": "أركانيا للتطوير العقاري",
+"city": "القاهرة الجديدة",
+"district": "التجمع الخامس - بيت الوطن الحي الثامن (جولدن سكوير)",
+"district_en": "Fifth Settlement - Beit Al Watan, District 8 (Golden Square)",
+"types": [
+"شقة",
+"استوديو"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 4,
+"areaFrom": 50,
+"areaTo": 195,
+"rooms": [
+1,
+2,
+3
+],
+"landArea": "أكتر من 7 فدان",
+"landArea_en": "Over 7 acres",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"beds": "استوديو - 3",
+"beds_en": "Studio - 3",
+"constructionStart": "2026",
+"unitTypes": [
+{
+"type": "استوديو",
+"areaFrom": 50,
+"priceFrom": 4
+},
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 110,
+"priceFrom": 7.2
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 195,
+"priceFrom": 9.6
+}
+],
+"downPct": 10,
+"years": 7,
+"delivery": 2028,
+"launchDate": "2026-03",
+"about": "ريفاد كمبوند سكني مقفول من أركانيا للتطوير في الحي الثامن ببيت الوطن (جولدن سكوير) في التجمع الخامس، على أكتر من 7 فدان قريب من محور محمد بن زايد. التخطيط بيفصل حركة الناس عن العربيات، والجراج تحت الأرض ومدخله من بره الكمبوند، وفي النص بحيرة ولاندسكيب. الوحدات من استوديو 50 متر لحد شقق 3 غرف 195 متر، وفيه سمارت هوم وشواحن عربيات كهربا وأبلكيشن أركانيا لإدارة الخدمات، وجنبه مدرسة 13 ألف متر ومسجد ومول إداري.",
+"about_en": "Refad is a gated residential compound by Arkania Developments in District 8, Beit Al Watan (Golden Square), Fifth Settlement, on over 7 acres near the Mohamed Bin Zayed Axis. The plan separates pedestrians from cars, with basement parking accessed from outside the compound, a central lake and landscaping. Units range from 50 sqm studios to 195 sqm three-bedroom apartments, with smart-home systems, EV charging and the Arkania app for services, next to a 13,000 sqm school, a mosque and an administrative mall.",
+"highlights": [
+"مقدم يبدأ من 10% وتقسيط على 7 سنين",
+"استوديوهات وشقق من 50 لـ 195 متر",
+"استلام آخر 2028 في جولدن سكوير"
+],
+"highlights_en": [
+"Down payment from 10% over 7 years",
+"Studios and apartments from 50 to 195 sqm",
+"Handover end of 2028 in Golden Square"
+],
+"nearby": [
+"محور محمد بن زايد",
+"منطقة الڤيو زون",
+"مدرسة 13 ألف متر",
+"مسجد 5500 متر",
+"مول إداري وفود كورت"
+],
+"nearby_en": [
+"Mohamed Bin Zayed Axis",
+"The View Zone",
+"13,000 sqm school",
+"5,500 sqm mosque",
+"Administrative mall and food court"
+],
+"amenities": [
+"جيم مفتوح",
+"سينما",
+"منطقة ألعاب أطفال",
+"مساحات Co-working",
+"شواحن عربيات كهربا",
+"جولف كار",
+"سمارت هوم",
+"جراج تحت الأرض",
+"بحيرة مركزية",
+"أمن وكاميرات 24 ساعة"
+],
+"amenities_en": [
+"Open-air gym",
+"Cinema",
+"Kids play area",
+"Co-working spaces",
+"EV charging",
+"Golf carts",
+"Smart home",
+"Basement parking",
+"Central lake",
+"24/7 security and CCTV"
+],
+"features": [
+"green",
+"club"
+],
+"mapQuery": "Beit Al Watan District 8 Golden Square New Cairo",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/6543e458-c050-4f75-8d4f-4bc8fd6ce4eb/master_plan/image/_CX717jjg9KApWHk6ukEmLJjOVpcUeegkG9meYkcgLU=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/6543e458-c050-4f75-8d4f-4bc8fd6ce4eb/gallery/image/zXIFCztkZ-E7PT7d4yQ8IZUNNfmwz3963zpO3SxiNuk=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/6543e458-c050-4f75-8d4f-4bc8fd6ce4eb/gallery/image/YzudtIcPRj_ljc6fiBJ3c1vMyNDgdlYyvNpdvyXTnHE=/medium.webp"
+],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/arkania-development-and-construction/refad",
+"date": "2026-10-30"
+},
+{
+"url": "https://invest-gate.me/news/arkania-developments-expands-its-investment-portfolio-to-egp-9-4bn-launches-refad-project-in-new-cairo/",
+"date": "2026-03-10"
+},
+{
+"url": "https://www.zawya.com/en/projects/construction/arkania-developments-unveils-2026-expansion-plan-launches-refad-in-new-cairo-y39a7pwj",
+"date": "2026-03-10"
+}
+]
+},
+{
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"updatedAt": "2026-12-08",
+"id": "chapters-residence-new-capital",
+"name": "تشابترز ريزيدنس",
+"nameEn": "Chapters Residence",
+"brandName": "Chapters",
+"developer": "جدير للتطوير العقاري",
+"city": "العاصمة الإدارية",
+"district": "العاصمة الإدارية - الحي السكني R8 (قطعة M5)",
+"district_en": "New Capital - R8 residential district (Plot M5)",
+"types": [
+"شقة",
+"دوبلكس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"areaFrom": 71,
+"areaTo": 316,
+"rooms": [
+1,
+2,
+3
+],
+"baths": [
+2
+],
+"landArea": "33 فدان",
+"landArea_en": "33 acres",
+"floors": "لحد أرضي + 6",
+"floors_en": "Up to G+6",
+"beds": "1 - 3",
+"beds_en": "1 - 3",
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 71,
+"areaTo": 160
+},
+{
+"type": "دوبلكس",
+"beds": "3",
+"areaTo": 316
+}
+],
+"downPct": 5,
+"years": 10,
+"launchDate": "2026-06",
+"about": "تشابترز ريزيدنس كمبوند سكني من جدير للتطوير في الحي السكني R8 بالعاصمة الإدارية، على حوالي 33 فدان باستثمارات أكتر من 10 مليار جنيه. المباني لحد أرضي و6 أدوار، والمباني واخدة 15% بس من الأرض والباقي لاندسكيب وبحيرات ومسارات مشي وعجل. الوحدات شقق من غرفة لـ 3 غرف تبدأ من 71 متر ودوبلكسات لحد 316 متر، وجوه المشروع فندق Hotel Indigo من IHG بـ 160 غرفة، والتصميم لمكتب Mimar.",
+"about_en": "Chapters Residence is a residential compound by Jadeer Developments in the R8 district of the New Capital, on about 33 acres with investments of over EGP 10bn. Buildings rise up to G+6 and cover only 15% of the land, leaving the rest to landscaping, lakes and walking and cycling paths. Units are one- to three-bedroom apartments from 71 sqm and duplexes up to 316 sqm, and the project includes a 160-room Hotel Indigo by IHG, designed by Mimar.",
+"highlights": [
+"مقدم يبدأ من 5% وتقسيط على 10 سنين",
+"85% مساحات خضرا وبحيرات",
+"فندق Hotel Indigo جوه الكمبوند"
+],
+"highlights_en": [
+"Down payment from 5% over 10 years",
+"85% green space and lakes",
+"Hotel Indigo inside the compound"
+],
+"nearby": [
+"الحي الحكومي",
+"محور بن زايد",
+"الداون تاون",
+"النهر الأخضر"
+],
+"nearby_en": [
+"Government District",
+"Bin Zayed Axis",
+"Downtown",
+"Green River"
+],
+"amenities": [
+"كلوب هاوس",
+"حمامات سباحة",
+"ملاعب بادل",
+"مسارات جري وعجل",
+"شواحن عربيات كهربا",
+"جراج تحت الأرض",
+"بحيرات ومسطحات مائية",
+"مسجد",
+"فندق Hotel Indigo"
+],
+"amenities_en": [
+"Clubhouse",
+"Swimming pools",
+"Padel courts",
+"Jogging and cycling tracks",
+"EV charging",
+"Underground parking",
+"Lakes and water features",
+"Mosque",
+"Hotel Indigo"
+],
+"features": [
+"club",
+"pool",
+"green"
+],
+"mapQuery": "R8 New Administrative Capital",
+"images": [
+"https://images.bayut.eg/thumbnails/48014564-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/48014565-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/48014566-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/48014567-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/48014568-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/48014569-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/48014570-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/48014571-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/48014572-800x600.jpeg",
+"https://images.bayut.eg/thumbnails/48014573-800x600.jpeg"
+],
+"sources": [
+{
+"url": "https://www.dailynewsegypt.com/2026/06/07/jadeer-developments-launches-egp-10bn-chapters-residential-project-in-new-capital/",
+"date": "2026-06-07"
+},
+{
+"url": "https://www.nawy.com/compound/2307-jadeer-r8-new-capital",
+"date": "2026-08-02"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503952449.html",
+"date": "2026-11-19"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503734816.html",
+"date": "2026-07-03"
+}
+]
+},
+{
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"updatedAt": "2026-12-08",
+"id": "dayz-north-coast",
+"name": "دايز",
+"nameEn": "Dayz",
+"brandName": "dayz",
+"developer": "ميركون للتطوير العقاري",
+"city": "الساحل الشمالي",
+"district": "العلمين الجديدة - الكيلو 98 طريق الساحل الدولي، جنب ريكسوس العلمين",
+"district_en": "New Alamein - Km 98 International Coastal Road, next to Rixos Alamein",
+"types": [
+"شاليه",
+"استوديو"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"rooms": [
+1,
+2,
+3
+],
+"units": 200,
+"finishing": "متشطب بالكامل ومفروش بالأجهزة والتكييف",
+"finishing_en": "Fully finished and furnished with appliances and A/C",
+"unitTypes": [
+{
+"type": "استوديو"
+},
+{
+"type": "شاليه",
+"beds": "1 - 3",
+"areaFrom": 82
+}
+],
+"downPct": 10,
+"years": 3,
+"about": "دايز قرية بوتيك على البحر من ميركون للتطوير في العلمين الجديدة، على الكيلو 98 جنب فندقي ريكسوس وروتانا، وفيها حوالي 200 وحدة بس عشان الخصوصية. التصميم للمعماري عمر عقيل، والوحدات استوديوهات وشاليهات من غرفة لـ 3 غرف بتتسلم متشطبة ومفروشة بالأجهزة والتكييف. إدارة الوحدات مع BIRDNEST والبيتش كلوب بيديره Massimo Beach Club، وفيه حمامات سباحة وكلوب هاوس وشط رملي أبيض.",
+"about_en": "Dayz is a boutique beachfront village by Mercon Developments in New Alamein, at Km 98 next to the Rixos and Rotana hotels, with only about 200 units for privacy. Designed by architect Omar Okeil, it offers studios and one- to three-bedroom chalets handed over fully finished and furnished with appliances and A/C. Units are managed by BIRDNEST and the beach is run by Massimo Beach Club, with pools, a clubhouse and a white sandy beach.",
+"highlights": [
+"حوالي 200 وحدة بس على البحر",
+"شاليهات متشطبة ومفروشة بالتكييف",
+"بيتش كلوب Massimo وإدارة فندقية"
+],
+"highlights_en": [
+"Only about 200 beachfront units",
+"Finished, furnished chalets with A/C",
+"Massimo Beach Club and hotel-style management"
+],
+"nearby": [
+"ريكسوس العلمين",
+"روتانا العلمين",
+"أبراج العلمين الجديدة",
+"مارينا العلمين",
+"طريق وادي النطرون"
+],
+"nearby_en": [
+"Rixos Alamein",
+"Rotana Alamein",
+"New Alamein Towers",
+"Marina Alamein",
+"Wadi El Natroun Road"
+],
+"amenities": [
+"شط رملي خاص",
+"حمامات سباحة",
+"كلوب هاوس",
+"Massimo Beach Club",
+"إدارة فندقية BIRDNEST",
+"جراج",
+"جناين",
+"أمن وكاميرات 24 ساعة"
+],
+"amenities_en": [
+"Private sandy beach",
+"Swimming pools",
+"Clubhouse",
+"Massimo Beach Club",
+"BIRDNEST hotel-style management",
+"Parking",
+"Gardens",
+"24/7 security and CCTV"
+],
+"features": [
+"sea",
+"pool",
+"club",
+"finished"
+],
+"mapQuery": "Rixos Alamein New Alamein North Coast",
+"sources": [
+{
+"url": "https://www.nawy.com/compound/2196-dayz/Chalet",
+"date": "2026-12-08"
+},
+{
+"url": "https://invest-gate.me/news/mercon-developments-partners-with-birdnest-to-manage-and-operate-dayz-project-in-the-north-coast/",
+"date": "2026-05-03"
+},
+{
+"url": "https://invest-gate.me/news/mercon-developments-signs-agreement-with-massimo-beach-club-to-manage-dayz-beach-on-the-north-coast/",
+"date": "2026-05-03"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503796797.html",
+"date": "2026-07-20"
+}
+]
+},
+{
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"updatedAt": "2026-12-08",
+"id": "sumou-boulevard-mostakbal-city",
+"name": "سمو بوليفارد",
+"nameEn": "Sumou Boulevard",
+"brandName": "Sumou Boulevard",
+"developer": "باراجون أدير",
+"city": "مستقبل سيتي",
+"district": "مستقبل سيتي - بين القاهرة الجديدة والعاصمة الإدارية",
+"district_en": "Mostakbal City - between New Cairo and the New Capital",
+"types": [
+"شقة",
+"استوديو",
+"بنتهاوس",
+"شقة فندقية",
+"إداري",
+"تجاري"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "commercial",
+"rooms": [
+1,
+2,
+3,
+4
+],
+"landArea": "حوالي 62 فدان (250 ألف م²)، و500 ألف م² مباني",
+"landArea_en": "About 62 acres (250,000 sqm) with 500,000 sqm built-up area",
+"finishing": "الشقق متشطبة بالكامل بالتكييف",
+"finishing_en": "Apartments fully finished with A/C",
+"beds": "استوديو - 4",
+"beds_en": "Studio - 4",
+"unitTypes": [
+{
+"type": "استوديو"
+},
+{
+"type": "شقة",
+"beds": "1 - 4"
+},
+{
+"type": "بنتهاوس"
+},
+{
+"type": "شقة فندقية"
+},
+{
+"type": "إداري"
+},
+{
+"type": "تجاري"
+}
+],
+"downPct": 5,
+"years": 10,
+"launchDate": "2026-04",
+"about": "سمو بوليفارد مشروع متعدد الاستخدامات من تحالف باراجون أدير (باراجون للتطوير وأدير إنترناشونال الذراع الاستثماري لسمو القابضة السعودية) في مستقبل سيتي، على حوالي 62 فدان و500 ألف متر مباني باستثمارات 70 مليار جنيه. فيه بوليفارد مشاة بطول 2 كم، وشقق من استوديو لـ 4 غرف وبنتهاوس وشقق فندقية ومخدومة، ومكاتب ومقرات مستقلة ومحلات، وكمان AI Campus مع Plug and Play. الشقق بتتسلم متشطبة بالتكييف، ومن مراحله Befit Living للسكن الصحي.",
+"about_en": "Sumou Boulevard is a mixed-use destination by PARAGON | ADEER (Paragon Developments and Adeer International, the investment arm of Saudi Sumou Holding) in Mostakbal City, on about 62 acres with 500,000 sqm of built-up area and EGP 70bn of investment. It has a 2 km pedestrian boulevard, studios to four-bedroom apartments, penthouses, branded and serviced residences, offices, standalone HQs and retail, plus an AI Campus with Plug and Play. Apartments are handed over fully finished with A/C, and one phase is the wellness-led Befit Living.",
+"highlights": [
+"مقدم يبدأ من 5% وتقسيط على 10 سنين",
+"بوليفارد مشاة بطول 2 كم",
+"سكني وإداري وتجاري وفندقي في مكان واحد"
+],
+"highlights_en": [
+"Down payment from 5% over 10 years",
+"A 2 km pedestrian boulevard",
+"Residential, office, retail and hotel in one place"
+],
+"nearby": [
+"الحي المالي بالعاصمة (10 دقايق)",
+"مطار القاهرة الدولي (20 دقيقة)",
+"القاهرة الجديدة",
+"الطريق الدائري الإقليمي"
+],
+"nearby_en": [
+"New Capital Financial District (10 min)",
+"Cairo International Airport (20 min)",
+"New Cairo",
+"Regional Ring Road"
+],
+"amenities": [
+"بوليفارد مشاة 2 كم",
+"AI Campus",
+"جيم وسونا ويوجا",
+"حمامات سباحة",
+"حضانة ومنطقة أطفال",
+"مسجد",
+"بيزنس هب",
+"كافيهات ومطاعم",
+"مسارح وساحات ثقافية",
+"شواحن عربيات كهربا",
+"كاميرات بالذكاء الاصطناعي وأمن 24 ساعة"
+],
+"amenities_en": [
+"2 km pedestrian boulevard",
+"AI Campus",
+"Gym, sauna and yoga",
+"Swimming pools",
+"Nursery and kids area",
+"Mosque",
+"Business hub",
+"Cafés and restaurants",
+"Amphitheatres and cultural plazas",
+"EV charging",
+"AI CCTV and 24/7 security"
+],
+"features": [
+"finished",
+"pool",
+"green"
+],
+"mapQuery": "Sumou Boulevard Mostakbal City",
+"sources": [
+{
+"url": "https://invest-gate.me/features/paragon-adeer-unveils-sumou-boulevard-a-landmark-saudi-investment-in-egypts-urban-future/",
+"date": "2026-04-20"
+},
+{
+"url": "https://www.nawy.com/compound/2072-sumoublvd",
+"date": "2026-12-08"
 }
 ]
 }

@@ -127,6 +127,10 @@
 - [Kinz](https://imoo-real-estate.github.io/imoo-website/en/p/kinz-new-zayed/): apartments & villas in New Zayed
 - [Vallis](https://imoo-real-estate.github.io/imoo-website/en/p/vallis-new-cairo/): apartments & villas in New Cairo
 - [Palencia Plaza](https://imoo-real-estate.github.io/imoo-website/en/p/palencia-plaza-shorouk/): shops, offices & clinics in El Shorouk / New Heliopolis
+- [Refad](https://imoo-real-estate.github.io/imoo-website/en/p/refad-new-cairo/): apartments in New Cairo
+- [Chapters Residence](https://imoo-real-estate.github.io/imoo-website/en/p/chapters-residence-new-capital/): apartments in New Capital
+- [Dayz](https://imoo-real-estate.github.io/imoo-website/en/p/dayz-north-coast/): chalets & villas in North Coast
+- [Sumou Boulevard](https://imoo-real-estate.github.io/imoo-website/en/p/sumou-boulevard-mostakbal-city/): shops, offices & clinics in Mostakbal City
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -220,3 +224,6 @@
 - [Marsoum Developments](https://imoo-real-estate.github.io/imoo-website/en/d/marsoum-developments/)
 - [Dorra Group](https://imoo-real-estate.github.io/imoo-website/en/d/dorra-group/)
 - [K Developments](https://imoo-real-estate.github.io/imoo-website/en/d/k-developments/)
+- [Arkania Developments](https://imoo-real-estate.github.io/imoo-website/en/d/arkania-developments/)
+- [Jadeer Developments](https://imoo-real-estate.github.io/imoo-website/en/d/jadeer-developments/)
+- [PARAGON | ADEER](https://imoo-real-estate.github.io/imoo-website/en/d/paragon-adeer/)
