@@ -10692,9 +10692,13 @@
 {
 "url": "https://www.nawy.com/compound/522-hyde-park-north-seashore/property/108448-apartment-for-sale-in-hyde-park-north-seashore",
 "date": "2026-12-02"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/hyde-park-developments/seashore",
+"date": "2026-10-25"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-09",
 "posted": false,
 "sample": false,
 "downPct": 5,
@@ -10806,7 +10810,9 @@
 "Kids' play area",
 "BBQ area and cafeteria",
 "Covered parking"
-]
+],
+"delivery": 2027,
+"priceFrom": 6.31
 },
 {
 "id": "the-med",
@@ -11370,9 +11376,13 @@
 {
 "url": "https://www.nawy.com/compound/87-telal-sokhna/property/116531-chalet-for-sale-in-telal-sokhna-with-2-bedrooms-in-ain-sokhna-by-roya-developments",
 "date": "2026-12-02"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/roya-for-real-estate-company/telal-sokhna",
+"date": "2026-10-27"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-09",
 "posted": false,
 "sample": false,
 "downPct": 5,
@@ -11381,7 +11391,7 @@
 "units": 2000,
 "areaFrom": 52,
 "areaTo": 360,
-"beds": "1 - 3",
+"beds": "1 - 5",
 "unitTypes": [
 {
 "type": "شاليه",
@@ -11393,7 +11403,15 @@
 "type": "شاليه",
 "beds": "2 - 3",
 "areaFrom": 96,
-"areaTo": 136
+"areaTo": 136,
+"priceFrom": 6.34
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 140,
+"areaTo": 150,
+"priceFrom": 12
 },
 {
 "type": "توين هاوس",
@@ -11403,14 +11421,16 @@
 },
 {
 "type": "فيلا",
-"areaFrom": 360,
+"beds": "5",
+"areaFrom": 280,
 "areaTo": 360
 }
 ],
 "rooms": [
 1,
 2,
-3
+3,
+5
 ],
 "features": [
 "sea",
@@ -11480,7 +11500,10 @@
 "Commercial area with restaurants and cafés",
 "Mosque",
 "24/7 security and surveillance"
-]
+],
+"delivery": 2030,
+"priceFrom": 6.34,
+"beds_en": "1 - 5"
 },
 {
 "id": "il-monte-galala",
@@ -11683,9 +11706,13 @@
 {
 "url": "https://insiteooh.com/article/4735-jebal-el-sokhna-by-pre-developments-climbs-cairos-billboards-with-flexible-payment-plans",
 "date": "2026-12-02"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/pioneers-real-estate/jebal-el-sokhna",
+"date": "2026-11-12"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-09",
 "posted": false,
 "sample": false,
 "downPct": 5,
@@ -11693,7 +11720,7 @@
 "district": "العين السخنة - الكيلو 50 طريق السخنة الزعفرانة",
 "landArea": "71 فدان",
 "areaFrom": 70,
-"areaTo": 138,
+"areaTo": 171,
 "beds": "1 - 3",
 "rooms": [
 1,
@@ -11709,7 +11736,14 @@
 "type": "شاليه",
 "beds": "1 - 3",
 "areaFrom": 70,
-"areaTo": 138
+"areaTo": 171,
+"priceFrom": 4.41
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 161,
+"areaTo": 167
 }
 ],
 "finishing": "متشطب بالكامل",
@@ -11768,7 +11802,9 @@
 "Commercial area with restaurants and shops",
 "24/7 security and CCTV",
 "Maintenance and cleaning"
-]
+],
+"delivery": 2027,
+"priceFrom": 4.41
 },
 {
 "id": "galala-city",
@@ -14500,7 +14536,7 @@
 ]
 },
 {
-"updatedAt": "2026-12-07",
+"updatedAt": "2026-12-09",
 "posted": false,
 "sample": false,
 "soldOut": false,
@@ -14608,7 +14644,13 @@
 ],
 "mapQuery": "HOM Zaya Developments October Gardens",
 "launchDate": "2025-12",
-"images": [],
+"images": [
+"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220605/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220648/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220631/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220704/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220719/default.webp"
+],
 "sources": [
 {
 "url": "https://www.nawy.com/compound/1944-hom",
@@ -14641,6 +14683,10 @@
 {
 "url": "https://www.nawy.com/compound/1944-HOM",
 "date": "2026-12-07"
+},
+{
+"url": "https://www.nawy.com/compound/1944-HOM",
+"date": "2026-12-09"
 }
 ],
 "units": 400,
@@ -16230,7 +16276,12 @@
 "mapQuery": "Hyde Park New Cairo 90th Street Fifth Settlement",
 "launchDate": "2026-07",
 "soldOut": false,
-"images": [],
+"images": [
+"https://prod-images.nawy.com/processed/inventory/compounds/2521/gallery/Screenshot%202026-09-09%20192538/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2521/gallery/Screenshot%202026-09-09%20192517/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2521/gallery/Screenshot%202026-09-09%20192718/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2521/gallery/Screenshot%202026-09-09%20192739/default.webp"
+],
 "sources": [
 {
 "url": "https://amwalalghad.com/2026/07/08/%D9%87%D8%A7%D9%8A%D8%AF-%D8%A8%D8%A7%D8%B1%D9%83-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D9%88%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D9%81/",
@@ -16251,9 +16302,13 @@
 {
 "url": "https://www.bayut.eg/en/property/details-503745236.html",
 "date": "2026-07-06"
+},
+{
+"url": "https://www.nawy.com/compound/2521-safa-medi-plex-phase-2",
+"date": "2026-12-09"
 }
 ],
-"updatedAt": "2026-12-07",
+"updatedAt": "2026-12-09",
 "posted": false,
 "postedAt": null,
 "sample": false
@@ -16410,7 +16465,16 @@
 "mapQuery": "Hacienda Ras El Hekma Palm Hills North Coast",
 "launchDate": "2026-08",
 "soldOut": false,
-"images": [],
+"images": [
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182744/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182641/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182612/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183125/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183016/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183049/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182919/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183327/default.webp"
+],
 "sources": [
 {
 "url": "https://invest-gate.me/ar/?p=102204",
@@ -16439,9 +16503,13 @@
 {
 "url": "https://english.ahram.org.eg/News/566320.aspx",
 "date": "2026-04-20"
+},
+{
+"url": "https://www.nawy.com/compound/2310-hacienda-ras-el-hekma",
+"date": "2026-12-09"
 }
 ],
-"updatedAt": "2026-12-07",
+"updatedAt": "2026-12-09",
 "posted": false,
 "postedAt": null,
 "sample": false
@@ -16560,7 +16628,10 @@
 "mapQuery": "The Central Gate Marsoum Hadayek October Middle Ring Road",
 "launchDate": "2026-09",
 "soldOut": false,
-"images": [],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/f994e95f-57ca-46b0-b9ac-b0bf61bbca35/master_plan/image/qCfaOIGg7XFsMWvxoK4_8Qm1fNO9d9L5Asep-AxGUhg=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/f994e95f-57ca-46b0-b9ac-b0bf61bbca35/gallery/image/QwMEzOgDpQt9jcyxd1wlORz5Dz3KnsMyoFlM5a29rMs=/big.webp"
+],
 "sources": [
 {
 "url": "https://www.dailynewsegypt.com/2026/09/13/marsoum-developments-launches-the-central-gate-in-west-cairo/",
@@ -16585,9 +16656,13 @@
 {
 "url": "https://www.bayut.eg/en/property/details-504135246.html",
 "date": "2026-09-22"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/marsoum-developments/central-gate",
+"date": "2026-12-09"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-09",
 "posted": false,
 "postedAt": null,
 "sample": false
@@ -16734,19 +16809,25 @@
 {
 "url": "https://www.bayut.eg/en/giza/villas-for-sale-in-sheikh-zayed-new-zayed-ranches-new-zayed/",
 "date": "2026-12-08"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/dorra-group/ranches",
+"date": "2026-11-12"
 }
 ],
-"updatedAt": "2026-12-08",
+"updatedAt": "2026-12-09",
 "posted": false,
 "postedAt": null,
-"sample": false
+"sample": false,
+"delivery": 2030,
+"priceFrom": 24
 },
 {
 "posted": false,
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-08",
+"updatedAt": "2026-12-09",
 "id": "kinz-new-zayed",
 "name": "كنز",
 "nameEn": "Kinz",
@@ -16766,12 +16847,14 @@
 "استثمار"
 ],
 "tag": "residential",
-"beds": "1 - 3",
-"beds_en": "1 - 3",
+"beds": "1 - 5",
+"beds_en": "1 - 5",
 "rooms": [
 1,
 2,
-3
+3,
+4,
+5
 ],
 "landArea": "200 فدان",
 "landArea_en": "200 feddans",
@@ -16780,16 +16863,31 @@
 "unitTypes": [
 {
 "type": "شقة",
-"beds": "1 - 3"
+"beds": "1 - 3",
+"areaFrom": 110,
+"areaTo": 200
 },
 {
-"type": "تاون هاوس"
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 210,
+"areaTo": 216
 },
 {
 "type": "توين هاوس"
 },
 {
-"type": "فيلا"
+"type": "فيلا",
+"beds": "4",
+"areaFrom": 240,
+"areaTo": 345
+},
+{
+"type": "فيلا",
+"beds": "5",
+"areaFrom": 450,
+"areaTo": 450,
+"priceFrom": 78
 }
 ],
 "about": "كنز مشروع سكني كبير من مدار في زايد الجديدة على مساحة 200 فدان، والبناء فيه حوالي 12% بس من الأرض. أغلب الوحدات بتبص على بارك مركزي 65 فدان من غير عربيات، فيه بحيرات وتراكات للجري والعجل. الوحدات ما بين شقق من غرفة لـ3 غرف وتاون هاوس وتوين هاوس وفيلات، وفيه كمان فندق خمس نجوم بعلامة عالمية وشقق فندقية ومنطقة تجارية حوالي 20 ألف متر. الاستثمارات حوالي 30 مليار جنيه، والمرحلة الأولى مخطط تتسلم خلال 4 سنين من الإطلاق.",
@@ -16874,11 +16972,21 @@
 {
 "url": "https://www.bayut.eg/en/giza/properties-for-sale-in-sheikh-zayed-new-zayed-kinz/",
 "date": "2026-12-08"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/madaar/kinz",
+"date": "2026-11-01"
 }
 ],
 "imageFit": [
 0
-]
+],
+"delivery": 2029,
+"downPct": 5,
+"years": 10,
+"priceFrom": 9,
+"areaFrom": 110,
+"areaTo": 450
 },
 {
 "posted": false,
@@ -17309,7 +17417,7 @@
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-08",
+"updatedAt": "2026-12-09",
 "id": "chapters-residence-new-capital",
 "name": "تشابترز ريزيدنس",
 "nameEn": "Chapters Residence",
@@ -17411,7 +17519,16 @@
 "green"
 ],
 "mapQuery": "R8 New Administrative Capital",
-"images": [],
+"images": [
+"https://prod-images.nawy.com/processed/inventory/compounds/2307/gallery/Screenshot%202026-08-02%20171632/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2307/gallery/Screenshot%202026-08-02%20171715/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2307/gallery/Screenshot%202026-08-02%20171655/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2307/gallery/Screenshot%202026-08-02%20171900/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2307/gallery/Screenshot%202026-08-02%20172040/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2307/gallery/Screenshot%202026-08-02%20171845/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2307/gallery/Screenshot%202026-08-02%20171825/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2307/gallery/Screenshot%202026-08-02%20171916/default.webp"
+],
 "sources": [
 {
 "url": "https://www.dailynewsegypt.com/2026/06/07/jadeer-developments-launches-egp-10bn-chapters-residential-project-in-new-capital/",
@@ -17428,6 +17545,10 @@
 {
 "url": "https://www.bayut.eg/en/property/details-503734816.html",
 "date": "2026-07-03"
+},
+{
+"url": "https://www.nawy.com/compound/2307-jadeer-r8-new-capital",
+"date": "2026-12-09"
 }
 ]
 },
@@ -17436,7 +17557,7 @@
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-08",
+"updatedAt": "2026-12-09",
 "id": "dayz-north-coast",
 "name": "دايز",
 "nameEn": "Dayz",
@@ -17464,12 +17585,15 @@
 "finishing_en": "Fully finished and furnished with appliances and A/C",
 "unitTypes": [
 {
-"type": "استوديو"
+"type": "استوديو",
+"areaFrom": 45,
+"areaTo": 45
 },
 {
 "type": "شاليه",
 "beds": "1 - 3",
-"areaFrom": 82
+"areaFrom": 82,
+"areaTo": 150
 }
 ],
 "downPct": 10,
@@ -17543,15 +17667,23 @@
 {
 "url": "https://www.bayut.eg/en/property/details-503796797.html",
 "date": "2026-07-20"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/mercon-developments/dayz",
+"date": "2026-11-15"
 }
-]
+],
+"delivery": 2027,
+"priceFrom": 10,
+"areaFrom": 45,
+"areaTo": 150
 },
 {
 "posted": false,
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-08",
+"updatedAt": "2026-12-09",
 "id": "sumou-boulevard-mostakbal-city",
 "name": "سمو بوليفارد",
 "nameEn": "Sumou Boulevard",
@@ -17673,6 +17805,507 @@
 {
 "url": "https://www.nawy.com/compound/2072-sumoublvd",
 "date": "2026-12-08"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/paragon-developments/sumou-boulevard + https://www.nawy.com/compound/2072-sumoublvd",
+"date": "2026-12-09"
+}
+],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/094f13af-d03c-4143-b31b-37658a27dc57/master_plan/image/FGPetybuhMGTGX8ANiwhbklMoytVpbxV-a_cjYHK3Zg=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/094f13af-d03c-4143-b31b-37658a27dc57/gallery/image/ToIqCpoxccR5SNrnMeIQeQbotNCs77BUZhSN99lNbb0=/big.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184257/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184312/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184511/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184242/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184345/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184456/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184418/default.webp",
+"https://prod-images.nawy.com/processed/inventory/brochure_images/Paragon%20Adeer/sumouboulevard/brochure-v2-6b156eb3bc6dc7d7decd1e6e/gallery-6b156edabc6dc7d7decd2ca0/default.webp"
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-09",
+"id": "selina-carnelia-ain-sokhna",
+"name": "سيلينا كارنيليا",
+"nameEn": "Selina Carnelia",
+"brandName": "Selina Carnelia",
+"developer": "أجنا للتطوير العقاري",
+"city": "العين السخنة",
+"district": "الجلالة - جوه منتجع كارنيليا قدام مارينا الجلالة الدولية",
+"district_en": "El Galala - inside Carnelia resort, overlooking Galala International Marina",
+"types": [
+"استوديو",
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"priceFrom": 8.5,
+"areaFrom": 55,
+"areaTo": 150,
+"unitTypes": [
+{
+"type": "استوديو"
+},
+{
+"type": "شاليه"
+}
+],
+"years": 8,
+"delivery": 2030,
+"launchDate": "2026-05",
+"units": 389,
+"landArea": "حوالي 35 فدان (أكتر من 150 ألف م²) جوه كارنيليا اللي على 100 فدان",
+"landArea_en": "About 35 feddans (over 150,000 m²) within the 100-feddan Carnelia resort",
+"finishing": "متشطب بالكامل",
+"finishing_en": "Fully finished",
+"about": "سيلينا هي المرحلة الرابعة من منتجع كارنيليا في الجلالة بالعين السخنة، وبتطورها وتسوّقها مَنارة للتطوير بالشراكة مع أجنا للتطوير العقاري صاحبة المشروع. المرحلة على حوالي 35 فدان وفيها 389 وحدة كلها بصّة على البحر واللاندسكيب والمسطحات المائية، ما بين استوديوهات وشاليهات بمساحات من 55 لـ 150 متر. كارنيليا نفسها على 100 فدان فوق هضبة عالية حوالي 160 متر عن سطح البحر، بشاطئ خاص ومارينا يخوت وبحيرات صالحة للسباحة، والوحدات بتتسلم متشطبة بالكامل. التقسيط لحد 8 سنين والتسليم المتوقع في 2030.",
+"about_en": "Selina is phase four of the Carnelia resort in El Galala, Ain Sokhna, developed and marketed by Manara Developments in partnership with Ajna Developments, the resort's owner. The phase covers about 35 feddans with 389 units, all facing the sea, landscaping and water features, offered as studios and chalets from 55 to 150 m². Carnelia itself spans 100 feddans on a plateau about 160 m above sea level, with a private beach, a yacht marina and swimmable lagoons, and units are delivered fully finished. Installments run up to 8 years, with delivery expected in 2030.",
+"highlights": [
+"كل الوحدات بصّة على البحر",
+"استوديوهات وشاليهات من 55 لـ 150 متر",
+"تقسيط لحد 8 سنين"
+],
+"highlights_en": [
+"Every unit faces the sea",
+"Studios and chalets from 55 to 150 m²",
+"Installments up to 8 years"
+],
+"nearby": [
+"مارينا الجلالة الدولية",
+"بورتو السخنة",
+"جبل الجلالة",
+"طريق الزعفرانة",
+"العاصمة الإدارية (حوالي 30 دقيقة)"
+],
+"nearby_en": [
+"Galala International Marina",
+"Porto Sokhna",
+"Mount Galala",
+"Zafarana Road",
+"New Capital (about 30 min)"
+],
+"amenities": [
+"بحيرات صالحة للسباحة على 12 ألف م²",
+"حمامات سباحة",
+"3 كلوب هاوس",
+"شاطئ خاص بطول 640 متر",
+"فندق بوتيك 5 نجوم",
+"مطاعم وكافيهات",
+"سوبر ماركت ومخابز",
+"محلات تجارية",
+"منطقة ألعاب أطفال",
+"أمن 24 ساعة وكاميرات"
+],
+"amenities_en": [
+"12,000 m² of swimmable lagoons",
+"Swimming pools",
+"3 clubhouses",
+"640 m private beach",
+"5-star boutique hotel",
+"Restaurants and cafés",
+"Supermarkets and bakeries",
+"Retail outlets",
+"Kids' play areas",
+"24/7 security and CCTV"
+],
+"features": [
+"finished",
+"sea",
+"lagoon",
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Carnelia Ain Sokhna Galala",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/9b1f19b2-52f5-4059-bde4-8c840c70d84d/master_plan/image/4YwOFxHJeJ5AomUYtpOL7_otAkaR0366JBdl0pLzh9E=/original.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2331/gallery/Selina%20-%20Carnelia/high.webp",
+"https://new-projects-media.propertyfinder.com/project/9b1f19b2-52f5-4059-bde4-8c840c70d84d/gallery/image/rm6mx9DDcZzOcXFzGmDvyiI6bsvKBTN2USKbNH4iV6w=/big.webp"
+],
+"imageFit": [
+0
+],
+"sources": [
+{
+"url": "https://www.dailynewsegypt.com/2026/05/10/ajna-manara-partner-on-phase-four-of-carnelia-in-galala/",
+"date": "2026-05-10"
+},
+{
+"url": "https://www.zawya.com/en/projects/construction/ajna-manara-partner-to-fast-track-569mln-carnelia-project-in-ain-sokhna-va3ct9tj",
+"date": "2026-05-06"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/lp/suez/al-ain-al-sokhna",
+"date": "2026-11-03"
+},
+{
+"url": "https://www.nawy.com/compound/2331-selina-carnelia",
+"date": "2026-12-09"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-09",
+"id": "malaz-residence-6-october",
+"name": "ملاذ ريزيدنس",
+"nameEn": "Malaz Residence",
+"brandName": "Malaz Residence",
+"developer": "رايات للتطوير العقاري",
+"city": "6 أكتوبر",
+"district": "التوسعات الشمالية - جنب جاردن هيلز",
+"district_en": "Northern Expansions - next to Garden Hills",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"rooms": [
+1,
+2,
+3,
+4
+],
+"areaFrom": 56,
+"areaTo": 220,
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 4",
+"areaFrom": 56,
+"areaTo": 220
+}
+],
+"beds": "1 - 4",
+"downPct": 10,
+"delivery": 2028,
+"launchDate": "2025-11",
+"units": 2450,
+"landArea": "42 فدان (المرحلتين الخامسة والسادسة من جاردن هيلز)",
+"landArea_en": "42 feddans (phases five and six of Garden Hills)",
+"about": "ملاذ ريزيدنس أول مشروع لرايات للتطوير العقاري في مصر، بتحالف استثماري مع مجموعة راشد علي الجابري الإماراتية ومستثمرين مصريين وعرب، في التوسعات الشمالية بـ 6 أكتوبر. المشروع على 42 فدان هما المرحلتين الخامسة والسادسة من جاردن هيلز مع كمبوند ملاذ الجديد، باستثمارات أكتر من 20 مليار جنيه وحوالي 2450 شقة بمساحات من 56 لـ 220 متر، من غرفة لـ 4 غرف. أغلب المساحة مسطحات خضرا وبحيرات صناعية، والسعر في المتوسط حوالي 35 ألف جنيه للمتر، وده بيحطه في شريحة متوسطة مناسبة للسكن والاستثمار. المقدم يبدأ من 10% والتسليم خلال 3 سنين.",
+"about_en": "Malaz Residence is Rayat Developments' first project in Egypt, backed by an investment alliance with the UAE's Rashid Ali Al Jabri Group and Egyptian and Arab investors, in the Northern Expansions of 6th of October. It spans 42 feddans, combining phases five and six of Garden Hills with the new Malaz compound, with over EGP 20bn of investment and about 2,450 apartments from 56 to 220 m², one to four bedrooms. Most of the land is green space and artificial lakes, and prices average about EGP 35,000 per m², placing it in the mid-market segment for living or investment. Down payments start from 10%, with delivery within three years.",
+"highlights": [
+"مقدم يبدأ من 10%",
+"شقق من 56 لـ 220 متر",
+"مسطحات خضرا وبحيرات صناعية"
+],
+"highlights_en": [
+"Down payment from 10%",
+"Apartments from 56 to 220 m²",
+"Green spaces and artificial lakes"
+],
+"nearby": [
+"محور 26 يوليو",
+"محور جمال عبد الناصر (3 دقايق)",
+"طريق الواحات",
+"طريق الضبعة",
+"الطريق الدائري الإقليمي",
+"مول العرب",
+"محطة القطار السريع",
+"الحدود مع الشيخ زايد"
+],
+"nearby_en": [
+"26th of July Corridor",
+"Gamal Abdel Nasser Axis (3 min)",
+"Wahat Road",
+"Dabaa Road",
+"Regional Ring Road",
+"Mall of Arabia",
+"High-speed rail station",
+"Border with Sheikh Zayed"
+],
+"amenities": [
+"مسطحات خضرا وبحيرات صناعية",
+"ملاعب رياضية",
+"نادي اجتماعي",
+"مدارس",
+"مسجد",
+"مول تجاري",
+"سينما",
+"نافورات",
+"خدمات ذكية",
+"أمن"
+],
+"amenities_en": [
+"Green spaces and artificial lakes",
+"Sports courts",
+"Social club",
+"Schools",
+"Mosque",
+"Shopping centre",
+"Cinema",
+"Water fountains",
+"Smart services",
+"Security"
+],
+"features": [
+"green",
+"lagoon",
+"club"
+],
+"mapQuery": "Malaz Residence Northern Expansions 6th of October",
+"sources": [
+{
+"url": "https://invest-gate.me/?p=77713",
+"date": "2025-11-30"
+},
+{
+"url": "https://www.zawya.com/en/press-release/companies-news/rayat-real-estate-launches-its-first-project-in-the-egyptian-market-ebf3ftc5",
+"date": "2025-11-30"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-09",
+"id": "voke-twins-new-capital",
+"name": "ڤوك توينز",
+"nameEn": "VOKE Twins",
+"brandName": "VOKE TWINS",
+"developer": "إتش بي دي للتطوير العقاري",
+"city": "العاصمة الإدارية",
+"district": "داون تاون - الحي الإداري قدام البرلمان ومدينة العدالة على محور بن زايد الشمالي",
+"district_en": "Downtown - Administrative District, opposite Parliament and the City of Justice on Bin Zayed North Axis",
+"types": [
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"areaFrom": 30,
+"areaTo": 700,
+"unitTypes": [
+{
+"type": "إداري"
+},
+{
+"type": "طبي"
+}
+],
+"downPct": 10,
+"years": 10,
+"delivery": 2029,
+"launchDate": "2026-07",
+"landArea": "أكتر من 10 آلاف م²، والمباني على 40% بس منها",
+"landArea_en": "Over 10,000 m², with no more than 40% built footprint",
+"about": "ڤوك توينز برجين توأم بطابع آرت ديكو عصري من إتش بي دي للتطوير العقاري (شراكة مصرية سعودية مع مجموعة الزامل)، في قلب الحي الإداري بداون تاون العاصمة الإدارية قدام البرلمان ومجلس الشيوخ ومدينة العدالة ومجمع المحاكم. المشروع على أرض أكتر من 10 آلاف متر والمباني على 40% بس، وبيطل على النهر الأخضر وعلى محور بن زايد الشمالي، وقريب من المونوريل والـ LRT ومطار العاصمة. فيه وحدات إدارية وعيادات طبية بمساحات من 30 لحد 700 متر، وبين البرجين بنوك، والتشغيل والإدارة مع إيجي برو. المقدم يبدأ من 10% والتقسيط لحد 10 سنين، والتسليم في 2029.",
+"about_en": "VOKE Twins is a pair of contemporary Art Deco towers by HPD Developments, an Egyptian-Saudi venture with Zamil Group, in the heart of the Administrative District in New Capital Downtown, opposite Parliament, the Senate, the City of Justice and the courts complex. It sits on over 10,000 m² with only 40% built footprint, overlooks the Green River and Bin Zayed North Axis, and is close to the monorail, the LRT and the New Capital Airport. It offers offices and medical clinics from 30 to 700 m², with banks between the two towers and facility management by EgyPro. Down payments start from 10% with installments up to 10 years, and delivery is set for 2029.",
+"highlights": [
+"قدام البرلمان ومدينة العدالة",
+"مكاتب وعيادات من 30 لـ 700 متر",
+"مقدم يبدأ من 10% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"Opposite Parliament and the City of Justice",
+"Offices and clinics from 30 to 700 m²",
+"Down payment from 10%, up to 10 years"
+],
+"nearby": [
+"البرلمان ومجلس الشيوخ",
+"مدينة العدالة ومجمع المحاكم",
+"الحي الحكومي",
+"النهر الأخضر",
+"محور بن زايد الشمالي",
+"محطة المونوريل",
+"محطة تبادل LRT",
+"مطار العاصمة الإدارية"
+],
+"nearby_en": [
+"Parliament and the Senate",
+"City of Justice and courts complex",
+"Government District",
+"Green River",
+"Bin Zayed North Axis",
+"Monorail station",
+"LRT interchange",
+"New Capital Airport"
+],
+"amenities": [
+"إدارة مرافق احترافية مع إيجي برو",
+"أنظمة ذكية",
+"بنوك بين البرجين",
+"ريسيبشن واستقبال بيزنس",
+"أمن وصيانة"
+],
+"amenities_en": [
+"Professional facility management by EgyPro",
+"Smart building systems",
+"Banks between the two towers",
+"Business reception areas",
+"Security and maintenance"
+],
+"mapQuery": "Administrative District Downtown New Capital Parliament",
+"sources": [
+{
+"url": "https://invest-gate.me/news/hpd-developments-launches-voke-twins-in-the-heart-of-the-administrative-district-in-the-new-capital/",
+"date": "2026-07-07"
+},
+{
+"url": "https://www.dailynewsegypt.com/2024/11/24/hpd-developments-debuts-in-egypt-with-egp-8bn-investment-plan/",
+"date": "2024-11-24"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-09",
+"id": "east-vale-mostakbal-city",
+"name": "إيست ڤيل",
+"nameEn": "East Vale",
+"brandName": "East Vale",
+"developer": "سوديك",
+"city": "مستقبل سيتي",
+"district": "مدينة مدى - مستقبل سيتي على طريق السويس ومحور الأمل",
+"district_en": "MADA City - Mostakbal City, on Suez Road and Amal Axis",
+"types": [
+"شقة",
+"لوفت",
+"بنتهاوس",
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"rooms": [
+1,
+2,
+3,
+4
+],
+"priceFrom": 10.315,
+"unitTypes": [
+{
+"type": "شقة"
+},
+{
+"type": "لوفت"
+},
+{
+"type": "بنتهاوس"
+},
+{
+"type": "تاون هاوس"
+},
+{
+"type": "توين هاوس"
+},
+{
+"type": "فيلا"
+}
+],
+"beds": "1 - 4",
+"downPct": 5,
+"years": 9,
+"delivery": 2029,
+"launchDate": "2025-10",
+"landArea": "500 فدان",
+"landArea_en": "500 feddans",
+"floors": "أرضي + 4 لعمارات الشقق",
+"floors_en": "G+4 for apartment buildings",
+"finishing": "متشطب بالكامل، والشقق بالتكييفات",
+"finishing_en": "Fully finished, apartments with A/C",
+"about": "إيست ڤيل أول مشروع لسوديك في شرق القاهرة الجديدة بالشراكة مع ميدار، على 500 فدان جوه مدينة مدى في مستقبل سيتي على طريق السويس، باستثمارات حوالي 110 مليار جنيه. الماستر بلان من EDSA والعمارة من PBD Architects الأسترالية بطابع إسكندنافي هادي، والمباني على 13% بس من الأرض وحوالي 85% من الوحدات فيلات وتاون وتوين هاوس، والباقي شقق ولوفتات وبنتهاوس في عمارات أرضي + 4. فيه بوليفارد ويلنس بطول 1.3 كم ومسطحات مائية على 20 ألف متر ونادي رياضي كبير. الوحدات بتتسلم متشطبة بالكامل، والسداد بمقدم 5% وتقسيط لحد 9 سنين، والتسليم في 2029.",
+"about_en": "East Vale is SODIC's first project in the eastern extension of Cairo, in partnership with MIDAR, on 500 feddans inside MADA City in Mostakbal City on Suez Road, with about EGP 110bn of investment. The masterplan is by EDSA and the architecture by Australia's PBD Architects in a calm Scandinavian style; buildings cover only 13% of the land, about 85% of homes are villas, townhouses and twin houses, and the rest are apartments, lofts and penthouses in G+4 buildings. It features a 1.3 km wellness boulevard, 20,000 m² of water features and a large sports club. Units are delivered fully finished, with a 5% down payment and installments up to 9 years, and delivery in 2029.",
+"highlights": [
+"مقدم 5% وتقسيط لحد 9 سنين",
+"بوليفارد ويلنس بطول 1.3 كم",
+"متشطب بالكامل والمباني على 13% بس"
+],
+"highlights_en": [
+"5% down payment, up to 9 years",
+"A 1.3 km wellness boulevard",
+"Fully finished, only 13% built footprint"
+],
+"nearby": [
+"العاصمة الإدارية (5 دقايق)",
+"القاهرة الجديدة (15 دقيقة)",
+"الجامعة الأمريكية (20 دقيقة)",
+"مطار القاهرة الدولي (30 دقيقة)",
+"طريق السويس",
+"الطريق الدائري الأوسطي",
+"محور الأمل"
+],
+"nearby_en": [
+"New Capital (5 min)",
+"New Cairo (15 min)",
+"AUC (20 min)",
+"Cairo International Airport (30 min)",
+"Suez Road",
+"Middle Ring Road",
+"Amal Axis"
+],
+"amenities": [
+"بوليفارد ويلنس 1.3 كم",
+"مسطحات مائية 20 ألف م²",
+"كلوب هاوس ونادي ويلنس",
+"جيم",
+"تراك جري وممرات دراجات",
+"ستريب تجاري وقرية تجارية",
+"بيزنس هب",
+"منطقة شوي",
+"منطقة ألعاب أطفال",
+"أمن وكاميرات"
+],
+"amenities_en": [
+"1.3 km wellness boulevard",
+"20,000 m² of water features",
+"Clubhouse and wellness club",
+"Gym",
+"Jogging track and bicycle lanes",
+"Commercial strip and retail village",
+"Business hub",
+"Barbecue area",
+"Kids' play area",
+"Security and CCTV"
+],
+"features": [
+"finished",
+"club",
+"green"
+],
+"mapQuery": "East Vale SODIC Mada City Mostakbal City",
+"images": [
+"https://prod-images.nawy.com/processed/inventory/compounds/1846/gallery/Screenshot%202025-12-17%20004805/high.webp"
+],
+"sources": [
+{
+"url": "https://www.dailynewsegypt.com/?p=839026",
+"date": "2025-10-12"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/lp/cairo/mostakbal-city-future-city",
+"date": "2026-10-26"
+},
+{
+"url": "https://www.nawy.com/compound/1846-sodic-mostakbal-city",
+"date": "2026-12-09"
 }
 ]
 }

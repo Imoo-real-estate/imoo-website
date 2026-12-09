@@ -131,6 +131,10 @@
 - [Chapters Residence](https://imoo-real-estate.github.io/imoo-website/en/p/chapters-residence-new-capital/): apartments in New Capital
 - [Dayz](https://imoo-real-estate.github.io/imoo-website/en/p/dayz-north-coast/): chalets & villas in North Coast
 - [Sumou Boulevard](https://imoo-real-estate.github.io/imoo-website/en/p/sumou-boulevard-mostakbal-city/): shops, offices & clinics in Mostakbal City
+- [Selina Carnelia](https://imoo-real-estate.github.io/imoo-website/en/p/selina-carnelia-ain-sokhna/): chalets & villas in Ain Sokhna
+- [Malaz Residence](https://imoo-real-estate.github.io/imoo-website/en/p/malaz-residence-6-october/): apartments in 6th of October
+- [VOKE Twins](https://imoo-real-estate.github.io/imoo-website/en/p/voke-twins-new-capital/): shops, offices & clinics in New Capital
+- [East Vale](https://imoo-real-estate.github.io/imoo-website/en/p/east-vale-mostakbal-city/): apartments & villas in Mostakbal City
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -227,3 +231,6 @@
 - [Arkania Developments](https://imoo-real-estate.github.io/imoo-website/en/d/arkania-developments/)
 - [Jadeer Developments](https://imoo-real-estate.github.io/imoo-website/en/d/jadeer-developments/)
 - [PARAGON | ADEER](https://imoo-real-estate.github.io/imoo-website/en/d/paragon-adeer/)
+- [Ajna Developments](https://imoo-real-estate.github.io/imoo-website/en/d/ajna-developments/)
+- [Rayat Developments](https://imoo-real-estate.github.io/imoo-website/en/d/rayat-developments/)
+- [HPD Developments](https://imoo-real-estate.github.io/imoo-website/en/d/hpd-developments/)
