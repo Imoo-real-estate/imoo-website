@@ -135,6 +135,10 @@
 - [Malaz Residence](https://imoo-real-estate.github.io/imoo-website/en/p/malaz-residence-6-october/): apartments in 6th of October
 - [VOKE Twins](https://imoo-real-estate.github.io/imoo-website/en/p/voke-twins-new-capital/): shops, offices & clinics in New Capital
 - [East Vale](https://imoo-real-estate.github.io/imoo-website/en/p/east-vale-mostakbal-city/): apartments & villas in Mostakbal City
+- [Steigenberger Resort Ayalora](https://imoo-real-estate.github.io/imoo-website/en/p/steigenberger-ayalora-ain-sokhna/): chalets & villas in Ain Sokhna
+- [Canary](https://imoo-real-estate.github.io/imoo-website/en/p/canary-new-obour/): apartments in New Obour
+- [Gridline](https://imoo-real-estate.github.io/imoo-website/en/p/gridline-new-capital/): shops, offices & clinics in New Capital
+- [Canopy](https://imoo-real-estate.github.io/imoo-website/en/p/canopy-new-zayed/): apartments & villas in New Zayed
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -234,3 +238,7 @@
 - [Ajna Developments](https://imoo-real-estate.github.io/imoo-website/en/d/ajna-developments/)
 - [Rayat Developments](https://imoo-real-estate.github.io/imoo-website/en/d/rayat-developments/)
 - [HPD Developments](https://imoo-real-estate.github.io/imoo-website/en/d/hpd-developments/)
+- [Alarinova](https://imoo-real-estate.github.io/imoo-website/en/d/alarinova/)
+- [Ouda Developments](https://imoo-real-estate.github.io/imoo-website/en/d/ouda-developments/)
+- [Kandeel Developments](https://imoo-real-estate.github.io/imoo-website/en/d/kandeel-developments/)
+- [Parkside Developments](https://imoo-real-estate.github.io/imoo-website/en/d/parkside-developments/)

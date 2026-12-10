@@ -3981,9 +3981,13 @@
 {
 "url": "https://www.bayut.eg/en/property/details-504213603.html",
 "date": "2026-10-10"
+},
+{
+"url": "https://www.nawy.com/compound/2757-zayed-yard",
+"date": "2026-12-09"
 }
 ],
-"updatedAt": "2026-11-30",
+"updatedAt": "2026-12-10",
 "posted": false,
 "sample": false,
 "district": "الشيخ زايد - محور 26 يوليو، جنب رويال سيتي وقدام نيو جيزة",
@@ -4064,7 +4068,9 @@
 "district_en": "Sheikh Zayed - 26th of July Axis, next to Royal City and opposite New Giza",
 "landArea_en": "About 18,000 m² (built-up area about 12,000 m²)",
 "floors_en": "Basement + Ground + 3",
-"brandName": "Zayed Yard Mall"
+"brandName": "Zayed Yard Mall",
+"downPct": 10,
+"years": 10
 },
 {
 "id": "steep-mall",
@@ -11225,9 +11231,13 @@
 {
 "url": "https://www.propertyfinder.eg/en/plp/buy/twin-house-for-sale-suez-al-ain-al-sokhna-la-vista-la-vista-gardens-97721313.html",
 "date": "2026-11-27"
+},
+{
+"url": "https://www.nawy.com/compound/undefined/property/397-la-vista-garden-chalet-ground",
+"date": "2026-12-10"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-10",
 "posted": false,
 "sample": false,
 "areaFrom": 110,
@@ -11320,7 +11330,8 @@
 "Medical services",
 "24/7 security and CCTV",
 "Maintenance"
-]
+],
+"delivery": 2026
 },
 {
 "id": "telal-sokhna",
@@ -16454,7 +16465,9 @@
 "mapQuery": "Hacienda Ras El Hekma Palm Hills North Coast",
 "launchDate": "2026-08",
 "soldOut": false,
-"images": [],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/797a38f4-0686-4977-8f94-9ac81b2d8204/gallery/image/i89BbR46dDxZXcK0Xouc-zpJ4Rr9KXn23xDdCiFK6C0=/medium.webp"
+],
 "sources": [
 {
 "url": "https://invest-gate.me/ar/?p=102204",
@@ -16487,9 +16500,13 @@
 {
 "url": "https://www.nawy.com/compound/2310-hacienda-ras-el-hekma",
 "date": "2026-12-09"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/lp/north-coast/ras-al-hekma",
+"date": "2026-12-10"
 }
 ],
-"updatedAt": "2026-12-09",
+"updatedAt": "2026-12-10",
 "posted": false,
 "postedAt": null,
 "sample": false
@@ -16973,7 +16990,7 @@
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-08",
+"updatedAt": "2026-12-10",
 "id": "vallis-new-cairo",
 "name": "فاليس",
 "nameEn": "Vallis",
@@ -17095,6 +17112,7 @@
 ],
 "mapQuery": "Vallis Sky AD 6th Settlement New Cairo",
 "images": [
+"https://new-projects-media.propertyfinder.com/project/07a358f1-a258-496b-93e5-4903fed254ea/gallery/image/j_fb1MhWVT-oScyCKOQ4IQMMwggIly2uAap7Acb3JHM=/medium.webp",
 "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6ad9b1287358d722b6446912/Villas.png",
 "https://images.bayut.eg/thumbnails/55306689-800x600.jpeg"
 ],
@@ -17118,6 +17136,10 @@
 {
 "url": "https://www.bayut.eg/en/cairo/villas-for-sale-in-new-cairo-6th-settlement-vallis-6th-settlement/",
 "date": "2026-12-08"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/lp/cairo/new-cairo-city-the-6th-settlement",
+"date": "2026-12-10"
 }
 ]
 },
@@ -17397,7 +17419,7 @@
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-09",
+"updatedAt": "2026-12-10",
 "id": "chapters-residence-new-capital",
 "name": "تشابترز ريزيدنس",
 "nameEn": "Chapters Residence",
@@ -17520,15 +17542,24 @@
 {
 "url": "https://www.nawy.com/compound/2307-jadeer-r8-new-capital",
 "date": "2026-12-09"
+},
+{
+"url": "https://jre-eg.com/en/projects/compound-chapters-residence/",
+"date": "2026-06-28"
+},
+{
+"url": "https://www.nawy.com/compound/2307-jadeer-r8-new-capital",
+"date": "2026-12-10"
 }
-]
+],
+"delivery": 2030
 },
 {
 "posted": false,
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-09",
+"updatedAt": "2026-12-10",
 "id": "dayz-north-coast",
 "name": "دايز",
 "nameEn": "Dayz",
@@ -17647,14 +17678,19 @@
 "delivery": 2027,
 "priceFrom": 10,
 "areaFrom": 45,
-"areaTo": 150
+"areaTo": 150,
+"images": [
+"https://new-projects-media.propertyfinder.com/project/98f69215-6439-4105-b54f-659c407fe3bd/master_plan/image/sUttJRTR1jBfcxwK8TWuGVaNUSyjbdPeH4ppnOJqjqs=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/98f69215-6439-4105-b54f-659c407fe3bd/gallery/image/ykgt2VN4a3LhNGjdRTW_fSlSzekAKkFV7p5Wrq9kPfU=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/98f69215-6439-4105-b54f-659c407fe3bd/gallery/image/NloHfBfL7JWoLqW5A7JWIx9bnsJ5PWU9kRJoRqXtjqE=/medium.webp"
+]
 },
 {
 "posted": false,
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-09",
+"updatedAt": "2026-12-10",
 "id": "sumou-boulevard-mostakbal-city",
 "name": "سمو بوليفارد",
 "nameEn": "Sumou Boulevard",
@@ -17780,19 +17816,28 @@
 {
 "url": "https://www.propertyfinder.eg/en/new-projects/paragon-developments/sumou-boulevard + https://www.nawy.com/compound/2072-sumoublvd",
 "date": "2026-12-09"
+},
+{
+"url": "https://shary.com.eg/en/projects/sumou-boulevard-mostakbal-city/",
+"date": "2026-10-01"
+},
+{
+"url": "https://www.nawy.com/compound/2072-sumoublvd",
+"date": "2026-12-10"
 }
 ],
 "images": [
 "https://new-projects-media.propertyfinder.com/project/094f13af-d03c-4143-b31b-37658a27dc57/master_plan/image/FGPetybuhMGTGX8ANiwhbklMoytVpbxV-a_cjYHK3Zg=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/094f13af-d03c-4143-b31b-37658a27dc57/gallery/image/ToIqCpoxccR5SNrnMeIQeQbotNCs77BUZhSN99lNbb0=/big.webp"
-]
+],
+"delivery": 2028
 },
 {
 "soldOut": false,
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-09",
+"updatedAt": "2026-12-10",
 "id": "selina-carnelia-ain-sokhna",
 "name": "سيلينا كارنيليا",
 "nameEn": "Selina Carnelia",
@@ -17889,6 +17934,8 @@
 ],
 "mapQuery": "Carnelia Ain Sokhna Galala",
 "images": [
+"https://new-projects-media.propertyfinder.com/project/b6b4dc07-6c02-4cd4-9f20-82b3a743bbb3/master_plan/image/lsYdNIxFn9ctOOIlNzD2kpHRNymlzts7ABPnmmvcO7w=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/b6b4dc07-6c02-4cd4-9f20-82b3a743bbb3/gallery/image/84ujfoyBqoM4GdYrjNQO-KJvmj-__StZeLHf4VZRbbg=/big.webp",
 "https://new-projects-media.propertyfinder.com/project/9b1f19b2-52f5-4059-bde4-8c840c70d84d/master_plan/image/4YwOFxHJeJ5AomUYtpOL7_otAkaR0366JBdl0pLzh9E=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/9b1f19b2-52f5-4059-bde4-8c840c70d84d/gallery/image/rm6mx9DDcZzOcXFzGmDvyiI6bsvKBTN2USKbNH4iV6w=/big.webp"
 ],
@@ -17911,6 +17958,10 @@
 {
 "url": "https://www.nawy.com/compound/2331-selina-carnelia",
 "date": "2026-12-09"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/ajna-developments/selina-carnelia",
+"date": "2026-12-10"
 }
 ]
 },
@@ -18133,7 +18184,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-09",
+"updatedAt": "2026-12-10",
 "id": "east-vale-mostakbal-city",
 "name": "إيست ڤيل",
 "nameEn": "East Vale",
@@ -18253,7 +18304,18 @@
 "green"
 ],
 "mapQuery": "East Vale SODIC Mada City Mostakbal City",
-"images": [],
+"images": [
+"https://cms.sodic.com/uploads/EASTVALE_Masterplan_7d78ba69b5.jpg",
+"https://cms.sodic.com/uploads/Semi_Aerial_03_1_9f14f92670.jpg",
+"https://cms.sodic.com/uploads/image_29_e2a9eff870.webp",
+"https://new-projects-media.propertyfinder.com/project/92932b9b-78c5-4dea-8faa-5b819eae3aa0/gallery/image/TCPKZY0NfamcAQ9XUwM_08geqDHDLSTXrapVYC_1ZeU=/big.webp",
+"https://cms.sodic.com/uploads/mostakbal_city_EXT_Bancony_MF_cc9d3db64e.jpg",
+"https://cms.sodic.com/uploads/mostakbal_city_EXT_Wellness_club_Op2_7bca08571f.jpg",
+"https://cms.sodic.com/uploads/mostakbal_city_EXT_Park_Cam07_Final_V3_3f5b6c811e.jpg",
+"https://cms.sodic.com/uploads/mostakbal_city_EXT_zengarden_Cam1g_cafd487e4a.jpg",
+"https://cms.sodic.com/uploads/mostakbal_city_EXT_Farm_to_table_Cam_01_op1_8bb5b015d8.jpg",
+"https://cms.sodic.com/uploads/Lifestyle_01_amends02_m10_a961c4f5d7.jpg"
+],
 "sources": [
 {
 "url": "https://www.dailynewsegypt.com/?p=839026",
@@ -18266,6 +18328,491 @@
 {
 "url": "https://www.nawy.com/compound/1846-sodic-mostakbal-city",
 "date": "2026-12-09"
+},
+{
+"url": "https://www.sodic.com/our-developments/eastvale",
+"date": "2026-12-10"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/sodic/east-vale",
+"date": "2026-12-10"
+}
+],
+"projectLogo": "https://cms.sodic.com/uploads/EASTVALE_e824383e9e.png",
+"imageFit": [
+0
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-10",
+"id": "steigenberger-ayalora-ain-sokhna",
+"name": "شتايجنبرجر أيالورا",
+"nameEn": "Steigenberger Resort Ayalora",
+"brandName": "Ayalora",
+"developer": "ألارينوفا",
+"city": "العين السخنة",
+"district": "الكيلو 33.5 طريق السويس - العين السخنة، ما بين السويس والجلالة",
+"district_en": "Km 33.5 Suez–Ain Sokhna Road, between Suez and El Galala",
+"types": [
+"شاليه",
+"شقة فندقية",
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"areaFrom": 90,
+"areaTo": 300,
+"unitTypes": [
+{
+"type": "شاليه",
+"areaFrom": 90
+},
+{
+"type": "شقة فندقية"
+},
+{
+"type": "تاون هاوس"
+},
+{
+"type": "توين هاوس"
+},
+{
+"type": "فيلا",
+"areaTo": 300
+}
+],
+"downPct": 10,
+"years": 7,
+"delivery": 2028,
+"launchDate": "2025-11",
+"units": 250,
+"landArea": "17 فدان",
+"landArea_en": "17 feddans",
+"finishing": "متشطب بالكامل ومفروش",
+"finishing_en": "Fully finished and furnished",
+"about": "أيالورا أول مشروع لألارينوفا في مصر، منتجع على البحر في العين السخنة عند الكيلو 33.5 طريق السويس، على بعد حوالي ساعة من القاهرة وبإطلالة على البحر الأحمر والجبل. قلب المشروع فندق 5 نجوم فيه 145 غرفة وجناح بتشغيل شتايجنبرجر، وحواليه حوالي 250 وحدة ما بين شاليهات وتاون وتوين هاوس وفيلات مستقلة وشقق فندقية على أرض حوالي 17 فدان. الوحدات بتتسلم متشطبة ومفروشة بالكامل وتحت إدارة فندقية، وتقدر تأجّر وحدتك وانت مش مستخدمها. فيه شاطئ رملي ولاجونات وحمامات سباحة وكلوب هاوس على البحر ومول تجاري. المقدم يبدأ من 10% والتقسيط لحد 7 سنين، والتسليم المبدئي في 2028.",
+"about_en": "Ayalora is Alarinova's first project in Egypt: a beachfront resort at Km 33.5 on the Suez–Ain Sokhna Road, about an hour from Cairo, with Red Sea and mountain views. At its heart is a 5-star hotel with 145 rooms and suites operated by Steigenberger, surrounded by around 250 homes on about 17 feddans: chalets, townhouses, twin houses, standalone villas and hotel apartments. Units are delivered fully finished and furnished under hotel management, and owners can rent them out when they're away. It has a sandy beach, lagoons, pools, a beachfront clubhouse and a retail mall. Down payments start from 10% with installments up to 7 years, and initial handover is planned for 2028.",
+"highlights": [
+"فندق 5 نجوم بتشغيل شتايجنبرجر",
+"وحدات متشطبة ومفروشة بإدارة فندقية",
+"مقدم يبدأ من 10% وتقسيط لحد 7 سنين"
+],
+"highlights_en": [
+"5-star hotel operated by Steigenberger",
+"Fully finished, furnished, hotel-managed homes",
+"Down payment from 10%, up to 7 years"
+],
+"nearby": [
+"أزها العين السخنة",
+"عين باي",
+"جاز ليتل فينيس",
+"مدينة السويس",
+"الجلالة",
+"القاهرة (حوالي ساعة)"
+],
+"nearby_en": [
+"Azha Ain Sokhna",
+"Ain Bay",
+"Jaz Little Venice",
+"Suez City",
+"El Galala",
+"Cairo (about 1 hour)"
+],
+"amenities": [
+"فندق 5 نجوم 145 غرفة وجناح",
+"شاطئ رملي خاص",
+"كلوب هاوس على البحر",
+"لاجونات",
+"حمامات سباحة للكبار والأطفال",
+"مول تجاري وسوبر ماركت",
+"مركز ويلنس وسبا",
+"جيم مفتوح وسكيت بارك",
+"نادي أطفال ومنطقة ألعاب",
+"بيزنس سنتر وقاعات احتفالات",
+"مطاعم وكافيهات",
+"أمن 24 ساعة"
+],
+"amenities_en": [
+"5-star hotel with 145 rooms and suites",
+"Private sandy beach",
+"Beachfront clubhouse",
+"Lagoons",
+"Adult and kids' pools",
+"Retail mall and supermarket",
+"Wellness hub and spa",
+"Outdoor gym and skate park",
+"Kids' club and play areas",
+"Business centre and banquet halls",
+"Restaurants and cafés",
+"24/7 security"
+],
+"features": [
+"finished",
+"sea",
+"lagoon",
+"pool",
+"club"
+],
+"mapQuery": "Steigenberger Resort Ayalora Ain Sokhna",
+"images": [],
+"sources": [
+{
+"url": "https://amwalalghad.com/ys7d",
+"date": "2025-11-15"
+},
+{
+"url": "https://www.dailynewsegypt.com/2025/11/16/alarinova-launches-first-tourism-project-in-egypt-to-be-managed-by-steigenberger/",
+"date": "2025-11-16"
+},
+{
+"url": "https://egyptianstreets.com/2025/11/30/steigenberger-resort-ayalora-al-sokhna-a-look-at-egypts-new-coastal-destination/",
+"date": "2025-11-30"
+},
+{
+"url": "https://egyprop.com/en/property/ayalora-village-ain-sokhna/",
+"date": "2026-06-29"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-10",
+"id": "canary-new-obour",
+"name": "كناري",
+"nameEn": "Canary",
+"brandName": "Canary",
+"developer": "عوده للتطوير العقاري",
+"city": "العبور الجديدة",
+"district": "الحي 25 - العبور الجديدة، على الطريق الدائري الأوسطي جنب بيت الوطن",
+"district_en": "District 25 - New Obour, on the Middle Ring Road next to Beit Al Watan",
+"types": [
+"استوديو",
+"شقة",
+"دوبلكس",
+"بنتهاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"ppm": 29250,
+"areaFrom": 70,
+"areaTo": 355,
+"unitTypes": [
+{
+"type": "استوديو",
+"areaFrom": 70
+},
+{
+"type": "شقة",
+"areaFrom": 70,
+"areaTo": 200
+},
+{
+"type": "دوبلكس",
+"areaTo": 355
+},
+{
+"type": "بنتهاوس"
+}
+],
+"downPct": 5,
+"years": 10,
+"delivery": 2030,
+"launchDate": "2026-09",
+"landArea": "15 فدان، والمباني على 25% بس منها",
+"landArea_en": "15 feddans, with no more than 25% built footprint",
+"floors": "أرضي + 4 (26 عمارة)",
+"floors_en": "G+4 (26 buildings)",
+"finishing": "نصف تشطيب، أو متشطب بالكامل في كناري إيليت",
+"finishing_en": "Semi-finished, or fully finished in Canary Elite",
+"about": "كناري كمبوند من عوده للتطوير العقاري (مجموعة خالد عوده) في الحي 25 بالعبور الجديدة، على 15 فدان والمباني على 25% بس، وحوالي 50 ألف متر مسطحات خضرا ومائية. المشروع 26 عمارة أرضي + 4 من غير أبراج، والوحدات من استوديو 70 متر لحد دوبلكس 355 متر، مع فصل السكن عن الخدمات. فيه كلوب هاوس دورين على 2100 متر بحمامات سباحة وجيم وسبا وعيادات ومساحات كو-ووركينج، ونافورة راقصة في بلازا مركزية. سعر المتر يبدأ من 29,250 جنيه نصف تشطيب، والمقدم يبدأ من 5% والتقسيط لحد 10 سنين حسب النظام، والتسليم في 2030. ومحطة الـ LRT في العبور قريبة منه.",
+"about_en": "Canary is a compound by Ouda Developments (Khaled Ouda Group) in District 25, New Obour, on 15 feddans with only 25% built footprint and about 50,000 m² of greenery and water features. It has 26 G+4 buildings with no towers, and homes range from 70 m² studios to 355 m² duplexes, with residential and service zones kept apart. A 2,100 m² two-level clubhouse offers pools, a gym, a spa, clinics and co-working space, plus a dancing fountain in a central plaza. Prices start from EGP 29,250 per m² semi-finished, with down payments from 5% and installments up to 10 years depending on the plan, and delivery in 2030. The Obour LRT station is close by.",
+"highlights": [
+"كلوب هاوس 2100 متر بحمامات سباحة",
+"المباني على 25% بس من 15 فدان",
+"مقدم يبدأ من 5% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"2,100 m² clubhouse with pools",
+"Only 25% built on 15 feddans",
+"Down payment from 5%, up to 10 years"
+],
+"nearby": [
+"محطة LRT العبور",
+"الطريق الدائري الأوسطي",
+"محور R2",
+"مدينتي",
+"الشروق",
+"التجمع الخامس",
+"العاصمة الإدارية",
+"مطار القاهرة الدولي"
+],
+"nearby_en": [
+"Obour LRT station",
+"Middle Ring Road",
+"R2 Axis",
+"Madinaty",
+"El Shorouk",
+"Fifth Settlement",
+"New Capital",
+"Cairo International Airport"
+],
+"amenities": [
+"كلوب هاوس دورين 2100 م²",
+"حمامات سباحة",
+"جيم وجيم مفتوح",
+"سبا وويلنس",
+"عيادات طبية",
+"مساحات كو-ووركينج",
+"نافورة راقصة",
+"تراك جري ودراجات",
+"منطقة أطفال",
+"منطقة شوي وبيكنيك",
+"بيت زون",
+"شحن عربيات كهربا",
+"3 بوابات ذكية وأمن 24 ساعة",
+"جراچ مغطى"
+],
+"amenities_en": [
+"2,100 m² two-level clubhouse",
+"Swimming pools",
+"Gym and outdoor gym",
+"Spa and wellness",
+"Medical clinics",
+"Co-working spaces",
+"Dancing fountain",
+"Jogging and cycling tracks",
+"Kids' area",
+"BBQ and picnic area",
+"Pet zone",
+"EV charging",
+"3 smart gates and 24/7 security",
+"Covered parking"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Canary Compound Ouda Developments District 25 New Obour",
+"images": [
+"https://ouda-developments.com/wp-content/uploads/2026/08/canary-aerial-sunset.webp"
+],
+"imageFit": [
+0
+],
+"sources": [
+{
+"url": "https://www.alaqaratalyoum.com/2026/09/ouda-developments-kanary-new-obour-15-acres.html",
+"date": "2026-09-09"
+},
+{
+"url": "https://ouda-developments.com/en/canary-compound/",
+"date": "2026-11-11"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-10",
+"id": "gridline-new-capital",
+"name": "جريد لاين",
+"nameEn": "Gridline",
+"brandName": "Gridline",
+"developer": "قنديل للتطوير العقاري",
+"city": "العاصمة الإدارية",
+"district": "الحي المالي الثاني - على محور 11",
+"district_en": "Second Financial District - on Road 11",
+"types": [
+"إداري",
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"ppm": 85000,
+"areaFrom": 37,
+"unitTypes": [
+{
+"type": "إداري",
+"areaFrom": 37
+},
+{
+"type": "تجاري"
+}
+],
+"downPct": 10,
+"years": 10,
+"launchDate": "2026-11",
+"landArea": "9,911 م²",
+"landArea_en": "9,911 m²",
+"floors": "أرضي + 8 + 2 بدروم",
+"floors_en": "G+8 with 2 basements",
+"about": "جريد لاين أول مشروع لقنديل للتطوير العقاري (مجموعة قنديل) في العاصمة الإدارية، مشروع إداري في الحي المالي الثاني على محور 11 بعرض حوالي 140 متر. المشروع على أرض 9,911 متر، أرضي + 8 أدوار وبدرومين، بتصميم على شكل U حوالين بلازا مفتوحة في النص، والدور الأرضي محلات وكافيهات ومطاعم. المكاتب بتبدأ من 37 متر، وسعر المتر يبدأ من 85 ألف جنيه، وفيه بيزنس سنتر بقاعات اجتماعات بتتحجز من أبلكيشن. على بعد حوالي 5 دقايق مشي من محطة مونوريل الحي الحكومي. المقدم يبدأ من 10% والتقسيط لحد 10 سنين، وخصم لحد 43% للكاش.",
+"about_en": "Gridline is the first New Capital project by Kandeel Developments (Kandeel Group): an office building in the Second Financial District on Road 11, a roughly 140 m wide axis. It sits on 9,911 m², rising G+8 over two basements in a U-shaped layout around a central open plaza, with shops, cafés and restaurants on the ground floor. Offices start from 37 m² at prices from EGP 85,000 per m², and a business centre offers meeting rooms bookable through an app. It is about a 5-minute walk from the Government District monorail station. Down payments start from 10% with installments up to 10 years, and cash buyers get discounts of up to 43%.",
+"highlights": [
+"مكاتب تبدأ من 37 متر",
+"5 دقايق مشي من محطة المونوريل",
+"مقدم يبدأ من 10% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"Offices from 37 m²",
+"5-minute walk to the monorail station",
+"Down payment from 10%, up to 10 years"
+],
+"nearby": [
+"محطة مونوريل الحي الحكومي (5 دقايق مشي)",
+"وزارة المالية (حوالي 7 دقايق)",
+"البنك المركزي المصري (3 دقايق بالعربية)",
+"الحي الحكومي",
+"محور 11"
+],
+"nearby_en": [
+"Government District monorail station (5-min walk)",
+"Ministry of Finance (about 7 min)",
+"Central Bank of Egypt (3-min drive)",
+"Government District",
+"Road 11"
+],
+"amenities": [
+"بيزنس سنتر",
+"قاعات اجتماعات بالحجز من الأبلكيشن",
+"لاونج استقبال وكافيه",
+"بلازا مفتوحة في النص",
+"محلات ومطاعم وكافيهات في الأرضي",
+"2 بدروم جراچ"
+],
+"amenities_en": [
+"Business centre",
+"App-bookable meeting rooms",
+"Reception lounge and café",
+"Central open plaza",
+"Ground-floor shops, restaurants and cafés",
+"Two basement levels"
+],
+"features": [],
+"mapQuery": "Second Financial District New Administrative Capital",
+"images": [],
+"sources": [
+{
+"url": "https://dailynewsegypt.com/2026/11/22/kandeel-developments-launches-gridline-administrative-project-in-new-capital/",
+"date": "2026-11-22"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-10",
+"id": "canopy-new-zayed",
+"name": "كانوبي",
+"nameEn": "Canopy",
+"brandName": "Canopy",
+"developer": "باركسايد للتطوير العقاري",
+"city": "زايد الجديدة",
+"district": "وصلة دهشور - قدام بوابات الشيخ زايد 4 و5",
+"district_en": "Dahshur Link - opposite Sheikh Zayed Gates 4 and 5",
+"types": [
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن"
+],
+"tag": "residential",
+"areaFrom": 286.7,
+"areaTo": 525,
+"unitTypes": [
+{
+"type": "تاون هاوس"
+},
+{
+"type": "توين هاوس"
+},
+{
+"type": "فيلا",
+"areaTo": 525
+}
+],
+"launchDate": "2026-12",
+"landArea": "10 فدان، والمباني على 15% بس منها",
+"landArea_en": "10 feddans, with only 15% built footprint",
+"finishing": "متشطب بالكامل وجاهز للسكن",
+"finishing_en": "Fully finished, move-in ready",
+"about": "كانوبي أول مشروع لباركسايد للتطوير العقاري في مصر، كمبوند بوتيك فيلات في زايد الجديدة على وصلة دهشور قدام بوابات الشيخ زايد 4 و5. المشروع على 10 فدان ملك الشركة بالكامل، والمباني على 15% بس والباقي لاندسكيب ومسطحات مائية وممشى. فيه أكتر من 70 وحدة ما بين تاون هاوس وتوين فيلا وفيلات مستقلة بـ 10 تصميمات تقدر تخصصها، بمساحات مباني من 286.7 لـ 525 متر، وكلها بتتسلم متشطبة بالكامل. وفيه سوشيال كلوب وملاعب بادل وتنس، وفندق 4 نجوم لحد 100 غرفة. الإنشاءات بدأت، والتسليم الكامل مستهدف خلال 3 سنين.",
+"about_en": "Canopy is Parkside Developments' first project in Egypt, a boutique villa compound in New Zayed on the Dahshur Link, opposite Sheikh Zayed Gates 4 and 5. It covers 10 fully owned feddans with only 15% built and the rest given to landscaping, water features and walkways. It offers more than 70 homes across townhouses, twin villas and standalone villas in 10 customizable designs, with built-up areas from 286.7 to 525 m², all delivered fully finished. It includes a social club, padel and tennis courts, and a 4-star hotel of up to 100 rooms. Construction is underway, with full handover targeted within three years.",
+"highlights": [
+"أكتر من 70 فيلا بس على 10 فدان",
+"10 تصميمات تقدر تخصصها",
+"متشطب بالكامل وجاهز للسكن"
+],
+"highlights_en": [
+"Just 70+ villas on 10 feddans",
+"10 customizable designs",
+"Fully finished, move-in ready"
+],
+"nearby": [
+"بوابات الشيخ زايد 4 و5",
+"وصلة دهشور",
+"محور 26 يوليو",
+"طريق مصر إسكندرية الصحراوي"
+],
+"nearby_en": [
+"Sheikh Zayed Gates 4 and 5",
+"Dahshur Link",
+"26th of July Corridor",
+"Cairo–Alexandria Desert Road"
+],
+"amenities": [
+"سوشيال كلوب",
+"ملاعب بادل وتنس",
+"تراك جري",
+"منطقة أطفال",
+"مسطحات خضرا ومائية",
+"ممشى",
+"فندق 4 نجوم"
+],
+"amenities_en": [
+"Social club",
+"Padel and tennis courts",
+"Jogging track",
+"Kids' area",
+"Green spaces and water features",
+"Walkways",
+"4-star hotel"
+],
+"features": [
+"finished",
+"club",
+"green"
+],
+"mapQuery": "Dahshur Link New Zayed opposite Sheikh Zayed Gate 4",
+"images": [],
+"sources": [
+{
+"url": "https://invest-gate.me/news/parkside-developments-unveils-its-egypt-strategy-and-details-first-project-canopy-in-new-zayed/",
+"date": "2026-12-08"
 }
 ]
 }
