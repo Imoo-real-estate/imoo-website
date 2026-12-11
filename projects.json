@@ -7482,7 +7482,7 @@
 "date": "2026-12-03"
 }
 ],
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-11",
 "posted": false,
 "sample": false,
 "finishing": "متشطب بالكامل",
@@ -7490,15 +7490,33 @@
 "unitTypes": [
 {
 "type": "شقة",
-"beds": "1 - 4",
+"beds": "1",
 "areaFrom": 67,
-"areaTo": 195
+"areaTo": 102
+},
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 148,
+"areaTo": 155
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 160,
+"areaTo": 192
+},
+{
+"type": "شقة",
+"beds": "4",
+"areaFrom": 196,
+"areaTo": 210
 }
 ],
 "brandName": "VALDA Village",
 "soldOut": false,
 "launchDate": "2026-10",
-"areaTo": 195,
+"areaTo": 210,
 "rooms": [
 1,
 2,
@@ -7569,6 +7587,13 @@
 "https://new-projects-media.propertyfinder.com/project/33cccdc6-c2bf-48b2-a385-d636a3357c68/master_plan/image/35YBEtfb-PJWzur1pVBhKjzFfBM1wfwG9j9-QNqrJNU=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/33cccdc6-c2bf-48b2-a385-d636a3357c68/gallery/image/q7Hkdyn-bXfS1pCaSJumLHLK-oMxgRveByKkaJIBxPQ=/big.webp",
 "https://new-projects-media.propertyfinder.com/project/33cccdc6-c2bf-48b2-a385-d636a3357c68/gallery/image/OGsDPy2T-ia3LDhxFMoof45da6gpexvGrXr4jtVoj4I=/medium.webp"
+],
+"delivery": 2029,
+"priceFrom": 2.5,
+"baths": [
+1,
+3,
+4
 ]
 },
 {
@@ -9201,7 +9226,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-11",
 "posted": false,
 "sample": false,
 "downPct": 10,
@@ -9308,6 +9333,13 @@
 "Co-working spaces",
 "Meditation and gathering areas",
 "24/7 security"
+],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/f42bed1e-7607-4a4a-9901-7670f261e868/master_plan/image/81lQ1MlSyshzZiTjm-ActXxKRBzxudFfbBf9lWRmBY8=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/f42bed1e-7607-4a4a-9901-7670f261e868/gallery/image/5LSWxPwmiwAUIzMN69Zr8ThSueGYfLCDEiPDr_Ql0TI=/big.webp"
+],
+"imageFit": [
+0
 ]
 },
 {
@@ -9858,9 +9890,13 @@
 {
 "url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503815856/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
 "date": "2026-07-20"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/kastoria-developments/westra",
+"date": "2026-12-11"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-11",
 "posted": false,
 "sample": false,
 "downPct": 10,
@@ -9941,7 +9977,14 @@
 "Private garages",
 "Kids' play areas"
 ],
-"beds_en": "1 - 4"
+"beds_en": "1 - 4",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/6e0cd242-4d6f-40d5-bc72-b1072aa5ef71/master_plan/image/gJmqbPvzRn7IR7WeiqAczoE-5na57dg3f66kxsemFF0=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/6e0cd242-4d6f-40d5-bc72-b1072aa5ef71/gallery/image/cvHxTEGTrt48YITnS9a7Ra02zs0KuIx1nXntJpIq-ng=/big.webp"
+],
+"imageFit": [
+0
+]
 },
 {
 "id": "astoria-park",
@@ -10704,7 +10747,7 @@
 "date": "2026-10-25"
 }
 ],
-"updatedAt": "2026-12-09",
+"updatedAt": "2026-12-11",
 "posted": false,
 "sample": false,
 "downPct": 5,
@@ -10818,7 +10861,15 @@
 "Covered parking"
 ],
 "delivery": 2027,
-"priceFrom": 6.31
+"priceFrom": 6.31,
+"images": [
+"https://new-projects-media.propertyfinder.com/project/0ad87751-8a94-4eb6-ae88-bf4fcd245a39/master_plan/image/20kRDTgx2Od6fAOSRGjT1O4MX-VU4hINf2RnIENVouw=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/0ad87751-8a94-4eb6-ae88-bf4fcd245a39/gallery/image/ZZ0pJTcgGw0_P9k4xroeAGuUYxsROthx_fXEoJdRj_g=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/0ad87751-8a94-4eb6-ae88-bf4fcd245a39/gallery/image/Etoj3D2Z2QC8ZUttAhwAR5Rwuwhk0UoXrsc7htb-Fko=/medium.webp"
+],
+"imageFit": [
+0
+]
 },
 {
 "id": "the-med",
@@ -11393,7 +11444,7 @@
 "date": "2026-10-27"
 }
 ],
-"updatedAt": "2026-12-09",
+"updatedAt": "2026-12-11",
 "posted": false,
 "sample": false,
 "downPct": 5,
@@ -11514,7 +11565,14 @@
 ],
 "delivery": 2030,
 "priceFrom": 6.34,
-"beds_en": "1 - 5"
+"beds_en": "1 - 5",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/3bbb374c-8801-4dbe-90fa-0eb7d6d0efa7/master_plan/image/U5SJ4tRpqU0qeR0F5vNsSfzzOx3CPfy9JaswnyyIB60=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/3bbb374c-8801-4dbe-90fa-0eb7d6d0efa7/gallery/image/WzJGQLra8DSs-ilmRgr_A-7HipGeEC5eHUJT9HmqumI=/big.webp"
+],
+"imageFit": [
+0
+]
 },
 {
 "id": "il-monte-galala",
@@ -12023,7 +12081,7 @@
 "date": "2025-09-23"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-11",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -12058,6 +12116,9 @@
 "Underground parking and shaded parking",
 "24/7 security and CCTV",
 "Maintenance and cleaning services"
+],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/d77996fb-b09c-4f8a-9edb-d5f3df2782e8/gallery/image/vqJIjosy_uG2wKrsmi6T-Vkcbf1n1oY6v0IIpWTlU7k=/big.webp"
 ]
 },
 {
@@ -13275,7 +13336,7 @@
 "date": "2025-03-20"
 }
 ],
-"updatedAt": "2026-12-08",
+"updatedAt": "2026-12-11",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -13309,7 +13370,12 @@
 "district_en": "New Obour - on 90th Street with a 400 m frontage on the Green Belt",
 "landArea_en": "13 acres",
 "floors_en": "5 floors",
-"finishing_en": "Semi-finished, with full finishing available by agreement with the developer"
+"finishing_en": "Semi-finished, with full finishing available by agreement with the developer",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/33e87660-86f7-4c7d-9545-70a264a0bf41/gallery/image/Ylt2hGqCv1c5aHFU70gNhOOqWx3UW1fEbc3TqFlQrnI=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/33e87660-86f7-4c7d-9545-70a264a0bf41/gallery/image/K86vKk0IHGfQDquDcTQBaE8aEKzjoGPhWhmG77stXoc=/medium.webp",
+"https://new-projects-media.propertyfinder.com/project/33e87660-86f7-4c7d-9545-70a264a0bf41/gallery/image/HJRjbO650LeGnhD8W_N5oTKGWq7wd9r9ScNsBv-c_tA=/medium.webp"
+]
 },
 {
 "id": "beginnings-new-zayed",
@@ -14129,7 +14195,7 @@
 ]
 },
 {
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-11",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -14166,7 +14232,8 @@
 "type": "شاليه",
 "beds": "1 - 2",
 "areaFrom": 35,
-"areaTo": 86
+"areaTo": 86,
+"priceFrom": 11.6
 }
 ],
 "about": "يود البحر أحدث مرحلة في يود رأس الحكمة بتاع الأهلي صبور عند الكيلو 187، وهي شاليهات صف أول بفكرة \"Double View\": إطلالة على البحر واللاجون في نفس الوقت. الشاليهات غرفة أو غرفتين من 35 لـ 86 متر في مباني Low-rise أرضي + 3، ومعاها خدمات فندقية كاملة وإدارة احترافية للوحدة. يود نفسه على 164 فدان وشاطئ حوالي كيلو، والأرض متدرجة على مستويات عشان معظم الوحدات تشوف البحر، وفيه أكتر من 600 وحدة اتسلمت فعلًا.",
@@ -14254,11 +14321,21 @@
 {
 "url": "https://www.alahlysabbour.com/en/project/youd",
 "date": "2026-12-02"
-}
-]
 },
 {
-"updatedAt": "2026-12-04",
+"url": "https://www.propertyfinder.eg/en/new-projects/dev/al-ahly-sabbour-developments/north-coast",
+"date": "2026-11-06"
+},
+{
+"url": "https://egyptian-gazette.com/egypt/al-ahly-sabbour-unveils-youd-al-bahr-with-premium-beachfront-chalets/",
+"date": "2026-08-06"
+}
+],
+"delivery": 2030,
+"priceFrom": 11.6
+},
+{
+"updatedAt": "2026-12-11",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -14404,6 +14481,10 @@
 {
 "url": "https://www.bayut.eg/en/cairo/apartments-for-sale-in-mostakbal-city-cityzen/",
 "date": "2026-12-04"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/alqamzi/cityzen",
+"date": "2026-11-17"
 }
 ],
 "rooms": [
@@ -14415,7 +14496,8 @@
 2,
 3,
 4
-]
+],
+"delivery": 2029
 },
 {
 "updatedAt": "2026-12-03",
@@ -15009,7 +15091,7 @@
 ]
 },
 {
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-11",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -15139,7 +15221,8 @@
 "url": "https://www.bayut.eg/en/property/details-504393490.html",
 "date": "2026-11-09"
 }
-]
+],
+"downPct": 10
 },
 {
 "updatedAt": "2026-12-04",
@@ -17419,7 +17502,7 @@
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-10",
+"updatedAt": "2026-12-11",
 "id": "chapters-residence-new-capital",
 "name": "تشابترز ريزيدنس",
 "nameEn": "Chapters Residence",
@@ -17521,7 +17604,11 @@
 "green"
 ],
 "mapQuery": "R8 New Administrative Capital",
-"images": [],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/984a8c15-2bdc-4fdb-bc0c-1a44a7ab7ec9/master_plan/image/YGIW8XWZQU0CXEA3jdPHZEFdgNnOyeSFWy6SFJNOvco=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/984a8c15-2bdc-4fdb-bc0c-1a44a7ab7ec9/gallery/image/p0EvO_lOIKGPz-Alb5Fc9Oi8Fevj0yt9tO40uwWQ1Xs=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/984a8c15-2bdc-4fdb-bc0c-1a44a7ab7ec9/gallery/image/T0G9g_M22U4hCpy8QOXkjsXtHJJVROy7BiVsnYXzIug=/medium.webp"
+],
 "sources": [
 {
 "url": "https://www.dailynewsegypt.com/2026/06/07/jadeer-developments-launches-egp-10bn-chapters-residential-project-in-new-capital/",
@@ -17550,9 +17637,16 @@
 {
 "url": "https://www.nawy.com/compound/2307-jadeer-r8-new-capital",
 "date": "2026-12-10"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/jadeer-developements/chapters-residence",
+"date": "2026-12-11"
 }
 ],
-"delivery": 2030
+"delivery": 2030,
+"imageFit": [
+0
+]
 },
 {
 "posted": false,
@@ -17837,7 +17931,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-10",
+"updatedAt": "2026-12-11",
 "id": "selina-carnelia-ain-sokhna",
 "name": "سيلينا كارنيليا",
 "nameEn": "Selina Carnelia",
@@ -17856,11 +17950,13 @@
 ],
 "tag": "coastal",
 "priceFrom": 8.5,
-"areaFrom": 55,
+"areaFrom": 45,
 "areaTo": 150,
 "unitTypes": [
 {
-"type": "استوديو"
+"type": "استوديو",
+"areaFrom": 45,
+"areaTo": 45
 },
 {
 "type": "شاليه"
@@ -17962,6 +18058,10 @@
 "url": "https://www.propertyfinder.eg/en/new-projects/ajna-developments/selina-carnelia",
 "date": "2026-12-10"
 }
+],
+"downPct": 5,
+"baths": [
+1
 ]
 },
 {
@@ -17969,7 +18069,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-09",
+"updatedAt": "2026-12-11",
 "id": "malaz-residence-6-october",
 "name": "ملاذ ريزيدنس",
 "nameEn": "Malaz Residence",
@@ -18079,7 +18179,19 @@
 {
 "url": "https://www.zawya.com/en/press-release/companies-news/rayat-real-estate-launches-its-first-project-in-the-egyptian-market-ebf3ftc5",
 "date": "2025-11-30"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-502922336.html",
+"date": "2026-03-14"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-502986989.html",
+"date": "2026-02-01"
 }
+],
+"baths": [
+2,
+3
 ]
 },
 {
@@ -18347,7 +18459,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-10",
+"updatedAt": "2026-12-11",
 "id": "steigenberger-ayalora-ain-sokhna",
 "name": "شتايجنبرجر أيالورا",
 "nameEn": "Steigenberger Resort Ayalora",
@@ -18462,7 +18574,9 @@
 "club"
 ],
 "mapQuery": "Steigenberger Resort Ayalora Ain Sokhna",
-"images": [],
+"images": [
+"https://egyptianstreets.com/wp-content/uploads/2025/11/ayalora-masterplan.jpg"
+],
 "sources": [
 {
 "url": "https://amwalalghad.com/ys7d",
@@ -18480,6 +18594,9 @@
 "url": "https://egyprop.com/en/property/ayalora-village-ain-sokhna/",
 "date": "2026-06-29"
 }
+],
+"imageFit": [
+0
 ]
 },
 {
@@ -18812,6 +18929,447 @@
 {
 "url": "https://invest-gate.me/news/parkside-developments-unveils-its-egypt-strategy-and-details-first-project-canopy-in-new-zayed/",
 "date": "2026-12-08"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-11",
+"id": "rawaj-6-october",
+"name": "رواج بيزنس كومبليكس",
+"nameEn": "Rawaj Business Complex",
+"brandName": "Rawaj",
+"developer": "سبيس شيبرز للتطوير العقاري",
+"city": "6 أكتوبر",
+"district": "المحور المركزي - قريب من مستشفى كليوباترا أكتوبر",
+"district_en": "Central Axis - near Cleopatra Hospital October",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"areaFrom": 18,
+"areaTo": 138,
+"unitTypes": [
+{
+"type": "تجاري",
+"areaFrom": 18,
+"areaTo": 117
+},
+{
+"type": "إداري",
+"areaFrom": 43,
+"areaTo": 138
+},
+{
+"type": "طبي",
+"areaFrom": 43,
+"areaTo": 138
+}
+],
+"launchDate": "2026-09",
+"units": 184,
+"landArea": "4,062 م² (مسطح مباني أكتر من 10,294 م²)",
+"landArea_en": "4,062 m² (over 10,294 m² built-up)",
+"about": "رواج أول مشروع لسبيس شيبرز للتطوير العقاري، الذراع العقاري لمجموعة العجوز اللي شغالة من 2005، ومكانه على المحور المركزي في قلب 6 أكتوبر. المشروع على أرض 4,062 متر بمسطح مباني أكتر من 10,294 متر، وفيه 184 وحدة: 72 محل و56 مكتب إداري و56 عيادة. الأرضي والأول تجاري، ومن الدور التاني الطبي والإداري متفصلين بمداخل وأسانسيرات مستقلة، وفوق روف فيه كافيه ولاونج. المحلات من حوالي 18 متر لأكتر من 117 متر وبعضها بتراس لحد 75 متر، والمكاتب والعيادات من 43 لـ 138 متر. والمشروع جاي بشركاء تقال: Regus هتدير دور كامل مساحات عمل، وVezeeta شريك طبي بيشغّل المراكز الطبية، وVodafone Business للتكنولوجيا، وAXA لتأمين الأقساط. أنظمة السداد على كذا سنة.",
+"about_en": "Rawaj is the first project by Space Shapers Developments, the real estate arm of Al Agouz Group (active since 2005), on the Central Axis in the heart of 6th of October City. It sits on 4,062 m² with over 10,294 m² of built-up area and 184 units: 72 retail, 56 office and 56 medical. The ground and first floors are retail, while the medical and office floors are separated from the second floor up with their own entrances and elevators, topped by a rooftop café and lounge. Shops range from about 18 m² to over 117 m², some with terraces up to 75 m², and offices and clinics from 43 to 138 m². Partners include Regus (operating a full floor), Vezeeta (running the medical and wellness centres), Vodafone Business (technology) and AXA (installment protection). Payment plans stretch over several years.",
+"highlights": [
+"تجاري وإداري وطبي بمداخل منفصلة",
+"Vezeeta شريك طبي وRegus بتدير دور كامل",
+"دقيقتين من مستشفى كليوباترا أكتوبر"
+],
+"highlights_en": [
+"Retail, office and medical with separate entrances",
+"Vezeeta as medical partner, Regus runs a full floor",
+"2 minutes from Cleopatra Hospital October"
+],
+"nearby": [
+"مستشفى كليوباترا أكتوبر (دقيقتين)",
+"مدينة الثقافة والعلوم وجامعة 6 أكتوبر (3 دقايق)",
+"محور 26 يوليو (7 دقايق)",
+"وصلة دهشور (14 دقيقة)",
+"مسار المونوريل"
+],
+"nearby_en": [
+"Cleopatra Hospital October (2 min)",
+"City of Culture and Science and October 6 University (3 min)",
+"26th of July Corridor (7 min)",
+"Dahshur Link (14 min)",
+"Monorail route"
+],
+"amenities": [
+"روف كافيه ولاونج",
+"مساحة خضرا في النص (The Heart)",
+"2 بدروم جراچ لحد 151 عربية",
+"مداخل وأسانسيرات منفصلة للطبي والإداري",
+"مساحات عمل بإدارة Regus",
+"مراكز طبية بتشغيل Vezeeta",
+"تجهيزات لذوي الهمم"
+],
+"amenities_en": [
+"Rooftop café and lounge",
+"Central landscaped court (The Heart)",
+"Two basement levels for up to 151 cars",
+"Separate entrances and elevators for medical and office floors",
+"Workspaces operated by Regus",
+"Medical centres run by Vezeeta",
+"Accessibility facilities"
+],
+"features": [],
+"mapQuery": "Central Axis 6th of October City Cleopatra Hospital October",
+"images": [],
+"sources": [
+{
+"url": "https://invest-gate.me/news/shapers-space-launches-rawaj-in-6th-of-october/",
+"date": "2026-09-15"
+},
+{
+"url": "https://almalnews.com/2135678/",
+"date": "2026-09-15"
+},
+{
+"url": "https://dailynewsegypt.com/2026/09/20/space-shapers-launches-rawaj-mixed-use-project-in-6th-of-october-city/",
+"date": "2026-09-20"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-11",
+"id": "perla-north-coast",
+"name": "بيرلا",
+"nameEn": "Perla",
+"brandName": "PERLA",
+"developer": "نيشنز أوف سكاي",
+"city": "الساحل الشمالي",
+"district": "الكيلو 173 - الضبعة",
+"district_en": "Km 173 - El Dabaa",
+"types": [
+"شاليه",
+"فيلا",
+"تاون هاوس"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"unitTypes": [
+{
+"type": "شاليه"
+},
+{
+"type": "تاون هاوس"
+},
+{
+"type": "فيلا"
+}
+],
+"downPct": 5,
+"years": 8,
+"launchDate": "2026-07",
+"landArea": "حوالي 325 إيكر، منهم حوالي 60% مساحات خضرا",
+"landArea_en": "About 325 acres, roughly 60% green space",
+"about": "بيرلا مشروع ساحلي من نيشنز أوف سكاي، الذراع العقاري لجهاز مستقبل مصر للتنمية المستدامة، عند الكيلو 173 في الضبعة، على بعد حوالي 20 دقيقة من رأس الحكمة وسيدي عبد الرحمن ومطار العلمين. المشروع على حوالي 325 إيكر بشاطئ طوله حوالي 830 متر، وفي النص لاجون حوالي 30 إيكر ينفع تعوم فيه، وكل البيوت بتفتح على المية، وحوالي 60% من الأرض مساحات خضرا. التصميم Low-rise بطابع متوسطي بالحجر والخشب والألوان الهادية من تصميم DMA. فيه شاليهات وتاون هاوس وفيلات مستقلة وشقق فندقية، ومعاها بيتش كلابز ومطاعم وكافيهات ومحلات وممشى على البحر. المقدم يبدأ من 5% والتقسيط على 8 سنين.",
+"about_en": "Perla is a coastal destination by Nations of Sky, the real estate arm of the Future of Egypt Authority for Sustainable Development, at Km 173 in El Dabaa, about 20 minutes from Ras El Hekma, Sidi Abdel Rahman and El Alamein Airport. It spans about 325 acres with roughly 830 m of beachfront and a 30-acre swimmable lagoon, every home opens onto water, and around 60% of the land is green space. The low-rise Mediterranean architecture by DMA uses stone, wood and calm neutral tones. It offers chalets, townhouses, standalone villas and serviced residences, with beach clubs, restaurants, cafés, retail and a beachfront promenade. Down payments start from 5% with installments over 8 years.",
+"highlights": [
+"لاجون 30 إيكر وكل البيوت على المية",
+"شاطئ حوالي 830 متر",
+"مقدم يبدأ من 5% وتقسيط على 8 سنين"
+],
+"highlights_en": [
+"30-acre lagoon, every home on the water",
+"About 830 m of beachfront",
+"Down payment from 5%, 8-year installments"
+],
+"nearby": [
+"مخرج طريق الضبعة (10 دقايق)",
+"رأس الحكمة (20 دقيقة)",
+"سيدي عبد الرحمن (20 دقيقة)",
+"مطار العلمين الدولي (20 دقيقة)",
+"طريق الساحل الشمالي الدولي"
+],
+"nearby_en": [
+"El Dabaa Road exit (10 min)",
+"Ras El Hekma (20 min)",
+"Sidi Abdel Rahman (20 min)",
+"El Alamein International Airport (20 min)",
+"International Coastal Road"
+],
+"amenities": [
+"بيتش كلابز",
+"لاجون للسباحة",
+"ممشى على البحر",
+"مطاعم وكافيهات",
+"محلات",
+"تراك جري ودراجات",
+"مناطق أطفال",
+"أمن 24 ساعة وكاميرات"
+],
+"amenities_en": [
+"Beach clubs",
+"Swimmable lagoon",
+"Beachfront promenade",
+"Restaurants and cafés",
+"Retail",
+"Jogging and cycling tracks",
+"Kids' areas",
+"24/7 security and CCTV"
+],
+"features": [
+"lagoon",
+"sea",
+"green"
+],
+"mapQuery": "Km 173 North Coast El Dabaa",
+"images": [],
+"sources": [
+{
+"url": "https://www.elle.eg/nations-of-sky-unveils-perla-a-new-vision-for-coastal-living-on-egypts-north-coast-in-2026/",
+"date": "2026-07-26"
+},
+{
+"url": "https://www.nawy.com/compound/2458-perla",
+"date": "2026-11-17"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-11",
+"id": "jadinah-new-heliopolis",
+"name": "جادينة",
+"nameEn": "Jadinah",
+"brandName": "JADINAH",
+"developer": "مصر الجديدة للإسكان والتعمير",
+"city": "الشروق / هليوبوليس الجديدة",
+"district": "هليوبوليس الجديدة - شمال الحي الأول على طريق الشروق بدر",
+"district_en": "New Heliopolis - north of the First District on the Shorouk–Badr road",
+"types": [
+"شقة",
+"دوبلكس",
+"بنتهاوس",
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 5.5,
+"ppm": 41000,
+"areaFrom": 60,
+"areaTo": 243,
+"rooms": [
+1,
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 60,
+"areaTo": 195
+},
+{
+"type": "دوبلكس",
+"areaFrom": 243,
+"areaTo": 243
+},
+{
+"type": "بنتهاوس"
+},
+{
+"type": "تجاري"
+},
+{
+"type": "إداري"
+},
+{
+"type": "طبي"
+}
+],
+"downPct": 5,
+"years": 10,
+"launchDate": "2025-09",
+"units": 540,
+"landArea": "25 فدان",
+"landArea_en": "25 feddans",
+"floors": "أرضي + 6",
+"floors_en": "G+6",
+"finishing": "كور آند شيل، ومتاح تشطيب لوكس",
+"finishing_en": "Core & shell, with a luxury-finish option",
+"about": "جادينة أول مشروع لشركة مصر الجديدة للإسكان والتعمير، صاحبة مدينة هليوبوليس الجديدة نفسها، على الـ 300 فدان اللي الشركة بتطورها بنفسها. الكمبوند على 25 فدان شمال الحي الأول، قدام جهاز المدينة وعلى طريق الشروق بدر، وفيه 10 عمارات أرضي + 6 بحوالي 540 وحدة، والمباني على حوالي 21% بس والباقي خضرة ومية ومساحات مفتوحة، وحوالي 80% من الوحدات فيو على الجاردن أو المية. التصميم مستوحى من روح مصر الجديدة القديمة: آرت ديكو بلمسة إسلامية ومغربية. الشقق من 60 متر لـ 195 متر، والدوبلكس لحد 243 متر، وفيه بنتهاوس، وجنبهم ستريب مول ومباني محلات ومكاتب وعيادات، وكلوب هاوس فيه سبا وجيم ومطعم. سعر المتر بيبدأ من 41 ألف جنيه، والمقدم يبدأ من 5% والتقسيط لحد 10 سنين.",
+"about_en": "Jadinah is the first project developed directly by Misr Al Gadida (Heliopolis Housing & Development), the company behind New Heliopolis City itself, on the 300 feddans it is developing on its own. The 25-feddan compound sits north of the First District, opposite the city authority on the Shorouk–Badr road, with 10 G+6 buildings and about 540 units. Buildings cover only about 21% of the land, the rest given to greenery, water and open space, and around 80% of units overlook gardens or water. The design draws on old Heliopolis: Art Deco with Islamic and Moorish touches. Apartments range from 60 to 195 m², duplexes reach 243 m², and penthouses are available, alongside a strip mall, retail, office and clinic buildings, and a clubhouse with a spa, gym and restaurant. Prices start from EGP 41,000 per m², with down payments from 5% and installments up to 10 years.",
+"highlights": [
+"أول مشروع لمصر الجديدة صاحبة المدينة",
+"مقدم يبدأ من 5% وتقسيط لحد 10 سنين",
+"80% من الوحدات فيو على الخضرة أو المية"
+],
+"highlights_en": [
+"First project by the city's own developer",
+"Down payment from 5%, up to 10 years",
+"80% of units overlook greenery or water"
+],
+"nearby": [
+"جهاز مدينة هليوبوليس الجديدة",
+"طريق الشروق بدر",
+"طريق مصر السويس",
+"مدينتي (15 دقيقة)",
+"العاصمة الإدارية (20 دقيقة)",
+"مطار القاهرة (35 دقيقة)"
+],
+"nearby_en": [
+"New Heliopolis City Authority",
+"Shorouk–Badr road",
+"Cairo–Suez Road",
+"Madinaty (15 min)",
+"New Capital (20 min)",
+"Cairo Airport (35 min)"
+],
+"amenities": [
+"كلوب هاوس بسبا وجيم ومطعم",
+"مناطق أطفال",
+"بحيرات صناعية ونوافير",
+"ستريب مول",
+"مباني تجاري وإداري وعيادات",
+"تراك جري ومشي وممرات دراجات",
+"جراچ تحت الأرض",
+"أمن 24 ساعة وبوابات إلكترونية"
+],
+"amenities_en": [
+"Clubhouse with spa, gym and restaurant",
+"Kids' areas",
+"Artificial lakes and fountains",
+"Strip mall",
+"Retail, office and clinic buildings",
+"Jogging, walking and cycling paths",
+"Underground parking",
+"24/7 security and electronic gates"
+],
+"features": [
+"club",
+"green"
+],
+"mapQuery": "New Heliopolis City Authority Shorouk Badr road",
+"images": [],
+"sources": [
+{
+"url": "https://almotawwer.com/developers-and-builders/186299/",
+"date": "2025-10-25"
+},
+{
+"url": "https://www.cairo360.com/?p=1799331",
+"date": "2025-12-14"
+},
+{
+"url": "https://thinkmarketingmagazine.com/misr-al-gadida-company-launches-jadinah-a-new-chapter-in-new-heliopolis-city/",
+"date": "2025-12-21"
+},
+{
+"url": "https://egyprop.com/en/property/jadinah-new-heliopolis-compound",
+"date": "2026-01-31"
+},
+{
+"url": "https://new-projects-media.propertyfinder.com/project/e02a0f74-33b6-47c4-8540-593f3e3f6a38/brochure/application/vYeex2E77T7FU1BBzIuIvLHAizftGOwQ-u5_Pd8iqyk=/original.pdf",
+"date": "2026"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-11",
+"id": "safw-residence-sheikh-zayed",
+"name": "صفو ريزيدنس",
+"nameEn": "SAFW Residence",
+"brandName": "SAFW Residence",
+"developer": "أثر للتطوير العمراني",
+"city": "الشيخ زايد",
+"district": "منطقة الثورة الخضرا - قصاد كمبوند الربوة",
+"district_en": "Green Revolution area - opposite Al Rabwa compound",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 3,
+"areaFrom": 50,
+"areaTo": 173,
+"unitTypes": [
+{
+"type": "شقة",
+"areaFrom": 50,
+"areaTo": 173,
+"priceFrom": 3
+}
+],
+"downPct": 5,
+"years": 8,
+"launchDate": "2026-11",
+"units": 480,
+"landArea": "7.5 فدان",
+"landArea_en": "7.5 feddans",
+"floors": "أرضي + 4",
+"floors_en": "G+4",
+"finishing": "نص تشطيب",
+"finishing_en": "Semi-finished",
+"about": "صفو ريزيدنس أول مشروع سكني لأثر للتطوير العمراني، التابعة لمجموعة السيد شحاتة (ESG) اللي ليها خبرة أكتر من 50 سنة. الكمبوند في منطقة الثورة الخضرا بالشيخ زايد قصاد كمبوند الربوة، على 7.5 فدان، وفيه حوالي 480 شقة في عمارات Low-rise أرضي + 4 بمساحات من 50 لـ 173 متر، وبتتسلم نص تشطيب. الأسعار بتبدأ من 3 مليون جنيه، والمقدم يبدأ من 5% والتقسيط لحد 8 سنين، أو مقدم 10% وتقسيط لحد 10 سنين. واللي يميزه إن عقود الطرح الأول فيها بند «الخروج الآمن» اللي بيدي العميل طريقة منظمة يخرج بيها من التعاقد لو ظروفه اتغيرت وماقدرش يكمل الأقساط، من غير خساير كبيرة.",
+"about_en": "SAFW Residence is the first residential project by ATHAR Developments, part of El Sayed Shehata Group (ESG), which has over 50 years of experience. The compound sits in Sheikh Zayed's Green Revolution area opposite Al Rabwa, on 7.5 feddans, with about 480 apartments in low-rise G+4 buildings ranging from 50 to 173 m², delivered semi-finished. Prices start from EGP 3 million, with down payments from 5% and installments up to 8 years, or 10% down over up to 10 years. Its first-offering contracts include a 'Safe Exit' clause that gives buyers a structured way out of the contract if their circumstances change and they cannot keep up with installments, without heavy losses.",
+"highlights": [
+"أسعار تبدأ من 3 مليون جنيه",
+"مقدم يبدأ من 5% وتقسيط لحد 8 سنين",
+"بند «الخروج الآمن» في العقد"
+],
+"highlights_en": [
+"Prices from EGP 3 million",
+"Down payment from 5%, up to 8 years",
+"'Safe Exit' clause in the contract"
+],
+"nearby": [
+"كمبوند الربوة",
+"منطقة الثورة الخضرا"
+],
+"nearby_en": [
+"Al Rabwa compound",
+"Green Revolution area"
+],
+"features": [],
+"mapQuery": "Al Rabwa Compound Sheikh Zayed Green Revolution",
+"images": [],
+"sources": [
+{
+"url": "https://aqarat.see.news/2026/11/30/%D8%A3%D8%AB%D8%B1-%D9%84%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A-%D8%AA%D8%B6%D9%8A%D9%81-%D8%A8%D9%86%D8%AF-%D8%A7%D9%84%D8%AE%D8%B1/",
+"date": "2026-11-30"
+},
+{
+"url": "https://almotawwer.com/developers-and-builders/336044/",
+"date": "2026-12-01"
+},
+{
+"url": "https://menafn.com/1112074192/ATHAR-Developments-Introduces-Safe-Exit-Clause-To-Protect-SAFW-Residence-Buyers",
+"date": "2026-12-07"
 }
 ]
 }
