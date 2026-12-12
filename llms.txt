@@ -143,6 +143,10 @@
 - [Perla](https://imoo-real-estate.github.io/imoo-website/en/p/perla-north-coast/): chalets & villas in North Coast
 - [Jadinah](https://imoo-real-estate.github.io/imoo-website/en/p/jadinah-new-heliopolis/): shops, offices & clinics in El Shorouk / New Heliopolis
 - [SAFW Residence](https://imoo-real-estate.github.io/imoo-website/en/p/safw-residence-sheikh-zayed/): apartments in Sheikh Zayed
+- [COMUNA](https://imoo-real-estate.github.io/imoo-website/en/p/comuna-new-obour/): apartments in New Obour
+- [IB Clinx](https://imoo-real-estate.github.io/imoo-website/en/p/ib-clinx-new-cairo/): clinics in New Cairo
+- [ROCK CAPITAL II](https://imoo-real-estate.github.io/imoo-website/en/p/rock-capital-2-new-capital/): shops, offices & clinics in New Capital
+- [Monterra Bay](https://imoo-real-estate.github.io/imoo-website/en/p/monterra-bay-north-coast/): chalets & villas in North Coast
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -250,3 +254,6 @@
 - [Nations of Sky](https://imoo-real-estate.github.io/imoo-website/en/d/nations-of-sky/)
 - [Misr Al Gadida for Housing and Development](https://imoo-real-estate.github.io/imoo-website/en/d/misr-al-gadida/)
 - [ATHAR Developments](https://imoo-real-estate.github.io/imoo-website/en/d/athar-developments/)
+- [Matter Makers Developments](https://imoo-real-estate.github.io/imoo-website/en/d/matter-makers-developments/)
+- [Ebtikar Developments](https://imoo-real-estate.github.io/imoo-website/en/d/ebtikar-developments/)
+- [Monterra Developments](https://imoo-real-estate.github.io/imoo-website/en/d/monterra-developments/)

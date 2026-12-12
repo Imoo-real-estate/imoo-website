@@ -4748,9 +4748,13 @@
 {
 "url": "https://www.zawya.com/en/projects/construction/taj-misr-developments-starts-enabling-works-for-dejoya-zayed-in-west-cairo-sgmwbafb",
 "date": "2026-12-06"
+},
+{
+"url": "https://www.tajmisr.com/projects/dejoya-residence",
+"date": "2026-12-12"
 }
 ],
-"updatedAt": "2026-12-06",
+"updatedAt": "2026-12-12",
 "posted": false,
 "sample": false,
 "district": "زايد الجديدة - طريق مصر إسكندرية الصحراوي (الكيلو 43)",
@@ -4846,7 +4850,17 @@
 "beds_en": "1 - 5",
 "brandName": "DeJoya",
 "units": 2845,
-"areaTo": 505
+"areaTo": 505,
+"images": [
+"https://framerusercontent.com/images/5i3BFIahSsrPv7gycmLwPzi8q44.webp",
+"https://framerusercontent.com/images/2F19S2GLDlrBhWWF7XrDfSX0Y0.webp?width=2500&height=1406",
+"https://framerusercontent.com/images/DFs32NPkwCDuQLY0dzSq2tmpUKU.webp?width=2500&height=1406",
+"https://framerusercontent.com/images/TSsINnervoKlPX4KbXDfaukiot4.webp?width=2500&height=1406",
+"https://framerusercontent.com/images/UFAb3xxfXkwOhhwfCUcfZD8zTIo.webp?width=2500&height=1406",
+"https://framerusercontent.com/images/nbgk0G7UBjhNPJY1KVxg8I99WY4.webp?width=2500&height=1406",
+"https://framerusercontent.com/images/ljuWN6A6j8F0zTq2U3xp9KyEQ.webp?width=2500&height=1406",
+"https://framerusercontent.com/images/eD1p8YMUj1z4SikjNbvRzPigqFo.webp?width=2560&height=1920"
+]
 },
 {
 "id": "sokoon-new-zayed",
@@ -5716,9 +5730,13 @@
 {
 "url": "https://www.nawy.com/blog/750-trio-gardens-m2-developments",
 "date": "2026-12-05"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/m2-development/trio-in-new-cairo",
+"date": "2026-12-12"
 }
 ],
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-12",
 "posted": false,
 "sample": false,
 "district": "التجمع الخامس",
@@ -5815,7 +5833,14 @@
 "district_en": "Fifth Settlement",
 "landArea_en": "35.5 feddans",
 "beds_en": "2 - 4",
-"brandName": "Trio Gardens"
+"brandName": "Trio Gardens",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/52dc7227-5e3a-4174-a79f-7c0cdcd5200e/master_plan/image/zkDzXdNUlqsOXYNAGZuDU0RYi2d5T8TN2fRNfuXq8Dk=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/52dc7227-5e3a-4174-a79f-7c0cdcd5200e/gallery/image/1lRrX5tJM_4G73PoSs96yDqXpdlImBM2ul8ylRRVeFo=/big.webp"
+],
+"imageFit": [
+0
+]
 },
 {
 "id": "mountain-view-icity",
@@ -6965,9 +6990,13 @@
 {
 "url": "https://www.dailynewsegypt.com/2019/07/16/secon-launches-bleu-vert-with-egp-10bn-investments/",
 "date": "2026-12-02"
+},
+{
+"url": "https://se-developers.com/project/bleu-vert/",
+"date": "2026-12-12"
 }
 ],
-"updatedAt": "2026-12-05",
+"updatedAt": "2026-12-12",
 "posted": false,
 "sample": false,
 "district": "العاصمة الإدارية - محور محمد بن زايد",
@@ -7049,7 +7078,21 @@
 ],
 "district_en": "New Capital - Mohamed Bin Zayed Axis",
 "landArea_en": "70 feddans",
-"finishing_en": "Semi-finished"
+"finishing_en": "Semi-finished",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/e7ada002-f0cc-4a78-bde8-860bd23fbeb6/master_plan/image/GapgMo7ZMXCZo79JHwRJxrsHSyGX_2NhKsCX8z5c2EM=/original.webp",
+"https://se-developers.com/wp-content/uploads/2022/10/bluevert.png",
+"https://new-projects-media.propertyfinder.com/project/e7ada002-f0cc-4a78-bde8-860bd23fbeb6/gallery/image/jzIeMnNStrLbfqstYYQ0IQmDrTYn0ysePrNAtmpqEPE=/big.webp",
+"https://se-developers.com/wp-content/uploads/2021/11/Copy-of-ROW-6-FRONTYARD-scaled-1.jpg",
+"https://se-developers.com/wp-content/uploads/2021/11/Copy-of-cam05-twinvilla.RGB_color.0000-copy-scaled-1.jpg",
+"https://se-developers.com/wp-content/uploads/2021/11/Copy-of-cam03-type-c.origRGB.0000-copy-scaled-1.jpg",
+"https://se-developers.com/wp-content/uploads/2021/10/Type-F-Night-scaled-1.jpeg",
+"https://se-developers.com/wp-content/uploads/2021/11/Copy-of-cam08-townhouse-backyard.RGB_color.0000-copy-scaled-1.jpg",
+"https://se-developers.com/wp-content/uploads/2021/11/Copy-of-Type-B-BackYard-scaled-1.jpg"
+],
+"imageFit": [
+0
+]
 },
 {
 "id": "midtown-condo",
@@ -8334,7 +8377,7 @@
 "date": "2017-03-25"
 }
 ],
-"updatedAt": "2026-12-03",
+"updatedAt": "2026-12-12",
 "posted": false,
 "sample": false,
 "years": 8,
@@ -8410,7 +8453,15 @@
 "district_en": "El Shorouk - Suez Road opposite Madinaty",
 "landArea_en": "136 feddans",
 "beds_en": "3 - 4",
-"ownership_en": "Freehold"
+"ownership_en": "Freehold",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/7255ddd2-2607-4b19-ab91-4c1640d8326c/master_plan/image/jdiBOq-g6gLr1qx-3Ev__884fK1rEbmodzyDUvISjOI=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/7255ddd2-2607-4b19-ab91-4c1640d8326c/gallery/image/yknPDc6GaJOXchi2F76G37fB_nMXEKaHaxolCqw0VJQ=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/7255ddd2-2607-4b19-ab91-4c1640d8326c/gallery/image/b6M-taNa-qqx1yOxN5gksD65RZti13L-aqh2b0RkRuw=/medium.webp"
+],
+"imageFit": [
+0
+]
 },
 {
 "id": "ikon-mall",
@@ -11283,9 +11334,13 @@
 {
 "url": "https://www.nawy.com/compound/undefined/property/397-la-vista-garden-chalet-ground",
 "date": "2026-12-10"
+},
+{
+"url": "https://lavista-developments.com/portfolio/gardens/",
+"date": "2026-12-12"
 }
 ],
-"updatedAt": "2026-12-10",
+"updatedAt": "2026-12-12",
 "posted": false,
 "sample": false,
 "areaFrom": 110,
@@ -11379,7 +11434,21 @@
 "24/7 security and CCTV",
 "Maintenance"
 ],
-"delivery": 2026
+"delivery": 2026,
+"images": [
+"https://lavista-developments.com/wp-content/uploads/2022/10/masterplan-gardens-scaled.jpg",
+"https://lavista-developments.com/wp-content/uploads/2024/04/gardens.jpg",
+"https://new-projects-media.propertyfinder.com/project/554807a6-0456-467e-ac17-92967e27397a/gallery/image/jyNzpf9LaDsu0aXTR6U_hYmGHdeEWq5UYDk9JJiOl78=/big.webp",
+"https://lavista-developments.com/wp-content/uploads/2022/10/gardens-6.jpg",
+"https://lavista-developments.com/wp-content/uploads/2022/10/gardens-4.jpg",
+"https://lavista-developments.com/wp-content/uploads/2022/10/gardens-3.jpg",
+"https://lavista-developments.com/wp-content/uploads/2022/10/gardens-2.jpg",
+"https://lavista-developments.com/wp-content/uploads/2022/10/gardens-1.jpg",
+"https://lavista-developments.com/wp-content/uploads/2022/10/gardens-5.jpg"
+],
+"imageFit": [
+0
+]
 },
 {
 "id": "telal-sokhna",
@@ -18836,7 +18905,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-10",
+"updatedAt": "2026-12-12",
 "id": "canopy-new-zayed",
 "name": "كانوبي",
 "nameEn": "Canopy",
@@ -18926,8 +18995,13 @@
 {
 "url": "https://invest-gate.me/news/parkside-developments-unveils-its-egypt-strategy-and-details-first-project-canopy-in-new-zayed/",
 "date": "2026-12-08"
+},
+{
+"url": "https://almalnews.com/2152443/",
+"date": "2026-12-08"
 }
-]
+],
+"delivery": 2029
 },
 {
 "soldOut": false,
@@ -19367,6 +19441,386 @@
 {
 "url": "https://menafn.com/1112074192/ATHAR-Developments-Introduces-Safe-Exit-Clause-To-Protect-SAFW-Residence-Buyers",
 "date": "2026-12-07"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-12",
+"id": "comuna-new-obour",
+"name": "كومونا",
+"nameEn": "COMUNA",
+"brandName": "COMUNA",
+"developer": "ماتر ميكرز للتطوير العقاري",
+"city": "العبور الجديدة",
+"district": "العبور الجديدة - قريب من الطريق الإقليمي والدائري الأوسطي وطريق بلبيس",
+"district_en": "New Obour - near the Regional Ring Road, Middle Ring Road and Belbeis Road",
+"types": [
+"شقة",
+"دوبلكس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"ppm": 18000,
+"areaFrom": 110,
+"unitTypes": [
+{
+"type": "شقة",
+"areaFrom": 110
+},
+{
+"type": "دوبلكس"
+}
+],
+"downPct": 4,
+"years": 10,
+"launchDate": "2026-10",
+"landArea": "حوالي 8.5 فدان (35 ألف م²)",
+"landArea_en": "About 8.5 feddans (35,000 m²)",
+"about": "كومونا أول كمبوند سكني لماتر ميكرز للتطوير العقاري في العبور الجديدة، على حوالي 8.5 فدان، المباني فيه واخدة 22% بس والباقي (78%) مساحات خضرا ومسطحات مايه. الاسم جاي من دمج كلمتي Community وCommunication، والفكرة «كل اللي محتاجه في 15 دقيقة مشي»، مع ممرات للمشاة ومنطقة في النص من غير عربيات. الوحدات ما بين أرضي بجنينة وأدوار متكررة ودوبلكسات ووحدات CO-VILLA، بمساحات بتبدأ من 110 متر، وفيه زون CO-LUXURY بخدمات أخصّ. الشركة كانت معلنة قبل الإطلاق إن سعر المتر في مشروعها بالعبور الجديدة بيبدأ من 18 ألف جنيه بمقدم يبدأ من 4% وتقسيط لحد 10 سنين.",
+"about_en": "COMUNA is Matter Makers Developments' first residential compound in New Obour, on about 8.5 feddans with only 22% built and 78% given to green spaces and water features. The name blends 'Community' and 'Communication', built around a 15-minute-walk lifestyle with pedestrian paths and a car-free core. Units include garden ground floors, typical floors, duplexes and CO-VILLA homes starting from 110 m², plus a CO-LUXURY zone with more private facilities. Ahead of launch, the company announced prices from EGP 18,000 per m² for its New Obour project, with down payments from 4% and installments up to 10 years.",
+"highlights": [
+"78% مساحات خضرا ومسطحات مايه",
+"وحدات تبدأ من 110 متر",
+"مقدم يبدأ من 4% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"78% green spaces and water features",
+"Units from 110 m²",
+"Down payment from 4%, up to 10 years"
+],
+"nearby": [
+"الطريق الإقليمي",
+"الطريق الدائري الأوسطي",
+"طريق بلبيس",
+"محور العبور",
+"طريق الإسماعيلية"
+],
+"nearby_en": [
+"Regional Ring Road",
+"Middle Ring Road",
+"Belbeis Road",
+"Obour Axis",
+"Ismailia Road"
+],
+"amenities": [
+"كلوب هاوس",
+"جيم",
+"مناطق يوجا",
+"حمامات سباحة",
+"سينما مفتوحة",
+"مناطق أطفال",
+"أماكن شوي وتجمعات",
+"منطقة تجارية مفتوحة بمطاعم وكافيهات",
+"جراجات",
+"أمن وكاميرات مراقبة",
+"إدارة وصيانة للكمبوند"
+],
+"amenities_en": [
+"Clubhouse",
+"Gym",
+"Yoga areas",
+"Swimming pools",
+"Open-air cinema",
+"Kids' areas",
+"BBQ and social areas",
+"Open retail area with restaurants and cafés",
+"Parking garages",
+"Security and CCTV",
+"Facility management and maintenance"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "New Obour City Belbeis Road",
+"images": [],
+"sources": [
+{
+"url": "https://almotawwer.com/developers-and-builders/331153/",
+"date": "2026-10-20"
+},
+{
+"url": "https://invest-gate.me/?p=102663",
+"date": "2026-09-06"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-12",
+"id": "ib-clinx-new-cairo",
+"name": "آي بي كلينكس",
+"nameEn": "IB Clinx",
+"brandName": "IB Clinx",
+"developer": "ابتكار للتطوير العقاري",
+"city": "القاهرة الجديدة",
+"district": "التجمع الخامس - منطقة البنفسج قريب من التسعين الشمالي والجنوبي",
+"district_en": "Fifth Settlement - El Banafseg area, near North and South 90th Street",
+"types": [
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"unitTypes": [
+{
+"type": "طبي"
+}
+],
+"delivery": 2029,
+"launchDate": "2026-12",
+"floors": "أرضي منخفض + أرضي مرتفع + 3 أدوار + 2 بدروم جراج",
+"floors_en": "Lower ground + upper ground + 3 floors + 2 parking basements",
+"finishing": "متشطب بالكامل",
+"finishing_en": "Fully finished",
+"about": "آي بي كلينكس مجمع طبي ذكي من ابتكار للتطوير العقاري في منطقة البنفسج بالتجمع الخامس، قريب من التسعين الشمالي والجنوبي. المبنى أرضي منخفض وأرضي مرتفع و3 أدوار متكررة، وتحتهم دورين جراجات عشان الركن مايبقاش مشكلة للدكاترة والمرضى، وكل دور ليه تصميم وواجهة مختلفة. العيادات بمساحات متنوعة وبتتسلم متشطبة بالكامل، وفيه خدمات تشغيل للعيادات، والتسليم مستهدف خلال 3 سنين من الإطلاق. ابتكار شغالة في التسويق العقاري من 2003 ومتخصصة في المنتجات العقارية المتخصصة زي الطبي.",
+"about_en": "IB Clinx is a smart medical complex by Ebtikar Developments in the El Banafseg area of the Fifth Settlement, close to North and South 90th Street. The building has lower and upper ground floors plus three typical floors over two parking basements, so parking is easy for doctors and patients, and each floor has its own design and facade. Clinics come in a range of sizes, are delivered fully finished, and are backed by clinic operation services, with handover targeted within three years of launch. Ebtikar has worked in real estate marketing since 2003 and focuses on specialised products such as medical units.",
+"highlights": [
+"مجمع طبي في البنفسج بالتجمع الخامس",
+"عيادات متشطبة بالكامل",
+"دورين جراجات للدكاترة والمرضى"
+],
+"highlights_en": [
+"Medical complex in El Banafseg, Fifth Settlement",
+"Fully finished clinics",
+"Two parking basements for doctors and patients"
+],
+"nearby": [
+"شارع التسعين الشمالي",
+"شارع التسعين الجنوبي",
+"منطقة البنفسج"
+],
+"nearby_en": [
+"North 90th Street",
+"South 90th Street",
+"El Banafseg area"
+],
+"amenities": [
+"دورين جراجات",
+"خدمات تشغيل للعيادات",
+"واجهات وتصميم مختلف لكل دور"
+],
+"amenities_en": [
+"Two parking basements",
+"Clinic operation services",
+"Distinct design and facade on each floor"
+],
+"features": [
+"finished"
+],
+"mapQuery": "El Banafseg Fifth Settlement New Cairo",
+"images": [],
+"sources": [
+{
+"url": "https://almotawwer.com/new-cities/337027",
+"date": "2026-12-09"
+},
+{
+"url": "https://amwalalghad.com/2026/12/08/%D8%A7%D8%A8%D8%AA%D9%83%D8%A7%D8%B1-%D9%84%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A3%D9%8A-%D8%A8%D9%8A-%D9%83%D9%84%D9%8A/",
+"date": "2026-12-08"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-12",
+"id": "rock-capital-2-new-capital",
+"name": "روك كابيتال 2",
+"nameEn": "ROCK CAPITAL II",
+"brandName": "ROCK CAPITAL II",
+"developer": "روك للتطوير العقاري",
+"city": "العاصمة الإدارية",
+"district": "MU12 - على محور محمد بن زايد الجنوبي قدام النهر الأخضر",
+"district_en": "MU12 - on South Mohamed Bin Zayed Axis, facing the Green River",
+"types": [
+"تجاري",
+"إداري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"areaFrom": 35,
+"unitTypes": [
+{
+"type": "تجاري",
+"areaFrom": 35
+},
+{
+"type": "إداري",
+"areaFrom": 53
+}
+],
+"delivery": 2030,
+"launchDate": "2026-12",
+"landArea": "أكتر من 12,000 م² (مسطح مباني حوالي 30,000 م²)",
+"landArea_en": "Over 12,000 m² (about 30,000 m² built-up)",
+"floors": "أرضي + 9 + 2 بدروم",
+"floors_en": "G+9 with 2 basements",
+"about": "روك كابيتال 2 مشروع تجاري إداري جديد من روك للتطوير العقاري في العاصمة الإدارية، بعد روك كابيتال 1. المكان في قطعة MU12 على محور محمد بن زايد الجنوبي على طول، وبيبص على النهر الأخضر. الأرض أكتر من 12 ألف متر بمسطح مباني حوالي 30 ألف متر، والمبنى على شكل L بأربع واجهات (3 على شوارع رئيسية وواحدة على جنينة) وواجهة رئيسية 150 متر وبلازا خارجية 2,400 متر. الأرضي والأول محلات بتبدأ من 35 متر، ومن الدور التاني للتاسع مكاتب بتبدأ من 53 متر. التصميم لمكتب محمد طلعت (MTA)، والمبنى مستهدف شهادة مباني خضرا بطاقة شمسية وشواحن عربيات كهربا، والتسليم مستهدف 2030.",
+"about_en": "ROCK CAPITAL II is a new retail and office project by Rock Developments in the New Administrative Capital, following ROCK CAPITAL 1. It sits on plot MU12 directly on South Mohamed Bin Zayed Axis, overlooking the Green River. The plot is over 12,000 m² with about 30,000 m² built-up, in an L-shaped building with four facades (three on main streets, one on a garden), a 150 m main frontage and a 2,400 m² outdoor plaza. The ground and first floors hold shops from 35 m², while floors two to nine hold offices from 53 m². It is designed by Mohamed Talaat Architects (MTA), targets green building certification with solar panels and EV charging, and handover is targeted for 2030.",
+"highlights": [
+"على محور محمد بن زايد الجنوبي قدام النهر الأخضر",
+"محلات من 35 متر ومكاتب من 53 متر",
+"بلازا خارجية 2,400 متر"
+],
+"highlights_en": [
+"On South MBZ Axis facing the Green River",
+"Shops from 35 m², offices from 53 m²",
+"2,400 m² outdoor plaza"
+],
+"nearby": [
+"النهر الأخضر",
+"محور محمد بن زايد الجنوبي"
+],
+"nearby_en": [
+"Green River",
+"South Mohamed Bin Zayed Axis"
+],
+"amenities": [
+"بيزنس سنتر",
+"مساحات عمل مشتركة",
+"قاعات اجتماعات ومؤتمرات وتدريب",
+"مطاعم وكافيهات",
+"جيم ومنطقة استرخاء",
+"3 مداخل رئيسية",
+"7 أسانسيرات و2 سلم كهربائي",
+"جراج لحوالي 270 عربية",
+"طاقة شمسية وشواحن عربيات كهربا"
+],
+"amenities_en": [
+"Business centre",
+"Coworking spaces",
+"Meeting, conference and training halls",
+"Restaurants and cafés",
+"Gym and relaxation area",
+"Three main entrances",
+"Seven elevators and two escalators",
+"Parking for about 270 cars",
+"Solar panels and EV charging"
+],
+"features": [],
+"mapQuery": "Green River Mohamed Bin Zayed South Axis New Administrative Capital",
+"images": [],
+"sources": [
+{
+"url": "https://almotawwer.com/developers-and-builders/337250",
+"date": "2026-12-10"
+},
+{
+"url": "https://amwalalghad.com/2026/12/10/%D8%B4%D8%B1%D9%83%D8%A9-rock-developments-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-rock-capital-ii-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/",
+"date": "2026-12-10"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-12",
+"id": "monterra-bay-north-coast",
+"name": "مونتيرا باي",
+"nameEn": "Monterra Bay",
+"brandName": "Monterra Bay",
+"developer": "مونتيرا للتطوير العقاري",
+"city": "الساحل الشمالي",
+"district": "الضبعة - الكيلو 164",
+"district_en": "El Dabaa - Km 164",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"areaFrom": 100,
+"areaTo": 135,
+"rooms": [
+2,
+3
+],
+"beds": "2 - 3",
+"unitTypes": [
+{
+"type": "شاليه",
+"beds": "2 - 3",
+"areaFrom": 100,
+"areaTo": 135
+}
+],
+"units": 1440,
+"launchDate": "2026-04",
+"constructionStart": "2025",
+"landArea": "55 فدان",
+"landArea_en": "55 feddans",
+"about": "مونتيرا باي أول مشروع لمونتيرا للتطوير العقاري، شراكة مصرية روسية، في الضبعة عند الكيلو 164 بالساحل الشمالي. المشروع على 55 فدان وفيه حوالي 1,440 شاليه أغلبها غرفتين وتلات غرف بمساحات من 100 لـ 135 متر. التخطيط قليل الكثافة: المباني مش أكتر من 18.5% من الأرض وأكتر من 80% لاندسكيب ومسطحات مايه. الإنشاءات بدأت من سبتمبر 2025 قبل الإطلاق الرسمي، والمرحلة الأولى مستهدف تسليمها خلال 3 سنين، والعملاء يقدروا يستخدموا البيتش من صيف 2026. الشركات الشقيقة في المقاولات اشتغلت في مشروعات قومية منها محطة الضبعة النووية.",
+"about_en": "Monterra Bay is the first project by Monterra Developments, an Egyptian-Russian partnership, at Km 164 in El Dabaa on the North Coast. It spans 55 feddans with about 1,440 chalets, mostly two and three bedrooms, from 100 to 135 m². Planning is low-density, with buildings on no more than 18.5% of the land and over 80% given to landscaping and water features. Construction began in September 2025 ahead of the official launch, phase one is targeted for handover within three years, and buyers can use the beach from summer 2026. Its sister contracting companies have worked on national projects including the El Dabaa nuclear power plant.",
+"highlights": [
+"شاليهات غرفتين وتلات غرف من 100 متر",
+"أكتر من 80% لاندسكيب ومسطحات مايه",
+"الإنشاءات شغالة من 2025"
+],
+"highlights_en": [
+"2 and 3-bedroom chalets from 100 m²",
+"Over 80% landscaping and water features",
+"Construction underway since 2025"
+],
+"nearby": [
+"الضبعة",
+"طريق الساحل الشمالي الدولي"
+],
+"nearby_en": [
+"El Dabaa",
+"International Coastal Road"
+],
+"amenities": [
+"بيتش خاص",
+"لاندسكيب ومسطحات مايه",
+"حمامات سباحة",
+"جيم",
+"بيتش كلوب",
+"منطقة تجارية"
+],
+"amenities_en": [
+"Private beach",
+"Landscaping and water features",
+"Swimming pools",
+"Gym",
+"Beach club",
+"Retail area"
+],
+"features": [
+"sea",
+"pool",
+"green"
+],
+"mapQuery": "El Dabaa North Coast Km 164",
+"images": [],
+"sources": [
+{
+"url": "https://almalnews.com/2111317/",
+"date": "2026-04-30"
+},
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503551746/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-06-30"
 }
 ]
 }
