@@ -1350,7 +1350,7 @@
 "date": "2026-12-02"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-13",
 "brandName": "SODIC East",
 "soldOut": false,
 "highlights_en": [
@@ -1383,7 +1383,8 @@
 "district_en": "New Heliopolis - Sixth District",
 "landArea_en": "655 acres (about 630 feddans)",
 "finishing_en": "Fully finished (Oak and Meadows phases)",
-"ownership_en": "Freehold"
+"ownership_en": "Freehold",
+"launchDate": "2019-10"
 },
 {
 "id": "telal-east",
@@ -3474,9 +3475,17 @@
 {
 "url": "https://www.newaqar.net/projects/step-mall/",
 "date": "2026-11-27"
+},
+{
+"url": "https://gprproperty.com/en/project/step-mall-obour/",
+"date": "2026-12-05"
+},
+{
+"url": "https://egyprop.com/en/property/step-mall-obour-by-memaar/",
+"date": "2026-09-27"
 }
 ],
-"updatedAt": "2026-11-27",
+"updatedAt": "2026-12-13",
 "posted": false,
 "sample": false,
 "about": "ستيب مول مشروع تجاري وإداري وطبي من الأشراف للتطوير العقاري في العبور الجديدة، قصاد جهاز المدينة على أرض حوالي 2097 متر. المول أرضي و3 أدوار: الأرضي والأول محلات، والتاني مكاتب، والتالت عيادات.",
@@ -3547,7 +3556,9 @@
 "district_en": "New Obour - opposite the City Authority",
 "landArea_en": "2,097 m²",
 "floors_en": "Ground + 3",
-"brandName": "Step Mall"
+"brandName": "Step Mall",
+"downPct": 20,
+"years": 5
 },
 {
 "id": "turath-mall",
@@ -7677,9 +7688,13 @@
 {
 "url": "https://invest-gate.me/news/hassan-allam-properties-unveils-haptown-commercial-destination-bringing-a-new-pulsing-heart-to-mostakbal-city/",
 "date": "2026-12-02"
+},
+{
+"url": "https://invest-gate.me/?p=7821",
+"date": "2018-03-25"
 }
 ],
-"updatedAt": "2026-12-02",
+"updatedAt": "2026-12-13",
 "posted": false,
 "sample": false,
 "delivery": 2028,
@@ -7775,7 +7790,8 @@
 ],
 "district_en": "Mostakbal City - on Mohamed Bin Zayed Axis",
 "landArea_en": "243 feddans",
-"ownership_en": "Freehold"
+"ownership_en": "Freehold",
+"launchDate": "2018-03"
 },
 {
 "id": "sarai",
@@ -11506,9 +11522,13 @@
 {
 "url": "https://www.propertyfinder.eg/en/new-projects/roya-for-real-estate-company/telal-sokhna",
 "date": "2026-10-27"
+},
+{
+"url": "https://insiteooh.com/article/4331-roya-developments-launches-telal-el-sokhna-with-up-to-9-years-payment-plans",
+"date": "2021-04-06"
 }
 ],
-"updatedAt": "2026-12-11",
+"updatedAt": "2026-12-13",
 "posted": false,
 "sample": false,
 "downPct": 5,
@@ -11636,7 +11656,8 @@
 ],
 "imageFit": [
 0
-]
+],
+"launchDate": "2021-04"
 },
 {
 "id": "il-monte-galala",
@@ -15425,7 +15446,7 @@
 ]
 },
 {
-"updatedAt": "2026-12-04",
+"updatedAt": "2026-12-13",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -15455,7 +15476,8 @@
 "unitTypes": [
 {
 "type": "شقة",
-"areaFrom": 113
+"areaFrom": 113,
+"priceFrom": 2.695
 },
 {
 "type": "دوبلكس",
@@ -15544,11 +15566,21 @@
 {
 "url": "https://www.bayut.eg/en/property/details-503939479.html",
 "date": "2026-08-15"
-}
-]
 },
 {
-"updatedAt": "2026-12-04",
+"url": "https://gprproperty.com/en/project/town-ten-compound-new-obour/",
+"date": "2026-12-05"
+},
+{
+"url": "https://shary.com.eg/en/projects/town-ten-compound-obour/",
+"date": "2026-10-19"
+}
+],
+"delivery": 2029,
+"priceFrom": 2.695
+},
+{
+"updatedAt": "2026-12-13",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -15570,7 +15602,7 @@
 "استثمار"
 ],
 "tag": "residential",
-"priceFrom": 12,
+"priceFrom": 13.9,
 "district": "زايد الجديدة",
 "district_en": "New Zayed",
 "landArea": "حوالي 30 فدان",
@@ -15652,8 +15684,17 @@
 {
 "url": "https://www.dailynewsegypt.com/2026/02/01/wealth-holding-launches-egp-10bn-citra-residence-in-new-sheikh-zayed/",
 "date": "2026-02-01"
+},
+{
+"url": "https://gprproperty.com/en/project/citra-residence-compound-sheikh-zayed/",
+"date": "2026-12-06"
+},
+{
+"url": "https://shary.com.eg/en/projects/citra-residence-new-zaye/",
+"date": "2026-10-18"
 }
-]
+],
+"downPct": 10
 },
 {
 "id": "the-hillage-sheikh-zayed",
@@ -16613,7 +16654,15 @@
 "launchDate": "2026-08",
 "soldOut": false,
 "images": [
-"https://new-projects-media.propertyfinder.com/project/797a38f4-0686-4977-8f94-9ac81b2d8204/gallery/image/i89BbR46dDxZXcK0Xouc-zpJ4Rr9KXn23xDdCiFK6C0=/medium.webp"
+"https://new-projects-media.propertyfinder.com/project/797a38f4-0686-4977-8f94-9ac81b2d8204/gallery/image/i89BbR46dDxZXcK0Xouc-zpJ4Rr9KXn23xDdCiFK6C0=/medium.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182744/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182641/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182612/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183125/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183016/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183049/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182919/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183327/default.webp"
 ],
 "sources": [
 {
@@ -16651,9 +16700,13 @@
 {
 "url": "https://www.propertyfinder.eg/en/new-projects/lp/north-coast/ras-al-hekma",
 "date": "2026-12-10"
+},
+{
+"url": "https://www.nawy.com/compound/2310-hacienda-ras-el-hekma/Villa",
+"date": "2026-12-13"
 }
 ],
-"updatedAt": "2026-12-10",
+"updatedAt": "2026-12-13",
 "posted": false,
 "postedAt": null,
 "sample": false
@@ -17137,7 +17190,7 @@
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-10",
+"updatedAt": "2026-12-13",
 "id": "vallis-new-cairo",
 "name": "فاليس",
 "nameEn": "Vallis",
@@ -17288,14 +17341,15 @@
 "url": "https://www.propertyfinder.eg/en/new-projects/lp/cairo/new-cairo-city-the-6th-settlement",
 "date": "2026-12-10"
 }
-]
+],
+"delivery": 2030
 },
 {
 "posted": false,
 "postedAt": null,
 "sample": false,
 "soldOut": false,
-"updatedAt": "2026-12-07",
+"updatedAt": "2026-12-13",
 "id": "palencia-plaza-shorouk",
 "name": "بالنسيا بلازا",
 "nameEn": "Palencia Plaza",
@@ -17422,8 +17476,18 @@
 {
 "url": "https://www.dailynewsegypt.com/2026/05/03/k-developments-launches-egp-1-5bn-palencia-plaza-in-shorouk-city/",
 "date": "2026-05-03"
+},
+{
+"url": "https://sadaninvestment.com.eg/en/el-shorouk/palencia-plaza-mall-el-shorouk/",
+"date": "2026-05-10"
+},
+{
+"url": "https://gate.ahram.org.eg/News/5606378.aspx",
+"date": "2026-04-30"
 }
-]
+],
+"delivery": 2028,
+"priceFrom": 2.07
 },
 {
 "posted": false,
@@ -18523,7 +18587,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-11",
+"updatedAt": "2026-12-13",
 "id": "steigenberger-ayalora-ain-sokhna",
 "name": "شتايجنبرجر أيالورا",
 "nameEn": "Steigenberger Resort Ayalora",
@@ -18639,7 +18703,9 @@
 ],
 "mapQuery": "Steigenberger Resort Ayalora Ain Sokhna",
 "images": [
-"https://egyptianstreets.com/wp-content/uploads/2025/11/ayalora-masterplan.jpg"
+"https://egyptianstreets.com/wp-content/uploads/2025/11/ayalora-masterplan.jpg",
+"https://egyptianstreets.com/wp-content/uploads/2025/11/ayaloracam10avilla.webp",
+"https://egyptianstreets.com/wp-content/uploads/2026/01/es-alarinova-beach.jpg"
 ],
 "sources": [
 {
@@ -18657,6 +18723,10 @@
 {
 "url": "https://egyprop.com/en/property/ayalora-village-ain-sokhna/",
 "date": "2026-06-29"
+},
+{
+"url": "https://egyptianstreets.com/2025/11/23/forget-sahel-egypts-ain-sokhna-is-where-coastal-buyers-should-look/",
+"date": "2025-11-23"
 }
 ],
 "imageFit": [
@@ -19006,7 +19076,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-11",
+"updatedAt": "2026-12-13",
 "id": "rawaj-6-october",
 "name": "رواج بيزنس كومبليكس",
 "nameEn": "Rawaj Business Complex",
@@ -19106,15 +19176,21 @@
 {
 "url": "https://dailynewsegypt.com/2026/09/20/space-shapers-launches-rawaj-mixed-use-project-in-6th-of-october-city/",
 "date": "2026-09-20"
+},
+{
+"url": "https://propertyhub-news.com/projects/%D9%85%D9%88%D9%84-%D8%B1%D9%88%D8%A7%D8%AC-%D8%A8%D9%8A%D8%B2%D9%86%D8%B3-%D9%83%D9%88%D9%85%D8%A8%D9%84%D9%83%D8%B3-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1/",
+"date": "2026-09-23"
 }
-]
+],
+"downPct": 5,
+"years": 12
 },
 {
 "soldOut": false,
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-11",
+"updatedAt": "2026-12-13",
 "id": "perla-north-coast",
 "name": "بيرلا",
 "nameEn": "Perla",
@@ -19201,7 +19277,20 @@
 "green"
 ],
 "mapQuery": "Km 173 North Coast El Dabaa",
-"images": [],
+"images": [
+"https://www.elle.eg/wp-content/uploads/2026/07/Perla-birdeye-scaled.webp",
+"https://www.elle.eg/wp-content/uploads/2026/07/Perla-beach-scaled.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20181736/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20175801/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20175936/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20180014/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20175847/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20175821/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20180035/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20180422/default.webp",
+"https://www.elle.eg/wp-content/uploads/2026/07/Perla-plateau-villa-375-scaled.webp",
+"https://www.elle.eg/wp-content/uploads/2026/07/Perla-prime-Villa-570-scaled.webp"
+],
 "sources": [
 {
 "url": "https://www.elle.eg/nations-of-sky-unveils-perla-a-new-vision-for-coastal-living-on-egypts-north-coast-in-2026/",
@@ -19210,15 +19299,25 @@
 {
 "url": "https://www.nawy.com/compound/2458-perla",
 "date": "2026-11-17"
+},
+{
+"url": "https://shary.com.eg/en/projects/perla-north-coast/",
+"date": "2026-09-29"
+},
+{
+"url": "https://ipgegypt.com/en/projects/672-perla-north-coast",
+"date": "2026-07-20"
 }
-]
+],
+"delivery": 2030,
+"priceFrom": 12.9
 },
 {
 "soldOut": false,
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-11",
+"updatedAt": "2026-12-13",
 "id": "jadinah-new-heliopolis",
 "name": "جادينة",
 "nameEn": "Jadinah",
@@ -19337,7 +19436,11 @@
 "green"
 ],
 "mapQuery": "New Heliopolis City Authority Shorouk Badr road",
-"images": [],
+"images": [
+"https://assets.cairo360.com/app/uploads/2025/12/14/New-Heliopolis-City_MIXED_USE_BL_AG_C01-1024x576.jpg",
+"https://assets.cairo360.com/app/uploads/2025/12/14/3494_New-Heliopolis-city_Residential-BL_AG_C03.jpg",
+"https://assets.cairo360.com/app/uploads/2025/12/14/3494_New-Heliopolis-city_Residential-BL_AG_C05.jpg"
+],
 "sources": [
 {
 "url": "https://almotawwer.com/developers-and-builders/186299/",
@@ -19358,8 +19461,17 @@
 {
 "url": "https://new-projects-media.propertyfinder.com/project/e02a0f74-33b6-47c4-8540-593f3e3f6a38/brochure/application/vYeex2E77T7FU1BBzIuIvLHAizftGOwQ-u5_Pd8iqyk=/original.pdf",
 "date": "2026"
+},
+{
+"url": "https://gprproperty.com/en/project/jadinah-new-heliopolis/",
+"date": "2026-12-10"
+},
+{
+"url": "https://cairo360.com/?p=1799331",
+"date": "2025-12-14"
 }
-]
+],
+"delivery": 2029
 },
 {
 "soldOut": false,
@@ -19447,7 +19559,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-12",
+"updatedAt": "2026-12-13",
 "id": "comuna-new-obour",
 "name": "كومونا",
 "nameEn": "COMUNA",
@@ -19539,7 +19651,23 @@
 "green"
 ],
 "mapQuery": "New Obour City Belbeis Road",
-"images": [],
+"images": [
+"https://mattermakers.net/wp-content/uploads/2026/12/Master-Plan-scaled.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/05.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/C01.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/C02.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/C03.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/C04.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/C05.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/01.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/02.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/03.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/04.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/06.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/07.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/08.png",
+"https://mattermakers.net/wp-content/uploads/2026/12/09.png"
+],
 "sources": [
 {
 "url": "https://almotawwer.com/developers-and-builders/331153/",
@@ -19548,6 +19676,10 @@
 {
 "url": "https://invest-gate.me/?p=102663",
 "date": "2026-09-06"
+},
+{
+"url": "https://mattermakers.net/real-estate/new-obour/comuna-residence/",
+"date": "2026-12-13"
 }
 ]
 },
@@ -19636,7 +19768,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-12",
+"updatedAt": "2026-12-13",
 "id": "rock-capital-2-new-capital",
 "name": "روك كابيتال 2",
 "nameEn": "ROCK CAPITAL II",
@@ -19714,7 +19846,10 @@
 ],
 "features": [],
 "mapQuery": "Green River Mohamed Bin Zayed South Axis New Administrative Capital",
-"images": [],
+"images": [
+"https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6b0703fafa0c974e5ddd255a/Rock_Capital_II_16x9.jpg",
+"https://rock-developments.com/wp-content/uploads/2026/12/Rock-New-Capital.webp"
+],
 "sources": [
 {
 "url": "https://almotawwer.com/developers-and-builders/337250",
@@ -19723,6 +19858,10 @@
 {
 "url": "https://amwalalghad.com/2026/12/10/%D8%B4%D8%B1%D9%83%D8%A9-rock-developments-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-rock-capital-ii-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA/",
 "date": "2026-12-10"
+},
+{
+"url": "https://www.nawy.com/compound/2911-rock-capital-ii",
+"date": "2026-12-13"
 }
 ]
 },
@@ -19819,6 +19958,491 @@
 {
 "url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503551746/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
 "date": "2026-06-30"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-13",
+"id": "t19-new-capital",
+"name": "تي 19",
+"nameEn": "T19 Business Complex",
+"brandName": "T19",
+"developer": "تي ديفلوبمنتس",
+"city": "العاصمة الإدارية",
+"district": "الحي المالي 2 - على حدود الحي الحكومي وقريب من خط المونوريل",
+"district_en": "Financial District 2 - bordering the Government District, close to the monorail line",
+"types": [
+"إداري",
+"تجاري"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"areaFrom": 35,
+"unitTypes": [
+{
+"type": "إداري",
+"areaFrom": 35
+},
+{
+"type": "تجاري"
+}
+],
+"floors": "2 بدروم + أرضي + 8 أدوار",
+"floors_en": "2 basements + ground + 8 floors",
+"landArea": "حوالي 5,000 م²",
+"landArea_en": "About 5,000 m²",
+"downPct": 10,
+"years": 10,
+"launchDate": "2026-10",
+"about": "تي 19 أول مشروع لتي ديفلوبمنتس، البراند الجديد لمجموعة تترا اللي ليها أكتر من 20 سنة شغل في الكويت. المشروع بيزنس كومبلكس تجاري إداري في الحي المالي 2 بالعاصمة الإدارية، على حدود الحي الحكومي وقريب من خط المونوريل. الأرض حوالي 5 آلاف متر، والمبنى دورين بدروم وأرضي و8 أدوار، فيه محلات ومكاتب بتبدأ من 35 متر. التصميم لمكتب محمد طلعت (MTA)، والتشغيل والإدارة مع Nama EXP عشان يجيبوا براندات ومستأجرين. الحجز بمقدم 10% وتقسيط لحد 10 سنين، والعقد فيه جدول تنفيذ وتسليم سنة بسنة ومواصفات تشطيب مكتوبة كالتزام على المطور.",
+"about_en": "T19 is the first project by T Developments, the new brand of Tetra Group, which has more than 20 years of experience in Kuwait. It is a retail and office business complex in Financial District 2 of the New Administrative Capital, bordering the Government District and close to the monorail line. The plot is about 5,000 m², and the building has two basements, a ground floor and eight upper floors, with shops and offices starting from 35 m². It is designed by Mohamed Talaat Architects (MTA) and will be managed and operated by Nama EXP, which will also bring in brands and tenants. Units are offered with a 10% down payment and instalments over up to 10 years, and the contract sets out a year-by-year construction and handover schedule with binding finishing specifications.",
+"highlights": [
+"في الحي المالي جنب الحي الحكومي والمونوريل",
+"مكاتب بتبدأ من 35 متر",
+"مقدم 10% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"In the Financial District next to the Government District and monorail",
+"Offices from 35 m²",
+"10% down payment, up to 10 years"
+],
+"nearby": [
+"الحي الحكومي",
+"خط المونوريل",
+"مسجد مصر",
+"حي المال والأعمال"
+],
+"nearby_en": [
+"Government District",
+"Monorail line",
+"Masjid Misr",
+"Central Business District"
+],
+"amenities": [
+"دورين بدروم",
+"إدارة وتشغيل متخصصة من Nama EXP",
+"تصميم مكتب محمد طلعت (MTA)",
+"عقد بجدول تنفيذ وتسليم ومواصفات تشطيب ملزمة"
+],
+"amenities_en": [
+"Two basement levels",
+"Professional management and operation by Nama EXP",
+"Design by Mohamed Talaat Architects (MTA)",
+"Contract with a binding construction schedule and finishing specifications"
+],
+"features": [],
+"mapQuery": "Financial District New Administrative Capital",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://almalnews.com/2141850/T-Developments-%D8%AA%D8%B7%D8%B1%D8%AD-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-T19-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A-%D9%88%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D9%8A/",
+"date": "2026-10-18"
+},
+{
+"url": "https://almotawwer.com/the-administrative-capital/333018/",
+"date": "2026-11-05"
+},
+{
+"url": "https://almotawwer.com/top-article/213669/",
+"date": "2026-04-09"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-504281078.html",
+"date": "2026-11-19"
+},
+{
+"url": "https://www.dailynewsegypt.com/2026/09/20/tatra-group-launches-t-developments-in-egypt/",
+"date": "2026-09-20"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-13",
+"id": "viale-residence-new-obour",
+"name": "فيالي ريزيدنس",
+"nameEn": "Viale Residence",
+"brandName": "Viale Residence",
+"developer": "إم آر إس للتطوير العقاري",
+"city": "العبور الجديدة",
+"district": "قدام وحدة مرور العبور الجديدة على الدائري الأوسطي",
+"district_en": "Opposite the New Obour Traffic Unit, on the Middle Ring Road",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 1.38,
+"ppm": 23000,
+"areaFrom": 60,
+"rooms": [
+1,
+2,
+3
+],
+"beds": "1 - 3",
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 60,
+"priceFrom": 1.38
+}
+],
+"floors": "أرضي + 5",
+"floors_en": "Ground + 5",
+"landArea": "11 فدان",
+"landArea_en": "11 feddans",
+"downPct": 5,
+"years": 8,
+"launchDate": "2026-01",
+"about": "فيالي ريزيدنس أول كمبوند لإم آر إس للتطوير العقاري في مصر، شركة جاية بخبرة أكتر من 22 سنة في الخليج. المشروع على 11 فدان في العبور الجديدة قدام وحدة المرور وعلى الدائري الأوسطي على طول، و80% من مساحته لاندسكيب ومساحات خضرا. فيه 19 عمارة أرضي و5 أدوار، والشقق من غرفة لتلات غرف بمساحات بتبدأ من 60 متر، وجواه مول فيه إداري وطبي على حوالي 8 آلاف متر. سعر المتر في حدود 23 ألف جنيه، والحجز بمقدم 5% وتقسيط على 8 سنين، والتسليم مستهدف خلال 3 سنين.",
+"about_en": "Viale Residence is the first Egyptian compound by MRS Developments, which brings more than 22 years of experience from the Gulf. It sits on 11 feddans in New Obour, opposite the traffic unit and directly on the Middle Ring Road, with 80% of the land given to landscaping and green space. It has 19 buildings of ground plus five floors, with one- to three-bedroom apartments starting from 60 m², and an on-site mall of about 8,000 m² with office and medical space. Prices are around EGP 23,000 per m², with a 5% down payment and instalments over 8 years, and handover is targeted within three years.",
+"highlights": [
+"على الدائري الأوسطي في العبور الجديدة",
+"شقق بتبدأ من 60 متر",
+"مقدم 5% وتقسيط على 8 سنين"
+],
+"highlights_en": [
+"On the Middle Ring Road in New Obour",
+"Apartments from 60 m²",
+"5% down payment over 8 years"
+],
+"nearby": [
+"الدائري الأوسطي",
+"وحدة مرور العبور الجديدة",
+"مدينتي",
+"الشروق",
+"الدائري الإقليمي",
+"حوالي 20 دقيقة من مطار القاهرة"
+],
+"nearby_en": [
+"Middle Ring Road",
+"New Obour Traffic Unit",
+"Madinaty",
+"El Shorouk",
+"Regional Ring Road",
+"About 20 minutes from Cairo Airport"
+],
+"amenities": [
+"حمامات سباحة",
+"ملاعب بادل",
+"مناطق أطفال",
+"مول تجاري إداري طبي",
+"تراك جري وعجل",
+"بوابات ذكية وأمن 24 ساعة",
+"جراج تحت الأرض"
+],
+"amenities_en": [
+"Swimming pools",
+"Padel courts",
+"Kids' areas",
+"Retail, office and medical mall",
+"Jogging and cycling track",
+"Smart gates and 24/7 security",
+"Underground parking"
+],
+"features": [
+"pool",
+"green"
+],
+"mapQuery": "New Obour Traffic Unit Middle Ring Road New Obour City",
+"images": [
+"https://egyprop.com/wp-content/uploads/2026/04/%D9%83%D9%85%D8%A8%D9%88%D9%86%D8%AF-%D9%81%D9%8A%D8%A7%D9%84%D9%8A-%D8%B1%D9%8A%D8%B2%D9%8A%D8%AF%D9%86%D8%B3-%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9.webp",
+"https://egyprop.com/wp-content/uploads/2026/04/%D9%83%D9%85%D8%A8%D9%88%D9%86%D8%AF-%D9%81%D9%8A%D8%A7%D9%84%D9%8A-%D8%B1%D9%8A%D8%B2%D9%8A%D8%AF%D9%86%D8%B3-%D8%A7%D9%84%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9.jpeg"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://amwalalghad.com/2026/01/25/%D8%B4%D8%B1%D9%83%D8%A9-mrs-%D9%84%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D9%84%D9%82-viale-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%B5/",
+"date": "2026-01-25"
+},
+{
+"url": "https://egyprop.com/en/property/viale-residence-new-obour-compound/",
+"date": "2026-09-27"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/6802895-projects-viale-residence/",
+"date": "2026-12-13"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503029232.html",
+"date": "2026-01-11"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-13",
+"id": "grand-lane-new-cairo",
+"name": "جراند لين",
+"nameEn": "Grand Lane",
+"brandName": "Grand Lane",
+"developer": "التعمير والإسكان العقارية",
+"city": "القاهرة الجديدة",
+"district": "التجمع السادس - جنوب طريق القطامية العين السخنة",
+"district_en": "Sixth Settlement - south of the Katameya-Ain Sokhna Road",
+"types": [
+"شقة",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 4.19,
+"areaFrom": 68,
+"areaTo": 251,
+"rooms": [
+1,
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 68,
+"areaTo": 195,
+"priceFrom": 4.19
+},
+{
+"type": "تاون هاوس",
+"areaFrom": 169,
+"areaTo": 203
+},
+{
+"type": "فيلا",
+"areaFrom": 235,
+"areaTo": 251
+}
+],
+"landArea": "98 فدان",
+"landArea_en": "98 feddans",
+"finishing": "الشقق نص تشطيب، والفيلات كور آند شل",
+"finishing_en": "Apartments semi-finished; villas core and shell",
+"downPct": 5,
+"years": 10,
+"delivery": 2030,
+"launchDate": "2026-01",
+"about": "جراند لين كمبوند جديد من التعمير والإسكان العقارية (HDP)، الذراع العقاري لبنك التعمير والإسكان، في التجمع السادس جنوب طريق القطامية العين السخنة وقريب من الدائري الأوسطي وطريق السويس. المشروع على 98 فدان، المباني فيه حوالي 13% بس والباقي مساحات خضرا وممشى وخدمات، وفي قلبه Green Spine، بارك طولي بطول 1.7 كم، وحوالي 80% من الوحدات ليها فيو مفتوح. الماستر بلان معمول مع OBMI الأمريكية وDMA. فيه شقق من غرفة لتلات غرف من 68 لـ 195 متر وأسعار تبدأ من حوالي 4.2 مليون جنيه، وتاون هاوس من 169 لـ 203 متر، وفيلات مستقلة من 235 لـ 251 متر. أنظمة السداد بتبدأ بمقدم 5% على 8 أو 10 سنين، وفيه نظام لحد 14 سنة بمقدم 10.5%، والتسليم مستهدف 2030.",
+"about_en": "Grand Lane is a new compound by Housing & Development Properties (HDP), the real estate arm of the Housing and Development Bank, in the Sixth Settlement south of the Katameya-Ain Sokhna Road, close to the Middle Ring Road and the Suez Road. It spans 98 feddans with only about 13% built up and the rest given to green space, walkways and services, anchored by the Green Spine, a 1.7 km linear park, and about 80% of units enjoy open views. The master plan is by US firm OBMI with DMA. It offers one- to three-bedroom apartments from 68 to 195 m² with prices from about EGP 4.2 million, townhouses from 169 to 203 m², and standalone villas from 235 to 251 m². Payment plans start at 5% down over 8 or 10 years, with a 14-year option at 10.5% down, and handover is targeted for 2030.",
+"highlights": [
+"98 فدان والمباني 13% بس",
+"بارك طولي 1.7 كم في قلب الكمبوند",
+"مقدم يبدأ من 5% وتقسيط لحد 14 سنة"
+],
+"highlights_en": [
+"98 feddans with only 13% built up",
+"1.7 km linear park at its heart",
+"From 5% down, instalments up to 14 years"
+],
+"nearby": [
+"طريق القطامية العين السخنة",
+"الدائري الأوسطي",
+"طريق السويس",
+"شارع التسعين الجنوبي"
+],
+"nearby_en": [
+"Katameya-Ain Sokhna Road",
+"Middle Ring Road",
+"Suez Road",
+"South 90th Street"
+],
+"amenities": [
+"بارك طولي وتراك جري 1.7 كم",
+"حمامات سباحة بتصميم بيتش",
+"مسطحات مايه حوالي 5,200 م²",
+"كلوب هاوس",
+"منطقة تجارية ومطاعم",
+"جيم وملاعب رياضية",
+"مناطق أطفال",
+"مسجد",
+"جراجات تحت الأرض",
+"أمن 24 ساعة"
+],
+"amenities_en": [
+"Linear park and 1.7 km jogging track",
+"Beach-style swimming pools",
+"About 5,200 m² of water features",
+"Clubhouse",
+"Retail and dining zone",
+"Gym and sports courts",
+"Kids' areas",
+"Mosque",
+"Underground parking",
+"24/7 security"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Grand Lane HDP Sixth Settlement New Cairo",
+"images": [
+"https://prod-images.nawy.com/processed/inventory/compounds/1955/gallery/Screenshot%202026-02-23%20143225/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/1955/gallery/Screenshot%202026-02-23%20143109/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/1955/gallery/Screenshot%202026-02-23%20143129/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/1955/gallery/Screenshot%202026-02-23%20143144/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/1955/gallery/Screenshot%202026-02-23%20143200/default.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/1955/gallery/Screenshot%202026-02-23%20143248/default.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://amwalalghad.com/2026/01/20/%D8%A7%D9%84%D8%AA%D8%B9%D9%85%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-hdp-%D8%AA%D8%B7%D9%84%D9%82-grand-lane/",
+"date": "2026-01-20"
+},
+{
+"url": "https://www.zawya.com/en/projects/construction/hdp-launches-grand-lane-residential-project-in-new-cairo-with-105bln-investments-cw3x63xw",
+"date": "2026-01-21"
+},
+{
+"url": "https://www.nawy.com/ar/compound/1955-جراند-لين",
+"date": "2026-12-13"
+},
+{
+"url": "https://www.nawy.com/ar/compound/1955-%D8%AC%D8%B1%D8%A7%D9%86%D8%AF-%D9%84%D9%8A%D9%86/property/116180-%D8%B4%D9%82%D8%A9-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D8%AC%D8%B1%D8%A7%D9%86%D8%AF-%D9%84%D9%8A%D9%86-21-%D8%BA%D8%B1%D9%81%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D8%A7%D9%84%D8%A7%D8%B3%D9%83%D8%A7%D9%86-%D9%88-%D8%A7%D9%84%D8%AA%D8%B9%D9%85%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A",
+"date": "2026-12-13"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/6682798-projects-grand-lane",
+"date": "2026-12-13"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-13",
+"id": "mawj-lasirena-north-coast",
+"name": "موج لاسيرينا",
+"nameEn": "Mawj Lasirena",
+"brandName": "Mawj Lasirena",
+"developer": "لاسيرينا جروب",
+"city": "الساحل الشمالي",
+"district": "الضبعة - الكيلو 165 على طريق فوكة (امتداد لاسيرينا الساحل الشمالي)",
+"district_en": "El Dabaa - Km 165 on the Fouka road (extension of Lasirena North Coast)",
+"types": [
+"شاليه"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"priceFrom": 4.8,
+"areaFrom": 85,
+"areaTo": 125,
+"unitTypes": [
+{
+"type": "شاليه",
+"areaFrom": 85,
+"areaTo": 125,
+"priceFrom": 4.8
+}
+],
+"units": 720,
+"floors": "أرضي + 3",
+"floors_en": "Ground + 3",
+"landArea": "30 فدان",
+"landArea_en": "30 feddans",
+"downPct": 5,
+"years": 10,
+"launchDate": "2026-08",
+"about": "موج لاسيرينا المرحلة الجديدة من لاسيرينا الساحل الشمالي، على 30 فدان جنب المرحلة الحالية اللي على 55 فدان، في الضبعة عند الكيلو 165 على طريق فوكة. لاسيرينا جروب ضافتها بناءً على طلب عملائها، وفيها حوالي 720 شاليه في مباني أرضي و3 أدوار، والمباني مش أكتر من 20% من الأرض. الشاليهات من 85 لـ 125 متر بفيوهات على البحر أو اللاجونات أو الجاردن، وفيه شاطئ بواجهة 460 متر. الأسعار بتبدأ من 4.8 مليون جنيه، بمقدم يبدأ من 5% وتقسيط لحد 10 سنين، وخصم لحد 40% للكاش، ومدة التنفيذ 6 سنين.",
+"about_en": "Mawj Lasirena is the new phase of Lasirena North Coast, on 30 feddans next to the existing 55-feddan phase in El Dabaa at Km 165 on the Fouka road. Lasirena Group added it in response to customer demand, with about 720 chalets in ground-plus-three buildings and a building footprint capped at 20% of the land. Chalets range from 85 to 125 m² with sea, lagoon or garden views, and the beach frontage runs 460 metres. Prices start from EGP 4.8 million, with down payments from 5%, instalments over up to 10 years and up to 40% off for cash, and the build programme is six years.",
+"highlights": [
+"شاطئ بواجهة 460 متر",
+"شاليهات من 85 لـ 125 متر",
+"مقدم يبدأ من 5% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"460 m beachfront",
+"Chalets from 85 to 125 m²",
+"From 5% down, up to 10 years"
+],
+"nearby": [
+"الضبعة",
+"سيدي عبد الرحمن",
+"حوالي 30 كم من مطار العلمين",
+"حوالي 67 كم من العلمين الجديدة"
+],
+"nearby_en": [
+"El Dabaa",
+"Sidi Abdel Rahman",
+"About 30 km from Alamein Airport",
+"About 67 km from New Alamein"
+],
+"amenities": [
+"شاطئ رملي",
+"لاجونات",
+"حمامات سباحة منها حمام مغطى للسيدات",
+"أكوا بارك",
+"كلوب هاوس",
+"منطقة تجارية ومطاعم وكافيهات",
+"ملاعب كورة وطايرة وتنس",
+"رياضات مائية",
+"تراك مشي وجري",
+"أمن وكاميرات 24 ساعة"
+],
+"amenities_en": [
+"Sandy beach",
+"Lagoons",
+"Swimming pools, including a covered ladies' pool",
+"Aqua park",
+"Clubhouse",
+"Retail area, restaurants and cafés",
+"Football, volleyball and tennis courts",
+"Water sports",
+"Walking and jogging tracks",
+"24/7 security and CCTV"
+],
+"features": [
+"sea",
+"lagoon",
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Lasirena North Coast El Dabaa Km 165",
+"images": [
+"https://prod-images.nawy.com/processed/inventory/compounds/2584/cover-images/Mawj/high.webp",
+"https://prod-images.nawy.com/processed/inventory/compounds/2584/gallery-images/Mawj/default.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://almalnews.com/2127788/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%85%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%C2%AB%D9%84%D8%A7%D8%B3%D9%8A%D8%B1%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84/",
+"date": "2026-08-03"
+},
+{
+"url": "https://www.nawy.com/ar/compound/2584-موج-لاسيرينا",
+"date": "2026-12-13"
+},
+{
+"url": "https://www.nawy.com/compound/2502-extension-lasirena-north-coast",
+"date": "2026-12-13"
 }
 ]
 }

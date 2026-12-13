@@ -1,5 +1,9 @@
-bleu-vert sheet
-la-vista-gardens sheet
-dejoya-new-zayed sheet
-trio-gardens sheet
-maadi-view sheet
+comuna-new-obour sheet
+perla-north-coast sheet
+hacienda-ras-el-hekma sheet
+steigenberger-ayalora-ain-sokhna sheet
+jadinah-new-heliopolis sheet
+rock-capital-2-new-capital sheet
+grand-lane-new-cairo sheet
+mawj-lasirena-north-coast sheet
+viale-residence-new-obour sheet
