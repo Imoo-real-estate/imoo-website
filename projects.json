@@ -19959,7 +19959,10 @@
 ],
 "delivery": 2029,
 "years": 9,
-"priceFrom": 8.4
+"priceFrom": 8.4,
+"imageFit": [
+0
+]
 },
 {
 "soldOut": false,
@@ -20913,14 +20916,14 @@
 "images": [
 "https://wadidegladevelopments.com/wp-content/uploads/2023/09/MP-OJO-11.webp",
 "https://wadidegladevelopments.com/wp-content/uploads/2025/12/Cam08-semi-bird.jpg",
-"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Ojo-thumbnail-scaled.jpg",
-"https://wadidegladevelopments.com/wp-content/uploads/2025/12/02-Cam-01-Chalet-frontage-on-water-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/10/ojo-cover.jpg",
 "https://wadidegladevelopments.com/wp-content/uploads/2025/12/02-cam04-Bridge-landscape-scaled.jpg",
-"https://wadidegladevelopments.com/wp-content/uploads/2025/12/02-Cam02-villa300-Front-02-scaled.jpg",
-"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Cam15-Villa250-Back-scaled.jpg",
-"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Cam33-Town-corner-backyard-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/02-Cam-01-Chalet-frontage-on-water-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Ojo-thumbnail-scaled.jpg",
 "https://wadidegladevelopments.com/wp-content/uploads/2025/12/Cam-024-Cluphouse-scaled.jpg",
-"https://wadidegladevelopments.com/wp-content/uploads/2025/10/ojo-cover.jpg"
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Cam15-Villa250-Back-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/02-Cam02-villa300-Front-02-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Cam33-Town-corner-backyard-scaled.jpg"
 ],
 "videos": [],
 "sources": [
@@ -21078,8 +21081,7 @@
 ],
 "mapQuery": "Vert Palmier Developments New Zayed",
 "images": [
-"https://www.palmierdevelopments.com/storage/projects/F9dJGzLZun3mjZ3bM0oYSjrAtFIhw547dfUYJj0s.jpg",
-"https://palmierdevelopments.com/storage/posts/xjer4vcXamRmpGLqbbXPFIBmajzXpl4Dn8xyXoWf.jpg"
+"https://www.palmierdevelopments.com/storage/projects/F9dJGzLZun3mjZ3bM0oYSjrAtFIhw547dfUYJj0s.jpg"
 ],
 "videos": [],
 "sources": [
