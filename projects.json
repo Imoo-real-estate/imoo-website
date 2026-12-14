@@ -19852,7 +19852,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-12",
+"updatedAt": "2026-12-14",
 "id": "monterra-bay-north-coast",
 "name": "مونتيرا باي",
 "nameEn": "Monterra Bay",
@@ -19879,9 +19879,16 @@
 "unitTypes": [
 {
 "type": "شاليه",
-"beds": "2 - 3",
+"beds": "2",
 "areaFrom": 100,
-"areaTo": 135
+"priceFrom": 8.4
+},
+{
+"type": "شاليه",
+"beds": "3",
+"areaFrom": 130,
+"areaTo": 135,
+"priceFrom": 11
 }
 ],
 "units": 1440,
@@ -19889,8 +19896,8 @@
 "constructionStart": "2025",
 "landArea": "55 فدان",
 "landArea_en": "55 feddans",
-"about": "مونتيرا باي أول مشروع لمونتيرا للتطوير العقاري، شراكة مصرية روسية، في الضبعة عند الكيلو 164 بالساحل الشمالي. المشروع على 55 فدان وفيه حوالي 1,440 شاليه أغلبها غرفتين وتلات غرف بمساحات من 100 لـ 135 متر. التخطيط قليل الكثافة: المباني مش أكتر من 18.5% من الأرض وأكتر من 80% لاندسكيب ومسطحات مايه. الإنشاءات بدأت من سبتمبر 2025 قبل الإطلاق الرسمي، والمرحلة الأولى مستهدف تسليمها خلال 3 سنين، والعملاء يقدروا يستخدموا البيتش من صيف 2026. الشركات الشقيقة في المقاولات اشتغلت في مشروعات قومية منها محطة الضبعة النووية.",
-"about_en": "Monterra Bay is the first project by Monterra Developments, an Egyptian-Russian partnership, at Km 164 in El Dabaa on the North Coast. It spans 55 feddans with about 1,440 chalets, mostly two and three bedrooms, from 100 to 135 m². Planning is low-density, with buildings on no more than 18.5% of the land and over 80% given to landscaping and water features. Construction began in September 2025 ahead of the official launch, phase one is targeted for handover within three years, and buyers can use the beach from summer 2026. Its sister contracting companies have worked on national projects including the El Dabaa nuclear power plant.",
+"about": "مونتيرا باي أول مشروع لمونتيرا للتطوير العقاري، شراكة مصرية روسية، في الضبعة عند الكيلو 164 بالساحل الشمالي. المشروع على 55 فدان وفيه حوالي 1,440 شاليه أغلبها غرفتين وتلات غرف بمساحات من 100 لـ 135 متر. التخطيط قليل الكثافة: المباني مش أكتر من 18.5% من الأرض وأكتر من 80% لاندسكيب ومسطحات مايه. الإنشاءات بدأت من سبتمبر 2025 قبل الإطلاق الرسمي، والمرحلة الأولى مستهدف تسليمها خلال 3 سنين، والعملاء يقدروا يستخدموا البيتش من صيف 2026. الشركات الشقيقة في المقاولات اشتغلت في مشروعات قومية منها محطة الضبعة النووية. الأسعار بتبدأ من حوالي 8.4 مليون جنيه لشاليه غرفتين 100 متر و11 مليون لتلات غرف 130 متر، والتقسيط لحد 9 سنين والتسليم المتوقع آخر 2029.",
+"about_en": "Monterra Bay is the first project by Monterra Developments, an Egyptian-Russian partnership, at Km 164 in El Dabaa on the North Coast. It spans 55 feddans with about 1,440 chalets, mostly two and three bedrooms, from 100 to 135 m². Planning is low-density, with buildings on no more than 18.5% of the land and over 80% given to landscaping and water features. Construction began in September 2025 ahead of the official launch, phase one is targeted for handover within three years, and buyers can use the beach from summer 2026. Its sister contracting companies have worked on national projects including the El Dabaa nuclear power plant. Prices start from about EGP 8.4 million for a 100 m² two-bedroom chalet and EGP 11 million for a 130 m² three-bedroom, with instalments over up to 9 years and handover expected by the end of 2029.",
 "highlights": [
 "شاليهات غرفتين وتلات غرف من 100 متر",
 "أكتر من 80% لاندسكيب ومسطحات مايه",
@@ -19931,7 +19938,11 @@
 "green"
 ],
 "mapQuery": "El Dabaa North Coast Km 164",
-"images": [],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/83a0c509-4d18-4846-b436-d14563a17e63/master_plan/image/f55J16O-b_PDWMt497tdzan-gs6wFH6xYrBYZXrUqMY=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/83a0c509-4d18-4846-b436-d14563a17e63/gallery/image/79qKvooB2XhUEd4yLwGEPr0-WhduhKub4JA5LUqMqy4=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/83a0c509-4d18-4846-b436-d14563a17e63/gallery/image/xTLKHoQxHPr1MS_mIp0aiZmAjmIkHh9ACQ0e0RxbbcM=/medium.webp"
+],
 "sources": [
 {
 "url": "https://almalnews.com/2111317/",
@@ -19940,8 +19951,15 @@
 {
 "url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503551746/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
 "date": "2026-06-30"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/monterra-developments/monterra-bay",
+"date": "2026-11-02"
 }
-]
+],
+"delivery": 2029,
+"years": 9,
+"priceFrom": 8.4
 },
 {
 "soldOut": false,
@@ -20050,7 +20068,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-13",
+"updatedAt": "2026-12-14",
 "id": "viale-residence-new-obour",
 "name": "فيالي ريزيدنس",
 "nameEn": "Viale Residence",
@@ -20079,9 +20097,19 @@
 "unitTypes": [
 {
 "type": "شقة",
-"beds": "1 - 3",
+"beds": "1",
 "areaFrom": 60,
 "priceFrom": 1.38
+},
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 100
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 140
 }
 ],
 "floors": "أرضي + 5",
@@ -20160,6 +20188,10 @@
 {
 "url": "https://www.bayut.eg/en/property/details-503029232.html",
 "date": "2026-01-11"
+},
+{
+"url": "https://egyprop.com/en/property/viale-residence-new-obour-compound/",
+"date": "2026-09-27"
 }
 ]
 },
@@ -20306,7 +20338,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-13",
+"updatedAt": "2026-12-14",
 "id": "mawj-lasirena-north-coast",
 "name": "موج لاسيرينا",
 "nameEn": "Mawj Lasirena",
@@ -20323,15 +20355,23 @@
 "استثمار"
 ],
 "tag": "coastal",
-"priceFrom": 4.8,
+"priceFrom": 8.225,
 "areaFrom": 85,
 "areaTo": 125,
 "unitTypes": [
 {
 "type": "شاليه",
+"beds": "2",
 "areaFrom": 85,
-"areaTo": 125,
-"priceFrom": 4.8
+"areaTo": 98,
+"priceFrom": 8.225
+},
+{
+"type": "شاليه",
+"beds": "3",
+"areaFrom": 120,
+"areaTo": 120,
+"priceFrom": 10.8
 }
 ],
 "units": 720,
@@ -20342,8 +20382,8 @@
 "downPct": 5,
 "years": 10,
 "launchDate": "2026-08",
-"about": "موج لاسيرينا المرحلة الجديدة من لاسيرينا الساحل الشمالي، على 30 فدان جنب المرحلة الحالية اللي على 55 فدان، في الضبعة عند الكيلو 165 على طريق فوكة. لاسيرينا جروب ضافتها بناءً على طلب عملائها، وفيها حوالي 720 شاليه في مباني أرضي و3 أدوار، والمباني مش أكتر من 20% من الأرض. الشاليهات من 85 لـ 125 متر بفيوهات على البحر أو اللاجونات أو الجاردن، وفيه شاطئ بواجهة 460 متر. الأسعار بتبدأ من 4.8 مليون جنيه، بمقدم يبدأ من 5% وتقسيط لحد 10 سنين، وخصم لحد 40% للكاش، ومدة التنفيذ 6 سنين.",
-"about_en": "Mawj Lasirena is the new phase of Lasirena North Coast, on 30 feddans next to the existing 55-feddan phase in El Dabaa at Km 165 on the Fouka road. Lasirena Group added it in response to customer demand, with about 720 chalets in ground-plus-three buildings and a building footprint capped at 20% of the land. Chalets range from 85 to 125 m² with sea, lagoon or garden views, and the beach frontage runs 460 metres. Prices start from EGP 4.8 million, with down payments from 5%, instalments over up to 10 years and up to 40% off for cash, and the build programme is six years.",
+"about": "موج لاسيرينا المرحلة الجديدة من لاسيرينا الساحل الشمالي، على 30 فدان جنب المرحلة الحالية اللي على 55 فدان، في الضبعة عند الكيلو 165 على طريق فوكة. لاسيرينا جروب ضافتها بناءً على طلب عملائها، وفيها حوالي 720 شاليه في مباني أرضي و3 أدوار، والمباني مش أكتر من 20% من الأرض. الشاليهات من 85 لـ 125 متر بفيوهات على البحر أو اللاجونات أو الجاردن، وفيه شاطئ بواجهة 460 متر. الشاليهات متشطبة بالكامل، والأسعار حاليًا بتبدأ من حوالي 8.2 مليون جنيه لشاليه غرفتين 85 متر، بمقدم يبدأ من 5% وتقسيط لحد 10 سنين، وخصم لحد 40% للكاش، والتسليم مستهدف 2031.",
+"about_en": "Mawj Lasirena is the new phase of Lasirena North Coast, on 30 feddans next to the existing 55-feddan phase in El Dabaa at Km 165 on the Fouka road. Lasirena Group added it in response to customer demand, with about 720 chalets in ground-plus-three buildings and a building footprint capped at 20% of the land. Chalets range from 85 to 125 m² with sea, lagoon or garden views, and the beach frontage runs 460 metres. Chalets are fully finished, and current prices start from about EGP 8.2 million for an 85 m² two-bedroom, with down payments from 5%, instalments over up to 10 years and up to 40% off for cash, and handover is targeted for 2031.",
 "highlights": [
 "شاطئ بواجهة 460 متر",
 "شاليهات من 85 لـ 125 متر",
@@ -20412,7 +20452,673 @@
 {
 "url": "https://www.nawy.com/compound/2502-extension-lasirena-north-coast",
 "date": "2026-12-13"
+},
+{
+"url": "https://www.nawy.com/compound/2584-mawj-lasirena/property/132946-chalet-for-sale-in-mawj-lasirena-with-5-bedrooms-in-al-dabaa-by-lasirena-group",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/compound/2584-mawj-lasirena/property/139553-chalet-for-sale-in-mawj-lasirena-with-5-bedrooms-in-al-dabaa-by-lasirena-group",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/compound/2584-mawj-lasirena/property/131783-chalet-for-sale-in-mawj-lasirena-with-5-bedrooms-in-al-dabaa-by-lasirena-group",
+"date": "2026-12-14"
 }
+],
+"delivery": 2031,
+"finishing": "متشطب بالكامل",
+"finishing_en": "Fully finished",
+"priceTo": 13.2,
+"rooms": [
+2,
+3
+],
+"baths": [
+1,
+2
 ]
+},
+{
+"id": "first-plaza-mall-hadayek-october",
+"name": "فيرست بلازا مول",
+"nameEn": "First Plaza Mall",
+"brandName": "First Plaza Mall",
+"developer": "الإمارات للتطوير العقاري",
+"city": "حدائق أكتوبر",
+"district": "المنطقة السياحية (أ) - شارع اللوتس امتداد شارع المنتزه",
+"district_en": "Touristic Area (A) - Lotus Street, extension of Al Montazah Street",
+"types": [
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"areaFrom": 25,
+"unitTypes": [
+{
+"type": "تجاري",
+"areaFrom": 25
+},
+{
+"type": "إداري",
+"areaFrom": 40
+},
+{
+"type": "طبي",
+"areaFrom": 40
+}
+],
+"floors": "بدروم + أرضي + 3 أدوار (أرضي وأول تجاري، وتاني وتالت إداري وطبي)",
+"floors_en": "Basement + ground + 3 floors (ground and first retail, second and third offices and clinics)",
+"landArea": "حوالي 5,000 م² منهم بلازا مفتوحة 1,500 م²",
+"landArea_en": "About 5,000 m², including a 1,500 m² open plaza",
+"delivery": 2028,
+"launchDate": "2026-01",
+"soldOut": false,
+"about": "فيرست بلازا مول هو أول مشروع للإمارات للتطوير العقاري في مصر، مول تجاري إداري طبي في حدائق أكتوبر على أول قطعة في منطقة الخدمات بشارع اللوتس امتداد شارع المنتزه، عند المدخل الرئيسي للمنطقة السياحية (أ) قصاد كمبوند إطلالة وجنب المدرسة اليابانية. المشروع على حوالي 5,000 متر وواجهته على شارعين عرض كل واحد 60 متر، وقريب من المحور الأوسط وطريق الفيوم، وفي قلبه بلازا مفتوحة حوالي 1,500 متر. البدروم والأرضي والأول للمحلات والمطاعم والكافيهات وهايبر ماركت ومنطقة ألعاب أطفال، والدورين اللي فوقهم للمكاتب والعيادات. المحلات بتبدأ من 25 متر والمكاتب والعيادات من 40 متر، وتقدر تدمج أكتر من وحدة مع بعض. التصميم لمكتب حافظ للاستشارات الهندسية والإدارة والتشغيل لشركة KAD، والتسليم مستهدف خلال سنتين ونص من الإطلاق.",
+"about_en": "First Plaza Mall is Al Emarat Development's debut project in Egypt: a retail, office and medical mall in Hadayek October on the first plot of the services zone along Lotus Street (the extension of Al Montazah Street), at the main entrance to Touristic Area (A), opposite Etala compound and next to the Japanese School. It sits on about 5,000 m² with frontage on two 60-metre roads, close to the Middle Ring Road and Fayoum Road, and is built around a roughly 1,500 m² open plaza. The basement, ground and first floors hold shops, restaurants, cafés, a hypermarket and a kids' play area, while the two floors above are for offices and clinics. Shops start from 25 m² and offices and clinics from 40 m², and units can be combined. Design is by Hafez Consultants, management and operations by KAD, and handover is targeted within two and a half years of launch.",
+"highlights": [
+"واجهة على شارعين 60 متر عند مدخل المنطقة السياحية",
+"محلات من 25 م² ومكاتب وعيادات من 40 م²",
+"إدارة وتشغيل KAD وتصميم حافظ"
+],
+"highlights_en": [
+"Frontage on two 60 m roads at the Touristic Area entrance",
+"Shops from 25 m², offices and clinics from 40 m²",
+"Managed by KAD, designed by Hafez Consultants"
+],
+"nearby": [
+"كمبوند إطلالة",
+"المدرسة اليابانية",
+"المحور الأوسط",
+"طريق الفيوم",
+"شارع المنتزه"
+],
+"nearby_en": [
+"Etala compound",
+"Japanese School",
+"Middle Ring Road",
+"Fayoum Road",
+"Al Montazah Street"
+],
+"amenities": [
+"بلازا مفتوحة 1,500 م²",
+"هايبر ماركت",
+"مطاعم وكافيهات",
+"منطقة ألعاب أطفال",
+"5 أسانسيرات و4 سلالم كهربائية",
+"شواحن عربيات كهربائية",
+"جراج",
+"واي فاي",
+"تجهيزات لذوي الهمم"
+],
+"amenities_en": [
+"1,500 m² open plaza",
+"Hypermarket",
+"Restaurants and cafés",
+"Kids' play area",
+"5 lifts and 4 escalators",
+"EV charging stations",
+"Parking",
+"Wi-Fi",
+"Accessibility features"
+],
+"features": [],
+"mapQuery": "First Plaza Mall Lotus Street Touristic Area A Hadayek October",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://amwalalghad.com/aavd",
+"date": "2026-01-27"
+},
+{
+"url": "https://tawasul24.com/73699",
+"date": "2026-01-27"
+},
+{
+"url": "https://invest-gate.me/news/al-emarat-development-launches-its-first-commercial-project-first-plaza-mall-in-hadayek-october/",
+"date": "2026-01-28"
+},
+{
+"url": "https://www.dailynewsegypt.com/2026/02/01/al-emarat-development-debuts-in-egypt-with-first-plaza-mall-launch/",
+"date": "2026-02-01"
+}
+],
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false
+},
+{
+"id": "lush-valley-new-cairo",
+"name": "لاش فالي",
+"nameEn": "Lush Valley",
+"brandName": "Lush Valley",
+"developer": "سيتي إيدج للتطوير العقاري",
+"city": "القاهرة الجديدة",
+"district": "التجمع الخامس - منطقة اللوتس بين التسعين الشمالي والجنوبي",
+"district_en": "Fifth Settlement - Lotus district, between North and South 90th Street",
+"types": [
+"شقة",
+"دوبلكس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 4.7,
+"areaFrom": 60,
+"areaTo": 307,
+"rooms": [
+1,
+2,
+3
+],
+"baths": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"unitTypes": [
+{
+"type": "استوديو",
+"areaFrom": 60,
+"areaTo": 60,
+"priceFrom": 4.7
+},
+{
+"type": "شقة",
+"beds": "1",
+"areaFrom": 69,
+"areaTo": 69
+},
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 96,
+"areaTo": 133
+},
+{
+"type": "لوفت",
+"beds": "2",
+"areaFrom": 197,
+"areaTo": 197
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 157,
+"areaTo": 286
+},
+{
+"type": "دوبلكس",
+"beds": "3",
+"areaFrom": 226,
+"areaTo": 307
+}
+],
+"floors": "أرضي + 5",
+"floors_en": "Ground + 5",
+"landArea": "أكتر من 60 فدان",
+"landArea_en": "Over 60 feddans",
+"downPct": 5,
+"years": 10,
+"delivery": 2030,
+"launchDate": "2026-01",
+"soldOut": false,
+"about": "لاش فالي كمبوند سكني جديد من سيتي إيدج، الشركة المملوكة لهيئة المجتمعات العمرانية الجديدة وبنك التعمير والإسكان، في التجمع الخامس بمنطقة اللوتس بين التسعين الشمالي والجنوبي، ودقايق من الجامعة الأمريكية. المشروع على أكتر من 60 فدان، وفكرته كلها حوالين الخضرة: فيه ممر أخضر طويل في قلب الكمبوند، ومستوى كامل للمشاة من غير عربيات لأن الجراجات كلها تحت الأرض، وحوالي 70% من الوحدات بتبص على اللاندسكيب. المباني أرضي + 5 بتصميم هادي بألوان البيج والرمادي الفاتح وشبابيك وتراسات واسعة. الوحدات متنوعة: استوديوهات من حوالي 60 متر، وشقق من غرفة لتلات غرف من 69 لحد 286 متر، ولوفت، ودوبلكسات لحد 307 متر، والأسعار بتبدأ من حوالي 4.7 مليون جنيه، وده سعر بداية كويس بالنسبة للتجمع الخامس. السداد بمقدم 5% وتقسيط على 10 سنين، والتسليم مستهدف 2030.",
+"about_en": "Lush Valley is a new residential compound by City Edge Developments, the company owned by the New Urban Communities Authority and the Housing and Development Bank, in the Fifth Settlement's Lotus district between North and South 90th Street, minutes from the American University in Cairo. Spread over more than 60 feddans, it is built around greenery: a long green spine runs through the heart of the compound, a full pedestrian level is kept car-free with all parking underground, and about 70% of units overlook the landscaping. Buildings rise to ground plus five floors in calm beige and light-grey tones with large windows and wide terraces. Units range from studios of about 60 m² and one- to three-bedroom apartments from 69 to 286 m² to lofts and duplexes of up to 307 m², with prices from about EGP 4.7 million, a competitive entry point for the Fifth Settlement. Payment is 5% down with instalments over 10 years, and handover is targeted for 2030.",
+"highlights": [
+"أكتر من 60 فدان حوالين ممر أخضر",
+"حوالي 70% من الوحدات على فيو أخضر",
+"مقدم 5% وتقسيط على 10 سنين"
+],
+"highlights_en": [
+"60+ feddans around a green spine",
+"About 70% of units with green views",
+"5% down, instalments over 10 years"
+],
+"nearby": [
+"شارع التسعين الشمالي",
+"شارع التسعين الجنوبي",
+"الجامعة الأمريكية بالقاهرة",
+"V40 وEDNC من سوديك",
+"العاصمة الإدارية الجديدة"
+],
+"nearby_en": [
+"North 90th Street",
+"South 90th Street",
+"The American University in Cairo",
+"V40 and SODIC EDNC",
+"New Administrative Capital"
+],
+"amenities": [
+"ممر أخضر في قلب الكمبوند",
+"مستوى مشاة من غير عربيات",
+"جراجات تحت الأرض",
+"حمام سباحة مكشوف",
+"كلوب هاوس",
+"ويلنس سنتر",
+"جيم مجهز",
+"تراك جري ومماشي",
+"مناطق أطفال",
+"أمن وكاميرات مراقبة"
+],
+"amenities_en": [
+"Green spine at the heart of the compound",
+"Car-free pedestrian level",
+"Underground parking",
+"Outdoor swimming pool",
+"Clubhouse",
+"Wellness center",
+"Fully equipped gym",
+"Jogging track and walkways",
+"Kids' areas",
+"Security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Lush Valley City Edge New Lotus New Cairo",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/02/Lush-Valley-Brochure-New-2026-Digital-300-1.pdf",
+"date": "2026-02"
+},
+{
+"url": "https://www.nawy.com/compound/1962-lush-valley",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/compound/1962-lush-valley/property/139012-studio-for-sale-in-lush-valley-in-new-cairo-by-city-edge-developments",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/new-launches",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/city-edge/lush-valley",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503033324.html",
+"date": "2026-01-12"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503099390.html",
+"date": "2026-01-28"
+}
+],
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false
+},
+{
+"id": "ojo-murano-ain-sokhna",
+"name": "أوجو مورانو",
+"nameEn": "Ojo Murano",
+"brandName": "Ojo",
+"developer": "وادي دجلة للتطوير العقاري",
+"city": "العين السخنة",
+"district": "العين السخنة - داخل مورانو على طريق الزعفرانة",
+"district_en": "Ain Sokhna - inside Murano on the Zaafarana Road",
+"types": [
+"شاليه",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"priceFrom": 5.7,
+"areaFrom": 75,
+"areaTo": 310,
+"rooms": [
+1,
+2,
+3,
+4,
+5
+],
+"unitTypes": [
+{
+"type": "شاليه",
+"beds": "1",
+"areaFrom": 75,
+"areaTo": 80,
+"priceFrom": 5.7
+},
+{
+"type": "شاليه",
+"beds": "2",
+"areaFrom": 105,
+"priceFrom": 7.6
+},
+{
+"type": "شاليه",
+"beds": "3",
+"areaFrom": 130,
+"priceFrom": 9.3
+},
+{
+"type": "بنتهاوس",
+"beds": "3",
+"areaFrom": 155,
+"priceFrom": 11
+},
+{
+"type": "تاون هاوس",
+"beds": "3 - 4",
+"areaFrom": 180,
+"areaTo": 190,
+"priceFrom": 19
+},
+{
+"type": "فيلا",
+"beds": "5",
+"areaFrom": 225,
+"areaTo": 310,
+"priceFrom": 29
+}
+],
+"landArea": "58 فدان",
+"landArea_en": "58 feddans",
+"finishing": "متشطب بالكامل",
+"finishing_en": "Fully finished",
+"downPct": 5,
+"years": 10,
+"delivery": 2030,
+"launchDate": "2026-01",
+"soldOut": false,
+"about": "أوجو أحدث مرحلة من وادي دجلة للتطوير العقاري جوه مورانو في العين السخنة، على طريق الزعفرانة وعلى بعد حوالي 50 دقيقة من القاهرة، وبيتقال عليه أقرب بحر للقاهرة. الفكرة إن المية حوالين كل بيت: كل الوحدات بتطل على لاجونات أو مسطحات مايه، وحوالي 90% منها ليها فيو مباشر على البحر، ومعظم الأرض (اللي حوالي 58 فدان) رايحة للاجونات والخضرة والخدمات. التقسيم على زونات: Laguna للفيلات المستقلة، وCanal للتاون هاوس، وSenda للشاليهات من غرفة لتلات غرف، وSenda Sol للبنتهاوس. الأسعار بتبدأ من حوالي 5.7 مليون للشاليه الغرفة (75 متر)، و7.6 مليون للغرفتين (105 متر)، والتاون هاوس من 19 مليون، والفيلا من 29 مليون بمساحات من 225 لـ 310 متر. السداد مرن: من غير مقدم على 8 سنين، أو 5% مقدم على 9 سنين، أو 5% و5% بعد 3 شهور على 10 سنين، والوحدات متشطبة بالكامل والتسليم المتوقع 2030.",
+"about_en": "Ojo is the newest phase by Wadi Degla Developments inside Murano in Ain Sokhna, on the Zaafarana Road about 50 minutes from Cairo and billed as Cairo's closest beach. The idea is water around every home: all units overlook lagoons or water features, about 90% have a direct sea view, and most of the roughly 58-feddan site is given over to lagoons, greenery and services. It is split into zones: Laguna for standalone villas, Canal for townhouses, Senda for one- to three-bedroom chalets, and Senda Sol for penthouses. Prices start from about EGP 5.7 million for a one-bedroom chalet (75 m²) and EGP 7.6 million for two bedrooms (105 m²), townhouses from EGP 19 million and villas from EGP 29 million at 225 to 310 m². Payment is flexible: 0% down over 8 years, 5% down over 9 years, or 5% plus 5% after three months over 10 years. Units are fully finished, with handover expected in 2030.",
+"highlights": [
+"كل الوحدات على لاجون أو مايه",
+"تقسيط من غير مقدم أو 5% على 10 سنين",
+"متشطب بالكامل والتسليم 2030"
+],
+"highlights_en": [
+"Every unit faces a lagoon or water",
+"0% down, or 5% down over 10 years",
+"Fully finished, handover 2030"
+],
+"nearby": [
+"طريق العين السخنة الزعفرانة",
+"بورتو السخنة",
+"طريق الجلالة",
+"العاصمة الإدارية الجديدة",
+"ميناء السخنة"
+],
+"nearby_en": [
+"Ain Sokhna-Zaafarana Road",
+"Porto Sokhna",
+"Galala Road",
+"New Administrative Capital",
+"Sokhna Port"
+],
+"amenities": [
+"لاجونات بشط رملي",
+"حمام أمواج صناعية",
+"نهر داخلي",
+"حمامات مياه كبريتية دافية",
+"شاطئ رملي 750 متر",
+"مارينا بممشى",
+"Casa Club",
+"جرين بارك 6 فدان",
+"ممشى تجاري ومطاعم وكافيهات",
+"سبا وجيم",
+"مناطق أطفال",
+"أمن 24 ساعة وكاميرات"
+],
+"amenities_en": [
+"Sandy-beach lagoons",
+"Wave pool",
+"Lazy river",
+"Warm hot-spring pools",
+"750 m sandy beach",
+"Marina with promenade",
+"Casa Club",
+"6-feddan Green Park",
+"Commercial promenade with restaurants and cafés",
+"Spa and gym",
+"Kids' areas",
+"24/7 security and CCTV"
+],
+"features": [
+"finished",
+"lagoon",
+"sea",
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Murano Wadi Degla Ain Sokhna",
+"images": [
+"https://wadidegladevelopments.com/wp-content/uploads/2023/09/MP-OJO-11.webp",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Cam08-semi-bird.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Ojo-thumbnail-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/02-Cam-01-Chalet-frontage-on-water-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/02-cam04-Bridge-landscape-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/02-Cam02-villa300-Front-02-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Cam15-Villa250-Back-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Cam33-Town-corner-backyard-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/12/Cam-024-Cluphouse-scaled.jpg",
+"https://wadidegladevelopments.com/wp-content/uploads/2025/10/ojo-cover.jpg"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://wadidegladevelopments.com/projects/ojo-2/",
+"date": "2026-12-14"
+},
+{
+"url": "https://wadidegladevelopments.com/ojo-ain-sokhna-community/",
+"date": "2025-10-22"
+},
+{
+"url": "https://www.dailynewsegypt.com/2026/04/19/wadi-degla-developments-records-egp-5-6bn-in-2025-sales/",
+"date": "2026-04-19"
+},
+{
+"url": "https://yalla.business/article/248196/%D9%88%D8%A7%D8%AF%D9%8A-%D8%AF%D8%AC%D9%84%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D9%8F%D8%B9%D9%84%D9%86-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-2025",
+"date": "2026-04-19"
+},
+{
+"url": "https://www.nawy.com/compound/2141-ojo",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/compound/2141-ojo/property/138213-chalet-for-sale-in-ojo-murano-with-5-bedrooms-in-ain-sokhna-by-wadi-degla-developments",
+"date": "2026-12-14"
+},
+{
+"url": "https://newheightseg.com/%D8%A3%D9%88%D8%AC%D9%88-%D9%85%D9%88%D8%B1%D8%A7%D9%86%D9%88-%D8%A7%D9%84%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D8%B3%D8%AE%D9%86%D8%A9-ojo-murano-elsokhna/",
+"date": "2026-02-22"
+},
+{
+"url": "https://realestateegy.com/projects/ojo-murano-elsokhna/",
+"date": "2026-02-15"
+}
+],
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false
+},
+{
+"id": "vert-new-zayed",
+"name": "فيرت",
+"nameEn": "Vert",
+"brandName": "Vert",
+"developer": "بالمير للتطوير العقاري",
+"city": "زايد الجديدة",
+"district": "الشيخ زايد الجديدة - على طريق مصر إسكندرية الصحراوي ووصلة دهشور",
+"district_en": "New Sheikh Zayed - off the Cairo-Alex Desert Road and the Dahshour Link",
+"types": [
+"فيلا",
+"توين هاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 11.82,
+"areaFrom": 258,
+"areaTo": 400,
+"rooms": [
+3,
+4,
+6
+],
+"baths": [
+4,
+5,
+7
+],
+"unitTypes": [
+{
+"type": "توين هاوس",
+"beds": "4",
+"areaFrom": 258,
+"areaTo": 258,
+"priceFrom": 11.82
+},
+{
+"type": "فيلا",
+"beds": "3 - 6",
+"areaFrom": 275,
+"areaTo": 400,
+"priceFrom": 13.56
+}
+],
+"units": 213,
+"landArea": "30 فدان (حوالي 126 ألف م²)",
+"landArea_en": "30 feddans (about 126,000 m²)",
+"finishing": "بدون تشطيب (كور آند شل)",
+"finishing_en": "Core and shell (unfinished)",
+"downPct": 10,
+"years": 10,
+"delivery": 2030,
+"launchDate": "2025-11",
+"soldOut": false,
+"about": "فيرت كمبوند فيلات بس من بالمير للتطوير العقاري في الشيخ زايد الجديدة، على 30 فدان جنب طريق مصر إسكندرية الصحراوي ووصلة دهشور وقريب من مطار سفنكس وبيفرلي هيلز وبيل في. الفكرة هنا إن حوالي 85% من الأرض لاندسكيب وبحيرة ومسطحات خضرا، وكل فيلا ليها فيو على الخضرة أو المايه، بتصميم نيو مينيمال ومواد صديقة للبيئة وأنظمة ذكية للمايه والطاقة. المشروع فيه 213 وحدة بس: فيلات مستقلة بأربع تصميمات من 275 لـ 400 متر مباني، وتوين هاوس 258 متر، وكمان فرع لـ Queens Clinics جوه الكمبوند ومنطقة تجارية وإدارية. الأسعار بتبدأ من حوالي 11.8 مليون جنيه للتوين هاوس و13.6 مليون للفيلا، بمقدم يبدأ من 10% وتقسيط لحد 10 سنين، والاستلام مستهدف 2030.",
+"about_en": "Vert is a villa-only compound by Palmier Developments in New Sheikh Zayed, set on 30 feddans next to the Cairo-Alex Desert Road and the Dahshour Link, close to Sphinx Airport, Beverly Hills and Belle Vie. About 85% of the land is given to landscaping, a lake and green space, and every villa looks onto greenery or water, with neo-minimalist architecture, eco-friendly materials and smart water and energy systems. There are only 213 homes: standalone villas in four designs from 275 to 400 m² BUA and a 258 m² twin house, plus an in-compound Queens Clinics branch and a commercial and office zone. Prices start from about EGP 11.8 million for twin houses and EGP 13.6 million for villas, with down payments from 10% and instalments up to 10 years; handover is targeted for 2030.",
+"highlights": [
+"كمبوند فيلات بس، 213 وحدة على 30 فدان",
+"85% لاندسكيب وكل فيلا على خضرة أو مايه",
+"مقدم يبدأ من 10% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"Villas only: 213 homes on 30 feddans",
+"85% landscape, every villa faces greenery or water",
+"From 10% down, instalments up to 10 years"
+],
+"nearby": [
+"طريق مصر إسكندرية الصحراوي",
+"وصلة دهشور",
+"مطار سفنكس الدولي",
+"الطريق الدائري الأوسطي",
+"طريق الضبعة",
+"مول العرب"
+],
+"nearby_en": [
+"Cairo-Alex Desert Road",
+"Dahshour Link",
+"Sphinx International Airport",
+"Middle Ring Road",
+"Dabaa Road",
+"Mall of Arabia"
+],
+"amenities": [
+"كلوب هاوس",
+"حمامات سباحة",
+"بحيرة صناعية ومسطحات مايه",
+"جيم وسبا ويوجا",
+"ملاعب بادل وتنس وباسكت",
+"تراك جري ودراجات",
+"مناطق أطفال",
+"فرع Queens Clinics",
+"منطقة تجارية وإدارية",
+"أمن 24 ساعة وبوابات"
+],
+"amenities_en": [
+"Clubhouse",
+"Swimming pools",
+"Artificial lake and water features",
+"Gym, spa and yoga studios",
+"Padel, tennis and basketball courts",
+"Jogging and cycling tracks",
+"Kids' play areas",
+"Queens Clinics branch",
+"Commercial and office zone",
+"24/7 gated security"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Vert Palmier Developments New Zayed",
+"images": [
+"https://www.palmierdevelopments.com/storage/projects/F9dJGzLZun3mjZ3bM0oYSjrAtFIhw547dfUYJj0s.jpg",
+"https://palmierdevelopments.com/storage/posts/xjer4vcXamRmpGLqbbXPFIBmajzXpl4Dn8xyXoWf.jpg"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.dailynewsegypt.com/2025/11/04/palmier-developments-launches-vert-project-in-new-sheikh-zayed-city/",
+"date": "2025-11-04"
+},
+{
+"url": "https://palmierdevelopments.com/news/palmier-developments-launches-new-vert-compound-in-sheikh-zayed",
+"date": "2026-03-13"
+},
+{
+"url": "https://www.palmierdevelopments.com/projects/vert",
+"date": "2026-12-14"
+},
+{
+"url": "https://new-projects-media.propertyfinder.com/project/fca7093a-ac36-4f62-9e8c-6f9244fa775c/brochure/application/T-ZDameRNy8H1A2i-RQvCUDXkG3yxQBnXB5EEq9izoc=/original.pdf",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/compound/1909-vert",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/ar/compound/1909-%D9%81%D9%8A%D8%B1%D8%AA/property/134251-%D9%81%D9%8A%D9%84%D8%A7-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D9%81%D9%8A%D8%B1%D8%AA-%D8%A8-4-%D8%BA%D8%B1%D9%81-%D9%86%D9%88%D9%85-%D9%85%D9%86-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D9%8A%D8%B1-%D9%84%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/ar/compound/1909-%D9%81%D9%8A%D8%B1%D8%AA/property/134252-%D9%81%D9%8A%D9%84%D8%A7-%D9%84%D9%84%D8%A8%D9%8A%D8%B9-%D9%81%D9%8A-%D9%81%D9%8A%D8%B1%D8%AA-%D8%A8-4-%D8%BA%D8%B1%D9%81-%D9%86%D9%88%D9%85-%D9%85%D9%86-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D9%8A%D8%B1-%D9%84%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.bayut.eg/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-503892571/%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1.html",
+"date": "2026-12-09"
+}
+],
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false
 }
 ]

@@ -151,6 +151,10 @@
 - [Viale Residence](https://imoo-real-estate.github.io/imoo-website/en/p/viale-residence-new-obour/): apartments in New Obour
 - [Grand Lane](https://imoo-real-estate.github.io/imoo-website/en/p/grand-lane-new-cairo/): apartments & villas in New Cairo
 - [Mawj Lasirena](https://imoo-real-estate.github.io/imoo-website/en/p/mawj-lasirena-north-coast/): chalets & villas in North Coast
+- [First Plaza Mall](https://imoo-real-estate.github.io/imoo-website/en/p/first-plaza-mall-hadayek-october/): shops, offices & clinics in Hadayek October
+- [Lush Valley](https://imoo-real-estate.github.io/imoo-website/en/p/lush-valley-new-cairo/): apartments in New Cairo
+- [Ojo Murano](https://imoo-real-estate.github.io/imoo-website/en/p/ojo-murano-ain-sokhna/): chalets & villas in Ain Sokhna
+- [Vert](https://imoo-real-estate.github.io/imoo-website/en/p/vert-new-zayed/): apartments & villas in New Zayed
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -263,3 +267,7 @@
 - [Monterra Developments](https://imoo-real-estate.github.io/imoo-website/en/d/monterra-developments/)
 - [T Developments](https://imoo-real-estate.github.io/imoo-website/en/d/t-developments/)
 - [MRS Developments](https://imoo-real-estate.github.io/imoo-website/en/d/mrs-developments/)
+- [Al Emarat Development](https://imoo-real-estate.github.io/imoo-website/en/d/al-emarat-development/)
+- [City Edge Developments](https://imoo-real-estate.github.io/imoo-website/en/d/city-edge-developments/)
+- [Wadi Degla Developments](https://imoo-real-estate.github.io/imoo-website/en/d/wadi-degla-developments/)
+- [Palmier Developments](https://imoo-real-estate.github.io/imoo-website/en/d/palmier-developments/)

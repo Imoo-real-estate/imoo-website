@@ -1,9 +1,3 @@
-comuna-new-obour sheet
-perla-north-coast sheet
-hacienda-ras-el-hekma sheet
-steigenberger-ayalora-ain-sokhna sheet
-jadinah-new-heliopolis sheet
-rock-capital-2-new-capital sheet
-grand-lane-new-cairo sheet
-mawj-lasirena-north-coast sheet
-viale-residence-new-obour sheet
+ojo-murano-ain-sokhna sheet
+monterra-bay-north-coast sheet
+vert-new-zayed sheet
