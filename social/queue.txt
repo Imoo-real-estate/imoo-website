@@ -1,3 +1,5 @@
-ojo-murano-ain-sokhna sheet
-monterra-bay-north-coast sheet
-vert-new-zayed sheet
+cairo-gate-sheikh-zayed sheet
+zayed-regency-sheikh-zayed sheet
+zayed-dunes-sheikh-zayed sheet
+westrict-sheikh-zayed sheet
+hills-of-one-new-zayed sheet

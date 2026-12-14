@@ -155,6 +155,20 @@
 - [Lush Valley](https://imoo-real-estate.github.io/imoo-website/en/p/lush-valley-new-cairo/): apartments in New Cairo
 - [Ojo Murano](https://imoo-real-estate.github.io/imoo-website/en/p/ojo-murano-ain-sokhna/): chalets & villas in Ain Sokhna
 - [Vert](https://imoo-real-estate.github.io/imoo-website/en/p/vert-new-zayed/): apartments & villas in New Zayed
+- [Karmell](https://imoo-real-estate.github.io/imoo-website/en/p/karmell-new-zayed/): apartments & villas in New Zayed
+- [Solana](https://imoo-real-estate.github.io/imoo-website/en/p/solana-new-zayed/): apartments & villas in New Zayed
+- [Cairo Gate](https://imoo-real-estate.github.io/imoo-website/en/p/cairo-gate-sheikh-zayed/): apartments & villas in Sheikh Zayed
+- [Roudy](https://imoo-real-estate.github.io/imoo-website/en/p/roudy-new-zayed/): apartments & villas in New Zayed
+- [The 8](https://imoo-real-estate.github.io/imoo-website/en/p/the-8-new-zayed/): apartments & villas in New Zayed
+- [Skyramp](https://imoo-real-estate.github.io/imoo-website/en/p/skyramp-sheikh-zayed/): shops, offices & clinics in Sheikh Zayed
+- [Belva](https://imoo-real-estate.github.io/imoo-website/en/p/belva-sheikh-zayed/): apartments in Sheikh Zayed
+- [Zayed Regency](https://imoo-real-estate.github.io/imoo-website/en/p/zayed-regency-sheikh-zayed/): apartments in Sheikh Zayed
+- [Zayed Dunes](https://imoo-real-estate.github.io/imoo-website/en/p/zayed-dunes-sheikh-zayed/): apartments & villas in Sheikh Zayed
+- [Westrict](https://imoo-real-estate.github.io/imoo-website/en/p/westrict-sheikh-zayed/): shops, offices & clinics in Sheikh Zayed
+- [Etapa](https://imoo-real-estate.github.io/imoo-website/en/p/etapa-sheikh-zayed/): apartments & villas in Sheikh Zayed
+- [WestView Residence](https://imoo-real-estate.github.io/imoo-website/en/p/westview-residence-new-zayed/): apartments in New Zayed
+- [Özel](https://imoo-real-estate.github.io/imoo-website/en/p/ozel-sheikh-zayed/): apartments in Sheikh Zayed
+- [Hills of One](https://imoo-real-estate.github.io/imoo-website/en/p/hills-of-one-new-zayed/): apartments & villas in New Zayed
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -271,3 +285,10 @@
 - [City Edge Developments](https://imoo-real-estate.github.io/imoo-website/en/d/city-edge-developments/)
 - [Wadi Degla Developments](https://imoo-real-estate.github.io/imoo-website/en/d/wadi-degla-developments/)
 - [Palmier Developments](https://imoo-real-estate.github.io/imoo-website/en/d/palmier-developments/)
+- [El Gabry Developments](https://imoo-real-estate.github.io/imoo-website/en/d/el-gabry-developments/)
+- [Upwyde Developments](https://imoo-real-estate.github.io/imoo-website/en/d/upwyde-developments/)
+- [Karnak Developments](https://imoo-real-estate.github.io/imoo-website/en/d/karnak-developments/)
+- [Dunes Capital Group](https://imoo-real-estate.github.io/imoo-website/en/d/dunes-capital-group/)
+- [Al Rabwa Group](https://imoo-real-estate.github.io/imoo-website/en/d/al-rabwa-group/)
+- [The Land Developers (TLD)](https://imoo-real-estate.github.io/imoo-website/en/d/the-land-developers/)
+- [Polaris Homes](https://imoo-real-estate.github.io/imoo-website/en/d/polaris-homes/)

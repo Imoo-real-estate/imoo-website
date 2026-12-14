@@ -21122,5 +21122,1977 @@
 "posted": false,
 "postedAt": null,
 "sample": false
+},
+{
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"id": "karmell-new-zayed",
+"name": "كارمل",
+"nameEn": "Karmell",
+"brandName": "Karmell",
+"developer": "سوديك",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة - قريب من وصلة دهشور ومحور 26 يوليو",
+"district_en": "New Zayed - near the Dahshour Link and 26th of July Corridor",
+"types": [
+"شقة",
+"دوبلكس",
+"بنتهاوس",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"areaFrom": 82,
+"areaTo": 398,
+"rooms": [
+1,
+2,
+3,
+4,
+5
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 82,
+"areaTo": 242
+},
+{
+"type": "دوبلكس",
+"areaFrom": 196,
+"areaTo": 196
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 201,
+"areaTo": 201
+},
+{
+"type": "فيلا",
+"beds": "3 - 5",
+"areaFrom": 215,
+"areaTo": 398
+}
+],
+"landArea": "حوالي 240 فدان",
+"landArea_en": "About 240 feddans",
+"downPct": 10,
+"years": 10,
+"about": "كارمل كمبوند من سوديك في زايد الجديدة على حوالي 240 فدان، وفكرته مستوحاة من بلدة كارمل الساحلية في كاليفورنيا، فهتلاقي خامات طبيعية وخضرة كتير وحلول سمارت هوم. الكمبوند متقسم أحياء، وفيه شقق من غرفة لتلات غرف بمساحات من حوالي 82 لـ 242 متر، ودوبلكس وبنتهاوس، وفيلات مستقلة من 215 لحد حوالي 400 متر. في قلبه Karmell Downtown للمحلات والمطاعم، وClub S للرياضة، وبارك طولي Cloverdale وOak Grove وطريق أخضر اسمه The Drive. نظام السداد الأصلي من المطور بمقدم 10% وتقسيط على 10 سنين، وأول إطلاق للمشروع اتباع كله في يومه.",
+"about_en": "Karmell is a SODIC compound in New Zayed on about 240 feddans, inspired by the coastal town of Carmel in California, with natural materials, plenty of greenery and smart-home solutions. It is divided into neighbourhoods and offers one- to three-bedroom apartments from about 82 to 242 m², duplexes and penthouses, and standalone villas from 215 to nearly 400 m². At its heart are Karmell Downtown for shops and dining, Club S for sports, the Cloverdale and Oak Grove linear parks and a green road called The Drive. The developer's original payment plan is 10% down over 10 years, and the project's first launch sold out on its first day.",
+"highlights": [
+"حوالي 240 فدان بطابع كاليفورني",
+"Club S وKarmell Downtown جوه الكمبوند",
+"مقدم 10% وتقسيط على 10 سنين"
+],
+"highlights_en": [
+"About 240 feddans with a Californian feel",
+"Club S and Karmell Downtown inside",
+"10% down, instalments over 10 years"
+],
+"nearby": [
+"مطار سفنكس الدولي",
+"أركان بلازا",
+"وصلة دهشور",
+"محور 26 يوليو",
+"محور الضبعة",
+"القرية الذكية"
+],
+"nearby_en": [
+"Sphinx International Airport",
+"Arkan Plaza",
+"Dahshour Link",
+"26th of July Corridor",
+"Dabaa Corridor",
+"Smart Village"
+],
+"amenities": [
+"Club S بجيم وملاعب تنس وكروس فيت ويوجا",
+"Karmell Downtown للمحلات والمطاعم",
+"بارك طولي Cloverdale وOak Grove",
+"حمامات سباحة",
+"تراكات جري ومسارات عجل",
+"مدارس وحضانات",
+"عيادات وصيدليات",
+"سوبر ماركت",
+"منطقة ألعاب أطفال",
+"شاحن عربيات كهربا",
+"أمن وكاميرات"
+],
+"amenities_en": [
+"Club S with gym, tennis courts, CrossFit and yoga",
+"Karmell Downtown retail and dining",
+"Cloverdale and Oak Grove linear parks",
+"Swimming pools",
+"Jogging trails and cycling lanes",
+"Schools and nurseries",
+"Clinics and pharmacies",
+"Supermarket",
+"Kids' play area",
+"EV charging station",
+"Security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Karmell SODIC New Zayed",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://www.nawy.com/compound/402-karmell-new-zayed",
+"date": "2026-12-11"
+},
+{
+"url": "https://www.nawy.com/blog/ar/65836-%D9%83%D8%A7%D8%B1%D9%85%D9%8A%D9%84-%D8%B3%D9%88%D8%AF%D9%8A%D9%83-%D9%85%D8%A7%D8%B3%D8%AA%D8%B1-%D8%A8%D9%84%D8%A7%D9%86-%D9%88%D8%A3%D9%87%D9%85-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7",
+"date": "2025-12-22"
+},
+{
+"url": "https://www.nawy.com/blog/61923-karmell-new-zayed-your-californian-inspired-living/amp",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.bayut.eg/en/giza/apartments-for-sale-in-sheikh-zayed-karmell/",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.bayut.eg/en/giza/villas-for-sale-in-sheikh-zayed-karmell/",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.zawya.com/en/press-release/sodics-karmell-wins-hearts-of-customers-amp-sells-out-on-launch-day-yvkkzc9i",
+"date": "2026-12-14"
+}
+]
+},
+{
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"id": "solana-new-zayed",
+"name": "سولانا",
+"nameEn": "Solana",
+"brandName": "Solana",
+"developer": "أورا للتطوير",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة - قريب من محور الضبعة ووصلة دهشور",
+"district_en": "New Zayed - near the Dabaa Corridor and Dahshour Link",
+"types": [
+"شقة",
+"لوفت",
+"دوبلكس",
+"بنتهاوس",
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 9.8,
+"areaFrom": 88,
+"areaTo": 383,
+"rooms": [
+2,
+3,
+4,
+5,
+6
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2 - 3",
+"areaFrom": 88,
+"areaTo": 164
+},
+{
+"type": "لوفت",
+"beds": "2",
+"areaFrom": 130,
+"areaTo": 130
+},
+{
+"type": "تاون هاوس",
+"beds": "3 - 4",
+"areaFrom": 172,
+"areaTo": 173
+},
+{
+"type": "فيلا",
+"beds": "4 - 6",
+"areaFrom": 195,
+"areaTo": 383
+}
+],
+"landArea": "حوالي 316 فدان",
+"landArea_en": "About 316 feddans",
+"downPct": 5,
+"years": 10,
+"about": "سولانا مشروع أورا للتطوير بتاعة نجيب ساويرس في زايد الجديدة على حوالي 316 فدان، ومعمول على فكرة الجناين متعددة المستويات ومسطحات المايه، مع خصوصية عالية ومساحات خضرا واسعة. فيه شقق ولوفتات من حوالي 88 لـ 164 متر، وتاون هاوس حوالي 172 متر، وفيلات مستقلة من حوالي 195 لـ 383 متر، ومن مراحله The Solos. أسعار المطور بتبدأ من حوالي 9.8 مليون جنيه، والسداد بمقدم 5% على 10 سنين، وفيه أنظمة من غير مقدم. أبرز ما فيه نادي كورة على حوالي 130 ألف متر، وكلوب هاوس وسبا ومدرسة دولية ودار رعاية مسنين.",
+"about_en": "Solana is ORA Developers' project in New Zayed on about 316 feddans, built around multi-level gardens and water features with a strong sense of privacy and wide green spaces. It offers apartments and lofts from about 88 to 164 m², townhouses of about 172 m², and standalone villas from about 195 to 383 m², with phases including The Solos. Developer prices start from about EGP 9.8 million, with 5% down over 10 years and zero-down options. Highlights include a football club on about 130,000 m², a clubhouse, spa, international school and an elderly care home.",
+"highlights": [
+"حوالي 316 فدان بجناين متعددة المستويات",
+"نادي كورة على 130 ألف متر",
+"مقدم 5% وتقسيط على 10 سنين"
+],
+"highlights_en": [
+"About 316 feddans of multi-level gardens",
+"130,000 m² football club",
+"5% down, instalments over 10 years"
+],
+"nearby": [
+"جامعة النيل",
+"زد بارك",
+"مول مزار",
+"النادي الأهلي بالشيخ زايد",
+"مطار سفنكس الدولي",
+"محور الضبعة",
+"وصلة دهشور",
+"محور 26 يوليو"
+],
+"nearby_en": [
+"Nile University",
+"ZED Park",
+"Mazar Mall",
+"Al Ahly Club Sheikh Zayed",
+"Sphinx International Airport",
+"Dabaa Corridor",
+"Dahshour Link",
+"26th of July Corridor"
+],
+"amenities": [
+"نادي كورة على حوالي 130 ألف م²",
+"كلوب هاوس وسبا",
+"نادي رياضي واجتماعي",
+"مدرسة دولية وحضانة",
+"عيادات",
+"دار رعاية مسنين",
+"منطقة تجارية",
+"مسارات جري وعجل",
+"مسطحات مايه",
+"أمن وكاميرات"
+],
+"amenities_en": [
+"Football club on about 130,000 m²",
+"Clubhouse and spa",
+"Sports and social club",
+"International school and nursery",
+"Clinics",
+"Elderly care home",
+"Commercial strip",
+"Running and cycling trails",
+"Water features",
+"Security and CCTV"
+],
+"features": [
+"club",
+"green"
+],
+"mapQuery": "Solana ORA New Zayed",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://www.bayut.eg/en/giza/apartments-for-sale-in-sheikh-zayed-solana/",
+"date": "2026-12-06"
+},
+{
+"url": "https://www.bayut.eg/en/giza/villas-for-sale-in-sheikh-zayed-solana/",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/ar/compound/877-%D8%A7%D9%88%D8%B1%D8%A7-%D9%86%D9%8A%D9%88-%D8%B2%D8%A7%D9%8A%D8%AF",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/blog/ar/81076-%D9%83%D9%85%D8%A8%D9%88%D9%86%D8%AF-%D8%B3%D9%88%D9%84%D8%A7%D9%86%D8%A7",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/ora-developers/solana",
+"date": "2026-12-14"
+}
+]
+},
+{
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"id": "cairo-gate-sheikh-zayed",
+"name": "كايرو جيت",
+"nameEn": "Cairo Gate",
+"brandName": "Cairo Gate",
+"developer": "إعمار مصر",
+"city": "الشيخ زايد",
+"district": "الشيخ زايد - على طريق مصر إسكندرية الصحراوي قصاد القرية الذكية",
+"district_en": "Sheikh Zayed - on the Cairo-Alex Desert Road opposite Smart Village",
+"types": [
+"شقة",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 12.62,
+"areaFrom": 85,
+"areaTo": 700,
+"rooms": [
+1,
+2,
+3,
+4,
+5,
+6
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 85,
+"areaTo": 165
+},
+{
+"type": "توين هاوس",
+"beds": "3",
+"areaFrom": 179,
+"areaTo": 179
+},
+{
+"type": "فيلا",
+"beds": "3 - 6",
+"areaFrom": 210,
+"areaTo": 700
+}
+],
+"landArea": "133 فدان",
+"landArea_en": "133 feddans",
+"finishing": "متشطب بالكامل",
+"finishing_en": "Fully finished",
+"floors": "أرضي علوي + 5",
+"floors_en": "Upper ground + 5",
+"about": "كايرو جيت كمبوند بوتيك من إعمار مصر على طريق مصر إسكندرية الصحراوي في الشيخ زايد، قصاد القرية الذكية وداندي مول، على مساحة 133 فدان متقسمة سكني وتجاري وإداري. فيه Grand Residences بشقق من غرفة لتلات غرف من حوالي 85 لـ 165 متر في مباني أرضي علوي و5 أدوار، وأحياء فيلات زي Eden وElan وAspen وHaven وفيلات ELIE SAAB Signature، والفيلات المستقلة بتبدأ من 210 متر. كل الوحدات بتتسلم متشطبة بالكامل، والأسعار بتبدأ من حوالي 12.6 مليون جنيه. الخدمات فيها Rays Social Club وTownsquare للمكاتب والمحلات وفندق Locanda بشقق فندقية.",
+"about_en": "Cairo Gate is a boutique Emaar Misr community on the Cairo-Alex Desert Road in Sheikh Zayed, opposite Smart Village and Dandy Mall, on 133 feddans split into residential, retail and office zones. Grand Residences offers one- to three-bedroom apartments from about 85 to 165 m² in buildings of upper ground plus 5 floors, alongside villa districts such as Eden, Elan, Aspen, Haven and the ELIE SAAB Signature Villas, with standalone villas from 210 m². All units are delivered fully finished, and prices start from about EGP 12.6 million. Facilities include Rays Social Club, Townsquare offices and shops, and Locanda hotel and serviced residences.",
+"highlights": [
+"من إعمار مصر على طريق مصر إسكندرية الصحراوي",
+"كل الوحدات متشطبة بالكامل",
+"فيلات ELIE SAAB Signature"
+],
+"highlights_en": [
+"By Emaar Misr on the Cairo-Alex Desert Road",
+"All units fully finished",
+"ELIE SAAB Signature Villas"
+],
+"nearby": [
+"القرية الذكية",
+"داندي مول",
+"هايبر وان",
+"مول العرب",
+"مطار سفنكس الدولي",
+"المتحف المصري الكبير",
+"محور 26 يوليو",
+"ميدان جهينة"
+],
+"nearby_en": [
+"Smart Village",
+"Dandy Mall",
+"Hyper One",
+"Mall of Arabia",
+"Sphinx International Airport",
+"Grand Egyptian Museum",
+"26th of July Corridor",
+"Juhayna Square"
+],
+"amenities": [
+"Rays Social Club",
+"حمامات سباحة ولاب بول",
+"هيلث كلوب وجيم",
+"ملاعب بادل تنس",
+"بارك مركزي وحدايق نباتية",
+"مسارات مشي وعجل",
+"Townsquare للمحلات والمكاتب",
+"فندق Locanda وشقق فندقية",
+"منطقة أطفال",
+"مركز طبي وصيدلية",
+"أمن 24 ساعة"
+],
+"amenities_en": [
+"Rays Social Club",
+"Swimming and lap pools",
+"Health club and gym",
+"Paddle tennis courts",
+"Central park and botanical gardens",
+"Walking and cycling lanes",
+"Townsquare retail and offices",
+"Locanda hotel and serviced residences",
+"Kids' zone",
+"Medical center and pharmacy",
+"24/7 security"
+],
+"features": [
+"finished",
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Cairo Gate Emaar Sheikh Zayed",
+"images": [
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Community-Gallery-NOV-26-1.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Community-Gallery-NOV-26-2.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Grand-Residences-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Grand-Residences-2-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Grand-Residences-1.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Grand-Residences-2.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Elan-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Eden-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Aspen-Villas-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Elie-Saab-Signature-Villas-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Haven-Villas-Hero.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Grand-Residences-Amenities.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Eden-Amenities.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Elie-Saab-Signature-Villas-1.jpg"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.emaarmisr.com/our-communities/cairo-gate/",
+"date": "2026-12-13"
+},
+{
+"url": "https://www.emaarmisr.com/en/properties/grandresidences/",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Cairo-Gate-Brochures-APR26-Grand-Residences.pdf",
+"date": "2026-04-01"
+},
+{
+"url": "https://www.bayut.eg/en/giza/properties-for-sale-in-sheikh-zayed-cairo-gate/",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.bayut.eg/en/giza/villas-for-sale-in-sheikh-zayed-cairo-gate/",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/compound/343-cairo-gate",
+"date": "2026-11-29"
+}
+]
+},
+{
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"id": "roudy-new-zayed",
+"name": "رودي",
+"nameEn": "Roudy",
+"brandName": "Roudy",
+"developer": "زايا للتطوير العقاري",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة - الحوض 11 (التوسعات الشمالية)",
+"district_en": "New Zayed - Basin 11 (Northern Expansions)",
+"types": [
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"areaFrom": 250,
+"areaTo": 260,
+"rooms": [
+3
+],
+"unitTypes": [
+{
+"type": "توين هاوس",
+"beds": "3",
+"areaFrom": 250,
+"areaTo": 250
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 260,
+"areaTo": 260,
+"priceFrom": 14.85
+}
+],
+"landArea": "حوالي 10 فدان (المرحلة التانية)",
+"landArea_en": "About 10 feddans (Phase 2)",
+"finishing": "كور آند شل",
+"finishing_en": "Core and shell",
+"downPct": 5,
+"years": 10,
+"delivery": 2029,
+"about": "رودي كمبوند فيلات صغير وهادي من زايا للتطوير العقاري في زايد الجديدة، في الحوض 11 على شارع رئيسي عرضه 60 متر. المباني واخدة حوالي 15% بس من الأرض والباقي 85% خضرة ومسطحات مايه، والمرحلة التانية على حوالي 10 فدان. فيه فيلات مستقلة وتوين هاوس وتاون هاوس بتتسلم كور آند شل، والتوين هاوس حوالي 250 متر مباني بتلات غرف، والتاون هاوس الكورنر حوالي 260 متر بسعر من المطور حوالي 14.85 مليون جنيه. نظام السداد بمقدم 5% وتقسيط على 10 سنين، والتسليم في 2029.",
+"about_en": "Roudy is a small, quiet villa compound by ZAYA Developments in New Zayed, in Basin 11 on a 60 m main road. Buildings take only about 15% of the land and the remaining 85% is greenery and water features, with Phase 2 on about 10 feddans. It offers standalone villas, twin houses and townhouses delivered core and shell; twin houses are about 250 m² built-up with three bedrooms, and corner townhouses about 260 m² at a developer price of about EGP 14.85 million. Payment is 5% down over 10 years, with handover in 2029.",
+"highlights": [
+"85% من المساحة خضرة ومسطحات مايه",
+"مقدم 5% وتقسيط على 10 سنين",
+"التسليم 2029"
+],
+"highlights_en": [
+"85% of the land is greenery and water",
+"5% down, instalments over 10 years",
+"Handover in 2029"
+],
+"nearby": [
+"الدائري الأوسطي",
+"وصلة دهشور",
+"جامعة القاهرة فرع الشيخ زايد",
+"مول العرب",
+"مول مصر",
+"طريق مصر إسكندرية الصحراوي"
+],
+"nearby_en": [
+"Middle Ring Road",
+"Dahshour Link",
+"Cairo University Sheikh Zayed branch",
+"Mall of Arabia",
+"Mall of Egypt",
+"Cairo-Alex Desert Road"
+],
+"amenities": [
+"كلوب هاوس",
+"جيم",
+"تراك جري",
+"منطقة شوي",
+"منطقة ألعاب أطفال",
+"مسطحات مايه ولاندسكيب",
+"بوابات إلكترونية",
+"أمن 24 ساعة وكاميرات"
+],
+"amenities_en": [
+"Clubhouse",
+"Gym",
+"Jogging track",
+"BBQ area",
+"Kids' play area",
+"Water features and landscaping",
+"Electronic gates",
+"24/7 security and CCTV"
+],
+"features": [
+"club",
+"green"
+],
+"mapQuery": "Roudy Zaya New Zayed",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://www.nawy.com/compound/1915-roudy-phase-2/property/45523-townhouse-corner-for-sale-in-roudy-in-el-sheikh-zayed-by-zaya-development",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/compound/1106-roudy",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/blog/102837-roudy-new-zayed-step-into-a-grandeur-lifestyle",
+"date": "2024-06-04"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/5539124-projects-roudy",
+"date": "2026-12-14"
+},
+{
+"url": "https://bayut.eg/en/property/details-501379737.html",
+"date": "2024-12-22"
+},
+{
+"url": "https://bayut.eg/en/property/details-500971312.html",
+"date": "2024-09-04"
+}
+]
+},
+{
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"id": "the-8-new-zayed",
+"name": "ذا ايت",
+"nameEn": "The 8",
+"brandName": "The 8",
+"developer": "الجابري للتطوير",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة - قريب من وصلة دهشور ومول العرب",
+"district_en": "New Zayed - near the Dahshur Link and Mall of Arabia",
+"types": [
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 9.67,
+"areaFrom": 220,
+"areaTo": 312,
+"unitTypes": [
+{
+"type": "تاون هاوس",
+"areaFrom": 220,
+"areaTo": 259,
+"priceFrom": 9.67
+},
+{
+"type": "توين هاوس",
+"areaFrom": 266,
+"areaTo": 266,
+"priceFrom": 13.88
+},
+{
+"type": "فيلا",
+"areaFrom": 268,
+"areaTo": 312,
+"priceFrom": 14.95
+}
+],
+"downPct": 5,
+"years": 8,
+"about": "ذا ايت كمبوند فيلات بس من الجابري للتطوير في زايد الجديدة، على بعد دقايق من وصلة دهشور والدائري الأوسطي وقريب من مول العرب ومطار سفنكس. فكرته إن حوالي 85% من الأرض رايحة لمساحات خضرا ومسطحات مايه وخدمات، والمباني 15% بس. فيه تاون هاوس من 220 لـ 259 متر، وتوين هاوس 266 متر، وفيلات مستقلة من 268 لـ 312 متر، وقايمة الأسعار المنشورة على Nawy في 2024 كانت بتبدأ من حوالي 9.7 مليون للتاون هاوس و13.9 مليون للتوين و15 مليون للفيلا المستقلة. أنظمة السداد بتبدأ بمقدم 5% على 8 سنين، وفيه 10% على 9 أو 10 سنين.",
+"about_en": "The 8 is a villas-only compound by El Gabry Developments in New Zayed, minutes from the Dahshur Link and the Middle Ring Road and close to Mall of Arabia and Sphinx Airport. About 85% of the land is given to green space, water features and services, with only 15% built up. It offers townhouses from 220 to 259 m², 266 m² twin houses and standalone villas from 268 to 312 m²; the price list published on Nawy in 2024 started at about EGP 9.7 million for townhouses, 13.9 million for twin houses and 15 million for standalone villas. Payment plans start at 5% down over 8 years, with 10% down over 9 or 10 years also available.",
+"highlights": [
+"كمبوند فيلات بس",
+"85% مساحات خضرا ومايه",
+"مقدم 5% وتقسيط على 8 سنين"
+],
+"highlights_en": [
+"Villas-only compound",
+"85% green space and water",
+"5% down, 8-year instalments"
+],
+"nearby": [
+"وصلة دهشور",
+"الدائري الأوسطي",
+"مول العرب",
+"جامعة القاهرة الدولية",
+"مطار سفنكس الدولي",
+"نادي كينجز بولو"
+],
+"nearby_en": [
+"Dahshur Link",
+"Middle Ring Road",
+"Mall of Arabia",
+"Cairo International University",
+"Sphinx International Airport",
+"King's Polo Club"
+],
+"amenities": [
+"كلوب هاوس",
+"حمامات سباحة",
+"مول ومنطقة تجارية",
+"مسطحات مايه ولاندسكيب",
+"ممشى ومسارات مشي",
+"مناطق ألعاب أطفال",
+"مطاعم",
+"أمن وكاميرات 24 ساعة"
+],
+"amenities_en": [
+"Clubhouse",
+"Swimming pools",
+"Mall and retail strip",
+"Water features and landscaping",
+"Walkways and pedestrian trails",
+"Kids' play areas",
+"Restaurants",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "The 8 El Gabry New Zayed",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://www.nawy.com/blog/101585-everything-you-need-to-know-about-the-8-new-zayed",
+"date": "2024-05-27"
+},
+{
+"url": "https://www.nawy.com/compound/792-the-8",
+"date": "2026-12-14"
+}
+]
+},
+{
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"id": "skyramp-sheikh-zayed",
+"name": "سكاي رامب",
+"nameEn": "Skyramp",
+"brandName": "Skyramp",
+"developer": "أب وايد للتطوير العقاري",
+"city": "الشيخ زايد",
+"district": "الشيخ زايد - قريب من محور 26 يوليو ووصلة دهشور",
+"district_en": "Sheikh Zayed - near the 26th of July Axis and the Dahshur Link",
+"types": [
+"شقة",
+"استوديو",
+"دوبلكس",
+"بنتهاوس",
+"فندقي",
+"تجاري",
+"إداري",
+"طبي"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 5.3,
+"areaFrom": 48,
+"areaTo": 436,
+"rooms": [
+1,
+2,
+3
+],
+"baths": [
+1,
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 71,
+"areaTo": 160,
+"priceFrom": 5.3
+},
+{
+"type": "إداري",
+"areaFrom": 51,
+"areaTo": 285,
+"priceFrom": 5.37
+},
+{
+"type": "تجاري",
+"areaFrom": 48,
+"areaTo": 436,
+"priceFrom": 9.84
+},
+{
+"type": "طبي",
+"areaFrom": 112,
+"areaTo": 236,
+"priceFrom": 12.13
+}
+],
+"downPct": 2.5,
+"years": 10,
+"about": "سكاي رامب مشروع متعدد الاستخدامات من أب وايد للتطوير العقاري في الشيخ زايد، قريب من محور 26 يوليو ووصلة دهشور وأركان بلازا ومول العرب. التصميم لمكتب رائف فهمي، وفكرته تلات مباني شبه متصلة بتجمع السكن والمكاتب والمحلات والعيادات في مكان واحد تقدر تمشيه على رجلك، بإجمالي استثمارات حوالي 7 مليار جنيه. الشقق من غرفة لتلات غرف من 71 لـ 160 متر وأسعارها في 2024 كانت بتبدأ من حوالي 5.3 مليون، والمكاتب من 51 لـ 285 متر، والمحلات من 48 لـ 436 متر، والعيادات من 112 لـ 236 متر، وفيه بنتهاوس بتراسات ودوبلكس واستوديوهات. وفيه كمان مرحلة Commonhaus فيها 130 وحدة فندقية مخدومة بتديرها BirdNest. أنظمة السداد بتبدأ بمقدم 2.5% على 8 أو 10 سنين، وفيه 5% على 8 سنين.",
+"about_en": "Skyramp is a mixed-use project by Upwyde Developments in Sheikh Zayed, close to the 26th of July Axis, the Dahshur Link, Arkan Plaza and Mall of Arabia. Designed by Raef Fahmi Architects, it is built as three semi-connected buildings that bring homes, offices, shops and clinics together in one walkable place, with total investments of about EGP 7 billion. Apartments with one to three bedrooms run from 71 to 160 m², with 2024 prices starting at about EGP 5.3 million; offices range from 51 to 285 m², retail from 48 to 436 m² and clinics from 112 to 236 m², alongside penthouses with terraces, duplexes and studios. A Commonhaus phase adds 130 serviced units managed by BirdNest. Payment plans start at 2.5% down over 8 or 10 years, with a 5% down, 8-year option too.",
+"highlights": [
+"تصميم رائف فهمي في 3 مباني",
+"سكن وتجاري وإداري وطبي في مكان واحد",
+"مقدم 2.5% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"Three buildings designed by Raef Fahmi",
+"Homes, retail, offices and clinics in one place",
+"2.5% down, instalments up to 10 years"
+],
+"nearby": [
+"محور 26 يوليو",
+"وصلة دهشور",
+"أركان بلازا",
+"مول العرب",
+"مول مصر",
+"جامعة النيل",
+"نادي الجزيرة",
+"النادي الأهلي",
+"زد بارك",
+"بيفرلي هيلز"
+],
+"nearby_en": [
+"26th of July Axis",
+"Dahshur Link",
+"Arkan Plaza",
+"Mall of Arabia",
+"Mall of Egypt",
+"Nile University",
+"Gezira Sporting Club",
+"Al Ahly Sporting Club",
+"ZED Park",
+"Beverly Hills"
+],
+"amenities": [
+"مسطحات مايه وبحيرات",
+"ملعب بادل",
+"جيم وسبا",
+"تراك جري ودراجات 2 كم",
+"مناطق أطفال",
+"بيزنس هاب",
+"منطقة تجارية ومطاعم وكافيهات",
+"جراج تحت الأرض",
+"أمن وكاميرات 24 ساعة",
+"صيانة"
+],
+"amenities_en": [
+"Lakes and water features",
+"Padel court",
+"Gym and spa",
+"2 km jogging and cycling track",
+"Kids' areas",
+"Business hub",
+"Retail, dining and cafes",
+"Underground parking",
+"24/7 security and CCTV",
+"Maintenance"
+],
+"features": [
+"green"
+],
+"mapQuery": "Skyramp Upwyde Sheikh Zayed",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://www.nawy.com/blog/106777-sky-ramp-units-hot-deals-flexible-payment-plans",
+"date": "2024-07-07"
+},
+{
+"url": "https://new-projects-media.propertyfinder.com/project/1e1699b1-1f73-46a5-b69e-d94603eccacc/brochure/application/vgUTRKJOMT20SOMH3wIloXh0JDrhLqiPSaiYfpEfRv8=/original.pdf",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.zawya.com/en/press-release/companies-news/upwyde-developments-launches-commonhaus-serviced-apartments-project-in-skyramp-tmlnstn9",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/ar/compound/1065-%D8%B3%D9%83%D8%A7%D9%89-%D8%B1%D8%A7%D9%85%D8%A8",
+"date": "2026-12-14"
+}
+]
+},
+{
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false,
+"id": "belva-sheikh-zayed",
+"name": "بلفا",
+"nameEn": "Belva",
+"brandName": "Belva",
+"developer": "كرنك للتطوير العقاري",
+"city": "الشيخ زايد",
+"district": "الشيخ زايد - الثورة الخضراء، قريب من طريق النزهة",
+"district_en": "Sheikh Zayed - Green Revolution, near El Nozha Road",
+"types": [
+"شقة",
+"دوبلكس",
+"استوديو"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"areaFrom": 90,
+"areaTo": 267,
+"unitTypes": [
+{
+"type": "شقة",
+"areaFrom": 90
+},
+{
+"type": "دوبلكس",
+"areaTo": 267
+},
+{
+"type": "استوديو"
+}
+],
+"landArea": "18.5 فدان",
+"landArea_en": "18.5 feddans",
+"floors": "أرضي + 6",
+"floors_en": "Ground + 6",
+"downPct": 7,
+"years": 7,
+"about": "بلفا كمبوند سكني من كرنك للتطوير العقاري في منطقة الثورة الخضراء بالشيخ زايد، قريب من طريق النزهة وهايبر وان وداندي مول والقرية الذكية وزد بارك. المشروع على 18.5 فدان، المباني فيه 19% بس والباقي لاندسكيب ومساحات مفتوحة وخدمات، وفيه 21 عمارة كل واحدة أرضي + 6 أدوار، والماستر بلان للمهندس رائف فهمي. الوحدات شقق ودوبلكسات من 90 لـ 267 متر وفيه استوديوهات، وفيه كلوب هاوس 6,500 متر وحمامين سباحة ومول تجاري 13,000 متر. المشروع خد القرار الوزاري والإنشاءات بدأت مع ICO كاستشاري تنفيذي، والمطور بيقول إن التنفيذ هيخلص في حوالي 3 سنين ونص. أنظمة السداد بتبدأ بمقدم 7% على 7 سنين، وفيه 10% على 8 أو 10 سنين.",
+"about_en": "Belva is a residential compound by Karnak Developments in the Green Revolution area of Sheikh Zayed, close to El Nozha Road, Hyper One, Dandy Mall, Smart Village and ZED Park. It spans 18.5 feddans with only 19% built up and the rest given to landscaping, open space and services, across 21 buildings of ground plus six floors, master-planned by architect Raef Fahmy. Units are apartments and duplexes from 90 to 267 m², plus studios, with a 6,500 m² clubhouse, two swimming pools and a 13,000 m² mall. The project has its ministerial decree and construction has started with ICO as executive consultant, and the developer says it will be completed in about three and a half years. Payment plans start at 7% down over 7 years, with 10% down over 8 or 10 years also available.",
+"highlights": [
+"18.5 فدان والمباني 19% بس",
+"كلوب هاوس 6,500 م² ومول 13,000 م²",
+"مقدم 7% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"18.5 feddans with only 19% built up",
+"6,500 m² clubhouse and 13,000 m² mall",
+"7% down, instalments up to 10 years"
+],
+"nearby": [
+"طريق النزهة",
+"محور 26 يوليو",
+"طريق مصر إسكندرية الصحراوي",
+"هايبر وان",
+"داندي مول",
+"القرية الذكية",
+"النادي الأهلي",
+"زد بارك",
+"جامعة النيل"
+],
+"nearby_en": [
+"El Nozha Road",
+"26th of July Axis",
+"Cairo-Alexandria Desert Road",
+"Hyper One",
+"Dandy Mall",
+"Smart Village",
+"Al Ahly Club",
+"ZED Park",
+"Nile University"
+],
+"amenities": [
+"كلوب هاوس 6,500 م²",
+"حمامين سباحة",
+"مول تجاري 13,000 م²",
+"مركز تجاري وإداري",
+"ملاعب تنس وبادل وباسكت وكورة",
+"جيم",
+"ستوديو يوجا وبيلاتس",
+"تراك جري ودراجات",
+"منطقة أطفال",
+"مسجد",
+"جراج تحت الأرض بشواحن عربيات كهربا",
+"أمن وكاميرات 24 ساعة"
+],
+"amenities_en": [
+"6,500 m² clubhouse",
+"Two swimming pools",
+"13,000 m² mall",
+"Commercial and administrative hub",
+"Tennis, padel, basketball and football courts",
+"Gym",
+"Yoga and Pilates studio",
+"Jogging and cycling tracks",
+"Kids' area",
+"Mosque",
+"Underground parking with EV charging",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Belva Karnak Sheikh Zayed",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://invest-gate.me/news/karnak-developments-obtains-ministerial-decree-for-belva-project-in-sheikh-zayed/",
+"date": "2025-09-30"
+},
+{
+"url": "https://invest-gate.me/?p=83877",
+"date": "2026-06-29"
+},
+{
+"url": "https://www.zawya.com/en/press-release/companies-news/karnak-developments-obtains-ministerial-decree-for-belva-and-readies-to-break-ground-v2cmt9yh",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.nawy.com/ar/compound/1210-%D8%A8%D9%84%D9%81%D8%A7/%D8%B4%D9%82%D8%A9",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.bayut.eg/en/giza/4-bedroom-duplexes-for-sale-in-sheikh-zayed-belva/",
+"date": "2026-12-14"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-14",
+"id": "zayed-regency-sheikh-zayed",
+"name": "زايد ريجنسي",
+"nameEn": "Zayed Regency",
+"brandName": "Zayed Regency",
+"developer": "ديونز كابيتال جروب",
+"city": "الشيخ زايد",
+"district": "الشيخ زايد - قدام النادي الأهلي",
+"district_en": "Sheikh Zayed - opposite Al Ahly Sporting Club",
+"types": [
+"شقة",
+"بنتهاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 25,
+"areaFrom": 193,
+"areaTo": 260,
+"rooms": [
+3,
+4
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "3 - 4",
+"areaFrom": 193,
+"areaTo": 260,
+"priceFrom": 25
+},
+{
+"type": "بنتهاوس",
+"beds": "3",
+"areaFrom": 227,
+"areaTo": 227
+}
+],
+"landArea": "30 فدان",
+"landArea_en": "30 feddans",
+"finishing": "متشطب بالكامل",
+"finishing_en": "Fully finished",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"downPct": 30,
+"delivery": 2027,
+"constructionStart": "2025",
+"about": "زايد ريجنسي كمبوند من ديونز كابيتال جروب في قلب الشيخ زايد، قدام النادي الأهلي مباشرة وقريب من الربوة ورويال سيتي وأليجريا. المشروع على حوالي 30 فدان، وحوالي 80% منه مساحات خضرا ومفتوحة ومسطحات مايه والباقي مباني. المرحلة المطروحة حاليًا عبارة عن شقق متشطبة بالكامل 3 و4 غرف من 193 لـ 260 متر، وبنتهاوس 3 غرف مساحته 227 متر، وسعر البداية حوالي 25 مليون جنيه. نظام السداد بمقدم 30%، والتسليم مستهدف آخر 2027، وفيه خدمات فندقية وسمارت هوم وجراجات تحت الأرض.",
+"about_en": "Zayed Regency is a compound by Dunes Capital Group in the heart of Sheikh Zayed, directly opposite Al Ahly Sporting Club and close to Al Rabwa, Royal City and Allegria. It spans about 30 feddans, with around 80% given to green and open space and water features. The phase now on offer has fully finished three- and four-bedroom apartments from 193 to 260 m² and a 227 m² three-bedroom penthouse, with prices from about EGP 25 million. The payment plan starts with a 30% down payment, handover is targeted for late 2027, and residents get hotel-style services, smart-home systems and underground parking.",
+"highlights": [
+"قدام النادي الأهلي في قلب زايد",
+"80% مساحات خضرا ومفتوحة",
+"شقق متشطبة بالكامل بخدمات فندقية"
+],
+"highlights_en": [
+"Opposite Al Ahly Club in central Zayed",
+"80% green and open space",
+"Fully finished apartments with hotel services"
+],
+"nearby": [
+"النادي الأهلي - فرع الشيخ زايد",
+"كمبوند الربوة",
+"رويال سيتي",
+"أليجريا",
+"ميدان الحصري"
+],
+"nearby_en": [
+"Al Ahly Club - Sheikh Zayed branch",
+"Al Rabwa compound",
+"Royal City",
+"Allegria",
+"El Hosary Square"
+],
+"amenities": [
+"كلوب هاوس",
+"حمامات سباحة",
+"ملاعب بادل وكورة",
+"تراك جري وعجل",
+"منطقة تجارية ومطاعم",
+"كونسيرج وخدمات فندقية",
+"شواحن عربيات كهربا",
+"جراجات تحت الأرض",
+"سمارت هوم",
+"أمن وكاميرات 24 ساعة"
+],
+"amenities_en": [
+"Clubhouse",
+"Swimming pools",
+"Padel and football courts",
+"Jogging and cycling tracks",
+"Retail and dining area",
+"Concierge and hotel services",
+"EV charging",
+"Underground parking",
+"Smart home systems",
+"24/7 security and CCTV"
+],
+"features": [
+"finished",
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Zayed Regency Compound Sheikh Zayed",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/fd8253d7-5f29-40d3-b0f9-7a08fc626524/gallery/image/NV4F793sFyllybNtYbzNa57CrIs4QbfHOApriBhkQLA=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/fd8253d7-5f29-40d3-b0f9-7a08fc626524/gallery/image/EbArHvDKYcUQywbzTGJwnR-Tfc0PSFA8XviJFBxreU0=/medium.webp",
+"https://new-projects-media.propertyfinder.com/project/fd8253d7-5f29-40d3-b0f9-7a08fc626524/gallery/image/-rV2L-BwUtfT5HvuZeE9o7Eke0kCutUY90toaKz1NF8=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/dunes-capital-group/zayed-regency",
+"date": "2026-10-25"
+},
+{
+"url": "https://www.nawy.com/compound/712-zayed-regency",
+"date": "2026-12-14"
+},
+{
+"url": "https://aqarmap.com.eg/en/advice/zayed-regency-sheikh-zayed/",
+"date": "2022-01-15"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-14",
+"id": "zayed-dunes-sheikh-zayed",
+"name": "زايد ديونز",
+"nameEn": "Zayed Dunes",
+"brandName": "Zayed Dunes",
+"developer": "مجموعة الربوة",
+"city": "الشيخ زايد",
+"district": "الشيخ زايد - الحي السادس، مدخل زايد 2000",
+"district_en": "Sheikh Zayed - 6th District, Zayed 2000 entrance",
+"types": [
+"شقة",
+"تاون هاوس",
+"توين هاوس",
+"فيلا",
+"بنتهاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 4.9,
+"areaFrom": 149,
+"areaTo": 450,
+"rooms": [
+2,
+3,
+4,
+5
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2 - 3",
+"areaFrom": 149,
+"areaTo": 186,
+"priceFrom": 4.9
+},
+{
+"type": "تاون هاوس",
+"beds": "4",
+"areaFrom": 290,
+"areaTo": 290
+},
+{
+"type": "فيلا",
+"beds": "5",
+"areaFrom": 450,
+"areaTo": 450
+}
+],
+"landArea": "55 فدان",
+"landArea_en": "55 feddans",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"downPct": 30,
+"years": 3,
+"delivery": 2024,
+"about": "زايد ديونز من أشهر كمبوندات الشيخ زايد، من مجموعة الربوة، في الحي السادس عند مدخل زايد 2000 وقريب من هايبر وان ومحور الشباب وطريق مصر إسكندرية الصحراوي. الكمبوند على 55 فدان، وحوالي 70% منه مساحات خضرا ومسطحات مايه. فيه شقق 2 و3 غرف من 149 لـ 186 متر، وتاون هاوس 4 غرف 290 متر، وفيلات 5 غرف 450 متر، وكمان توين هاوس وبنتهاوس. سعر إطلاق الشقق كان من حوالي 4.9 مليون جنيه بمقدم 30% وتقسيط على 3 سنين، والتسليم كان مستهدف آخر 2024.",
+"about_en": "Zayed Dunes is one of Sheikh Zayed's best-known compounds, by Al Rabwa Group, in the 6th District at the Zayed 2000 entrance and close to Hyper One, Al Shabab Axis and the Cairo-Alexandria Desert Road. It spans 55 feddans, about 70% of it green space and water features. It offers two- and three-bedroom apartments from 149 to 186 m², four-bedroom townhouses of 290 m² and five-bedroom villas of 450 m², plus twin houses and penthouses. Apartments launched from about EGP 4.9 million with 30% down over 3 years, and handover was targeted for late 2024.",
+"highlights": [
+"55 فدان في قلب الشيخ زايد",
+"حوالي 70% مساحات خضرا ومايه",
+"شقق وتاون هاوس وفيلات"
+],
+"highlights_en": [
+"55 feddans in the heart of Sheikh Zayed",
+"About 70% green space and water",
+"Apartments, townhouses and villas"
+],
+"nearby": [
+"هايبر وان",
+"أركان بلازا",
+"مول العرب",
+"مول مصر",
+"ميدان لبنان",
+"طريق مصر إسكندرية الصحراوي"
+],
+"nearby_en": [
+"Hyper One",
+"Arkan Plaza",
+"Mall of Arabia",
+"Mall of Egypt",
+"Lebanon Square",
+"Cairo-Alexandria Desert Road"
+],
+"amenities": [
+"كلوب هاوس رئيسي",
+"كلوب هاوس خاص بالشقق",
+"حمامات سباحة",
+"جيم وسبا",
+"تراك جري ومسارات عجل",
+"حدايق ومسطحات مايه",
+"منطقة تجارية",
+"أمن 24 ساعة"
+],
+"amenities_en": [
+"Main clubhouse",
+"Apartments' clubhouse",
+"Swimming pools",
+"Gym and spa",
+"Jogging track and bike lanes",
+"Gardens and water features",
+"Commercial area",
+"24/7 security"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Zayed Dunes Compound Sheikh Zayed",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/84a3a0a9-76e4-4d8b-9508-28e9cd1d6111/master_plan/image/V0GwxA8td3Qf7fMNlzJOawBjr2YoS3WZn5B_Cf_W-P0=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/84a3a0a9-76e4-4d8b-9508-28e9cd1d6111/gallery/image/F1ALUdD2-cT9d3yRkGCsuf0Ae9jz1zWWgvhvEl4-UhM=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/84a3a0a9-76e4-4d8b-9508-28e9cd1d6111/gallery/image/xuIYgdEb9pGnmY9rieytOLw41mUcJIyBOAo7HMSvLr8=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/al-rabwa-group/zayed-dunes",
+"date": "2026-10-29"
+},
+{
+"url": "https://www.nawy.com/compound/44-zayed-dunes",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.propertyfinder.eg/blog/en/zayed-dunes-sheikh-zayed/",
+"date": "2026-12-04"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-14",
+"id": "westrict-sheikh-zayed",
+"name": "ويستريكت",
+"nameEn": "Westrict",
+"brandName": "WESTRICT",
+"developer": "ذا لاند ديفلوبرز",
+"city": "الشيخ زايد",
+"district": "الشيخ زايد - طريق مصر إسكندرية الصحراوي قدام داندي ميجا مول",
+"district_en": "Sheikh Zayed - Cairo-Alexandria Desert Road, opposite Dandy Mega Mall",
+"types": [
+"شقة",
+"فندقي",
+"إداري",
+"تجاري"
+],
+"purposes": [
+"استثمار",
+"سكن"
+],
+"tag": "residential",
+"priceFrom": 11,
+"areaFrom": 90,
+"areaTo": 150,
+"rooms": [
+1,
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 90,
+"areaTo": 150,
+"priceFrom": 11
+}
+],
+"landArea": "9 فدان",
+"landArea_en": "9 feddans",
+"floors": "7 أدوار",
+"floors_en": "7 floors",
+"finishing": "الشقق الفندقية متشطبة بالكامل",
+"finishing_en": "Serviced apartments fully finished",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"downPct": 5,
+"years": 10,
+"delivery": 2029,
+"launchDate": "2026-05",
+"constructionStart": "2026",
+"about": "ويستريكت مشروع مختلط الاستخدامات من ذا لاند ديفلوبرز (TLD) على طريق مصر إسكندرية الصحراوي في الشيخ زايد، قدام داندي ميجا مول على طول. المشروع على حوالي 9 فدان ومساحته المبنية حوالي 60 ألف متر، وفيه فندق Tribute Portfolio من ماريوت فيه 123 غرفة، و250 شقة فندقية تقدر تتملكها وتديرها ماريوت، و110 وحدة إدارية، ومنطقة تجارية لأكتر من 100 براند ومطعم بتسويق Savills. الشقق متشطبة بالكامل من غرفة لتلات غرف من 90 لـ 150 متر وسعر البداية حوالي 11 مليون جنيه، بمقدم 5% وتقسيط على 10 سنين، والتسليم مستهدف آخر 2029.",
+"about_en": "Westrict is a mixed-use project by The Land Developers (TLD) on the Cairo-Alexandria Desert Road in Sheikh Zayed, directly opposite Dandy Mega Mall. It sits on about 9 feddans with a built-up area of around 60,000 m² and includes a 123-room Tribute Portfolio hotel by Marriott, 250 ownable serviced apartments managed by Marriott, 110 office units, and a retail zone for more than 100 brands and restaurants leased by Savills. The fully finished apartments range from one to three bedrooms and 90 to 150 m², with prices from about EGP 11 million, 5% down and instalments over 10 years, and handover targeted for late 2029.",
+"highlights": [
+"شقق فندقية بإدارة ماريوت",
+"على الصحراوي قدام داندي ميجا مول",
+"مقدم 5% وتقسيط على 10 سنين"
+],
+"highlights_en": [
+"Serviced apartments managed by Marriott",
+"On the Desert Road opposite Dandy Mega Mall",
+"5% down, instalments over 10 years"
+],
+"nearby": [
+"طريق مصر إسكندرية الصحراوي",
+"داندي ميجا مول",
+"محور 26 يوليو",
+"القرية الذكية",
+"مطار سفنكس الدولي",
+"المتحف المصري الكبير"
+],
+"nearby_en": [
+"Cairo-Alexandria Desert Road",
+"Dandy Mega Mall",
+"26th of July Corridor",
+"Smart Village",
+"Sphinx International Airport",
+"Grand Egyptian Museum"
+],
+"amenities": [
+"فندق Tribute Portfolio من ماريوت",
+"منطقة تجارية ومطاعم",
+"بيزنس هب وقاعات اجتماعات",
+"جيم",
+"منطقة أطفال",
+"كونسيرج",
+"شواحن عربيات كهربا",
+"دورين جراجات تحت الأرض",
+"لاندسكيب",
+"أمن وكاميرات 24 ساعة"
+],
+"amenities_en": [
+"Tribute Portfolio hotel by Marriott",
+"Retail and dining zone",
+"Business hub and meeting rooms",
+"Gym",
+"Kids' play area",
+"Concierge",
+"EV charging",
+"Two underground parking levels",
+"Landscaped gardens",
+"24/7 security and CCTV"
+],
+"features": [
+"finished",
+"green"
+],
+"mapQuery": "Westrict TLD Cairo Alexandria Desert Road Sheikh Zayed",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/0b10022d-0c3c-4bae-8385-7794415ec9a8/master_plan/image/3fZ_q3cshcQwHy1jL68hFhSV8ovUxsUfY5-hzblnDyk=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/0b10022d-0c3c-4bae-8385-7794415ec9a8/gallery/image/cLF5b-zBLQaWy97uvEzZmMYd9ItxOu2OkbT_9SMaXDY=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/0b10022d-0c3c-4bae-8385-7794415ec9a8/gallery/image/6AShsTVB560OzXKBxjdQ6g179PqKNR19dxPR2oDwi4c=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/the-land-developers/westrict",
+"date": "2026-11-11"
+},
+{
+"url": "https://www.nawy.com/compound/2134-westrict",
+"date": "2026-11-29"
+},
+{
+"url": "https://invest-gate.me/?p=81897",
+"date": "2026-05-04"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-14",
+"id": "etapa-sheikh-zayed",
+"name": "إيتابا",
+"nameEn": "Etapa",
+"brandName": "ETAPA",
+"developer": "سيتي إيدج للتطوير العقاري",
+"city": "الشيخ زايد",
+"district": "قلب الشيخ زايد - جنب أليجريا والربوة وكرمة 4",
+"district_en": "Central Sheikh Zayed - next to Allegria, El Rabwa and Karma 4",
+"types": [
+"شقة",
+"دوبلكس",
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"areaFrom": 153,
+"areaTo": 584,
+"rooms": [
+3,
+4,
+5,
+6
+],
+"unitTypes": [
+{
+"type": "شقة",
+"areaFrom": 153
+},
+{
+"type": "دوبلكس",
+"areaFrom": 240,
+"areaTo": 449
+},
+{
+"type": "تاون هاوس",
+"beds": "3 - 4",
+"areaFrom": 269,
+"areaTo": 320
+},
+{
+"type": "توين هاوس",
+"beds": "4 - 6",
+"areaFrom": 269,
+"areaTo": 394
+},
+{
+"type": "فيلا",
+"beds": "3 - 5",
+"areaFrom": 269,
+"areaTo": 584
+}
+],
+"landArea": "77 فدان",
+"landArea_en": "77 feddans",
+"downPct": 5,
+"years": 5,
+"about": "إيتابا كمبوند من سيتي إيدج للتطوير العقاري، الشركة المملوكة لهيئة المجتمعات العمرانية الجديدة وبنك التعمير والإسكان، في قلب الشيخ زايد جنب أليجريا والربوة وكرمة 4، وقريب من محور 26 يوليو وطريق مصر إسكندرية الصحراوي. المشروع على 77 فدان فوق هضبة مرتفعة حوالي 22 متر، وحوالي 84% من مساحته خضرا ومساحات مفتوحة، فيه بحيرات صناعية وكلوب هاوس ومركز مجتمعي على 5 فدان. الوحدات متنوعة: شقق من حوالي 153 متر، ودوبلكسات من 240 لـ 449 متر، وتاون هاوس من 269 لـ 320 متر، وتوين هاوس من 269 لـ 394 متر، وفيلات مستقلة لحد 584 متر. نظام السداد المعلن من المطور بيبدأ بمقدم 5% على 5 سنين.",
+"about_en": "Etapa is a compound by City Edge Developments, the company owned by the New Urban Communities Authority and the Housing and Development Bank, in the heart of Sheikh Zayed next to Allegria, El Rabwa and Karma 4, close to the 26th of July Corridor and the Cairo-Alexandria Desert Road. It spans 77 feddans on a plateau about 22 metres high, with around 84% of the land given to greenery and open space, plus artificial lakes, a clubhouse and a 5-feddan community centre. Units range from apartments of about 153 m² and duplexes of 240 to 449 m² to townhouses of 269 to 320 m², twin houses of 269 to 394 m² and standalone villas of up to 584 m². The developer's listed payment plan starts at 5% down over 5 years.",
+"highlights": [
+"77 فدان و84% مساحات خضرا",
+"هضبة مرتفعة 22 متر في قلب زايد",
+"مقدم 5% وتقسيط على 5 سنين"
+],
+"highlights_en": [
+"77 feddans, 84% green space",
+"22 m-high plateau in central Zayed",
+"5% down, instalments over 5 years"
+],
+"nearby": [
+"محور 26 يوليو",
+"طريق مصر إسكندرية الصحراوي",
+"الطريق الدائري",
+"أركان بلازا",
+"القرية الذكية",
+"جهينة سكوير"
+],
+"nearby_en": [
+"26th of July Corridor",
+"Cairo-Alexandria Desert Road",
+"Ring Road",
+"Arkan Plaza",
+"Smart Village",
+"Juhayna Square"
+],
+"amenities": [
+"كلوب هاوس",
+"مركز مجتمعي على 5 فدان فيه ملاعب كورة ومنطقة شوي",
+"حمامات سباحة بأحجام مختلفة",
+"بحيرات صناعية",
+"تراك جري ومشي",
+"ملاعب متعددة الاستخدامات",
+"مسجد",
+"مناطق أطفال",
+"جيم وسبا",
+"أمن 24 ساعة وكاميرات مراقبة",
+"إدارة وصيانة وتنسيق حدائق"
+],
+"amenities_en": [
+"Clubhouse",
+"5-feddan community centre with football pitches and barbecue areas",
+"Swimming pools of various sizes",
+"Artificial lakes",
+"Jogging and walking track",
+"Multi-purpose sports courts",
+"Mosque",
+"Kids' areas",
+"Gym and spa",
+"24/7 security and CCTV",
+"Facility management, maintenance and landscaping"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Etapa Compound City Edge Sheikh Zayed",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://nawy.com/compound/243-etapa",
+"date": "2026-12-12"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/2477333-projects-etapa/",
+"date": "2026-12-14"
+},
+{
+"url": "https://www.bayut.eg/en/giza/properties-for-sale-in-sheikh-zayed-etapa/",
+"date": "2026-12-14"
+},
+{
+"url": "https://advice.aqarmap.com.eg/en/etapa-compound-sheikh-zayed-your-doorway-back-to-nature/",
+"date": "2026-12-14"
+}
+]
+},
+{
+"soldOut": false,
+"posted": false,
+"postedAt": null,
+"sample": false,
+"updatedAt": "2026-12-14",
+"id": "westview-residence-new-zayed",
+"name": "ويست فيو ريزيدنس",
+"nameEn": "WestView Residence",
+"brandName": "WestView Residence",
+"developer": "التعمير والإسكان العقارية",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة - على بعد دقايق من محور الضبعة",
+"district_en": "New Zayed - minutes from the Dabaa Axis",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 6.11,
+"ppm": 57000,
+"areaFrom": 130,
+"areaTo": 150,
+"rooms": [
+3
+],
+"baths": [
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 130,
+"areaTo": 150,
+"priceFrom": 6.11
+}
+],
+"floors": "أرضي + 5",
+"floors_en": "Ground + 5",
+"landArea": "77 فدان",
+"landArea_en": "77 feddans",
+"finishing": "متشطب بالكامل",
+"finishing_en": "Fully finished",
+"downPct": 5,
+"years": 8,
+"about": "ويست فيو ريزيدنس كمبوند سكني من التعمير والإسكان العقارية (HDP)، الذراع العقاري لبنك التعمير والإسكان، في زايد الجديدة على بعد حوالي 3 دقايق من محور الضبعة و5 دقايق من طريق مصر إسكندرية الصحراوي. المشروع على حوالي 77 فدان، وحوالي 83% منه مساحات خضرا ومسطحات مايه، وفيه 86 عمارة كل واحدة أرضي + 5 أدوار بـ 4 شقق في الدور. الوحدات شقق متشطبة بالكامل بمساحات 130 و140 و150 متر، وبعض الشقق الأرضي ليها جنينة خاصة. الأسعار بتبدأ من حوالي 6.11 مليون جنيه، وسعر المتر من 57 ألف جنيه على نظام 8 سنين، وأحدث نظام سداد معلن بمقدم 5% وتقسيط على 8 سنين، وفيه كمان نظام لحد 10 سنين بسعر متر أعلى. جوه الكمبوند كلوب هاوس فيه سبا وساونا وجاكوزي، ومدرسة دولية، ومنطقة تجارية، وتراكات للجري والعجل.",
+"about_en": "WestView Residence is a residential compound by Housing & Development Properties (HDP), the real estate arm of the Housing and Development Bank, in New Zayed about 3 minutes from the Dabaa Axis and 5 minutes from the Cairo-Alexandria Desert Road. It spans about 77 feddans with around 83% given to greenery and water features, and comprises 86 buildings of ground plus five floors with four apartments per floor. Units are fully finished apartments of 130, 140 and 150 m², some ground-floor units with private gardens. Prices start from about EGP 6.11 million, from EGP 57,000 per m² on the 8-year plan; the latest published plan is 5% down over 8 years, with a 10-year option at a higher per-metre price. On site are a clubhouse with spa, sauna and jacuzzi, an international school, a commercial area, and jogging and cycling tracks.",
+"highlights": [
+"77 فدان و83% مساحات خضرا ومايه",
+"شقق متشطبة بالكامل من 130 لـ 150 متر",
+"مقدم 5% وتقسيط على 8 سنين"
+],
+"highlights_en": [
+"77 feddans, 83% green and water",
+"Fully finished apartments, 130 to 150 m²",
+"5% down, instalments over 8 years"
+],
+"nearby": [
+"محور الضبعة",
+"طريق مصر إسكندرية الصحراوي",
+"مطار سفنكس الدولي",
+"محور 26 يوليو",
+"مول العرب ومول مصر",
+"أركان بلازا"
+],
+"nearby_en": [
+"Dabaa Axis",
+"Cairo-Alexandria Desert Road",
+"Sphinx International Airport",
+"26th of July Corridor",
+"Mall of Arabia and Mall of Egypt",
+"Arkan Plaza"
+],
+"amenities": [
+"كلوب هاوس فيه سبا وساونا وجاكوزي",
+"حمامات سباحة",
+"مدرسة دولية",
+"منطقة تجارية",
+"تراك جري وعجل",
+"محور أخضر في قلب الكمبوند",
+"مناطق ألعاب أطفال",
+"نافورات ومسطحات مايه",
+"جراجات",
+"بوابتين إلكترونيتين وأمن 24 ساعة"
+],
+"amenities_en": [
+"Clubhouse with spa, sauna and jacuzzi",
+"Swimming pools",
+"International school",
+"Commercial area",
+"Jogging and cycling tracks",
+"Green central spine",
+"Kids' play areas",
+"Fountains and water features",
+"Garages",
+"Two electronic gates and 24/7 security"
+],
+"features": [
+"finished",
+"pool",
+"club",
+"green"
+],
+"mapQuery": "WestView Residence HDP New Zayed",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://egyprop.com/en/property/west-view-residence-new-zayed",
+"date": "2026-02-03"
+},
+{
+"url": "https://www.nawy.com/compound/1375-westview-residence",
+"date": "2026-11-22"
+},
+{
+"url": "https://www.nawy.com/compound/undefined/property/100462-apartment-for-sale-in-westview-residence-with-3-bedrooms-in-new-zayed-by-housing-and-development-properties-hdp",
+"date": "2026-10-29"
+},
+{
+"url": "https://www.bayut.eg/en/property/details-503803037.html",
+"date": "2026-07-18"
+}
+]
+},
+{
+"id": "ozel-sheikh-zayed",
+"name": "أوزيل",
+"nameEn": "Özel",
+"brandName": "Özel",
+"developer": "بولاريس هومز",
+"city": "الشيخ زايد",
+"district": "الحي 15 - شارع النزهة، قدام كمبوند الربوة",
+"district_en": "15th District - Al Nozha Street, opposite Al Rabwa Compound",
+"types": [
+"شقة",
+"توين هاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"areaFrom": 132,
+"areaTo": 265,
+"rooms": [
+2,
+3,
+4
+],
+"baths": [
+2,
+3,
+5
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2 - 3",
+"areaFrom": 132,
+"areaTo": 164
+},
+{
+"type": "توين هاوس",
+"beds": "4",
+"areaFrom": 247,
+"areaTo": 265
+}
+],
+"years": 8,
+"launchDate": "2026-06",
+"about": "أوزيل أول مشروع سكني لبولاريس هومز، الذراع العقاري لبولاريس باركس اللي بتطوّر مناطق صناعية في مصر من 2007. المشروع في الشيخ زايد على شارع النزهة قدام كمبوند الربوة، وفيه جزئين: Özel Residences للشقق وÖzel Villas للفيلات. الكمبوند قليل الكثافة ومساحاته الخضرا كبيرة، والتصميم بواجهات زجاج ولمسات من العمارة التركية الحديثة. الشقق 2 و3 غرف من 132 لـ 164 متر، والتوين هاوس 4 غرف من 247 لـ 265 متر. التقسيط لحد 8 سنين، والشركة مستهدفة تسلّم بعد 36 شهر من الإطلاق في يونيو 2026، يعني في 2029. على بعد دقيقتين من النادي الأهلي و8 دقايق من القرية الذكية.",
+"about_en": "Özel is the first residential project of Polaris Homes, the real estate arm of Polaris Parks, which has developed industrial parks in Egypt since 2007. It sits in Sheikh Zayed on Al Nozha Street opposite Al Rabwa Compound and comes in two parts: Özel Residences for apartments and Özel Villas. The low-density master plan gives a large share to green space, with glass facades and touches of contemporary Turkish architecture. Apartments have two or three bedrooms from 132 to 164 m², and twin houses have four bedrooms from 247 to 265 m². Instalments run up to 8 years, and the company targets handover 36 months after the June 2026 launch, in 2029. It is two minutes from Al Ahly Club and eight minutes from Smart Village.",
+"highlights": [
+"قدام كمبوند الربوة على شارع النزهة",
+"كمبوند قليل الكثافة بتصميم تركي",
+"تقسيط لحد 8 سنين"
+],
+"highlights_en": [
+"Opposite Al Rabwa on Al Nozha Street",
+"Low-density compound with Turkish-inspired design",
+"Instalments up to 8 years"
+],
+"nearby": [
+"النادي الأهلي - الشيخ زايد",
+"هايبر وان",
+"القرية الذكية",
+"مطار سفنكس الدولي"
+],
+"nearby_en": [
+"Al Ahly Club - Sheikh Zayed",
+"Hyper One",
+"Smart Village",
+"Sphinx International Airport"
+],
+"amenities": [
+"مساحات خضرا ولاندسكيب",
+"كمبوند قليل الكثافة",
+"أمن"
+],
+"amenities_en": [
+"Green spaces and landscaping",
+"Low-density layout",
+"Security"
+],
+"features": [
+"green"
+],
+"mapQuery": "Ozel Polaris Homes Al Nozha Street Sheikh Zayed",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://www.polarisparks.com/post/polarishomes-launch",
+"date": "2026-06-21"
+},
+{
+"url": "https://enterpriseam.com/egypt/2026/06/10/turkish-industrial-developer-polaris-expands-into-luxury-residential-real-estate/",
+"date": "2026-06-10"
+},
+{
+"url": "https://www.dailynewsegypt.com/?p=849824",
+"date": "2026-06-14"
+},
+{
+"url": "https://www.propertyfinder.eg/en/broker/polaris-parks-4019",
+"date": "2026-11-17"
+}
+],
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "hills-of-one-new-zayed",
+"name": "هيلز أوف وان",
+"nameEn": "Hills of One",
+"brandName": "Hills of One",
+"developer": "بيبول آند بليسز",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة - جنب مطار سفنكس الدولي",
+"district_en": "New Zayed - next to Sphinx International Airport",
+"types": [
+"شقة",
+"استوديو",
+"بنتهاوس",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 11,
+"areaFrom": 62,
+"areaTo": 342,
+"rooms": [
+1,
+2,
+3,
+4
+],
+"baths": [
+1,
+2,
+4,
+5
+],
+"unitTypes": [
+{
+"type": "استوديو",
+"areaFrom": 62,
+"areaTo": 62
+},
+{
+"type": "شقة",
+"beds": "1 - 3",
+"areaFrom": 84,
+"areaTo": 173
+},
+{
+"type": "بنتهاوس",
+"beds": "3",
+"areaFrom": 236,
+"areaTo": 236,
+"priceFrom": 36
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 173,
+"areaTo": 313,
+"priceFrom": 16
+},
+{
+"type": "فيلا",
+"beds": "3 - 4",
+"areaFrom": 240,
+"areaTo": 342,
+"priceFrom": 20
+}
+],
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"downPct": 5,
+"years": 10,
+"delivery": 2028,
+"about": "هيلز أوف وان مجتمع سكني كبير من بيبول آند بليسز في زايد الجديدة، على مساحة حوالي 168 أكر وعلى بعد 5 دقايق بس من مطار سفنكس الدولي، وحوالي 60 أكر منهم مساحات خضرا وبحيرات وبوليفارد. المشروع فيه تاون هاوس من 200 لـ 313 متر بأسعار تبدأ من حوالي 16 مليون جنيه، وفيلات 3 و4 غرف من 240 لـ 342 متر تبدأ من حوالي 20 مليون. وجوه المشروع فيه The Gray Residences، شقق سيرفيسد بخدمة فندقية بتديرها Campbell Gray، من استوديو 62 متر لحد شقق 3 غرف 173 متر وبنتهاوس 236 متر، وأسعارها بتبدأ من حوالي 11 مليون. السداد بمقدم 5% وتقسيط على 8 أو 10 سنين، والتسليم المستهدف لمرحلة الفيلات آخر 2028 وللـ Gray Residences آخر 2029. وفيه كمان Sphinx Plaza للمكاتب والمطاعم والمحلات، وفندقين بوتيك، ومطعم عايم على البحيرة.",
+"about_en": "Hills of One is a large residential community by People & Places in New Zayed, spanning about 168 acres just 5 minutes from Sphinx International Airport, with around 60 acres given to green space, lakes and a scenic boulevard. It offers townhouses from 200 to 313 m² starting at about EGP 16 million and three- and four-bedroom villas from 240 to 342 m² starting at about EGP 20 million. Inside it sits The Gray Residences, serviced apartments with hotel-style service run by Campbell Gray, from 62 m² studios up to 173 m² three-bedroom apartments and 236 m² penthouses, with prices from about EGP 11 million. Payment is 5% down with instalments over 8 or 10 years; handover is targeted for late 2028 for the villa phase and late 2029 for The Gray Residences. The project also includes Sphinx Plaza with offices, restaurants and shops, two boutique hotels and a lake-floating restaurant.",
+"highlights": [
+"5 دقايق من مطار سفنكس",
+"60 أكر مساحات خضرا وبحيرات",
+"مقدم 5% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"5 minutes from Sphinx Airport",
+"60 acres of green space and lakes",
+"5% down, instalments up to 10 years"
+],
+"nearby": [
+"مطار سفنكس الدولي",
+"طريق مصر إسكندرية الصحراوي",
+"الطريق الدائري",
+"وسط الشيخ زايد",
+"المتحف المصري الكبير"
+],
+"nearby_en": [
+"Sphinx International Airport",
+"Cairo-Alexandria Desert Road",
+"Ring Road",
+"Downtown Sheikh Zayed",
+"Grand Egyptian Museum"
+],
+"amenities": [
+"بحيرات وبوليفارد",
+"حدائق بأفكار مختلفة (مايه، فراشات، استرخاء، قمر)",
+"تراك ترايثلون ومنطقة فيتنس",
+"مسارات مشي وعجل",
+"فود كورت وكافيهات على 2 أكر",
+"Sphinx Plaza للمكاتب والمحلات والمطاعم",
+"فندقين بوتيك ومطعم عايم على البحيرة",
+"كلوب هاوس وملاعب",
+"مركز طبي",
+"بوابات ذكية وأمن 24 ساعة وكاميرات"
+],
+"amenities_en": [
+"Lakes and scenic boulevard",
+"Themed gardens (water, butterfly, relaxation, moon)",
+"Triathlon track and fitness area",
+"Walking and cycling tracks",
+"2-acre food court and cafés",
+"Sphinx Plaza with offices, shops and restaurants",
+"Two boutique hotels and a lake-floating restaurant",
+"Clubhouse and sports courts",
+"Medical center",
+"Smart gates, 24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green",
+"lagoon"
+],
+"mapQuery": "Hills of One People & Places New Zayed",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/25617a51-22b9-49c2-a3be-0bfb3c362242/master_plan/image/Nt6hEecfp2kc3ynyJIg7BScOtf6esLDL-yOlKUbw9Wo=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/25617a51-22b9-49c2-a3be-0bfb3c362242/gallery/image/_S-6gfdL3-BPorhYvKQ83M8hihHSA8pF60OKq13SP3U=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/25617a51-22b9-49c2-a3be-0bfb3c362242/gallery/image/IMVgbPgAeOYFEiHNw-rUCSdv9NsngiNk9smmrG4KmRs=/medium.webp",
+"https://new-projects-media.propertyfinder.com/project/6bb74a29-44ae-41e1-a4cd-e003ea9f19ba/master_plan/image/XnBRU6l2MEffZSPgAVNMB0SDv5qD3jTBT-vvMQNnNZ0=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/6bb74a29-44ae-41e1-a4cd-e003ea9f19ba/gallery/image/Tn-SJs3j64hAoIoCr9b7Vc9RfvmOGqI7wcSp8vyT3lg=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/6bb74a29-44ae-41e1-a4cd-e003ea9f19ba/gallery/image/YoeiDhE7fnHIWlVqbfgi4h0m4jFjenFl9XZYqFPqnrs=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/people-and-places-developments/hills-of-one",
+"date": "2026-11-16"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/people-and-places-developments/the-gray-residences-hills-of-one",
+"date": "2026-11-10"
+},
+{
+"url": "https://www.nawy.com/blog/91470-hills-of-one-prices-catch-the-best-deals",
+"date": "2026-12-14"
+}
+],
+"updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
 }
 ]
