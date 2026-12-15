@@ -20203,7 +20203,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-13",
+"updatedAt": "2026-12-15",
 "id": "grand-lane-new-cairo",
 "name": "جراند لين",
 "nameEn": "Grand Lane",
@@ -20251,8 +20251,8 @@
 ],
 "landArea": "98 فدان",
 "landArea_en": "98 feddans",
-"finishing": "الشقق نص تشطيب، والفيلات كور آند شل",
-"finishing_en": "Apartments semi-finished; villas core and shell",
+"finishing": "الشقق نصف تشطيب والفيلات كور آند شل",
+"finishing_en": "Apartments semi-finished, villas core and shell",
 "downPct": 5,
 "years": 10,
 "delivery": 2030,
@@ -20311,7 +20311,10 @@
 "green"
 ],
 "mapQuery": "Grand Lane HDP Sixth Settlement New Cairo",
-"images": [],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/7748fb9e-194b-4bfc-b45f-aaeb0ad8c5a0/master_plan/image/4b_pgasAZhwNtud-sm0QVG92ajzVveutGTCcdwv_4tc=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/7748fb9e-194b-4bfc-b45f-aaeb0ad8c5a0/gallery/image/dRnjoeTl6Mh_PyQDwua9ez84PeoEICUEC5Bv9MetaYE=/big.webp"
+],
 "videos": [],
 "sources": [
 {
@@ -20333,8 +20336,17 @@
 {
 "url": "https://aqarmap.com.eg/en/listing/6682798-projects-grand-lane",
 "date": "2026-12-13"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/housing-and-development-company-for-real-estate/grand-lane",
+"date": "2026-11-16"
+},
+{
+"url": "https://www.nawy.com/compound/1955-grande-lane",
+"date": "2026-12-15"
 }
-]
+],
+"constructionStart": "2026"
 },
 {
 "soldOut": false,
@@ -20734,7 +20746,21 @@
 "green"
 ],
 "mapQuery": "Lush Valley City Edge New Lotus New Cairo",
-"images": [],
+"images": [
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-27-at-5.18.27-PM.jpeg",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/Lush-Valley-New-Cairo-2.png",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM-03--scaled.png",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam-01-1024x576.jpg",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam-02-scaled.png",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam-04-1024x571.jpg",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam-05--1024x576.png",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM-07--1024x576.png",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM-08-1024x571.png",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM09--1024x576.png",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam10-1024x576.jpg",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM-04_COMPLEMENTARY-1024x576.png",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/gym-1024x565.png"
+],
 "videos": [],
 "sources": [
 {
@@ -20764,12 +20790,17 @@
 {
 "url": "https://www.bayut.eg/en/property/details-503099390.html",
 "date": "2026-01-28"
+},
+{
+"url": "https://cityedgedevelopments.com/project/lush-valley/",
+"date": "2026-12-15"
 }
 ],
-"updatedAt": "2026-12-14",
+"updatedAt": "2026-12-15",
 "posted": false,
 "postedAt": null,
-"sample": false
+"sample": false,
+"constructionStart": "2026"
 },
 {
 "id": "ojo-murano-ain-sokhna",
@@ -21124,7 +21155,7 @@
 "sample": false
 },
 {
-"updatedAt": "2026-12-14",
+"updatedAt": "2026-12-15",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -21247,7 +21278,9 @@
 "green"
 ],
 "mapQuery": "Karmell SODIC New Zayed",
-"images": [],
+"images": [
+"https://cms.sodic.com/uploads/SODIC_New_Zayed_Masterplan_32c9ed5cc4.jpg"
+],
 "videos": [],
 "sources": [
 {
@@ -21273,11 +21306,15 @@
 {
 "url": "https://www.zawya.com/en/press-release/sodics-karmell-wins-hearts-of-customers-amp-sells-out-on-launch-day-yvkkzc9i",
 "date": "2026-12-14"
+},
+{
+"url": "https://www.sodic.com/our-developments/sodic-new-zayed",
+"date": "2026-10-27"
 }
 ]
 },
 {
-"updatedAt": "2026-12-14",
+"updatedAt": "2026-12-15",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -21344,8 +21381,8 @@
 "landArea_en": "About 316 feddans",
 "downPct": 5,
 "years": 10,
-"about": "سولانا مشروع أورا للتطوير بتاعة نجيب ساويرس في زايد الجديدة على حوالي 316 فدان، ومعمول على فكرة الجناين متعددة المستويات ومسطحات المايه، مع خصوصية عالية ومساحات خضرا واسعة. فيه شقق ولوفتات من حوالي 88 لـ 164 متر، وتاون هاوس حوالي 172 متر، وفيلات مستقلة من حوالي 195 لـ 383 متر، ومن مراحله The Solos. أسعار المطور بتبدأ من حوالي 9.8 مليون جنيه، والسداد بمقدم 5% على 10 سنين، وفيه أنظمة من غير مقدم. أبرز ما فيه نادي كورة على حوالي 130 ألف متر، وكلوب هاوس وسبا ومدرسة دولية ودار رعاية مسنين.",
-"about_en": "Solana is ORA Developers' project in New Zayed on about 316 feddans, built around multi-level gardens and water features with a strong sense of privacy and wide green spaces. It offers apartments and lofts from about 88 to 164 m², townhouses of about 172 m², and standalone villas from about 195 to 383 m², with phases including The Solos. Developer prices start from about EGP 9.8 million, with 5% down over 10 years and zero-down options. Highlights include a football club on about 130,000 m², a clubhouse, spa, international school and an elderly care home.",
+"about": "سولانا مشروع أورا للتطوير بتاعة نجيب ساويرس في زايد الجديدة على حوالي 316 فدان، ومعمول على فكرة الجناين متعددة المستويات ومسطحات المايه، مع خصوصية عالية ومساحات خضرا واسعة. فيه شقق ولوفتات من حوالي 88 لـ 164 متر، وتاون هاوس حوالي 172 متر، وفيلات مستقلة من حوالي 195 لـ 383 متر، ومن مراحله The Solos. أسعار المطور بتبدأ من حوالي 9.8 مليون جنيه، والسداد بمقدم 5% على 10 سنين، وفيه أنظمة من غير مقدم، والتسليم المتوقع في يونيو 2031. أبرز ما فيه نادي كورة على حوالي 130 ألف متر، وكلوب هاوس وسبا ومدرسة دولية ودار رعاية مسنين.",
+"about_en": "Solana is ORA Developers' project in New Zayed on about 316 feddans, built around multi-level gardens and water features with a strong sense of privacy and wide green spaces. It offers apartments and lofts from about 88 to 164 m², townhouses of about 172 m², and standalone villas from about 195 to 383 m², with phases including The Solos. Developer prices start from about EGP 9.8 million, with 5% down over 10 years and zero-down options, and handover expected in June 2031. Highlights include a football club on about 130,000 m², a clubhouse, spa, international school and an elderly care home.",
 "highlights": [
 "حوالي 316 فدان بجناين متعددة المستويات",
 "نادي كورة على 130 ألف متر",
@@ -21405,7 +21442,10 @@
 "green"
 ],
 "mapQuery": "Solana ORA New Zayed",
-"images": [],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/101c2f10-3bee-4921-a90f-f85b7276c733/master_plan/image/ysNXf96p-8iV6G73qNLDAVxt4ICBOJn7YFBAjI9cOik=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/101c2f10-3bee-4921-a90f-f85b7276c733/gallery/image/N76xZK42z5rsI-i4hlGLEMrYA_Uqyc3E4F1sALJElMM=/big.webp"
+],
 "videos": [],
 "sources": [
 {
@@ -21426,9 +21466,14 @@
 },
 {
 "url": "https://www.propertyfinder.eg/en/new-projects/ora-developers/solana",
-"date": "2026-12-14"
+"date": "2026-11-11"
+},
+{
+"url": "https://www.nawy.com/compound/877-solana",
+"date": "2026-12-15"
 }
-]
+],
+"delivery": 2031
 },
 {
 "updatedAt": "2026-12-14",
@@ -21735,7 +21780,7 @@
 ]
 },
 {
-"updatedAt": "2026-12-14",
+"updatedAt": "2026-12-15",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -21758,33 +21803,30 @@
 "استثمار"
 ],
 "tag": "residential",
-"priceFrom": 9.67,
+"priceFrom": 11,
 "areaFrom": 220,
 "areaTo": 312,
 "unitTypes": [
 {
 "type": "تاون هاوس",
 "areaFrom": 220,
-"areaTo": 259,
-"priceFrom": 9.67
+"areaTo": 259
 },
 {
 "type": "توين هاوس",
 "areaFrom": 266,
-"areaTo": 266,
-"priceFrom": 13.88
+"areaTo": 266
 },
 {
 "type": "فيلا",
 "areaFrom": 268,
-"areaTo": 312,
-"priceFrom": 14.95
+"areaTo": 312
 }
 ],
 "downPct": 5,
 "years": 8,
-"about": "ذا ايت كمبوند فيلات بس من الجابري للتطوير في زايد الجديدة، على بعد دقايق من وصلة دهشور والدائري الأوسطي وقريب من مول العرب ومطار سفنكس. فكرته إن حوالي 85% من الأرض رايحة لمساحات خضرا ومسطحات مايه وخدمات، والمباني 15% بس. فيه تاون هاوس من 220 لـ 259 متر، وتوين هاوس 266 متر، وفيلات مستقلة من 268 لـ 312 متر، وقايمة الأسعار المنشورة على Nawy في 2024 كانت بتبدأ من حوالي 9.7 مليون للتاون هاوس و13.9 مليون للتوين و15 مليون للفيلا المستقلة. أنظمة السداد بتبدأ بمقدم 5% على 8 سنين، وفيه 10% على 9 أو 10 سنين.",
-"about_en": "The 8 is a villas-only compound by El Gabry Developments in New Zayed, minutes from the Dahshur Link and the Middle Ring Road and close to Mall of Arabia and Sphinx Airport. About 85% of the land is given to green space, water features and services, with only 15% built up. It offers townhouses from 220 to 259 m², 266 m² twin houses and standalone villas from 268 to 312 m²; the price list published on Nawy in 2024 started at about EGP 9.7 million for townhouses, 13.9 million for twin houses and 15 million for standalone villas. Payment plans start at 5% down over 8 years, with 10% down over 9 or 10 years also available.",
+"about": "ذا ايت كمبوند فيلات بس من الجابري للتطوير في زايد الجديدة، على بعد دقايق من وصلة دهشور والدائري الأوسطي وقريب من مول العرب ومطار سفنكس. فكرته إن حوالي 85% من الأرض رايحة لمساحات خضرا ومسطحات مايه وخدمات، والمباني 15% بس. فيه تاون هاوس من 220 لـ 259 متر، وتوين هاوس 266 متر، وفيلات مستقلة من 268 لـ 312 متر، والأسعار دلوقتي بتبدأ من حوالي 11 مليون جنيه. التنفيذ بدأ في أغسطس 2025 والتسليم المستهدف آخر 2029. أنظمة السداد بتبدأ بمقدم 5% على 8 سنين، وفيه 10% على 9 أو 10 سنين.",
+"about_en": "The 8 is a villas-only compound by El Gabry Developments in New Zayed, minutes from the Dahshur Link and the Middle Ring Road and close to Mall of Arabia and Sphinx Airport. About 85% of the land is given to green space, water features and services, with only 15% built up. It offers townhouses from 220 to 259 m², 266 m² twin houses and standalone villas from 268 to 312 m², with prices now starting from about EGP 11 million. Construction started in August 2025 and handover is targeted for late 2029. Payment plans start at 5% down over 8 years, with 10% down over 9 or 10 years also available.",
 "highlights": [
 "كمبوند فيلات بس",
 "85% مساحات خضرا ومايه",
@@ -21837,7 +21879,10 @@
 "green"
 ],
 "mapQuery": "The 8 El Gabry New Zayed",
-"images": [],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/57e47d42-458e-4ccf-adba-4cf765f107e6/master_plan/image/tQJq_4WgNCXAjS4O_jFpiV4umUk4rf4QIZB9rFphlgA=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/57e47d42-458e-4ccf-adba-4cf765f107e6/gallery/image/knNCmJBm2pPMMLfl65qCFNnu7cP4VVNp4ZeuDPjrFKY=/big.webp"
+],
 "videos": [],
 "sources": [
 {
@@ -21847,8 +21892,14 @@
 {
 "url": "https://www.nawy.com/compound/792-the-8",
 "date": "2026-12-14"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/elgabry-developments/the-8",
+"date": "2026-10-11"
 }
-]
+],
+"delivery": 2029,
+"constructionStart": "2025"
 },
 {
 "updatedAt": "2026-12-14",
@@ -22700,7 +22751,7 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"updatedAt": "2026-12-14",
+"updatedAt": "2026-12-15",
 "id": "westview-residence-new-zayed",
 "name": "ويست فيو ريزيدنس",
 "nameEn": "WestView Residence",
@@ -22717,7 +22768,7 @@
 "استثمار"
 ],
 "tag": "residential",
-"priceFrom": 6.11,
+"priceFrom": 6.8,
 "ppm": 57000,
 "areaFrom": 130,
 "areaTo": 150,
@@ -22733,7 +22784,7 @@
 "beds": "3",
 "areaFrom": 130,
 "areaTo": 150,
-"priceFrom": 6.11
+"priceFrom": 6.8
 }
 ],
 "floors": "أرضي + 5",
@@ -22744,8 +22795,8 @@
 "finishing_en": "Fully finished",
 "downPct": 5,
 "years": 8,
-"about": "ويست فيو ريزيدنس كمبوند سكني من التعمير والإسكان العقارية (HDP)، الذراع العقاري لبنك التعمير والإسكان، في زايد الجديدة على بعد حوالي 3 دقايق من محور الضبعة و5 دقايق من طريق مصر إسكندرية الصحراوي. المشروع على حوالي 77 فدان، وحوالي 83% منه مساحات خضرا ومسطحات مايه، وفيه 86 عمارة كل واحدة أرضي + 5 أدوار بـ 4 شقق في الدور. الوحدات شقق متشطبة بالكامل بمساحات 130 و140 و150 متر، وبعض الشقق الأرضي ليها جنينة خاصة. الأسعار بتبدأ من حوالي 6.11 مليون جنيه، وسعر المتر من 57 ألف جنيه على نظام 8 سنين، وأحدث نظام سداد معلن بمقدم 5% وتقسيط على 8 سنين، وفيه كمان نظام لحد 10 سنين بسعر متر أعلى. جوه الكمبوند كلوب هاوس فيه سبا وساونا وجاكوزي، ومدرسة دولية، ومنطقة تجارية، وتراكات للجري والعجل.",
-"about_en": "WestView Residence is a residential compound by Housing & Development Properties (HDP), the real estate arm of the Housing and Development Bank, in New Zayed about 3 minutes from the Dabaa Axis and 5 minutes from the Cairo-Alexandria Desert Road. It spans about 77 feddans with around 83% given to greenery and water features, and comprises 86 buildings of ground plus five floors with four apartments per floor. Units are fully finished apartments of 130, 140 and 150 m², some ground-floor units with private gardens. Prices start from about EGP 6.11 million, from EGP 57,000 per m² on the 8-year plan; the latest published plan is 5% down over 8 years, with a 10-year option at a higher per-metre price. On site are a clubhouse with spa, sauna and jacuzzi, an international school, a commercial area, and jogging and cycling tracks.",
+"about": "ويست فيو ريزيدنس كمبوند سكني من التعمير والإسكان العقارية (HDP)، الذراع العقاري لبنك التعمير والإسكان، في زايد الجديدة على بعد حوالي 3 دقايق من محور الضبعة و5 دقايق من طريق مصر إسكندرية الصحراوي. المشروع على حوالي 77 فدان، وحوالي 83% منه مساحات خضرا ومسطحات مايه، وفيه 86 عمارة كل واحدة أرضي + 5 أدوار بـ 4 شقق في الدور. الوحدات شقق متشطبة بالكامل بمساحات 130 و140 و150 متر، وبعض الشقق الأرضي ليها جنينة خاصة. الأسعار بتبدأ من حوالي 6.8 مليون جنيه، وأحدث نظام سداد معلن بمقدم 5% وتقسيط على 8 سنين، وفيه كمان نظام لحد 10 سنين بسعر متر أعلى، والتسليم المستهدف في يونيو 2028. جوه الكمبوند كلوب هاوس فيه سبا وساونا وجاكوزي، ومدرسة دولية، ومنطقة تجارية، وتراكات للجري والعجل.",
+"about_en": "WestView Residence is a residential compound by Housing & Development Properties (HDP), the real estate arm of the Housing and Development Bank, in New Zayed about 3 minutes from the Dabaa Axis and 5 minutes from the Cairo-Alexandria Desert Road. It spans about 77 feddans with around 83% given to greenery and water features, and comprises 86 buildings of ground plus five floors with four apartments per floor. Units are fully finished apartments of 130, 140 and 150 m², some ground-floor units with private gardens. Prices start from about EGP 6.8 million; the latest published plan is 5% down over 8 years, with a 10-year option at a higher per-metre price, and handover is targeted for June 2028. On site are a clubhouse with spa, sauna and jacuzzi, an international school, a commercial area, and jogging and cycling tracks.",
 "highlights": [
 "77 فدان و83% مساحات خضرا ومايه",
 "شقق متشطبة بالكامل من 130 لـ 150 متر",
@@ -22803,7 +22854,10 @@
 "green"
 ],
 "mapQuery": "WestView Residence HDP New Zayed",
-"images": [],
+"images": [
+"https://new-projects-media.propertyfinder.com/project/4bbc04c9-3b7e-476b-bb0e-7099db7cbefe/master_plan/image/vPxrm5NlrXcZh0u84-Iy7G-LPCxIOe-0wXTCWOmdHXY=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/4bbc04c9-3b7e-476b-bb0e-7099db7cbefe/gallery/image/Q8GN_AdQr8fPCW-pYfJzJwCiCivB7wdPgnjqb8tUBD8=/big.webp"
+],
 "videos": [],
 "sources": [
 {
@@ -22821,8 +22875,14 @@
 {
 "url": "https://www.bayut.eg/en/property/details-503803037.html",
 "date": "2026-07-18"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/housing-and-development-company-for-real-estate/westview-residence",
+"date": "2026-11-12"
 }
-]
+],
+"delivery": 2028,
+"constructionStart": "2025"
 },
 {
 "id": "ozel-sheikh-zayed",
@@ -23090,6 +23150,2727 @@
 }
 ],
 "updatedAt": "2026-12-14",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "grova-easthills-new-cairo",
+"name": "جروفا إيست هيلز",
+"nameEn": "Grova EastHills",
+"brandName": "Grova EastHills",
+"developer": "جروفا للتطوير العقاري",
+"city": "القاهرة الجديدة",
+"district": "القاهرة الجديدة - محور الجامعة الأمريكية (AUC Avenue)",
+"district_en": "New Cairo - AUC Avenue",
+"types": [
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 30,
+"areaFrom": 263,
+"areaTo": 465,
+"rooms": [
+3,
+4,
+5
+],
+"baths": [
+4,
+6
+],
+"unitTypes": [
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 263,
+"areaTo": 263,
+"priceFrom": 30
+},
+{
+"type": "توين هاوس",
+"beds": "3",
+"areaFrom": 278,
+"areaTo": 278,
+"priceFrom": 30
+},
+{
+"type": "فيلا",
+"beds": "3",
+"areaFrom": 332,
+"areaTo": 332,
+"priceFrom": 50
+},
+{
+"type": "فيلا",
+"beds": "4",
+"areaFrom": 397,
+"areaTo": 397,
+"priceFrom": 62
+},
+{
+"type": "فيلا",
+"beds": "5",
+"areaFrom": 465,
+"areaTo": 465,
+"priceFrom": 85
+}
+],
+"priceTo": 85,
+"downPct": 5,
+"years": 9,
+"delivery": 2029,
+"constructionStart": "2026",
+"launchDate": "2026-06",
+"landArea": "300 فدان",
+"landArea_en": "300 feddans",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "جروفا إيست هيلز أول مشروع لجروفا، البراند العقاري الجديد من حسن علام القابضة، على حوالي 300 فدان من الأرض المرتفعة الطبيعية على محور الجامعة الأمريكية في القاهرة الجديدة. المشروع فيلات بس متقسمة على 7 أحياء، و45% من الأرض مساحات مفتوحة ولاندسكيب، والماستر بلان من 10 Design العالمية. فيه تاون هاوس 263 متر وتوين هاوس 278 متر بأسعار تبدأ من حوالي 30 مليون جنيه، وفيلات مستقلة 332 متر من 50 مليون و397 متر من 62 مليون و465 متر من 85 مليون. السداد بمقدم 5% وتقسيط على 9 سنين، والتنفيذ بدأ في يونيو 2026 مع حسن علام للإنشاءات والتسليم مستهدف آخر 2029.",
+"about_en": "Grova EastHills is the first community by Grova, the new real estate brand of Hassan Allam Holding, set on about 300 feddans of naturally elevated land on AUC Avenue in New Cairo. It is a villas-only project of seven neighborhoods with 45% open and landscaped space and a master plan by international firm 10 Design. It offers 263 m² townhouses and 278 m² twin houses from about EGP 30 million, plus standalone villas of 332 m² from 50 million, 397 m² from 62 million and 465 m² from 85 million. Payment is 5% down over 9 years; construction started in June 2026 with Hassan Allam Construction, and handover is targeted for late 2029.",
+"highlights": [
+"300 فدان على أرض مرتفعة وفيلات بس",
+"45% مساحات مفتوحة ولاندسكيب",
+"مقدم يبدأ من 5% وتقسيط لحد 9 سنين"
+],
+"highlights_en": [
+"300 feddans of elevated land, villas only",
+"45% open and landscaped space",
+"From 5% down, instalments up to 9 years"
+],
+"nearby": [
+"الجامعة الأمريكية",
+"طريق العين السخنة",
+"كايرو فيستيفال سيتي",
+"العاصمة الإدارية",
+"مطار القاهرة الدولي"
+],
+"nearby_en": [
+"American University in Cairo",
+"Ain Sokhna Road",
+"Cairo Festival City",
+"New Administrative Capital",
+"Cairo International Airport"
+],
+"amenities": [
+"كلوب هاوس",
+"مجمع رياضي Grova Sports Complex",
+"سبا ونادي صحي",
+"جيم",
+"منطقة تجارية The Village",
+"مساحات عمل مشتركة",
+"تراكات جري وعجل",
+"مناطق أطفال",
+"مساحات خضرا ولاندسكيب",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Clubhouse",
+"Grova Sports Complex",
+"Spa and health club",
+"Gym",
+"The Village retail center",
+"Co-working spaces",
+"Jogging and cycling tracks",
+"Kids' areas",
+"Green spaces and landscaping",
+"24/7 security and CCTV"
+],
+"features": [
+"club",
+"green"
+],
+"mapQuery": "Grova EastHills AUC Avenue New Cairo",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/29a22652-31ab-4286-92a6-f38cc1a83543/master_plan/image/uSl0xn2s75YluEPqBiBoCByjIlpMAd1qhk3eRXJK6pM=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/29a22652-31ab-4286-92a6-f38cc1a83543/gallery/image/fdwPcVuntHJlLZplNA-vFCekgVSTjkRDkuTG6oPmtFU=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/29a22652-31ab-4286-92a6-f38cc1a83543/gallery/image/jPAl-fAQpqzRcdg3WCijzbemeDGYHyPfBTndTg3N2vI=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/hassan-allam-holding/grova-east-hills",
+"date": "2026-11-05"
+},
+{
+"url": "https://www.tradingview.com/news/reuters.com,2026-06-11:newsml_Zaw1TXbpL:0-zawya-grova-developments-by-hassan-allam-holding-launches-grova-easthills/",
+"date": "2026-06-11"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "the-pylon-new-capital",
+"name": "ذا بايلون",
+"nameEn": "The Pylon",
+"brandName": "THE PYLON",
+"developer": "دبي مصر للتطوير العقاري",
+"city": "العاصمة الإدارية",
+"district": "العاصمة الإدارية - منطقة الأبراج السياحية MU3 على النهر الأخضر",
+"district_en": "New Capital - MU3 Tourist Towers district on the Green River",
+"types": [
+"إداري",
+"تجاري",
+"فندقي"
+],
+"purposes": [
+"استثمار"
+],
+"tag": "commercial",
+"priceFrom": 4.18,
+"ppm": 104500,
+"areaFrom": 40,
+"areaTo": 80,
+"unitTypes": [
+{
+"type": "إداري",
+"areaFrom": 40,
+"areaTo": 80,
+"priceFrom": 4.18
+},
+{
+"type": "تجاري"
+},
+{
+"type": "فندقي"
+}
+],
+"downPct": 10,
+"years": 10,
+"launchDate": "2026-12",
+"landArea": "حوالي 37 ألف م²",
+"landArea_en": "About 37,000 m²",
+"floors": "أرضي + 30",
+"floors_en": "Ground + 30",
+"about": "ذا بايلون مشروع متعدد الاستخدامات من دبي مصر في منطقة الأبراج السياحية بالعاصمة الإدارية، بواجهة حوالي 203 متر على النهر الأخضر ومحور محمد بن زايد. المشروع برجين بارتفاع حوالي 131 متر، كل برج أرضي + 30 دور، بيربطهم مبنى على شكل كوبري، على أرض حوالي 37 ألف متر وبتصميم محمد طلعت معماريون. الطرح الأول مكاتب إدارية من 40 لـ 80 متر، وسعر المتر بيبدأ من 110 آلاف جنيه، وبيوصل لـ 104.5 ألف بعد خصم الطرح 5%، يعني المكتب بيبدأ من حوالي 4.18 مليون جنيه. السداد بمقدم 10% وتقسيط على 10 سنين، وفيه نظام تاني لحد 12 سنة. ومعاه محلات ومطاعم ومكونات فندقية، وفوق البرجين حمام سباحة إنفينيتي ومنصة مشاهدة Capital Eye.",
+"about_en": "The Pylon is a mixed-use project by Dubai Misr in the Tourist Towers district of the New Capital, with a frontage of about 203 m on the Green River and Mohamed Bin Zayed Axis. It comprises two towers about 131 m high, each of ground plus 30 floors and linked by a bridge building, on about 37,000 m² of land, designed by Mohamed Talaat Architects. The first release is offices from 40 to 80 m², priced from EGP 110,000 per m², or EGP 104,500 after the 5% release discount, so an office starts from about EGP 4.18 million. Payment is 10% down over 10 years, with another plan of up to 12 years. The project also includes shops, restaurants and hotel components, topped by an infinity pool and the Capital Eye observation deck.",
+"highlights": [
+"واجهة 203 متر على النهر الأخضر",
+"مكاتب تبدأ من 40 متر",
+"مقدم يبدأ من 10% وتقسيط لحد 12 سنة"
+],
+"highlights_en": [
+"203 m frontage on the Green River",
+"Offices from 40 m²",
+"From 10% down, instalments up to 12 years"
+],
+"nearby": [
+"داون تاون العاصمة",
+"مسجد مصر",
+"البرج الأيقوني",
+"حي المال والأعمال",
+"فندق الماسة",
+"محور محمد بن زايد"
+],
+"nearby_en": [
+"Downtown New Capital",
+"Misr Mosque",
+"Iconic Tower",
+"Central Business District",
+"Al Masa Hotel",
+"Mohamed Bin Zayed Axis"
+],
+"amenities": [
+"منصة مشاهدة Capital Eye",
+"حمام سباحة إنفينيتي",
+"سكاي جاردن وروف جاردن",
+"جيم وسبا",
+"بيزنس لاونج",
+"مطاعم وكافيهات",
+"خدمات فندقية",
+"جراجات",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Capital Eye observation deck",
+"Infinity pool",
+"Sky garden and rooftop garden",
+"Gym and spa",
+"Business lounge",
+"Restaurants and cafés",
+"Hotel services",
+"Parking garages",
+"24/7 security and CCTV"
+],
+"features": [
+"pool"
+],
+"mapQuery": "MU3 Tourist Towers Green River New Administrative Capital",
+"images": [],
+"videos": [],
+"sources": [
+{
+"url": "https://almotawwer.com/developers-and-builders/337104",
+"date": "2026-12-09"
+},
+{
+"url": "https://tailorinvestments.net/projects/the-pylon",
+"date": "2026-12-08"
+},
+{
+"url": "https://realestate-capsule.com/en/new-capital/the-pylon-tower/",
+"date": "2026-12-10"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "village-de-la-capitale-new-capital",
+"name": "فيلاج دي لا كابيتال",
+"nameEn": "Village de la Capitale",
+"brandName": "Village de la Capitale",
+"developer": "بالم هيلز",
+"city": "العاصمة الإدارية",
+"district": "العاصمة الإدارية - الحي السكني R4",
+"district_en": "New Capital - R4 residential district",
+"types": [
+"شقة",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 5.5,
+"areaFrom": 59,
+"areaTo": 278,
+"rooms": [
+1,
+2,
+3,
+4,
+5
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1",
+"areaFrom": 59,
+"areaTo": 66,
+"priceFrom": 5.5
+},
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 95,
+"areaTo": 95,
+"priceFrom": 8
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 140,
+"areaTo": 144,
+"priceFrom": 13
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 185,
+"areaTo": 185,
+"priceFrom": 19
+},
+{
+"type": "فيلا",
+"beds": "3",
+"areaFrom": 170,
+"areaTo": 185,
+"priceFrom": 27
+},
+{
+"type": "فيلا",
+"beds": "4",
+"areaFrom": 250,
+"areaTo": 250,
+"priceFrom": 30
+},
+{
+"type": "فيلا",
+"beds": "5",
+"areaFrom": 278,
+"areaTo": 278,
+"priceFrom": 37
+}
+],
+"priceTo": 37,
+"downPct": 2,
+"years": 12,
+"delivery": 2031,
+"constructionStart": "2026",
+"landArea": "حوالي 290 فدان",
+"landArea_en": "About 290 feddans",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "فيلاج دي لا كابيتال مشروع بالم هيلز في العاصمة الإدارية، في حي R4 على حوالي 290 فدان، واتطرح في أوائل 2026. فيه شقق من غرفة لتلات غرف من 59 لـ 144 متر بأسعار تبدأ من حوالي 5.5 مليون جنيه، وتاون هاوس 185 متر من 19 مليون، وفيلات من 170 لـ 278 متر من 27 مليون. أهم حاجة فيه المقدم: بيبدأ من 2% بس، والتقسيط على 10 أو 12 سنة، والتسليم مستهدف آخر 2031. جوه الكمبوند كلوب هاوس، وويلنس ريزورت بسبا وساونا وجاكوزي، وملاعب بادل وتنس وكورة، ومنطقة تجارية، وهو على بعد حوالي 5 دقايق من النهر الأخضر والحي الحكومي.",
+"about_en": "Village de la Capitale is Palm Hills' community in the New Capital, set on about 290 feddans in the R4 district and released in early 2026. It offers one- to three-bedroom apartments from 59 to 144 m² starting at about EGP 5.5 million, 185 m² townhouses from 19 million, and villas from 170 to 278 m² from 27 million. Its standout is the down payment, from just 2% with instalments over 10 or 12 years, and handover targeted for late 2031. Inside are a clubhouse, a wellness resort with spa, sauna and jacuzzi, padel, tennis and football courts and a commercial area, about 5 minutes from the Green River and Government District.",
+"highlights": [
+"290 فدان في R4 من بالم هيلز",
+"مقدم يبدأ من 2% وتقسيط لحد 12 سنة",
+"شقق تبدأ من 59 متر"
+],
+"highlights_en": [
+"290 feddans in R4 by Palm Hills",
+"From 2% down, instalments up to 12 years",
+"Apartments from 59 m²"
+],
+"nearby": [
+"النهر الأخضر",
+"الحي الحكومي",
+"فندق الماسة",
+"محطة المونوريل",
+"البرج الأيقوني",
+"مطار القاهرة الدولي"
+],
+"nearby_en": [
+"Green River",
+"Government District",
+"Al Masa Hotel",
+"Monorail station",
+"Iconic Tower",
+"Cairo International Airport"
+],
+"amenities": [
+"كلوب هاوس",
+"ويلنس ريزورت بسبا وساونا وجاكوزي",
+"ملاعب كورة وبادل وتنس",
+"حضانة ومنطقة أطفال",
+"منطقة تجارية بمطاعم وكافيهات",
+"تراكات جري وعجل",
+"مساحات خضرا ولاندسكيب"
+],
+"amenities_en": [
+"Clubhouse",
+"Wellness resort with spa, sauna and jacuzzi",
+"Football, padel and tennis courts",
+"Daycare and kids' area",
+"Retail area with restaurants and cafés",
+"Jogging and cycling tracks",
+"Green spaces and landscaping"
+],
+"features": [
+"club",
+"green"
+],
+"mapQuery": "Village de la Capitale R4 New Capital",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/4eac1a7c-8d31-4a62-b35c-55cca7f9ac56/master_plan/image/Dtq17wN8A3e9TnLpwRtyO-nRwhWAiQ4YsyqZbR4GxLs=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/4eac1a7c-8d31-4a62-b35c-55cca7f9ac56/gallery/image/-bvHmuOJiBiEN6jgLaV0i0HyT7kvnwywzrOMpUhsPnI=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/4eac1a7c-8d31-4a62-b35c-55cca7f9ac56/gallery/image/4WaeXSmJAiXPfQ0YcIfKtWfKLPS0yw-2ejYc1Db-Nqk=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/palm-hills/village-de-la-capitale",
+"date": "2026-11-03"
+},
+{
+"url": "https://realestate-capsule.com/en/new-capital/village-de-la-capitale/",
+"date": "2026-12-07"
+},
+{
+"url": "https://tailorinvestments.net/launches",
+"date": "2026-10-09"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "park-sight-new-capital",
+"name": "بارك سايت",
+"nameEn": "Park Sight",
+"brandName": "Park Sight",
+"developer": "إل كازار للتطوير",
+"city": "العاصمة الإدارية",
+"district": "العاصمة الإدارية - الحي السكني R4 على محور محمد بن زايد",
+"district_en": "New Capital - R4 district on Mohamed Bin Zayed Axis",
+"types": [
+"شقة",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 4.2,
+"areaFrom": 102,
+"areaTo": 146,
+"rooms": [
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 102,
+"areaTo": 124,
+"priceFrom": 4.2
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 137,
+"areaTo": 146,
+"priceFrom": 5.3
+},
+{
+"type": "تاون هاوس"
+},
+{
+"type": "فيلا"
+}
+],
+"downPct": 2.5,
+"years": 10,
+"delivery": 2030,
+"constructionStart": "2026",
+"launchDate": "2026-06",
+"landArea": "حوالي 140 أكر",
+"landArea_en": "About 140 acres",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "بارك سايت كمبوند من إل كازار في حي R4 بالعاصمة الإدارية على محور محمد بن زايد مباشرة، على حوالي 140 أكر والمباني فيه 13% بس، وفي قلبه سنترال بارك على حوالي 40 أكر. المطروح شقق غرفتين من 102 لـ 124 متر بأسعار تبدأ من حوالي 4.2 مليون جنيه، وتلات غرف من 137 لـ 146 متر من 5.3 مليون، وكمان فيه تاون هاوس وفيلات. المقدم بيبدأ من 2.5% والتقسيط لحد 10 سنين، وفيه خصومات على الأنظمة الأقصر (6 و8 سنين)، والتسليم مستهدف آخر 2030. قريب من الحي الحكومي وحي المال والأعمال ومحطات المونوريل.",
+"about_en": "Park Sight is an IL Cazar compound directly on the Mohamed Bin Zayed Axis in the New Capital's R4 district, spanning about 140 acres with only 13% built up and a central park of about 40 acres at its heart. It offers two-bedroom apartments from 102 to 124 m² starting at about EGP 4.2 million and three-bedroom apartments from 137 to 146 m² from 5.3 million, alongside townhouses and villas. Down payment starts from 2.5% with instalments up to 10 years, with discounts on the shorter 6- and 8-year plans, and handover targeted for late 2030. It is close to the Government District, the CBD and monorail stations.",
+"highlights": [
+"سنترال بارك حوالي 40 أكر",
+"المباني 13% بس من الأرض",
+"مقدم يبدأ من 2.5% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"Central park of about 40 acres",
+"Only 13% built up",
+"From 2.5% down, instalments up to 10 years"
+],
+"nearby": [
+"محور محمد بن زايد",
+"الحي الحكومي",
+"حي المال والأعمال",
+"النهر الأخضر",
+"مسجد الفتاح العليم",
+"كاتدرائية ميلاد المسيح",
+"محطة المونوريل"
+],
+"nearby_en": [
+"Mohamed Bin Zayed Axis",
+"Government District",
+"Central Business District",
+"Green River",
+"Al-Fattah Al-Aleem Mosque",
+"Cathedral of the Nativity of Christ",
+"Monorail station"
+],
+"amenities": [
+"كلوب هاوس",
+"جيم",
+"ملاعب رياضية",
+"تراكات جري وعجل",
+"مناطق أطفال",
+"منطقة تجارية بمطاعم وكافيهات",
+"جراج تحت الأرض",
+"مساحات خضرا ولاندسكيب",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Clubhouse",
+"Gym",
+"Sports courts",
+"Jogging and cycling tracks",
+"Kids' areas",
+"Retail area with restaurants and cafés",
+"Underground garage",
+"Green spaces and landscaping",
+"24/7 security and CCTV"
+],
+"features": [
+"club",
+"green"
+],
+"mapQuery": "Park Sight IL Cazar R4 New Capital",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/b9629dca-6ab9-4c20-afe7-07d2b0020488/master_plan/image/WZIPOtziSbKtXr3wel0tOMJrgzNZRZ8aylTCGBvFnWQ=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/b9629dca-6ab9-4c20-afe7-07d2b0020488/gallery/image/ZxDFdpv0f_BmO3ateOOfoW3MjQlB4q2-cD_qSFMyv8E=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/b9629dca-6ab9-4c20-afe7-07d2b0020488/gallery/image/hUIQgqxwfx9a7gsko0cJNgJtx5VZOYPw_NimWIz7BQE=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.nawy.com/compound/2341-park-sight",
+"date": "2026-12-15"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/il-cazar-developments/park-sight",
+"date": "2026-11-11"
+},
+{
+"url": "https://tailorinvestments.net/launches",
+"date": "2026-10-09"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "mar-bay-ras-el-hekma",
+"name": "مار باي",
+"nameEn": "Mar Bay",
+"brandName": "Mar Bay",
+"developer": "المراسم",
+"city": "الساحل الشمالي",
+"district": "الساحل الشمالي - رأس الحكمة، الكيلو 191",
+"district_en": "North Coast - Ras El Hekma, km 191",
+"types": [
+"شقة",
+"بنتهاوس",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"مصيف",
+"استثمار"
+],
+"tag": "coastal",
+"priceFrom": 14,
+"areaFrom": 98,
+"areaTo": 420,
+"rooms": [
+2,
+3,
+4,
+5
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 98,
+"areaTo": 118,
+"priceFrom": 14
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 127,
+"areaTo": 152,
+"priceFrom": 15
+},
+{
+"type": "بنتهاوس",
+"beds": "3 - 4",
+"areaFrom": 160,
+"areaTo": 190,
+"priceFrom": 21
+},
+{
+"type": "تاون هاوس",
+"beds": "4",
+"areaFrom": 220,
+"areaTo": 220,
+"priceFrom": 28
+},
+{
+"type": "فيلا",
+"beds": "4",
+"areaFrom": 270,
+"areaTo": 350,
+"priceFrom": 38
+},
+{
+"type": "فيلا",
+"beds": "5",
+"areaFrom": 420,
+"areaTo": 420,
+"priceFrom": 95
+}
+],
+"priceTo": 95,
+"downPct": 5,
+"years": 8,
+"delivery": 2030,
+"constructionStart": "2026",
+"launchDate": "2024-06",
+"landArea": "640 فدان",
+"landArea_en": "640 feddans",
+"finishing": "متشطب بالكامل بالتكييفات والمطبخ",
+"finishing_en": "Fully finished with ACs and kitchen",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "مار باي مشروع المراسم الساحلي في رأس الحكمة عند الكيلو 191، على حوالي 640 فدان بشاطئ أكتر من كيلو متر، ومتقسم على 5 مستويات متدرجة ناحية البحر فأغلب الوحدات ليها فيو. المباني حوالي 16% بس والباقي خضرة ومايه، والماستر بلان من BDP العالمية. فيه وحدات غرفتين من 98 متر بأسعار تبدأ من حوالي 14 مليون جنيه، وتلات غرف من 127 متر، وبنتهاوس من 21 مليون، وتاون هاوس 220 متر من 28 مليون، وفيلات من 270 لـ 420 متر من 38 مليون. التسليم متشطب بالكامل بالتكييفات والمطبخ، والسداد بمقدم 5% على 8 سنين، والتنفيذ بدأ في يونيو 2026 والتسليم مستهدف آخر 2030.",
+"about_en": "Mar Bay is Al Marasem's coastal community at km 191 in Ras El Hekma, spanning about 640 feddans with over a kilometer of beachfront and five cascading terraces facing the sea. Only about 16% is built up, the rest being greenery and water, with a master plan by international firm BDP. It offers two-bedroom units from 98 m² starting at about EGP 14 million, three-bedroom units from 127 m², penthouses from 21 million, 220 m² townhouses from 28 million, and villas from 270 to 420 m² from 38 million. Units come fully finished with ACs and kitchen cabinets; payment is 5% down over 8 years, with construction under way since June 2026 and handover targeted for late 2030.",
+"highlights": [
+"5 مستويات متدرجة على البحر",
+"متشطب بالكامل بالتكييفات والمطبخ",
+"مقدم 5% وتقسيط على 8 سنين"
+],
+"highlights_en": [
+"Five terraces cascading to the sea",
+"Fully finished with ACs and kitchen",
+"5% down, 8-year instalments"
+],
+"nearby": [
+"ماونتن فيو الساحل",
+"محور الضبعة / روض الفرج",
+"مطار العلمين الدولي",
+"العلمين الجديدة"
+],
+"nearby_en": [
+"Mountain View North Coast",
+"Dabaa / Rod El Farag Axis",
+"El Alamein International Airport",
+"New Alamein City"
+],
+"amenities": [
+"شاطئ خاص",
+"لاجونات للسباحة",
+"بيتش كلوب هاوس",
+"حمامات سباحة",
+"سبا ونادي صحي",
+"مناطق يوجا",
+"ملاعب تنس وبادل",
+"تراكات جري وعجل",
+"مناطق أطفال",
+"مطاعم ومحلات على البحر",
+"فندق ووحدات سيرفيسد",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Private beach",
+"Swimmable lagoons",
+"Beach clubhouse",
+"Swimming pools",
+"Spa and health club",
+"Yoga areas",
+"Tennis and padel courts",
+"Jogging and cycling tracks",
+"Kids' areas",
+"Sea-view shops and dining",
+"Hotel and serviced residences",
+"24/7 security and CCTV"
+],
+"features": [
+"sea",
+"lagoon",
+"pool",
+"club",
+"green",
+"finished"
+],
+"mapQuery": "Mar Bay Al Marasem Ras El Hekma",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/cf7aff4c-df2e-4824-87f1-2cbd70fa0184/master_plan/image/AwpB3TeYm2IBzBlqQL9mBKvDw5N7GL3-NIo6_pLoTzs=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/cf7aff4c-df2e-4824-87f1-2cbd70fa0184/gallery/image/ZakQO_7vNSbw5pThQ4gbwpi3LRasNgfU5bKfPWQOsZE=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/cf7aff4c-df2e-4824-87f1-2cbd70fa0184/gallery/image/AG2JSmPGDzlYf8mjiuNQP73epiXHu7qLopOfnhDKj-E=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/al-marasem-real-estate-development-company/mar-bay-ras-el-hekma",
+"date": "2026-11-04"
+},
+{
+"url": "https://realestate-capsule.com/en/north-coast/mar-bay-ras-el-hekma-village/",
+"date": "2026-10-21"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "vye-new-zayed",
+"name": "ڤاي",
+"nameEn": "VYE",
+"brandName": "VYE",
+"developer": "سوديك",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة - سوديك زايد الجديدة",
+"district_en": "New Zayed - within SODIC New Zayed",
+"types": [
+"شقة",
+"بنتهاوس",
+"تاون هاوس",
+"توين هاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 7.8,
+"areaFrom": 102,
+"areaTo": 243,
+"rooms": [
+2,
+3,
+4
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 102,
+"areaTo": 120
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 132,
+"areaTo": 158
+},
+{
+"type": "بنتهاوس",
+"beds": "3",
+"areaFrom": 174,
+"areaTo": 243
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 196,
+"areaTo": 238
+},
+{
+"type": "توين هاوس",
+"beds": "4",
+"areaFrom": 229,
+"areaTo": 238
+}
+],
+"downPct": 5,
+"delivery": 2027,
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "ڤاي كمبوند من سوديك جوه مشروعها الكبير في زايد الجديدة (464 فدان)، وبيتميز إنه أكبر مشروع سكني شغال بالطاقة الشمسية في أفريقيا حسب المطور. فيه شقق غرفتين وتلات غرف من 102 لـ 158 متر، وبنتهاوس من 174 لـ 243 متر، وتاون هاوس وتوين هاوس من 196 لـ 238 متر، والأسعار بتبدأ من حوالي 7.8 مليون جنيه بمقدم يبدأ من 5%. التسليم بدأ فعلًا في 2025 قبل ميعاده بست شهور، والمراحل المطروحة تسليمها المتوقع في مارس 2027. حواليه ڤاي تاون سنتر وكارمل هب، وعلى بعد 10 دقايق من سوديك ويست.",
+"about_en": "VYE is a SODIC compound within its 464-feddan SODIC New Zayed development and, according to the developer, the largest solar-powered residential project in Africa. It offers two- and three-bedroom apartments from 102 to 158 m², penthouses from 174 to 243 m², and townhouses and twin houses from 196 to 238 m², with prices from about EGP 7.8 million and down payment from 5%. Handovers began in 2025, six months ahead of schedule, with the current release expected in March 2027. It is served by VYE Town Center and Karmell Hub and sits 10 minutes from SODIC West.",
+"highlights": [
+"أكبر مشروع سكني بالطاقة الشمسية في أفريقيا",
+"التسليم بدأ قبل ميعاده",
+"شقق تبدأ من 102 متر"
+],
+"highlights_en": [
+"Africa's largest solar-powered residential project",
+"Handovers started ahead of schedule",
+"Apartments from 102 m²"
+],
+"nearby": [
+"محور الضبعة / روض الفرج",
+"طريق مصر إسكندرية الصحراوي",
+"أركان بلازا",
+"المتحف المصري الكبير",
+"مطار سفنكس الدولي"
+],
+"nearby_en": [
+"Dabaa / Rod El Farag Axis",
+"Cairo-Alexandria Desert Road",
+"Arkan Plaza",
+"Grand Egyptian Museum",
+"Sphinx International Airport"
+],
+"amenities": [
+"كلوب هاوس",
+"ڤاي تاون سنتر",
+"طاقة شمسية وإعادة تدوير المايه",
+"شحن عربيات كهربا",
+"ممشى وحدائق",
+"سوبر ماركت",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Clubhouse",
+"VYE Town Center",
+"Solar power and water recycling",
+"EV charging",
+"Promenades and parks",
+"Supermarket",
+"24/7 security and CCTV"
+],
+"features": [
+"club",
+"green"
+],
+"mapQuery": "VYE SODIC New Zayed",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/09af4397-ab54-4961-933c-f45b02f0b392/master_plan/image/Uy0xPsZ8i67KXdwi0bToQcrtftL8S6rp3aQBK-ldfHA=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/09af4397-ab54-4961-933c-f45b02f0b392/gallery/image/pgkEu62ywcZ7zproe0RCnv1jbZ0jn9vivrLD_BBYPkI=/big.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/sodic/vye",
+"date": "2026-11-12"
+},
+{
+"url": "https://www.sodic.com/our-developments/sodic-new-zayed",
+"date": "2026-10-27"
+},
+{
+"url": "https://www.sodic.com/news/sodic-delivers-vye-6-months-ahead-of-schedule",
+"date": "2025-06-17"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "rivers-new-zayed",
+"name": "ريفرز",
+"nameEn": "Rivers",
+"brandName": "Rivers",
+"developer": "تطوير مصر",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة",
+"district_en": "New Zayed",
+"types": [
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 13,
+"areaFrom": 180,
+"areaTo": 350,
+"rooms": [
+3,
+4,
+5,
+6
+],
+"unitTypes": [
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 180,
+"areaTo": 180,
+"priceFrom": 13
+},
+{
+"type": "تاون هاوس",
+"beds": "4",
+"areaFrom": 205,
+"areaTo": 205,
+"priceFrom": 16
+},
+{
+"type": "تاون هاوس",
+"beds": "6",
+"areaFrom": 227,
+"areaTo": 227,
+"priceFrom": 38
+},
+{
+"type": "فيلا",
+"beds": "5",
+"areaFrom": 227,
+"areaTo": 250,
+"priceFrom": 18
+},
+{
+"type": "فيلا",
+"beds": "6",
+"areaFrom": 350,
+"areaTo": 350,
+"priceFrom": 39
+}
+],
+"priceTo": 39,
+"downPct": 5,
+"years": 10,
+"delivery": 2028,
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "ريفرز كمبوند فيلات وتاون هاوس من تطوير مصر في زايد الجديدة، على بعد دقايق من مطار سفنكس، وفكرته نهر صناعي بيجري وسط الكمبوند وبارك مركزي على ناحيتين، بكثافة سكانية قليلة. فيه تاون هاوس من 180 لـ 227 متر بأسعار تبدأ من حوالي 13 مليون جنيه، وفيلات من 227 لـ 350 متر من حوالي 18 مليون. السداد بمقدم 5% وتقسيط على 10 سنين، والتسليم المستهدف آخر 2028.",
+"about_en": "Rivers is a villa and townhouse compound by Tatweer Misr in New Zayed, minutes from Sphinx Airport, designed around an artificial river and two central parks at low density. It offers townhouses from 180 to 227 m² starting at about EGP 13 million and villas from 227 to 350 m² from about 18 million. Payment is 5% down with instalments over 10 years, and handover is targeted for late 2028.",
+"highlights": [
+"نهر صناعي وبارك مركزي",
+"تاون هاوس وفيلات بس",
+"مقدم 5% وتقسيط على 10 سنين"
+],
+"highlights_en": [
+"Artificial river and central parks",
+"Townhouses and villas only",
+"5% down, 10-year instalments"
+],
+"nearby": [
+"مطار سفنكس الدولي",
+"محور 26 يوليو",
+"أركان بلازا",
+"ميدان لبنان"
+],
+"nearby_en": [
+"Sphinx International Airport",
+"26th of July Corridor",
+"Arkan Plaza",
+"Lebanon Square"
+],
+"amenities": [
+"نهر صناعي",
+"2 سنترال بارك",
+"كلوب هاوس",
+"حمامات سباحة",
+"سبا ونادي صحي",
+"جيم مفتوح",
+"تراكات جري وعجل",
+"منطقة تجارية بمطاعم وكافيهات",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Artificial flowing river",
+"Two central parks",
+"Clubhouse",
+"Swimming pools",
+"Spa and health club",
+"Outdoor gym",
+"Jogging and cycling tracks",
+"Retail area with restaurants and cafés",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Rivers Tatweer Misr New Zayed",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/df483aba-a8e0-4773-9f4e-16d8d248cbdf/master_plan/image/eEFrXinCDRBokGS2lQb1Ak7f8H6BKCR5aMbiJ00xbpY=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/df483aba-a8e0-4773-9f4e-16d8d248cbdf/gallery/image/vM_ySJ-_qS97Cz6aB98haH2i1ll6TTjtAqPdXBQ9FJo=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/df483aba-a8e0-4773-9f4e-16d8d248cbdf/gallery/image/DW6neG4jL-ek__kuOAzLF0QbW-nGulUggflSHZOot_c=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/rivers",
+"date": "2026-11-15"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "belle-vie-new-zayed",
+"name": "بيل ڤي",
+"nameEn": "Belle Vie",
+"brandName": "Belle Vie",
+"developer": "إعمار مصر",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة - على محور الضبعة",
+"district_en": "New Zayed - on the Dabaa Axis",
+"types": [
+"شقة",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 8.5,
+"areaFrom": 92,
+"areaTo": 404,
+"rooms": [
+1,
+2,
+3,
+4,
+5,
+7
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1",
+"areaFrom": 92,
+"areaTo": 92,
+"priceFrom": 8.5
+},
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 122,
+"areaTo": 122,
+"priceFrom": 11
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 170,
+"areaTo": 335
+},
+{
+"type": "فيلا",
+"beds": "3",
+"areaFrom": 202,
+"areaTo": 334
+},
+{
+"type": "فيلا",
+"beds": "4",
+"areaFrom": 306,
+"areaTo": 309
+},
+{
+"type": "فيلا",
+"beds": "5",
+"areaFrom": 400,
+"areaTo": 404
+},
+{
+"type": "فيلا",
+"beds": "7",
+"areaFrom": 401,
+"areaTo": 401,
+"priceFrom": 54
+}
+],
+"downPct": 5,
+"years": 8,
+"delivery": 2025,
+"constructionStart": "2024",
+"landArea": "حوالي 500 أكر",
+"landArea_en": "About 500 acres",
+"finishing": "متشطب بالكامل",
+"finishing_en": "Fully finished",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "بيل ڤي مشروع إعمار في زايد الجديدة على محور الضبعة، على حوالي 500 أكر، ومتقسم على أحياء حوالين منطقة خضرا كبيرة اسمها The Valley ومنطقة بحيرات وتاون سنتر. فيه شقق من غرفة لتلات غرف من 92 متر بأسعار تبدأ من حوالي 8.5 مليون جنيه، وغرفتين 122 متر من حوالي 11 مليون، وفيلات من 202 لـ 404 متر. الوحدات متشطبة بالكامل، والسداد بمقدم 5% وتقسيط على 8 سنين، والتسليم بدأ من 2025 على مراحل. ولو الخضرة والخدمات أهم حاجة عندك، هتلاقي نادي بيل ڤي ومدارس ومركز طبي ومنطقة مكاتب جوه الكمبوند.",
+"about_en": "Belle Vie is Emaar's community in New Zayed on the Dabaa Axis, spanning about 500 acres of neighborhoods arranged around a large green zone called The Valley, a lake district and a town center. It offers one- to three-bedroom apartments from 92 m² starting at about EGP 8.5 million, two-bedroom units of 122 m² from about 11 million, and villas from 202 to 404 m². Units are fully finished, with 5% down over 8 years and handovers phased from 2025. Inside are the Belle Vie Club, schools, a medical center and a business hub.",
+"highlights": [
+"حوالي 500 أكر من إعمار",
+"وحدات متشطبة بالكامل",
+"مقدم 5% وتقسيط على 8 سنين"
+],
+"highlights_en": [
+"About 500 acres by Emaar",
+"Fully finished units",
+"5% down, 8-year instalments"
+],
+"nearby": [
+"طريق مصر إسكندرية الصحراوي",
+"محور الضبعة / روض الفرج",
+"مطار سفنكس الدولي",
+"محور 26 يوليو",
+"كايرو جيت",
+"مول العرب"
+],
+"nearby_en": [
+"Cairo-Alexandria Desert Road",
+"Dabaa / Rod El Farag Axis",
+"Sphinx International Airport",
+"26th of July Corridor",
+"Cairo Gate",
+"Mall of Arabia"
+],
+"amenities": [
+"نادي بيل ڤي",
+"كلوب هاوس",
+"منطقة خضرا The Valley",
+"بحيرات ومسطحات مايه",
+"مدارس دولية",
+"مركز طبي وعيادات",
+"تاون سنتر ومكاتب",
+"مناطق أطفال",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Belle Vie Club",
+"Clubhouse",
+"The Valley green zone",
+"Lakes and water features",
+"International schools",
+"Medical center and clinics",
+"Town center and offices",
+"Kids' areas",
+"24/7 security and CCTV"
+],
+"features": [
+"club",
+"green",
+"lagoon",
+"finished"
+],
+"mapQuery": "Belle Vie Emaar New Zayed",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/ccabf263-0819-4aae-977d-ca2fb4616fe9/master_plan/image/Q2HUILzPQZmEpBZEtjsgOmax0hq_nE1JdGUJQFQeLh0=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/ccabf263-0819-4aae-977d-ca2fb4616fe9/gallery/image/A33XRJBqENcLZEMTP-R_G4WTwZdT0blQ8NUsCGwOmuI=/big.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/emaar/belle-vie",
+"date": "2026-11-13"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "bona-nova-new-zayed",
+"name": "بونا نوفا",
+"nameEn": "Bona Nova",
+"brandName": "Bona Nova",
+"developer": "إيه دي للتطوير العقاري",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة",
+"district_en": "New Zayed",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 4.6,
+"areaFrom": 65,
+"areaTo": 189,
+"rooms": [
+1,
+2,
+3
+],
+"baths": [
+1,
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1",
+"areaFrom": 65,
+"areaTo": 76
+},
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 94,
+"areaTo": 178
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 131,
+"areaTo": 189
+}
+],
+"downPct": 10,
+"years": 9,
+"delivery": 2028,
+"constructionStart": "2025",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "بونا نوفا كمبوند شقق من إيه دي للتطوير العقاري في زايد الجديدة بكثافة سكانية قليلة، وقريب من هايبر وان والنادي الأهلي والقرية الذكية. مساحاته بتناسب ناس كتير: غرفة من 65 متر، وغرفتين من 94 متر، وتلات غرف لحد 189 متر، والأسعار بتبدأ من حوالي 4.6 مليون جنيه. السداد بمقدم 10% على 9 سنين أو 15% على 10 سنين، والتنفيذ بدأ في 2025 والتسليم المستهدف آخر 2028.",
+"about_en": "Bona Nova is a low-density apartment compound by AD Developments in New Zayed, close to Hyper One, Al Ahly Club and Smart Village. Sizes suit a wide range of buyers: one-bedroom units from 65 m², two-bedroom from 94 m² and three-bedroom up to 189 m², with prices from about EGP 4.6 million. Payment is 10% down over 9 years or 15% down over 10 years; construction started in 2025 and handover is targeted for late 2028.",
+"highlights": [
+"شقق تبدأ من 65 متر في زايد الجديدة",
+"قريب من هايبر وان والقرية الذكية",
+"مقدم يبدأ من 10% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"Apartments from 65 m² in New Zayed",
+"Near Hyper One and Smart Village",
+"From 10% down, instalments up to 10 years"
+],
+"nearby": [
+"هايبر وان",
+"النادي الأهلي",
+"القرية الذكية",
+"مطار سفنكس الدولي",
+"مول العرب",
+"ميدان جهينة"
+],
+"nearby_en": [
+"Hyper One",
+"Al Ahly Club",
+"Smart Village",
+"Sphinx International Airport",
+"Mall of Arabia",
+"Juhayna Square"
+],
+"amenities": [
+"سبا ونادي صحي",
+"حمامات سباحة",
+"جيم مفتوح",
+"ملاعب بادل",
+"مناطق أطفال",
+"تراكات جري وعجل",
+"شحن عربيات كهربا",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Spa and health club",
+"Swimming pools",
+"Outdoor gym",
+"Padel courts",
+"Kids' areas",
+"Jogging and cycling tracks",
+"EV charging",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Bona Nova AD Developments New Zayed",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/2fc074fc-f510-4f74-acd3-0b14c88e7bea/master_plan/image/1lWHh0Wo5ypHSVoxScGiAZv0t-j76eKj6L3aygUqOmY=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/2fc074fc-f510-4f74-acd3-0b14c88e7bea/gallery/image/O-koD7hPFIg8OCAXOemmAHeSRSygFCU5ggnT8r0q_aA=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/2fc074fc-f510-4f74-acd3-0b14c88e7bea/gallery/image/_1hqZm56gwg3cjcpHbdTydzYRlQpuzYb2eKZeIZgK7k=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/ad-developer/bona-nova",
+"date": "2026-10-26"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "naia-west-new-zayed",
+"name": "نايا ويست",
+"nameEn": "Naia West",
+"brandName": "Naia West",
+"developer": "نايا للتطوير العقاري",
+"city": "زايد الجديدة",
+"district": "زايد الجديدة - قريب من محور الضبعة ومطار سفنكس",
+"district_en": "New Zayed - near Dabaa Axis and Sphinx Airport",
+"types": [
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 8.1,
+"areaFrom": 195,
+"areaTo": 465,
+"rooms": [
+3,
+4
+],
+"unitTypes": [
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 255,
+"areaTo": 280,
+"priceFrom": 8.1
+},
+{
+"type": "تاون هاوس",
+"beds": "4",
+"areaFrom": 195,
+"areaTo": 225
+},
+{
+"type": "فيلا",
+"beds": "3",
+"areaFrom": 385,
+"areaTo": 465,
+"priceFrom": 32
+}
+],
+"downPct": 5,
+"years": 12,
+"delivery": 2027,
+"constructionStart": "2024",
+"landArea": "أكتر من 170 أكر",
+"landArea_en": "Over 170 acres",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "نايا ويست كمبوند تاون هاوس وفيلات من نايا للتطوير العقاري (جميرا إيجيبت سابقًا) في زايد الجديدة على أكتر من 170 أكر، على بعد حوالي 5 دقايق من محور الضبعة و7 دقايق من مطار سفنكس. فيه تاون هاوس من 195 لـ 280 متر بأسعار تبدأ من حوالي 8.1 مليون جنيه، وفيلات من 385 لـ 465 متر من حوالي 32 مليون. أنظمة السداد فيها اختيارات: 5% على 12 سنة، أو 10% على 9 سنين، أو 15% على 5 سنين، والتسليم المتوقع في 2027. وجواه نايا ووك للمحلات، ونادي رياضي، وبحيرات، وبارك للحيوانات الأليفة.",
+"about_en": "Naia West is a townhouse and villa compound by NAIA Developments (formerly Jumeirah Egypt) on over 170 acres in New Zayed, about 5 minutes from the Dabaa Axis and 7 from Sphinx Airport. It offers townhouses from 195 to 280 m² starting at about EGP 8.1 million and villas from 385 to 465 m² from about 32 million. Payment options include 5% down over 12 years, 10% over 9 years or 15% over 5 years, with handover expected in 2027. Inside are Naia Walk retail, a sports club, lakes and a pets park.",
+"highlights": [
+"أكتر من 170 أكر",
+"تاون هاوس يبدأ من 195 متر",
+"مقدم يبدأ من 5% وتقسيط لحد 12 سنة"
+],
+"highlights_en": [
+"Over 170 acres",
+"Townhouses from 195 m²",
+"From 5% down, instalments up to 12 years"
+],
+"nearby": [
+"محور الضبعة / روض الفرج",
+"وصلة دهشور",
+"مطار سفنكس الدولي",
+"القرية الذكية",
+"المتحف المصري الكبير",
+"مول العرب"
+],
+"nearby_en": [
+"Dabaa / Rod El Farag Axis",
+"Dahshur Link Road",
+"Sphinx International Airport",
+"Smart Village",
+"Grand Egyptian Museum",
+"Mall of Arabia"
+],
+"amenities": [
+"نايا ووك ومنطقة تجارية",
+"كلوب هاوس",
+"نادي رياضي",
+"حمامات سباحة",
+"بحيرات ومسطحات مايه",
+"بارك للحيوانات الأليفة",
+"مدارس دولية",
+"عيادات وصيدليات",
+"مناطق أطفال",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Naia Walk and commercial hub",
+"Clubhouse",
+"Sports club",
+"Swimming pools",
+"Lakes and water features",
+"Pets park",
+"International schools",
+"Clinics and pharmacies",
+"Kids' areas",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green",
+"lagoon"
+],
+"mapQuery": "Naia West New Zayed",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/58dc6fd4-919f-4b92-b3c7-a5ef48eac58c/master_plan/image/nrr9zaSs5G0pkzlziAtJ_pVlFpiIwjNdaJgiWdqFHQ0=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/58dc6fd4-919f-4b92-b3c7-a5ef48eac58c/gallery/image/IMYEKINHDSjQYtlAw8yHAqg8rc-UyFF1h8RjksB6aDg=/big.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/naia-developments/naya-west-compound",
+"date": "2026-11-12"
+},
+{
+"url": "https://shary.eg/en/developer-details/Naia-Developments",
+"date": "2026-12-15"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "b-west-hadayek-october",
+"name": "بي ويست",
+"nameEn": "B West",
+"brandName": "B West",
+"developer": "إتش إم إيه للتطوير العقاري",
+"city": "حدائق أكتوبر",
+"district": "حدائق أكتوبر - قريب من طريق الواحات ونادي الزمالك الجديد",
+"district_en": "Hadayek October - near Al Wahat Road and the new Zamalek Club",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن"
+],
+"tag": "residential",
+"priceFrom": 2.5,
+"areaFrom": 108,
+"areaTo": 108,
+"rooms": [
+3
+],
+"baths": [
+2
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 108,
+"areaTo": 108,
+"priceFrom": 2.5
+}
+],
+"downPct": 20,
+"years": 4,
+"delivery": 2027,
+"constructionStart": "2025",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "بي ويست كمبوند اقتصادي من HMA في حدائق أكتوبر، لاصق في دار مصر وعلى بعد حوالي 3 دقايق من طريق الواحات ونادي الزمالك الجديد. الوحدات شقق 3 غرف وحمامين بمساحة 108 متر وبأكتر من تقسيمة، والأسعار بتبدأ من حوالي 2.5 مليون جنيه، يعني من أقل أسعار التلات غرف في المنطقة عندنا. السداد بمقدم 20% على 4 سنين، أو 25% على 5، أو 30% على 6 سنين، والتنفيذ بدأ في 2025 والتسليم المتوقع آخر 2027.",
+"about_en": "B West is an affordable compound by HMA Developments in Hadayek October, next to Dar Misr and about 3 minutes from Al Wahat Road and the new Zamalek Club. Units are 108 m² three-bedroom, two-bathroom apartments in several layouts, with prices from about EGP 2.5 million, among the lowest three-bedroom prices we list in the area. Payment is 20% down over 4 years, 25% over 5 or 30% over 6 years; construction started in 2025 and handover is expected in late 2027.",
+"highlights": [
+"شقق 3 غرف 108 متر",
+"أسعار تبدأ من حوالي 2.5 مليون",
+"3 دقايق من طريق الواحات"
+],
+"highlights_en": [
+"108 m² three-bedroom apartments",
+"Prices from about EGP 2.5 million",
+"3 minutes from Al Wahat Road"
+],
+"nearby": [
+"طريق الواحات",
+"نادي الزمالك الجديد",
+"طريق الفيوم",
+"وصلة دهشور",
+"مول مصر",
+"مدينة الإنتاج الإعلامي"
+],
+"nearby_en": [
+"Al Wahat Road",
+"New Zamalek Club",
+"Fayoum Road",
+"Dahshur Link Road",
+"Mall of Egypt",
+"Media Production City"
+],
+"amenities": [
+"مساحات خضرا ولاندسكيب",
+"حمامات سباحة",
+"نادي رياضي",
+"جيم",
+"سبا ونادي صحي",
+"مناطق أطفال",
+"تراكات جري وعجل",
+"مول وسوبر ماركت",
+"عيادات وصيدليات",
+"جراجات",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Green spaces and landscaping",
+"Swimming pools",
+"Sports club",
+"Gym",
+"Spa and health club",
+"Kids' areas",
+"Jogging and cycling tracks",
+"Mall and supermarket",
+"Clinics and pharmacies",
+"Parking garages",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "B West Compound Hadayek October",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/2c8bc3ae-f92f-497a-a221-40cea9a2ab86/master_plan/image/5RUVG7Yz7VCGnFuN4uX33iUAsgIm8cgqtEScUdYosHQ=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/2c8bc3ae-f92f-497a-a221-40cea9a2ab86/gallery/image/_UWjriAMjleZgjuJoiUuBKjdjH7UgCkf1aYAXl8RJNI=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/2c8bc3ae-f92f-497a-a221-40cea9a2ab86/gallery/image/shxDEukpiFOvY9wSg-gwEy6qwCVuQ7DXzln8WwenLo8=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/hma-developments/b-west",
+"date": "2026-11-13"
+},
+{
+"url": "https://aqarmap.com.eg/en/listing/4346703-projects-b-west",
+"date": "2026-12-15"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "calma-hadayek-october",
+"name": "كالما",
+"nameEn": "Calma",
+"brandName": "Calma",
+"developer": "النصر للإسكان والتعمير",
+"city": "حدائق أكتوبر",
+"district": "حدائق أكتوبر - جنب صن كابيتال",
+"district_en": "Hadayek October - next to Sun Capital",
+"types": [
+"شقة",
+"دوبلكس",
+"بنتهاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"areaFrom": 90,
+"areaTo": 254,
+"rooms": [
+1,
+2,
+3,
+4
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "1",
+"areaFrom": 90,
+"areaTo": 90
+},
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 112,
+"areaTo": 112
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 183,
+"areaTo": 183
+},
+{
+"type": "دوبلكس",
+"beds": "4",
+"areaFrom": 254,
+"areaTo": 254
+},
+{
+"type": "بنتهاوس",
+"beds": "1 - 3",
+"areaFrom": 108,
+"areaTo": 213
+}
+],
+"downPct": 10,
+"delivery": 2026,
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "كالما كمبوند من النصر للإسكان والتعمير، الشركة التابعة للقابضة للتشييد والتعمير، في حدائق أكتوبر جنب صن كابيتال، وقريب من طريق الواحات وطريق الفيوم والدائري. فيه شقق من غرفة لتلات غرف من 90 لـ 183 متر، ودوبلكس 4 غرف 254 متر، وبنتهاوس من 108 لـ 213 متر. المقدم 10% والتسليم المتوقع في آخر 2026. وجوه الكمبوند لاجونات وبيتش كلوب وكلوب هاوس وملاعب ومول تجاري.",
+"about_en": "Calma is a compound by El Nasr Housing & Development, a subsidiary of the Holding Company for Construction and Development, in Hadayek October next to Sun Capital and close to Al Wahat, Fayoum and Ring roads. It offers one- to three-bedroom apartments from 90 to 183 m², 254 m² four-bedroom duplexes and penthouses from 108 to 213 m². Down payment is 10%, with handover expected in late 2026. Inside are lagoons, a beach club, a clubhouse, sports courts and a shopping mall.",
+"highlights": [
+"تسليم متوقع آخر 2026",
+"جنب صن كابيتال",
+"شقق ودوبلكس وبنتهاوس"
+],
+"highlights_en": [
+"Handover expected in late 2026",
+"Next to Sun Capital",
+"Apartments, duplexes and penthouses"
+],
+"nearby": [
+"صن كابيتال",
+"طريق الواحات",
+"طريق الفيوم",
+"الطريق الدائري",
+"نادي الزمالك الجديد",
+"مدينة زويل"
+],
+"nearby_en": [
+"Sun Capital",
+"Al Wahat Road",
+"Fayoum Road",
+"Ring Road",
+"New Zamalek Club",
+"Zewail City"
+],
+"amenities": [
+"لاجونات وبيتش كلوب",
+"كلوب هاوس",
+"حمامات سباحة",
+"جيم",
+"سبا ونادي صحي",
+"ملاعب رياضية",
+"تراكات جري وعجل",
+"مول وهايبر ماركت",
+"مسجد",
+"جراجات",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Lagoons and beach club",
+"Clubhouse",
+"Swimming pools",
+"Gym",
+"Spa and health club",
+"Sports courts",
+"Jogging and cycling tracks",
+"Mall and hypermarket",
+"Mosque",
+"Parking garages",
+"24/7 security and CCTV"
+],
+"features": [
+"lagoon",
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Calma Compound October Gardens El Nasr Housing",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/a4faf67f-524a-4f77-b3e1-640a395e8ca3/master_plan/image/_AlxvN1JGe3VRfCtfXT96W2wCH6SbaAUdH18SeTKYIM=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/a4faf67f-524a-4f77-b3e1-640a395e8ca3/gallery/image/An8rgOoHmYLl1T6KYbI5BdCQEc2oMeYfIQfU4yqbYyQ=/big.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/el-nasr-housing-and-development/calma",
+"date": "2026-11-03"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "river-residence-hadayek-october",
+"name": "ريفر ريزيدنس",
+"nameEn": "River Residence",
+"brandName": "River Residence",
+"developer": "ويست واي",
+"city": "حدائق أكتوبر",
+"district": "حدائق أكتوبر - على طريق زويل مباشرة",
+"district_en": "Hadayek October - directly on Zewail Road",
+"types": [
+"شقة",
+"بنتهاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 3.26,
+"areaFrom": 130,
+"areaTo": 230,
+"rooms": [
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 130,
+"areaTo": 188,
+"priceFrom": 3.26
+},
+{
+"type": "بنتهاوس",
+"beds": "3",
+"areaFrom": 175,
+"areaTo": 230,
+"priceFrom": 4.7
+}
+],
+"downPct": 0,
+"years": 10,
+"delivery": 2028,
+"constructionStart": "2025",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "ريفر ريزيدنس كمبوند من ويست واي في حدائق أكتوبر على طريق زويل مباشرة وقريب من طريق الواحات. كل وحداته 3 غرف: شقق من 130 لـ 188 متر بأسعار تبدأ من حوالي 3.26 مليون جنيه، وبنتهاوس بتراس من 175 لـ 230 متر من حوالي 4.7 مليون. وأقوى نقطة فيه السداد: من غير مقدم وتقسيط على 10 سنين، والتسليم المستهدف آخر 2028. وفيه بحيرات صناعية وسنترال بارك ونادي رياضي وسينما مفتوحة.",
+"about_en": "River Residence is a compound by West Way Developments directly on Zewail Road in Hadayek October, close to Al Wahat Road. All units have three bedrooms: apartments from 130 to 188 m² starting at about EGP 3.26 million, and penthouses with terraces from 175 to 230 m² from about 4.7 million. Its strongest point is payment: zero down with instalments over 10 years, and handover targeted for late 2028. It features artificial lakes, a central park, a sports club and an open-air cinema.",
+"highlights": [
+"مقدم 0% وتقسيط على 10 سنين",
+"شقق 3 غرف من 130 متر",
+"على طريق زويل مباشرة"
+],
+"highlights_en": [
+"0% down, 10-year instalments",
+"Three-bedroom apartments from 130 m²",
+"Directly on Zewail Road"
+],
+"nearby": [
+"مدينة زويل",
+"طريق الواحات",
+"نادي الزمالك الجديد",
+"مول مصر",
+"جامعة MSA"
+],
+"nearby_en": [
+"Zewail City",
+"Al Wahat Road",
+"New Zamalek Club",
+"Mall of Egypt",
+"MSA University"
+],
+"amenities": [
+"بحيرات صناعية وسنترال بارك",
+"حمامات سباحة",
+"نادي رياضي",
+"سبا ونادي صحي",
+"جيم",
+"تراكات جري وعجل",
+"مناطق أطفال",
+"سينما مفتوحة",
+"منطقة شوي",
+"منطقة تجارية بمطاعم وكافيهات",
+"عيادات وصيدليات",
+"شحن عربيات كهربا",
+"جراجات",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Artificial lakes and central park",
+"Swimming pools",
+"Sports club",
+"Spa and health club",
+"Gym",
+"Jogging and cycling tracks",
+"Kids' areas",
+"Open-air cinema",
+"BBQ area",
+"Retail area with restaurants and cafés",
+"Clinics and pharmacies",
+"EV charging",
+"Parking garages",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green",
+"lagoon"
+],
+"mapQuery": "River Residence West Way Zewail Road October Gardens",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/a0d31cf2-5e6e-470f-8969-fd15dfb7d336/master_plan/image/1yS7124uE1DUFq194l-FzJeYtcr0Zei5U2ZRhywIms8=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/a0d31cf2-5e6e-470f-8969-fd15dfb7d336/gallery/image/ex19rxzcq5i_4CHqqS-KPsweFnUeYcScpzuTTRIvLwg=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/a0d31cf2-5e6e-470f-8969-fd15dfb7d336/gallery/image/anFTe_CIP4s7PURmf6N2AhnABi3LaJkx_QDjxgKtszo=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/west-way-developments/river-residence",
+"date": "2026-10-16"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "sky-hills-hadayek-october",
+"name": "سكاي هيلز",
+"nameEn": "Sky Hills",
+"brandName": "Sky Hills",
+"developer": "دانا للتطوير العقاري",
+"city": "حدائق أكتوبر",
+"district": "حدائق أكتوبر - قريب من طريق الواحات",
+"district_en": "Hadayek October - near Al Wahat Road",
+"types": [
+"شقة",
+"بنتهاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 2.5,
+"areaFrom": 90,
+"areaTo": 225,
+"rooms": [
+2,
+3
+],
+"baths": [
+1,
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 90,
+"areaTo": 90
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 115,
+"areaTo": 180
+},
+{
+"type": "بنتهاوس",
+"beds": "2 - 3",
+"areaFrom": 115,
+"areaTo": 225
+}
+],
+"downPct": 10,
+"years": 8,
+"delivery": 2026,
+"constructionStart": "2025",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "سكاي هيلز كمبوند من دانا للتطوير العقاري في حدائق أكتوبر، على بعد حوالي 3 دقايق من طريق الواحات و4 دقايق من مول مصر. فيه شقق غرفتين 90 متر، وتلات غرف من 115 لـ 180 متر، وبنتهاوس من 115 لـ 225 متر، والأسعار بتبدأ من حوالي 2.5 مليون جنيه. السداد بمقدم 10% وتقسيط على 8 سنين، والتسليم المتوقع في آخر 2026، فهو اختيار كويس لو ميزانيتك متوسطة وعايز استلام قريب.",
+"about_en": "Sky Hills is a compound by Dana Developments in Hadayek October, about 3 minutes from Al Wahat Road and 4 from Mall of Egypt. It offers 90 m² two-bedroom apartments, three-bedroom apartments from 115 to 180 m², and penthouses from 115 to 225 m², with prices from about EGP 2.5 million. Payment is 10% down over 8 years, with handover expected in late 2026, a good fit for mid-range budgets seeking a near handover.",
+"highlights": [
+"أسعار تبدأ من حوالي 2.5 مليون",
+"مقدم 10% وتقسيط على 8 سنين",
+"4 دقايق من مول مصر"
+],
+"highlights_en": [
+"Prices from about EGP 2.5 million",
+"10% down, 8-year instalments",
+"4 minutes from Mall of Egypt"
+],
+"nearby": [
+"طريق الواحات",
+"مول مصر",
+"هايبر وان",
+"الطريق الدائري",
+"وصلة دهشور",
+"ميدان جهينة"
+],
+"nearby_en": [
+"Al Wahat Road",
+"Mall of Egypt",
+"Hyper One",
+"Ring Road",
+"Dahshur Link Road",
+"Juhayna Square"
+],
+"amenities": [
+"مساحات خضرا ولاندسكيب",
+"جيم",
+"مناطق أطفال",
+"تراكات جري وعجل",
+"منطقة تجارية بمطاعم وكافيهات",
+"أسانسيرات وبوابات إلكترونية",
+"جراجات",
+"صيانة ونظافة",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Green spaces and landscaping",
+"Gym",
+"Kids' areas",
+"Jogging and cycling tracks",
+"Retail area with restaurants and cafés",
+"Elevators and electronic gates",
+"Parking garages",
+"Maintenance and cleaning",
+"24/7 security and CCTV"
+],
+"features": [
+"green"
+],
+"mapQuery": "Sky Hills Dana Developments October Gardens",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/10c98559-e4f4-47e1-a0eb-88a063723778/master_plan/image/v33ItiYNMsCBCsKnNtcNKbEjUBMPWhqeWH7qdlvDlfc=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/10c98559-e4f4-47e1-a0eb-88a063723778/gallery/image/e4otlHR1Kc1oMPQ1VOe7wBGyMudNAi6fARqQWYKaung=/big.webp",
+"https://new-projects-media.propertyfinder.com/project/10c98559-e4f4-47e1-a0eb-88a063723778/gallery/image/t4lfAAIX8br1YZQqeiCh9KCk_yZYRW6Ye-JI_YGbuQI=/medium.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/dana-developments/sky-hills",
+"date": "2026-11-16"
+},
+{
+"url": "https://manazil.com.eg/en/developer/dana-developments-en/",
+"date": "2026-12-15"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "o-west-6-october",
+"name": "أو ويست",
+"nameEn": "O West",
+"brandName": "O West",
+"developer": "أوراسكوم للتنمية",
+"city": "6 أكتوبر",
+"district": "6 أكتوبر - قريب من مول مصر ووصلة دهشور",
+"district_en": "6th of October - near Mall of Egypt and Dahshur Road",
+"types": [
+"شقة",
+"تاون هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 20,
+"areaFrom": 195,
+"areaTo": 400,
+"rooms": [
+3,
+4
+],
+"baths": [
+3,
+4,
+5,
+7
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "4",
+"areaFrom": 247,
+"areaTo": 247
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 195,
+"areaTo": 195,
+"priceFrom": 20
+},
+{
+"type": "فيلا",
+"beds": "3",
+"areaFrom": 207,
+"areaTo": 236
+},
+{
+"type": "فيلا",
+"beds": "4",
+"areaFrom": 290,
+"areaTo": 400
+}
+],
+"downPct": 5,
+"delivery": 2027,
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "أو ويست مدينة متكاملة من أوراسكوم للتنمية، صاحبة الجونة، في 6 أكتوبر على بعد حوالي 3 دقايق من مول مصر ووصلة دهشور. الفكرة إن كل حاجة جواها: داون تاون للمحلات والمطاعم، و4 مدارس دولية، ونادي رياضي اجتماعي، ومستشفى وعيادات. من المطروح شقق 4 غرف 247 متر، وتاون هاوس 195 متر بأسعار تبدأ من حوالي 20 مليون جنيه، وفيلات من 207 لـ 400 متر. المقدم بيبدأ من 5%، والتسليم المتوقع للمرحلة الحالية منتصف 2027.",
+"about_en": "O West is a fully integrated town by Orascom Development, the company behind El Gouna, in 6th of October about 3 minutes from Mall of Egypt and Dahshur Road. Everything is within reach: a downtown of shops and restaurants, four international schools, a sports and social club, and a hospital and clinics. Available units include 247 m² four-bedroom apartments, 195 m² townhouses from about EGP 20 million, and villas from 207 to 400 m². Down payment starts from 5%, with the current phase expected in mid-2027.",
+"highlights": [
+"مدينة متكاملة من صاحبة الجونة",
+"4 مدارس دولية ونادي ومستشفى",
+"مقدم يبدأ من 5%"
+],
+"highlights_en": [
+"Integrated town from the developer of El Gouna",
+"Four international schools, club and hospital",
+"Down payment from 5%"
+],
+"nearby": [
+"مول مصر",
+"وصلة دهشور",
+"ميدان جهينة",
+"الطريق الدائري",
+"محور 26 يوليو",
+"الشيخ زايد"
+],
+"nearby_en": [
+"Mall of Egypt",
+"Dahshur Link Road",
+"Juhayna Square",
+"Ring Road",
+"26th of July Corridor",
+"Sheikh Zayed City"
+],
+"amenities": [
+"كلوب هاوس",
+"نادي رياضي اجتماعي",
+"لاجونات",
+"داون تاون للمحلات والمطاعم",
+"4 مدارس دولية",
+"مستشفى وعيادات",
+"تراكات جري وعجل",
+"مناطق أطفال",
+"منطقة شوي",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Clubhouse",
+"Sports and social club",
+"Lagoons",
+"Downtown retail and dining hub",
+"Four international schools",
+"Hospital and clinics",
+"Jogging and cycling tracks",
+"Kids' areas",
+"BBQ area",
+"24/7 security and CCTV"
+],
+"features": [
+"lagoon",
+"club",
+"pool",
+"green"
+],
+"mapQuery": "O West Orascom 6 October",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/e431a499-7287-488d-9185-6652969ce114/master_plan/image/mqezwLTuv6_RNbQEnl5EU-sUU2Horpk2f6hLiRcuz3s=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/e431a499-7287-488d-9185-6652969ce114/gallery/image/ngL1jWOXn0Lqyh6PtH8fP1UvlCJIaSAqE1OQZLz41B4=/big.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/orascom-development/o-west-october",
+"date": "2026-11-15"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "swan-lake-west-6-october",
+"name": "سوان ليك ويست",
+"nameEn": "Swan Lake West",
+"brandName": "Swan Lake West",
+"developer": "حسن علام",
+"city": "6 أكتوبر",
+"district": "6 أكتوبر",
+"district_en": "6th of October",
+"types": [
+"تاون هاوس",
+"توين هاوس",
+"فيلا"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 16,
+"areaFrom": 185,
+"areaTo": 548,
+"rooms": [
+2,
+3,
+4
+],
+"unitTypes": [
+{
+"type": "تاون هاوس",
+"beds": "2",
+"areaFrom": 185,
+"areaTo": 185,
+"priceFrom": 16
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 238,
+"areaTo": 238
+},
+{
+"type": "توين هاوس",
+"beds": "3",
+"areaFrom": 237,
+"areaTo": 237
+},
+{
+"type": "فيلا",
+"beds": "3",
+"areaFrom": 301,
+"areaTo": 301
+},
+{
+"type": "فيلا",
+"beds": "4",
+"areaFrom": 376,
+"areaTo": 548
+}
+],
+"downPct": 5,
+"years": 10,
+"delivery": 2028,
+"constructionStart": "2025",
+"landArea": "حوالي 160 أكر",
+"landArea_en": "About 160 acres",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "سوان ليك ويست كمبوند من حسن علام في 6 أكتوبر على حوالي 160 أكر، متقسم على 4 قرى بين هضبة عالية وهضبة منخفضة، فالفيوهات فيه مفتوحة. فيه تاون هاوس من 185 لـ 238 متر بأسعار تبدأ من حوالي 16 مليون جنيه، وتوين هاوس 237 متر، وفيلات من 301 لـ 548 متر. السداد بمقدم 5% وتقسيط على 7 أو 10 سنين، والتنفيذ بدأ في 2025 والتسليم المستهدف آخر 2028. وجنب السكن فيه منطقة تجارية في الشرق وفندق على المدخل الغربي.",
+"about_en": "Swan Lake West is a Hassan Allam community in 6th of October on about 160 acres, divided into four villages across an upper and a lower plateau for open views. It offers townhouses from 185 to 238 m² starting at about EGP 16 million, 237 m² twin houses, and villas from 301 to 548 m². Payment is 5% down over 7 or 10 years; construction started in 2025 and handover is targeted for late 2028. A mixed-use area sits to the east and a hotel at the western entrance.",
+"highlights": [
+"160 أكر على 4 قرى",
+"تاون هاوس يبدأ من 185 متر",
+"مقدم 5% وتقسيط لحد 10 سنين"
+],
+"highlights_en": [
+"160 acres across four villages",
+"Townhouses from 185 m²",
+"5% down, instalments up to 10 years"
+],
+"nearby": [
+"مول العرب",
+"طريق مصر إسكندرية الصحراوي"
+],
+"nearby_en": [
+"Mall of Arabia",
+"Cairo-Alexandria Desert Road"
+],
+"amenities": [
+"حمامات سباحة",
+"بحيرات ومسطحات مايه",
+"جيم",
+"نادي اجتماعي",
+"مناطق أطفال",
+"تراكات جري وعجل",
+"منطقة تجارية بمطاعم وكافيهات",
+"مسجد",
+"فندق",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Swimming pools",
+"Lakes and water features",
+"Gym",
+"Social club",
+"Kids' areas",
+"Jogging and cycling tracks",
+"Retail area with restaurants and cafés",
+"Mosque",
+"Hotel",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Swan Lake West Hassan Allam 6 October",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/f8b6b513-0560-435b-aa39-ae13b2ae865e/master_plan/image/bfvnnoPzw6nRp9A1mgKIcO_GWP4UWVX1U9PeTemJut0=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/f8b6b513-0560-435b-aa39-ae13b2ae865e/gallery/image/wiyLh_YbDg-lK5G7rHNEo773vg8a9v6_6XhsZnJmC_s=/big.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/hassan-allam-holding/swan-lake-west",
+"date": "2026-11-08"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "beta-residence-hadayek-october",
+"name": "بيتا ريزيدنس",
+"nameEn": "Beta Residence",
+"brandName": "Beta Residence",
+"developer": "بيتا إيجيبت",
+"city": "حدائق أكتوبر",
+"district": "حدائق أكتوبر - جنب صن كابيتال",
+"district_en": "Hadayek October - next to Sun Capital",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 3.5,
+"areaFrom": 115,
+"areaTo": 180,
+"rooms": [
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 115,
+"areaTo": 180,
+"priceFrom": 3.5
+}
+],
+"downPct": 5,
+"years": 8,
+"delivery": 2029,
+"constructionStart": "2025",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "بيتا ريزيدنس كمبوند شقق من بيتا إيجيبت في حدائق أكتوبر جنب صن كابيتال، وقريب من مدينة زويل وطريقي الواحات والفيوم. الوحدات شقق 3 غرف من 115 لـ 180 متر بأسعار تبدأ من حوالي 3.5 مليون جنيه، والسداد بمقدم 5% وتقسيط على 8 سنين، والتسليم المتوقع في مارس 2029. الخدمات جوه الكمبوند كتير: كلوب هاوس على حوالي 2,400 متر، ومنطقة تجارية حوالي 10 آلاف متر، وحمامات سباحة منها للسيدات، وعيادات وصيدلية.",
+"about_en": "Beta Residence is an apartment compound by Beta Egypt in Hadayek October next to Sun Capital, near Zewail City and Al Wahat and Fayoum roads. Units are three-bedroom apartments from 115 to 180 m² with prices from about EGP 3.5 million; payment is 5% down over 8 years, with handover expected in March 2029. Amenities are generous: a clubhouse of about 2,400 m², a commercial zone of about 10,000 m², pools including ladies-only, clinics and a pharmacy.",
+"highlights": [
+"شقق 3 غرف من 115 متر",
+"مقدم 5% وتقسيط على 8 سنين",
+"كلوب هاوس 2,400 متر"
+],
+"highlights_en": [
+"Three-bedroom apartments from 115 m²",
+"5% down, 8-year instalments",
+"2,400 m² clubhouse"
+],
+"nearby": [
+"صن كابيتال",
+"مدينة زويل",
+"المتحف المصري الكبير",
+"مطار سفنكس الدولي",
+"مول مصر",
+"طريق الواحات",
+"طريق الفيوم"
+],
+"nearby_en": [
+"Sun Capital",
+"Zewail City",
+"Grand Egyptian Museum",
+"Sphinx International Airport",
+"Mall of Egypt",
+"Al Wahat Road",
+"Fayoum Road"
+],
+"amenities": [
+"كلوب هاوس بجيم وسبا وساونا",
+"حمامات سباحة منها للسيدات",
+"ملاعب رياضية",
+"تراكات جري وعجل",
+"مناطق يوجا",
+"عيادات وصيدليات",
+"منطقة تجارية حوالي 10 آلاف متر",
+"شحن عربيات كهربا",
+"جراج تحت الأرض",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Clubhouse with gym, spa and sauna",
+"Pools, including ladies-only",
+"Sports courts",
+"Jogging and cycling tracks",
+"Yoga areas",
+"Clinics and pharmacies",
+"Commercial zone of about 10,000 m²",
+"EV charging",
+"Underground parking",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Beta Residence October Gardens",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/7fe4dc84-ab0c-4703-9594-e1233194f5cb/master_plan/image/Cxv2k8vvnn3fzFBzvz_neqLN3L8ZOzCjaEykDnuNkUU=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/7fe4dc84-ab0c-4703-9594-e1233194f5cb/gallery/image/rBNSCA9iEg5eJEkrAgWSMCPfHpBOF51QOWXfbIPIuM8=/big.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/beta-egypt/beta-residence",
+"date": "2026-10-13"
+},
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/dev/beta-egypt",
+"date": "2026-09-18"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "pyramids-city-5-6-october",
+"name": "بيراميدز سيتي 5",
+"nameEn": "Pyramids City 5",
+"brandName": "Pyramids City 5",
+"developer": "بيراميدز للتطوير العقاري",
+"city": "6 أكتوبر",
+"district": "6 أكتوبر - قريب من محور 26 يوليو",
+"district_en": "6th of October - near the 26th of July Corridor",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 8.1,
+"areaFrom": 118,
+"areaTo": 171,
+"rooms": [
+2,
+3
+],
+"baths": [
+1,
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 118,
+"areaTo": 139
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 160,
+"areaTo": 171
+}
+],
+"downPct": 5,
+"delivery": 2028,
+"constructionStart": "2025",
+"landArea": "حوالي 62 أكر",
+"landArea_en": "About 62 acres",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "بيراميدز سيتي 5 كمبوند شقق كبير من بيراميدز للتطوير العقاري في 6 أكتوبر قريب من محور 26 يوليو، على حوالي 62 أكر. فيه شقق غرفتين من 118 لـ 139 متر وتلات غرف من 160 لـ 171 متر، والأسعار بتبدأ من حوالي 8.1 مليون جنيه. المقدم بيبدأ من 5% وفيه كمان أنظمة 7% و10%، والتنفيذ بدأ في أكتوبر 2025 والتسليم المستهدف في أكتوبر 2028. وجواه بحيرات وكلوب هاوس وحمامات سباحة ومنطقة تجارية.",
+"about_en": "Pyramids City 5 is a large apartment compound by Pyramids Developments in 6th of October near the 26th of July Corridor, spanning about 62 acres. It offers two-bedroom apartments from 118 to 139 m² and three-bedroom apartments from 160 to 171 m², with prices from about EGP 8.1 million. Down payment starts from 5%, with 7% and 10% plans also available; construction started in October 2025 and handover is targeted for October 2028. Inside are lakes, a clubhouse, pools and a retail zone.",
+"highlights": [
+"حوالي 62 أكر",
+"شقق غرفتين وتلاتة من 118 متر",
+"مقدم يبدأ من 5%"
+],
+"highlights_en": [
+"About 62 acres",
+"Two- and three-bedroom apartments from 118 m²",
+"Down payment from 5%"
+],
+"nearby": [
+"محور 26 يوليو",
+"الشيخ زايد"
+],
+"nearby_en": [
+"26th of July Corridor",
+"Sheikh Zayed City"
+],
+"amenities": [
+"كلوب هاوس",
+"حمامات سباحة",
+"بحيرات كريستال",
+"مساحات خضرا ولاندسكيب",
+"تراكات جري وعجل",
+"مناطق أطفال",
+"منطقة تجارية بمطاعم وكافيهات",
+"جراجات",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Clubhouse",
+"Swimming pools",
+"Crystal lakes",
+"Green spaces and landscaping",
+"Jogging and cycling tracks",
+"Kids' areas",
+"Retail area with restaurants and cafés",
+"Parking garages",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green",
+"lagoon"
+],
+"mapQuery": "Pyramids City 5 6 October",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/adab060f-2c9a-4d0b-8ad0-d9f3fa5812d6/master_plan/image/WqxkzUGHri-T6oCJqKsVY1Gq200_9CHlFkAU7JjgrEk=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/adab060f-2c9a-4d0b-8ad0-d9f3fa5812d6/gallery/image/9SBGRgHolYjDg3eEUVkGc1TqWQQHxc9jblpEIc4HTPs=/big.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/pyramids-developments/pyramids-city-5",
+"date": "2026-11-15"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "green-city-hadayek-october",
+"name": "جرين سيتي",
+"nameEn": "Green City",
+"brandName": "Green City",
+"developer": "تسلا للتطوير العقاري",
+"city": "حدائق أكتوبر",
+"district": "حدائق أكتوبر",
+"district_en": "Hadayek October",
+"types": [
+"شقة"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"priceFrom": 4.2,
+"areaFrom": 116,
+"areaTo": 178,
+"rooms": [
+2,
+3
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 116,
+"areaTo": 140
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 140,
+"areaTo": 178
+}
+],
+"downPct": 15,
+"years": 8,
+"delivery": 2026,
+"constructionStart": "2025",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "جرين سيتي كمبوند شقق من تسلا للتطوير العقاري في حدائق أكتوبر، على بعد حوالي 10 دقايق من الشيخ زايد والمتحف المصري الكبير. فيه شقق غرفتين من 116 لـ 140 متر وتلات غرف من 140 لـ 178 متر بتقسيمات كتير، والأسعار بتبدأ من حوالي 4.2 مليون جنيه. المشروع في آخر مراحل التنفيذ والتسليم المعلن كان في الربع التالت من 2026. السداد بمقدم 15% على 8 سنين، وفيه 30% على 6 سنين و25% على 4 سنين و20% على سنتين.",
+"about_en": "Green City is an apartment compound by Tesla Developments in Hadayek October, about 10 minutes from Sheikh Zayed and the Grand Egyptian Museum. It offers two-bedroom apartments from 116 to 140 m² and three-bedroom apartments from 140 to 178 m² in many layouts, with prices from about EGP 4.2 million. The project is in its final construction stages, with the announced handover set for Q3 2026. Payment is 15% down over 8 years, with 30% over 6, 25% over 4 and 20% over 2 years also available.",
+"highlights": [
+"تسليم معلن في 2026",
+"شقق من 116 متر",
+"مقدم 15% وتقسيط على 8 سنين"
+],
+"highlights_en": [
+"Announced handover in 2026",
+"Apartments from 116 m²",
+"15% down, 8-year instalments"
+],
+"nearby": [
+"الشيخ زايد",
+"المتحف المصري الكبير",
+"الطريق الدائري"
+],
+"nearby_en": [
+"Sheikh Zayed City",
+"Grand Egyptian Museum",
+"Ring Road"
+],
+"amenities": [
+"مساحات خضرا ولاندسكيب",
+"بحيرات ومسطحات مايه",
+"حمامات سباحة",
+"جيم",
+"تراكات جري وعجل",
+"مناطق أطفال",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Green spaces and landscaping",
+"Lakes and water features",
+"Swimming pools",
+"Gym",
+"Jogging and cycling tracks",
+"Kids' areas",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"green"
+],
+"mapQuery": "Green City Tesla October Gardens",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/f4a46611-c021-486d-a922-902156ace750/master_plan/image/EMEwdgZaQdgp8TuUh_2CzpfWsoU0E9SppmjuL5cxino=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/f4a46611-c021-486d-a922-902156ace750/gallery/image/Z-Kk7y4y5WegxkeWbLJFz_xjtiIgyPjrjSqUHX8CcGM=/big.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/tesla/green-city",
+"date": "2026-10-28"
+},
+{
+"url": "https://realestate-capsule.com/en/developer/tesla-developments/",
+"date": "2026-12-15"
+}
+],
+"updatedAt": "2026-12-15",
+"posted": false,
+"postedAt": null,
+"sample": false,
+"soldOut": false
+},
+{
+"id": "pyramids-hills-6-october",
+"name": "بيراميدز هيلز",
+"nameEn": "Pyramids Hills",
+"brandName": "Pyramids Hills",
+"developer": "أورا للتطوير",
+"city": "6 أكتوبر",
+"district": "6 أكتوبر - الكيلو 19 طريق مصر إسكندرية الصحراوي",
+"district_en": "6th of October - km 19, Cairo-Alexandria Desert Road",
+"types": [
+"شقة",
+"تاون هاوس"
+],
+"purposes": [
+"سكن",
+"استثمار"
+],
+"tag": "residential",
+"areaFrom": 183,
+"areaTo": 287,
+"rooms": [
+2,
+3
+],
+"baths": [
+3,
+4,
+5
+],
+"unitTypes": [
+{
+"type": "شقة",
+"beds": "2",
+"areaFrom": 183,
+"areaTo": 194
+},
+{
+"type": "شقة",
+"beds": "3",
+"areaFrom": 212,
+"areaTo": 230
+},
+{
+"type": "تاون هاوس",
+"beds": "3",
+"areaFrom": 287,
+"areaTo": 287
+}
+],
+"downPct": 10,
+"years": 8,
+"delivery": 2024,
+"landArea": "حوالي 23 أكر",
+"landArea_en": "About 23 acres",
+"ownership": "تمليك حر",
+"ownership_en": "Freehold",
+"about": "بيراميدز هيلز كمبوند من أورا عند الكيلو 19 على طريق مصر إسكندرية الصحراوي، قريب من المتحف المصري الكبير، وأهم ما يميزه إطلالات على الأهرامات. المشروع على حوالي 23 أكر بكثافة قليلة وعلى مرحلتين، وفيه شقق غرفتين من 183 لـ 194 متر، وتلات غرف من 212 لـ 230 متر، وتاون هاوس 287 متر. السداد بمقدم 10% وتقسيط على 6 أو 7 أو 8 سنين، وميعاد التسليم المعلن للمشروع كان في نوفمبر 2024.",
+"about_en": "Pyramids Hills is an ORA compound at km 19 on the Cairo-Alexandria Desert Road near the Grand Egyptian Museum, best known for its views of the Pyramids. It covers about 23 acres at low density in two phases, offering two-bedroom apartments from 183 to 194 m², three-bedroom apartments from 212 to 230 m², and 287 m² townhouses. Payment is 10% down over 6, 7 or 8 years, and the announced handover date was November 2024.",
+"highlights": [
+"إطلالات على الأهرامات",
+"جنب المتحف المصري الكبير",
+"مقدم 10% وتقسيط لحد 8 سنين"
+],
+"highlights_en": [
+"Views of the Pyramids",
+"Near the Grand Egyptian Museum",
+"10% down, instalments up to 8 years"
+],
+"nearby": [
+"المتحف المصري الكبير",
+"أهرامات الجيزة",
+"محور 26 يوليو",
+"الطريق الدائري",
+"ميدان الرماية",
+"مول مصر"
+],
+"nearby_en": [
+"Grand Egyptian Museum",
+"Giza Pyramids",
+"26th of July Corridor",
+"Ring Road",
+"El Remaya Square",
+"Mall of Egypt"
+],
+"amenities": [
+"حمامات سباحة",
+"نادي رياضي",
+"سبا ونادي صحي",
+"تراكات جري وعجل",
+"مناطق أطفال",
+"منطقة شوي",
+"منطقة تجارية بمطاعم وكافيهات",
+"جراجات",
+"أمن 24 ساعة وكاميرات مراقبة"
+],
+"amenities_en": [
+"Swimming pools",
+"Sports club",
+"Spa and health club",
+"Jogging and cycling tracks",
+"Kids' areas",
+"BBQ area",
+"Retail area with restaurants and cafés",
+"Parking garages",
+"24/7 security and CCTV"
+],
+"features": [
+"pool",
+"club",
+"green"
+],
+"mapQuery": "Pyramids Hills ORA Cairo Alexandria Desert Road",
+"images": [
+"https://new-projects-media.propertyfinder.com/project/0bd1ccac-69a2-40f7-8413-01aeba857769/master_plan/image/oUPYLC_a1SkAM6XiK84Swn2uQ3wm0I0_f_p2Se4I6Eo=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/0bd1ccac-69a2-40f7-8413-01aeba857769/gallery/image/LgM1a4da-lHCyq14n_Z7p9NmdR3Pet_pHX8R8vSQ-n4=/big.webp"
+],
+"videos": [],
+"sources": [
+{
+"url": "https://www.propertyfinder.eg/en/new-projects/ora-developers/pyramids-hills",
+"date": "2026-11-10"
+}
+],
+"updatedAt": "2026-12-15",
 "posted": false,
 "postedAt": null,
 "sample": false,
