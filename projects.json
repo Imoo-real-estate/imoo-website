@@ -20346,7 +20346,10 @@
 "date": "2026-12-15"
 }
 ],
-"constructionStart": "2026"
+"constructionStart": "2026",
+"imageFit": [
+0
+]
 },
 {
 "soldOut": false,
@@ -20748,16 +20751,15 @@
 "mapQuery": "Lush Valley City Edge New Lotus New Cairo",
 "images": [
 "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/WhatsApp-Image-2026-01-27-at-5.18.27-PM.jpeg",
-"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/Lush-Valley-New-Cairo-2.png",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM-07--1024x576.png",
 "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM-03--scaled.png",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam-05--1024x576.png",
 "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam-01-1024x576.jpg",
 "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam-02-scaled.png",
-"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam-04-1024x571.jpg",
-"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam-05--1024x576.png",
-"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM-07--1024x576.png",
 "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM-08-1024x571.png",
 "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM09--1024x576.png",
 "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam10-1024x576.jpg",
+"https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/cam-04-1024x571.jpg",
 "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/CAM-04_COMPLEMENTARY-1024x576.png",
 "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2026/01/gym-1024x565.png"
 ],
@@ -20800,7 +20802,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"constructionStart": "2026"
+"constructionStart": "2026",
+"imageFit": [
+0
+]
 },
 {
 "id": "ojo-murano-ain-sokhna",
@@ -21473,7 +21478,10 @@
 "date": "2026-12-15"
 }
 ],
-"delivery": 2031
+"delivery": 2031,
+"imageFit": [
+0
+]
 },
 {
 "updatedAt": "2026-12-14",
@@ -22882,7 +22890,10 @@
 }
 ],
 "delivery": 2028,
-"constructionStart": "2025"
+"constructionStart": "2025",
+"imageFit": [
+0
+]
 },
 {
 "id": "ozel-sheikh-zayed",
@@ -23308,7 +23319,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "the-pylon-new-capital",
@@ -23593,7 +23607,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "park-sight-new-capital",
@@ -23901,7 +23918,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "vye-new-zayed",
@@ -24017,7 +24037,7 @@
 ],
 "mapQuery": "VYE SODIC New Zayed",
 "images": [
-"https://new-projects-media.propertyfinder.com/project/09af4397-ab54-4961-933c-f45b02f0b392/master_plan/image/Uy0xPsZ8i67KXdwi0bToQcrtftL8S6rp3aQBK-ldfHA=/original.webp",
+"https://cms.sodic.com/uploads/SODIC_New_Zayed_Masterplan_32c9ed5cc4.jpg",
 "https://new-projects-media.propertyfinder.com/project/09af4397-ab54-4961-933c-f45b02f0b392/gallery/image/pgkEu62ywcZ7zproe0RCnv1jbZ0jn9vivrLD_BBYPkI=/big.webp"
 ],
 "videos": [],
@@ -24179,7 +24199,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "belle-vie-new-zayed",
@@ -24325,7 +24348,6 @@
 ],
 "mapQuery": "Belle Vie Emaar New Zayed",
 "images": [
-"https://new-projects-media.propertyfinder.com/project/ccabf263-0819-4aae-977d-ca2fb4616fe9/master_plan/image/Q2HUILzPQZmEpBZEtjsgOmax0hq_nE1JdGUJQFQeLh0=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/ccabf263-0819-4aae-977d-ca2fb4616fe9/gallery/image/A33XRJBqENcLZEMTP-R_G4WTwZdT0blQ8NUsCGwOmuI=/big.webp"
 ],
 "videos": [],
@@ -24602,7 +24624,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "b-west-hadayek-october",
@@ -24979,9 +25004,8 @@
 ],
 "mapQuery": "River Residence West Way Zewail Road October Gardens",
 "images": [
-"https://new-projects-media.propertyfinder.com/project/a0d31cf2-5e6e-470f-8969-fd15dfb7d336/master_plan/image/1yS7124uE1DUFq194l-FzJeYtcr0Zei5U2ZRhywIms8=/original.webp",
-"https://new-projects-media.propertyfinder.com/project/a0d31cf2-5e6e-470f-8969-fd15dfb7d336/gallery/image/ex19rxzcq5i_4CHqqS-KPsweFnUeYcScpzuTTRIvLwg=/big.webp",
-"https://new-projects-media.propertyfinder.com/project/a0d31cf2-5e6e-470f-8969-fd15dfb7d336/gallery/image/anFTe_CIP4s7PURmf6N2AhnABi3LaJkx_QDjxgKtszo=/medium.webp"
+"https://new-projects-media.propertyfinder.com/project/a0d31cf2-5e6e-470f-8969-fd15dfb7d336/gallery/image/anFTe_CIP4s7PURmf6N2AhnABi3LaJkx_QDjxgKtszo=/medium.webp",
+"https://new-projects-media.propertyfinder.com/project/a0d31cf2-5e6e-470f-8969-fd15dfb7d336/gallery/image/ex19rxzcq5i_4CHqqS-KPsweFnUeYcScpzuTTRIvLwg=/big.webp"
 ],
 "videos": [],
 "sources": [
@@ -25265,7 +25289,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "swan-lake-west-6-october",
@@ -25400,7 +25427,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "beta-residence-hadayek-october",
@@ -25519,7 +25549,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "pyramids-city-5-6-october",
@@ -25874,6 +25907,9 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 }
 ]
