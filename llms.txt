@@ -189,6 +189,24 @@
 - [Pyramids City 5](https://imoo-real-estate.github.io/imoo-website/en/p/pyramids-city-5-6-october/): apartments in 6th of October
 - [Green City](https://imoo-real-estate.github.io/imoo-website/en/p/green-city-hadayek-october/): apartments in Hadayek October
 - [Pyramids Hills](https://imoo-real-estate.github.io/imoo-website/en/p/pyramids-hills-6-october/): apartments in 6th of October
+- [Lugar](https://imoo-real-estate.github.io/imoo-website/en/p/lugar-new-zayed/): apartments & villas in New Zayed
+- [Jeera](https://imoo-real-estate.github.io/imoo-website/en/p/jeera-sheikh-zayed/): apartments & villas in Sheikh Zayed
+- [Gates Prive](https://imoo-real-estate.github.io/imoo-website/en/p/gates-prive-sheikh-zayed/): apartments & villas in Sheikh Zayed
+- [Ivy](https://imoo-real-estate.github.io/imoo-website/en/p/ivy-new-zayed/): apartments & villas in New Zayed
+- [Namya West](https://imoo-real-estate.github.io/imoo-website/en/p/namya-west-sheikh-zayed/): apartments in Sheikh Zayed
+- [Aeon](https://imoo-real-estate.github.io/imoo-website/en/p/aeon-6-october/): apartments in 6th of October
+- [Samaya Residence](https://imoo-real-estate.github.io/imoo-website/en/p/samaya-residence-hadayek-october/): apartments in Hadayek October
+- [Murooj](https://imoo-real-estate.github.io/imoo-website/en/p/murooj-6-october/): apartments in 6th of October
+- [Kite Residence](https://imoo-real-estate.github.io/imoo-website/en/p/kite-residence-6-october/): apartments in 6th of October
+- [Kite Complex](https://imoo-real-estate.github.io/imoo-website/en/p/kite-complex-6-october/): shops, offices & clinics in 6th of October
+- [Mar Ville](https://imoo-real-estate.github.io/imoo-website/en/p/mar-ville-new-zayed/): apartments in New Zayed
+- [Jazebeya](https://imoo-real-estate.github.io/imoo-website/en/p/jazebeya-6-october/): shops, offices & clinics in 6th of October
+- [La Place](https://imoo-real-estate.github.io/imoo-website/en/p/la-place-new-zayed/): apartments & villas in New Zayed
+- [Kayan Sheikh Zayed](https://imoo-real-estate.github.io/imoo-website/en/p/kayan-sheikh-zayed/): apartments in Sheikh Zayed
+- [VYNT](https://imoo-real-estate.github.io/imoo-website/en/p/vynt-new-zayed/): shops, offices & clinics in New Zayed
+- [River District](https://imoo-real-estate.github.io/imoo-website/en/p/river-district-new-capital/): apartments & villas in New Capital
+- [Oaks Egypt](https://imoo-real-estate.github.io/imoo-website/en/p/oaks-egypt-new-capital/): apartments in New Capital
+- [Moray](https://imoo-real-estate.github.io/imoo-website/en/p/moray-new-cairo/): apartments in New Cairo
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -321,3 +339,17 @@
 - [Orascom Development](https://imoo-real-estate.github.io/imoo-website/en/d/orascom-development/)
 - [Beta Egypt](https://imoo-real-estate.github.io/imoo-website/en/d/beta-egypt/)
 - [Tesla Developments](https://imoo-real-estate.github.io/imoo-website/en/d/tesla-developments/)
+- [Gates Developments](https://imoo-real-estate.github.io/imoo-website/en/d/gates-developments/)
+- [IWAN Developments](https://imoo-real-estate.github.io/imoo-website/en/d/iwan-developments/)
+- [G Developments](https://imoo-real-estate.github.io/imoo-website/en/d/g-developments/)
+- [Namya Developments](https://imoo-real-estate.github.io/imoo-website/en/d/namya-developments/)
+- [MARAKEZ](https://imoo-real-estate.github.io/imoo-website/en/d/marakez/)
+- [Nilestone Urban Development](https://imoo-real-estate.github.io/imoo-website/en/d/nilestone-urban-development/)
+- [Dar El Maghraby](https://imoo-real-estate.github.io/imoo-website/en/d/dar-el-maghraby/)
+- [Centrada Developments](https://imoo-real-estate.github.io/imoo-website/en/d/centrada-developments/)
+- [Genedy Group Developments](https://imoo-real-estate.github.io/imoo-website/en/d/genedy-group-developments/)
+- [Badreldin Developments](https://imoo-real-estate.github.io/imoo-website/en/d/badreldin-developments/)
+- [DM Developments](https://imoo-real-estate.github.io/imoo-website/en/d/dm-developments/)
+- [Nile Developments](https://imoo-real-estate.github.io/imoo-website/en/d/nile-developments/)
+- [Margins Developments](https://imoo-real-estate.github.io/imoo-website/en/d/margins-developments/)
+- [Main Marks](https://imoo-real-estate.github.io/imoo-website/en/d/main-marks/)
