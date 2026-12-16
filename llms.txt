@@ -190,7 +190,6 @@
 - [Green City](https://imoo-real-estate.github.io/imoo-website/en/p/green-city-hadayek-october/): apartments in Hadayek October
 - [Pyramids Hills](https://imoo-real-estate.github.io/imoo-website/en/p/pyramids-hills-6-october/): apartments in 6th of October
 - [Lugar](https://imoo-real-estate.github.io/imoo-website/en/p/lugar-new-zayed/): apartments & villas in New Zayed
-- [Jeera](https://imoo-real-estate.github.io/imoo-website/en/p/jeera-sheikh-zayed/): apartments & villas in Sheikh Zayed
 - [Gates Prive](https://imoo-real-estate.github.io/imoo-website/en/p/gates-prive-sheikh-zayed/): apartments & villas in Sheikh Zayed
 - [Ivy](https://imoo-real-estate.github.io/imoo-website/en/p/ivy-new-zayed/): apartments & villas in New Zayed
 - [Namya West](https://imoo-real-estate.github.io/imoo-website/en/p/namya-west-sheikh-zayed/): apartments in Sheikh Zayed
@@ -340,7 +339,6 @@
 - [Beta Egypt](https://imoo-real-estate.github.io/imoo-website/en/d/beta-egypt/)
 - [Tesla Developments](https://imoo-real-estate.github.io/imoo-website/en/d/tesla-developments/)
 - [Gates Developments](https://imoo-real-estate.github.io/imoo-website/en/d/gates-developments/)
-- [IWAN Developments](https://imoo-real-estate.github.io/imoo-website/en/d/iwan-developments/)
 - [G Developments](https://imoo-real-estate.github.io/imoo-website/en/d/g-developments/)
 - [Namya Developments](https://imoo-real-estate.github.io/imoo-website/en/d/namya-developments/)
 - [MARAKEZ](https://imoo-real-estate.github.io/imoo-website/en/d/marakez/)

@@ -4566,7 +4566,10 @@
 3
 ],
 "areaTo": 583,
-"delivery": 2028
+"delivery": 2028,
+"imageFit": [
+0
+]
 },
 {
 "id": "west-mark-mall",
@@ -5498,16 +5501,7 @@
 "From a developer with major projects",
 "Delivery 2026"
 ],
-"images": [
-"https://prod-images.nawy.com/processed/compound_image/image/2526/high.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/4368/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/4369/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/4370/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/4371/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/4372/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/4373/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/4379/default.webp"
-]
+"images": []
 },
 {
 "id": "trio-mall",
@@ -7284,13 +7278,7 @@
 "floors_en": "Ground + 7",
 "finishing": "نصف تشطيب",
 "finishing_en": "Semi-finished",
-"images": [
-"https://prod-images.nawy.com/processed/compound_image/image/8871/high.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/8867/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/8868/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/8869/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/8870/default.webp"
-]
+"images": []
 },
 {
 "id": "2-capital-heights",
@@ -7452,7 +7440,10 @@
 "https://new-projects-media.propertyfinder.com/project/79ac4c76-dbab-4b3d-8b1f-4271a8fb4d77/gallery/image/YWWhx7cmy24JUws7GlcThi5RNbL2rw-L-8X6M48vGoQ=/big.webp"
 ],
 "priceFrom": 6.1,
-"constructionStart": "2024"
+"constructionStart": "2024",
+"imageFit": [
+0
+]
 },
 {
 "id": "bloomfields",
@@ -14482,14 +14473,9 @@
 "launchDate": "2026-08",
 "mapQuery": "YOUD Ras El Hekma Al Ahly Sabbour North Coast",
 "images": [
-"https://alahlysabbour.com/uploads/1122/01K2CJJCNVMMXF2FSRC7Z9SZ3W.jpeg",
 "https://alahlysabbour.com/uploads/1130/01K4SD7Q8W8GV1ZSDFSJ5EKB6Y.jpg",
 "https://alahlysabbour.com/uploads/1131/01K4SD9FQ3THK04ZN9CV54178J.jpg",
-"https://alahlysabbour.com/uploads/1132/01K4SDCR4VK1BQKEP5HR5MCQ5D.jpg",
-"https://prod-images.nawy.com/processed/inventory/compounds/2180/gallery/Screenshot%202026-09-20%20162448/high.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2180/gallery/Screenshot%202026-09-20%20162305/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2180/gallery/Screenshot%202026-09-20%20164411/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2180/gallery/Screenshot%202026-09-20%20164311/default.webp"
+"https://alahlysabbour.com/uploads/1122/01K2CJJCNVMMXF2FSRC7Z9SZ3W.jpeg"
 ],
 "sources": [
 {
@@ -15941,15 +15927,7 @@
 "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2605/69f6a73b9b6b0170179438.jpg",
 "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2605/69f6a77f51c69006651910.jpg",
 "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2605/69f6a77f18eba925818731.jpg",
-"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2605/69f6a77f344d7401534753.jpg",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140326/high.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20135944/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20135928/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140400/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140343/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140508/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140432/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2139/gallery/Screenshot%202026-06-02%20140416/default.webp"
+"https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2605/69f6a77f344d7401534753.jpg"
 ],
 "sources": [
 {
@@ -16767,15 +16745,7 @@
 "launchDate": "2026-08",
 "soldOut": false,
 "images": [
-"https://new-projects-media.propertyfinder.com/project/797a38f4-0686-4977-8f94-9ac81b2d8204/gallery/image/i89BbR46dDxZXcK0Xouc-zpJ4Rr9KXn23xDdCiFK6C0=/medium.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182744/high.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182641/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182612/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183125/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183016/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183049/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20182919/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2310/gallery/Screenshot%202026-07-27%20183327/default.webp"
+"https://new-projects-media.propertyfinder.com/project/797a38f4-0686-4977-8f94-9ac81b2d8204/gallery/image/i89BbR46dDxZXcK0Xouc-zpJ4Rr9KXn23xDdCiFK6C0=/medium.webp"
 ],
 "sources": [
 {
@@ -19389,15 +19359,7 @@
 "https://www.elle.eg/wp-content/uploads/2026/07/Perla-birdeye-scaled.webp",
 "https://www.elle.eg/wp-content/uploads/2026/07/Perla-beach-scaled.webp",
 "https://www.elle.eg/wp-content/uploads/2026/07/Perla-plateau-villa-375-scaled.webp",
-"https://www.elle.eg/wp-content/uploads/2026/07/Perla-prime-Villa-570-scaled.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20181736/high.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20175801/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20175936/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20180014/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20175847/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20175821/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20180035/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2458/gallery/Screenshot%202026-09-02%20180422/default.webp"
+"https://www.elle.eg/wp-content/uploads/2026/07/Perla-prime-Villa-570-scaled.webp"
 ],
 "sources": [
 {
@@ -21920,7 +21882,10 @@
 }
 ],
 "priceFrom": 14.85,
-"constructionStart": "2025"
+"constructionStart": "2025",
+"imageFit": [
+0
+]
 },
 {
 "updatedAt": "2026-12-15",
@@ -22179,15 +22144,7 @@
 "green"
 ],
 "mapQuery": "Skyramp Upwyde Sheikh Zayed",
-"images": [
-"https://prod-images.nawy.com/processed/compound_image/image/8350/high.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/8347/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/8348/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/8349/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/8351/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/8352/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/8353/default.webp"
-],
+"images": [],
 "videos": [],
 "sources": [
 {
@@ -22325,15 +22282,7 @@
 "green"
 ],
 "mapQuery": "Belva Karnak Sheikh Zayed",
-"images": [
-"https://prod-images.nawy.com/processed/compound_image/image/9791/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9792/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9793/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9794/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9795/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9796/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9798/default.webp"
-],
+"images": [],
 "videos": [],
 "sources": [
 {
@@ -23745,15 +23694,7 @@
 "images": [
 "https://new-projects-media.propertyfinder.com/project/4eac1a7c-8d31-4a62-b35c-55cca7f9ac56/master_plan/image/Dtq17wN8A3e9TnLpwRtyO-nRwhWAiQ4YsyqZbR4GxLs=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/4eac1a7c-8d31-4a62-b35c-55cca7f9ac56/gallery/image/-bvHmuOJiBiEN6jgLaV0i0HyT7kvnwywzrOMpUhsPnI=/big.webp",
-"https://new-projects-media.propertyfinder.com/project/4eac1a7c-8d31-4a62-b35c-55cca7f9ac56/gallery/image/4WaeXSmJAiXPfQ0YcIfKtWfKLPS0yw-2ejYc1Db-Nqk=/medium.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1977/gallery/Screenshot%202026-02-15%20140240/high.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1977/gallery/Screenshot%202026-02-15%20141604/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1977/gallery/Screenshot%202026-02-15%20141640/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1977/gallery/Screenshot%202026-02-15%20141540/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1977/gallery/Screenshot%202026-02-15%20140544/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1977/gallery/Screenshot%202026-02-15%20141625/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1977/gallery/Screenshot%202026-02-15%20141720/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1977/gallery/Screenshot%202026-02-15%20140354/default.webp"
+"https://new-projects-media.propertyfinder.com/project/4eac1a7c-8d31-4a62-b35c-55cca7f9ac56/gallery/image/4WaeXSmJAiXPfQ0YcIfKtWfKLPS0yw-2ejYc1Db-Nqk=/medium.webp"
 ],
 "videos": [],
 "sources": [
@@ -26222,13 +26163,7 @@
 "images": [
 "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/master_plan/image/slnNfuG1U5z17bVAqxBaH90lDA2uJwARtOPj7GccVi0=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/G819alDg5FuHeh5lpOC6ygD15nZzBCICsT3egWKpm4o=/big.webp",
-"https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/N2p5lEFjMt2KqmbEFR-WQoOm03_dwkbZeOV--SmjcmI=/medium.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/12134/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/12135/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/12136/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/12137/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/12138/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/12139/default.webp"
+"https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/N2p5lEFjMt2KqmbEFR-WQoOm03_dwkbZeOV--SmjcmI=/medium.webp"
 ],
 "videos": [],
 "sources": [
@@ -26245,160 +26180,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
-},
-{
-"id": "jeera-sheikh-zayed",
-"name": "جيرا",
-"nameEn": "Jeera",
-"brandName": "Jeera",
-"developer": "إيوان للتطوير العقاري",
-"city": "الشيخ زايد",
-"district": "الشيخ زايد - الحي 13، محور الشباب",
-"district_en": "Sheikh Zayed - 13th District, Al Shabab Road",
-"types": [
-"شقة",
-"تاون هاوس",
-"فيلا"
-],
-"purposes": [
-"سكن",
-"استثمار"
-],
-"tag": "residential",
-"areaFrom": 180,
-"areaTo": 500,
-"unitTypes": [
-{
-"type": "شقة",
-"beds": "4",
-"areaFrom": 254,
-"areaTo": 360
-},
-{
-"type": "تاون هاوس",
-"beds": "3",
-"areaFrom": 180,
-"areaTo": 180,
-"priceFrom": 55
-},
-{
-"type": "فيلا",
-"beds": "4",
-"areaFrom": 350,
-"areaTo": 394
-},
-{
-"type": "فيلا",
-"beds": "5",
-"areaFrom": 398,
-"areaTo": 400
-},
-{
-"type": "فيلا",
-"beds": "6",
-"areaFrom": 250,
-"areaTo": 500
-}
-],
-"rooms": [
-3,
-4,
-5,
-6
-],
-"priceFrom": 55,
-"downPct": 50,
-"years": 2,
-"delivery": 2028,
-"constructionStart": "2024",
-"landArea": "60 فدان",
-"landArea_en": "60 feddans",
-"ownership": "تمليك حر",
-"ownership_en": "Freehold",
-"about": "جيرا كمبوند فاخر وهادي من إيوان في الحي 13 بالشيخ زايد، على حوالي 60 فدان وعدد الفيلات فيه حوالي 200 فيلا بس. فيه شقق كبيرة 4 غرف من 254 لـ 360 متر، وتاون هاوس 180 متر بسعر يبدأ من حوالي 55 مليون جنيه، وفيلات من 4 لـ 6 غرف من 250 لـ 500 متر. السداد 50% مقدم والباقي على سنتين، والتسليم متوقع آخر 2028.",
-"about_en": "Jeera is a quiet luxury community by IWAN Developments in the 13th District of Sheikh Zayed, on about 60 feddans with only around 200 villas. It offers large four-bedroom apartments of 254 to 360 m², 180 m² townhouses from about EGP 55 million, and four- to six-bedroom villas of 250 to 500 m². Payment is 50% down with the balance over 2 years, and handover is expected in late 2028.",
-"highlights": [
-"حوالي 200 فيلا بس",
-"فيلات لحد 6 غرف",
-"دقايق من محور 26 يوليو ودار الفؤاد"
-],
-"highlights_en": [
-"Only about 200 villas",
-"Villas up to six bedrooms",
-"Minutes from 26th of July Axis and Dar Al Fouad"
-],
-"amenities": [
-"جيم",
-"حمامات سباحة",
-"تراكات جري وعجل",
-"منطقة تجارية ومطاعم وكافيهات",
-"مناطق باربكيو",
-"مناطق أطفال",
-"لاندسكيب ومساحات خضرا",
-"سبا ونادي صحي",
-"مسجد",
-"أمن 24 ساعة وكاميرات مراقبة",
-"صيانة وإدارة مرافق"
-],
-"amenities_en": [
-"Gym",
-"Swimming pools",
-"Jogging and cycling tracks",
-"Retail area, restaurants and cafés",
-"BBQ areas",
-"Kids' areas",
-"Landscaped green areas",
-"Spa and health club",
-"Mosque",
-"24/7 security and CCTV",
-"Maintenance and facility management"
-],
-"nearby": [
-"محور 26 يوليو",
-"وصلة دهشور",
-"مستشفى دار الفؤاد",
-"هايبر وان",
-"أركان بلازا",
-"جامعة النيل",
-"مول مصر"
-],
-"nearby_en": [
-"26th of July Axis",
-"Dahshur Link Road",
-"Dar Al Fouad Hospital",
-"Hyper One",
-"Arkan Plaza",
-"Nile University",
-"Mall of Egypt"
-],
-"features": [
-"pool",
-"club",
-"green"
-],
-"mapQuery": "Jeera Sheikh Zayed",
-"images": [
-"https://new-projects-media.propertyfinder.com/project/7babf973-0bfa-41f3-918d-754d200b6f33/master_plan/image/ZI4CckPWX85YPiS9H86N_g0d6ev4Wsr3tdljN3cQe9s=/original.webp",
-"https://new-projects-media.propertyfinder.com/project/7babf973-0bfa-41f3-918d-754d200b6f33/gallery/image/mdaMOYBAMJ_cTFveVCYjhJrhXrOxtqg84vdyb7INpJI=/big.webp",
-"https://prod-images.nawy.com/processed/compound/cover_image/995/high.webp"
-],
-"videos": [],
-"sources": [
-{
-"url": "https://www.propertyfinder.eg/en/new-projects/iwan-developments-company/jeera",
-"date": "2026-10-09"
-},
-{
-"url": "https://www.nawy.com/compound/995-jeera",
-"date": "2026-12-16"
-}
-],
-"updatedAt": "2026-12-16",
-"posted": false,
-"postedAt": null,
-"sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "gates-prive-sheikh-zayed",
@@ -26549,7 +26334,10 @@
 "updatedAt": "2026-12-16",
 "posted": false,
 "postedAt": null,
-"sample": false
+"sample": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "ivy-new-zayed",
@@ -26688,7 +26476,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "namya-west-sheikh-zayed",
@@ -26808,9 +26599,9 @@
 ],
 "mapQuery": "Namya West Sheikh Zayed",
 "images": [
-"https://new-projects-media.propertyfinder.com/project/62d3c77f-df4e-45bb-9830-336a94f0f1e7/master_plan/image/-_nwU3C52Y1QUEFZ-qsLf1MESKC0Ff7hd13V3CVmVUc=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/62d3c77f-df4e-45bb-9830-336a94f0f1e7/gallery/image/Sa3Ot0zZqieTjq-xAoOBcfdJ1ck5ZG4vjggK2JSLF2E=/medium.webp",
 "https://new-projects-media.propertyfinder.com/project/62d3c77f-df4e-45bb-9830-336a94f0f1e7/gallery/image/CEu2nmPGZI-ykTVLqPyDtVALKD8TTbLVLyeCDqPzmLU=/big.webp",
-"https://new-projects-media.propertyfinder.com/project/62d3c77f-df4e-45bb-9830-336a94f0f1e7/gallery/image/Sa3Ot0zZqieTjq-xAoOBcfdJ1ck5ZG4vjggK2JSLF2E=/medium.webp"
+"https://new-projects-media.propertyfinder.com/project/62d3c77f-df4e-45bb-9830-336a94f0f1e7/master_plan/image/-_nwU3C52Y1QUEFZ-qsLf1MESKC0Ff7hd13V3CVmVUc=/original.webp"
 ],
 "videos": [],
 "sources": [
@@ -26921,8 +26712,8 @@
 ],
 "mapQuery": "Aeon 6th of October",
 "images": [
-"https://new-projects-media.propertyfinder.com/project/43eba3fd-b4b0-43f2-aa29-08b6d89473f4/gallery/image/xlPmwsHfrCkGZkAdozbGWWZ5taaP7Ucg5F91nicAyqw=/big.webp",
-"https://new-projects-media.propertyfinder.com/project/43eba3fd-b4b0-43f2-aa29-08b6d89473f4/master_plan/image/PLRADFc9EvHIhDEKDscjMpOGrd3Br3R-0NlnJWTFxXs=/original.webp"
+"https://new-projects-media.propertyfinder.com/project/43eba3fd-b4b0-43f2-aa29-08b6d89473f4/master_plan/image/PLRADFc9EvHIhDEKDscjMpOGrd3Br3R-0NlnJWTFxXs=/original.webp",
+"https://new-projects-media.propertyfinder.com/project/43eba3fd-b4b0-43f2-aa29-08b6d89473f4/gallery/image/xlPmwsHfrCkGZkAdozbGWWZ5taaP7Ucg5F91nicAyqw=/big.webp"
 ],
 "videos": [],
 "sources": [
@@ -26934,7 +26725,10 @@
 "updatedAt": "2026-12-16",
 "posted": false,
 "postedAt": null,
-"sample": false
+"sample": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "samaya-residence-hadayek-october",
@@ -27194,7 +26988,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "kite-residence-6-october",
@@ -27304,15 +27101,7 @@
 "mapQuery": "Kite Residence 6th of October",
 "images": [
 "https://new-projects-media.propertyfinder.com/project/9a5aa5ee-6065-4c6e-aa82-1a0afbcee9f3/master_plan/image/JFPKKhmE2Ke0rF7Q0J4H_gckq6YyGiS36i9QwksPh6w=/original.webp",
-"https://new-projects-media.propertyfinder.com/project/9a5aa5ee-6065-4c6e-aa82-1a0afbcee9f3/gallery/image/-FNOFFnjfnVVdGrT5JxTH-3nfS3kF1Zi0v-M3YtOmOc=/big.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9720/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9721/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9722/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9723/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9724/high.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9725/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9726/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/9727/default.webp"
+"https://new-projects-media.propertyfinder.com/project/9a5aa5ee-6065-4c6e-aa82-1a0afbcee9f3/gallery/image/-FNOFFnjfnVVdGrT5JxTH-3nfS3kF1Zi0v-M3YtOmOc=/big.webp"
 ],
 "videos": [],
 "sources": [
@@ -27329,7 +27118,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "kite-complex-6-october",
@@ -27421,16 +27213,7 @@
 ],
 "features": [],
 "mapQuery": "Kite Complex 6th of October",
-"images": [
-"https://prod-images.nawy.com/processed/compound_image/image/10308/high.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/10309/default.webp",
-"https://prod-images.nawy.com/processed/compound_image/image/10310/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1439/gallery/Screenshot%202026-01-06%20233826/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1439/gallery/Screenshot%202026-01-06%20233937/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1439/gallery/Screenshot%202026-01-06%20234110/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1439/gallery/Screenshot%202026-01-06%20234131/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/1439/gallery/Screenshot%202026-01-06%20234036/default.webp"
-],
+"images": [],
 "videos": [],
 "sources": [
 {
@@ -27590,7 +27373,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "jazebeya-6-october",
@@ -27742,7 +27528,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "la-place-new-zayed",
@@ -27863,7 +27652,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "kayan-sheikh-zayed",
@@ -27969,7 +27761,10 @@
 "posted": false,
 "postedAt": null,
 "sample": false,
-"soldOut": false
+"soldOut": false,
+"imageFit": [
+0
+]
 },
 {
 "id": "vynt-new-zayed",
@@ -28215,12 +28010,6 @@
 ],
 "mapQuery": "River District New Capital",
 "images": [
-"https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20182920/high.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20183248/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20183409/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20183333/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20183351/default.webp",
-"https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20183108/default.webp",
 "https://realestate.eg/images/project/2026-08/river-district-new-capital-6a6de6d8055b9.webp"
 ],
 "videos": [],
@@ -28444,9 +28233,7 @@
 "green"
 ],
 "mapQuery": "Moray Fifth Settlement",
-"images": [
-"https://new-projects-media.propertyfinder.com/project/81fd95f0-0655-4f43-8257-5b7ed2af0eb4/master_plan/image/Y5FH1hBwuDtj-g45AyfrXl1PCvwsgYYzbaT3-owyDZw=/original.webp"
-],
+"images": [],
 "videos": [],
 "sources": [
 {
