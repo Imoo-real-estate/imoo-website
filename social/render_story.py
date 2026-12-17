@@ -54,7 +54,7 @@ doc = '''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><s
 @font-face{font-family:T;font-weight:800;src:%s}@font-face{font-family:T;font-weight:500;src:%s}
 @font-face{font-family:M;font-weight:700;src:%s}@font-face{font-family:M;font-weight:600;src:%s}
 *{box-sizing:border-box;margin:0}body{width:%dpx;height:%dpx;overflow:hidden;position:relative;background:#0F2340;font-family:T}
-.bg{position:absolute;left:-60px;right:-60px;top:-60px;height:1500px;background:url(@@IMG@@) center/cover no-repeat;filter:blur(28px) brightness(.55)}
+.bg{position:absolute;left:0;right:0;top:0;height:1400px;transform:scale(1.12);background:url(@@IMG@@) center/cover no-repeat;filter:blur(28px) brightness(.55)}
 .ph{position:absolute;left:0;right:0;top:440px;height:840px;background:url(@@IMG@@) center/cover no-repeat;box-shadow:0 10px 40px #0009}
 .top{position:absolute;left:0;right:0;top:0;height:470px;background:linear-gradient(#0F2340e6,#0F234000)}
 .fade{position:absolute;left:0;right:0;top:1200px;height:140px;background:linear-gradient(#0F234000,#0F2340)}
