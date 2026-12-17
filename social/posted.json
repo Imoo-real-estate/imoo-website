@@ -1,93 +1,177 @@
 {
- "posted": [
-  {
-   "id": "genista",
-   "postedAt": null
-  },
-  {
-   "id": "riza",
-   "postedAt": null
-  },
-  {
-   "id": "via",
-   "postedAt": null
-  },
-  {
-   "id": "ori",
-   "postedAt": null
-  },
-  {
-   "id": "laguna-mall",
-   "postedAt": null
-  },
-  {
-   "id": "cre8t-mall",
-   "postedAt": null
-  },
-  {
-   "id": "mivida",
-   "postedAt": "2026-11-27"
-  },
-  {
-   "id": "mono-villa-october",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "etlala-new-october",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "palm-valley-2-new-zayed",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "white-sheikh-zayed",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "mouj-north-coast",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "park-west-new-zayed",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "v-west-new-zayed",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "ritz-new-zayed",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "lush-valley-new-cairo",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "prime-plaza-mall-october",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "the-hillage-sheikh-zayed",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "fiory",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "sadaf-north-coast",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "layal-residence-new-capital",
-   "postedAt": "2026-12-17"
-  },
-  {
-   "id": "livyn-shorouk",
-   "postedAt": "2026-12-17"
-  }
- ],
- "note": "سجل دائم لكل مشروع اتنشر. ممنوع ينزل مشروع موجود هنا أو في أي جدول شهري تاني."
+  "posted": [
+    {
+      "id": "genista",
+      "postedAt": null
+    },
+    {
+      "id": "riza",
+      "postedAt": null
+    },
+    {
+      "id": "via",
+      "postedAt": null
+    },
+    {
+      "id": "ori",
+      "postedAt": null
+    },
+    {
+      "id": "laguna-mall",
+      "postedAt": null
+    },
+    {
+      "id": "cre8t-mall",
+      "postedAt": null
+    },
+    {
+      "id": "mivida",
+      "postedAt": "2026-11-27"
+    },
+    {
+      "id": "mono-villa-october",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "etlala-new-october",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "palm-valley-2-new-zayed",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "white-sheikh-zayed",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "mouj-north-coast",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "park-west-new-zayed",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "v-west-new-zayed",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "ritz-new-zayed",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "lush-valley-new-cairo",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "prime-plaza-mall-october",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "the-hillage-sheikh-zayed",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "fiory",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "sadaf-north-coast",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "layal-residence-new-capital",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "livyn-shorouk",
+      "postedAt": "2026-12-17"
+    },
+    {
+      "id": "hyde-park-signature",
+      "postedAt": "2026-12-18",
+      "type": "carousel",
+      "scheduled": true
+    },
+    {
+      "id": "ojo-murano-ain-sokhna",
+      "postedAt": "2026-12-19",
+      "type": "reel",
+      "scheduled": true
+    },
+    {
+      "id": "town-center-2-shorouk",
+      "postedAt": "2026-12-20",
+      "type": "carousel",
+      "scheduled": true
+    },
+    {
+      "id": "kinz-new-zayed",
+      "postedAt": "2026-12-21",
+      "type": "carousel",
+      "scheduled": true
+    },
+    {
+      "id": "east-vale-mostakbal-city",
+      "postedAt": "2026-12-22",
+      "type": "reel",
+      "scheduled": true
+    },
+    {
+      "id": "azha-north-coast",
+      "postedAt": "2026-12-23",
+      "type": "carousel",
+      "scheduled": true
+    },
+    {
+      "id": "vida-residence",
+      "postedAt": "2026-12-24",
+      "type": "carousel",
+      "scheduled": true
+    },
+    {
+      "id": "telal-east",
+      "postedAt": "2026-12-25",
+      "type": "reel",
+      "scheduled": true
+    },
+    {
+      "id": "horya-north-coast",
+      "postedAt": "2026-12-26",
+      "type": "carousel",
+      "scheduled": true
+    },
+    {
+      "id": "al-burouj",
+      "postedAt": "2026-12-27",
+      "type": "carousel",
+      "scheduled": true
+    },
+    {
+      "id": "rivers-new-zayed",
+      "postedAt": "2026-12-28",
+      "type": "reel",
+      "scheduled": true
+    },
+    {
+      "id": "the-islands-capital",
+      "postedAt": "2026-12-29",
+      "type": "carousel",
+      "scheduled": true
+    },
+    {
+      "id": "palencia-plaza-shorouk",
+      "postedAt": "2026-12-30",
+      "type": "carousel",
+      "scheduled": true
+    },
+    {
+      "id": "zed-west",
+      "postedAt": "2026-12-31",
+      "type": "reel",
+      "scheduled": true
+    }
+  ],
+  "note": "سجل دائم لكل مشروع اتنشر. ممنوع ينزل مشروع موجود هنا أو في أي جدول شهري تاني."
 }
