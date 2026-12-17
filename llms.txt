@@ -233,6 +233,7 @@
 - [Park West](https://imoo-real-estate.github.io/imoo-website/en/p/park-west-new-zayed/): apartments & villas in New Zayed
 - [V West](https://imoo-real-estate.github.io/imoo-website/en/p/v-west-new-zayed/): apartments & villas in New Zayed
 - [Ritz](https://imoo-real-estate.github.io/imoo-website/en/p/ritz-new-zayed/): apartments in New Zayed
+- [NOA Residence](https://imoo-real-estate.github.io/imoo-website/en/p/noa-residence-obour/): apartments & villas in New Obour
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)

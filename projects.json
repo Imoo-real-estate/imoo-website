@@ -3784,9 +3784,13 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/kayan-real-estate/waad",
         "date": "2026-12-05"
+      },
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/kayan-real-estate/waad",
+        "date": "2026-12-17"
       }
     ],
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-17",
     "posted": false,
     "sample": false,
     "soldOut": false,
@@ -3816,7 +3820,15 @@
     "district_en": "New Obour - 90th Street extension and Middle Ring Road",
     "finishing_en": "Semi-finished",
     "beds_en": "2 - 3",
-    "brandName": "Waad"
+    "brandName": "Waad",
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/65e439c0-951e-4208-9190-a0af7bbb3d52/gallery/image/jH6vxtKUcKjnTf6m9QjCmny1mwZLBxbM2z0XqxUl6lo=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/65e439c0-951e-4208-9190-a0af7bbb3d52/gallery/image/vl9Aiyle3VZ_cA95xpI-4rAy4VeRRJl2uwR-WBY9v4M=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/65e439c0-951e-4208-9190-a0af7bbb3d52/gallery/image/QN9Dd2-vSto8Ej8BcXKWTO2KQviTciY_86m8w6t4Ujo=/original.webp"
+    ],
+    "launchDate": "2026-05",
+    "landArea": "22 فدان",
+    "landArea_en": "22 feddans"
   },
   {
     "id": "moment-obour",
@@ -18880,7 +18892,7 @@
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-17",
     "id": "canary-new-obour",
     "name": "كناري",
     "nameEn": "Canary",
@@ -18900,7 +18912,7 @@
       "استثمار"
     ],
     "tag": "residential",
-    "ppm": 29250,
+    "ppm": 23000,
     "areaFrom": 70,
     "areaTo": 355,
     "unitTypes": [
@@ -18924,15 +18936,15 @@
     "downPct": 5,
     "years": 10,
     "delivery": 2030,
-    "launchDate": "2026-09",
+    "launchDate": "2026-11",
     "landArea": "15 فدان، والمباني على 25% بس منها",
     "landArea_en": "15 feddans, with no more than 25% built footprint",
     "floors": "أرضي + 4 (26 عمارة)",
     "floors_en": "G+4 (26 buildings)",
     "finishing": "نصف تشطيب، أو متشطب بالكامل في كناري إيليت",
     "finishing_en": "Semi-finished, or fully finished in Canary Elite",
-    "about": "كناري كمبوند من عوده للتطوير العقاري (مجموعة خالد عوده) في الحي 25 بالعبور الجديدة، على 15 فدان والمباني على 25% بس، وحوالي 50 ألف متر مسطحات خضرا ومائية. المشروع 26 عمارة أرضي + 4 من غير أبراج، والوحدات من استوديو 70 متر لحد دوبلكس 355 متر، مع فصل السكن عن الخدمات. فيه كلوب هاوس دورين على 2100 متر بحمامات سباحة وجيم وسبا وعيادات ومساحات كو-ووركينج، ونافورة راقصة في بلازا مركزية. سعر المتر يبدأ من 29,250 جنيه نصف تشطيب، والمقدم يبدأ من 5% والتقسيط لحد 10 سنين حسب النظام، والتسليم في 2030. ومحطة الـ LRT في العبور قريبة منه.",
-    "about_en": "Canary is a compound by Ouda Developments (Khaled Ouda Group) in District 25, New Obour, on 15 feddans with only 25% built footprint and about 50,000 m² of greenery and water features. It has 26 G+4 buildings with no towers, and homes range from 70 m² studios to 355 m² duplexes, with residential and service zones kept apart. A 2,100 m² two-level clubhouse offers pools, a gym, a spa, clinics and co-working space, plus a dancing fountain in a central plaza. Prices start from EGP 29,250 per m² semi-finished, with down payments from 5% and installments up to 10 years depending on the plan, and delivery in 2030. The Obour LRT station is close by.",
+    "about": "كناري كمبوند من عوده للتطوير العقاري (مجموعة خالد عوده) في الحي 25 بالعبور الجديدة، على 15 فدان والمباني على 25% بس، وحوالي 50 ألف متر مسطحات خضرا ومائية. المشروع 26 عمارة أرضي + 4 من غير أبراج، والوحدات من استوديو 70 متر لحد دوبلكس 355 متر، مع فصل السكن عن الخدمات. فيه كلوب هاوس دورين على 2100 متر بحمامات سباحة وجيم وسبا وعيادات ومساحات كو-ووركينج، ونافورة راقصة في بلازا مركزية. سعر المتر يبدأ من 23,000 جنيه نصف تشطيب، والمقدم يبدأ من 5% والتقسيط لحد 10 سنين حسب النظام، والتسليم في 2030. ومحطة الـ LRT في العبور قريبة منه.",
+    "about_en": "Canary is a compound by Ouda Developments (Khaled Ouda Group) in District 25, New Obour, on 15 feddans with only 25% built footprint and about 50,000 m² of greenery and water features. It has 26 G+4 buildings with no towers, and homes range from 70 m² studios to 355 m² duplexes, with residential and service zones kept apart. A 2,100 m² two-level clubhouse offers pools, a gym, a spa, clinics and co-working space, plus a dancing fountain in a central plaza. Prices start from EGP 23,000 per m² semi-finished, with down payments from 5% and installments up to 10 years depending on the plan, and delivery in 2030. The Obour LRT station is close by.",
     "highlights": [
       "كلوب هاوس 2100 متر بحمامات سباحة",
       "المباني على 25% بس من 15 فدان",
@@ -19002,11 +19014,14 @@
     ],
     "mapQuery": "Canary Compound Ouda Developments District 25 New Obour",
     "images": [
-      "https://ouda-developments.com/wp-content/uploads/2026/08/canary-aerial-sunset.webp"
+      "https://ouda-developments.com/wp-content/uploads/2026/08/canary-aerial-sunset.webp",
+      "https://ouda-developments.com/wp-content/uploads/2026/08/canary-10-night-hero.webp",
+      "https://ouda-developments.com/wp-content/uploads/2026/08/canary-01-dancing-fountain-plaza.webp",
+      "https://ouda-developments.com/wp-content/uploads/2026/08/canary-24-day-pooldeck.webp",
+      "https://ouda-developments.com/wp-content/uploads/2026/08/canary-20-day-clubhouse.webp",
+      "https://ouda-developments.com/wp-content/uploads/2026/08/canary-18-day-entrance.webp"
     ],
-    "imageFit": [
-      0
-    ],
+    "imageFit": [],
     "sources": [
       {
         "url": "https://www.alaqaratalyoum.com/2026/09/ouda-developments-kanary-new-obour-15-acres.html",
@@ -19015,6 +19030,10 @@
       {
         "url": "https://ouda-developments.com/en/canary-compound/",
         "date": "2026-11-11"
+      },
+      {
+        "url": "https://ouda-developments.com/en/canary-compound/",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -20222,7 +20241,7 @@
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-17",
     "id": "viale-residence-new-obour",
     "name": "فيالي ريزيدنس",
     "nameEn": "Viale Residence",
@@ -20324,7 +20343,11 @@
       "green"
     ],
     "mapQuery": "New Obour Traffic Unit Middle Ring Road New Obour City",
-    "images": [],
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/d6810b8d-3c42-42c0-bae7-7742e23e7c83/gallery/image/mGWH2DjWBT8s7HrDP1PVibisD1GwHQQvjT7bvY9tCvU=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/d6810b8d-3c42-42c0-bae7-7742e23e7c83/gallery/image/LN9O7iqGTXtR26Z-A2zD5jeLL3vjIwF7ie2BNYpkwTw=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/d6810b8d-3c42-42c0-bae7-7742e23e7c83/master_plan/image/oWvgOT9kilJo6AFB0gvLfJoIagPCV5F9g_kB9qgBHBE=/original.webp"
+    ],
     "videos": [],
     "sources": [
       {
@@ -20346,8 +20369,13 @@
       {
         "url": "https://egyprop.com/en/property/viale-residence-new-obour-compound/",
         "date": "2026-09-27"
+      },
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/mrs-developments/viale-residence",
+        "date": "2026-12-17"
       }
-    ]
+    ],
+    "delivery": 2029
   },
   {
     "soldOut": false,
@@ -31787,5 +31815,127 @@
     "imageFit": [
       0
     ]
+  },
+  {
+    "id": "noa-residence-obour",
+    "name": "نوا ريزيدنس",
+    "nameEn": "NOA Residence",
+    "brandName": "NOA",
+    "developer": "الأشراف للتطوير العقاري",
+    "city": "العبور الجديدة",
+    "district": "العبور الجديدة - أعلى نقطة في المدينة، دقيقتين من ميدان عرابي و3 دقائق من خط 10",
+    "district_en": "New Obour - the city's highest point, 2 min from Orabi Square and 3 min from Line 10",
+    "types": [
+      "استوديو",
+      "شقة",
+      "تاون هاوس",
+      "فيلا"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 3.325,
+    "areaFrom": 95,
+    "areaTo": 253,
+    "unitTypes": [
+      {
+        "type": "استوديو",
+        "areaFrom": 95,
+        "areaTo": 95,
+        "priceFrom": 3.325
+      },
+      {
+        "type": "شقة",
+        "beds": "2",
+        "areaFrom": 109,
+        "areaTo": 109
+      },
+      {
+        "type": "فيلا",
+        "beds": "3",
+        "areaFrom": 224,
+        "areaTo": 253
+      },
+      {
+        "type": "تاون هاوس",
+        "beds": "5",
+        "areaFrom": 230,
+        "areaTo": 230
+      }
+    ],
+    "landArea": "65 فدان",
+    "landArea_en": "65 feddans",
+    "downPct": 7,
+    "years": 7,
+    "delivery": 2028,
+    "launchDate": "2026-04",
+    "features": [
+      "green"
+    ],
+    "about": "نوا ريزيدنس مشروع متكامل من الأشراف للتطوير العقاري على 65 فدان في أعلى نقطة بمدينة العبور، وجواه فندق هوليداي إن بإدارة مجموعة IHG العالمية، فالسكن فيه خدمات بمستوى فندقي. الوحدات متنوعة: استوديوهات من 95 متر وشقق غرفتين وفيلات وتاون هاوس بمساحات لحد 253 متر، والأسعار بتبدأ من حوالي 3.325 مليون جنيه بمقدم 7% وتقسيط لحد 7 سنين، والاستلام مستهدف آخر 2028. الموقع دقيقتين من ميدان عرابي و3 دقايق من خط 10.",
+    "about_en": "NOA Residence is an integrated project by Al Ashraaf Developments on 65 feddans at the highest point of Obour City, home to a Holiday Inn hotel managed by IHG, bringing hotel-level services to residential living. Units range from 95 m² studios and two-bedroom apartments to villas and townhouses up to 253 m², with prices from about EGP 3.325 million, 7% down and up to 7 years of installments; handover is targeted for late 2028. It is 2 minutes from Orabi Square and 3 minutes from Line 10.",
+    "highlights": [
+      "65 فدان فيه فندق هوليداي إن",
+      "أعلى نقطة في العبور",
+      "مقدم يبدأ من 7% وتقسيط لحد 7 سنين"
+    ],
+    "highlights_en": [
+      "65 feddans with a Holiday Inn hotel",
+      "Highest point in Obour",
+      "7% down, up to 7 years"
+    ],
+    "amenities": [
+      "فندق هوليداي إن",
+      "لاندسكيب وحدايق",
+      "تراك جري",
+      "صيدلية",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Holiday Inn hotel",
+      "Landscaped gardens",
+      "Running track",
+      "Pharmacy",
+      "24/7 security and CCTV"
+    ],
+    "nearby": [
+      "ميدان عرابي (دقيقتين)",
+      "خط 10 (3 دقايق)",
+      "جمعية أحمد عرابي",
+      "طريق مصر الإسماعيلية الصحراوي"
+    ],
+    "nearby_en": [
+      "Orabi Square (2 min)",
+      "Line 10 (3 min)",
+      "Ahmed Orabi Association",
+      "Cairo-Ismailia Desert Road"
+    ],
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/ecb779b7-9479-4049-bba3-1c975bd5e4c7/gallery/image/Mx130y033Oy9cBQF-vArE8zUQYuCfIlOjYreWUHMyyw=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ecb779b7-9479-4049-bba3-1c975bd5e4c7/gallery/image/GDeELImFdxlqNc_Udz439u0QI6iBhxFDTcJ2Xb-KuF8=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ecb779b7-9479-4049-bba3-1c975bd5e4c7/gallery/image/iwQw4d2S4qlUt7tm-E4PQlaiMuE1BWWLIaL_JMw-lYA=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ecb779b7-9479-4049-bba3-1c975bd5e4c7/gallery/image/nIA9h1ZJ0E5Qvs_DjHYr54vU6mBgDyOvJo8STeT0MvA=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ecb779b7-9479-4049-bba3-1c975bd5e4c7/master_plan/image/7hKeDdjFHVfo0hV-hgB6i_X8RJB4A8otU_zDY5qTuBY=/original.webp"
+    ],
+    "mapQuery": "NOA Residence Al Ashraaf Obour",
+    "sources": [
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/alashraaf-development/noa-residence",
+        "date": "2026-12-17"
+      },
+      {
+        "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2025/ihg-hotels-and-resorts-partners-with-al-ashraaf-to-expand-in-egypt-with-signing-of-holiday-inn",
+        "date": "2025-10-30"
+      }
+    ],
+    "soldOut": false,
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "updatedAt": "2026-12-17",
+    "beds": "0 - 5",
+    "beds_en": "0 - 5"
   }
 ]

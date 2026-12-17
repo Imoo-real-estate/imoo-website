@@ -1,2 +1,5 @@
-azha-north-coast carousel
-al-burouj carousel
+canary-new-obour carousel
+comuna-new-obour carousel
+noa-residence-obour carousel
+viale-residence-new-obour carousel
+waad-kayan carousel
