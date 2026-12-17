@@ -6620,21 +6620,15 @@
 "floors_en": "Ground + 10",
 "brandName": "Cubes Mall",
 "images": [
-"https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1.jpg",
-"https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy.jpg",
-"https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy-2.jpg",
-"https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy-3.jpg",
-"https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy-4.jpg",
 "https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy-5.jpg",
+"https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy-2.jpg",
+"https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1.jpg",
+"https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy-4.jpg",
 "https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy-6.jpg",
+"https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy.jpg",
 "https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy-8.jpg",
 "https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy-9.jpg",
-"https://www.magna-eg.com/wp-content/uploads/2026/08/%D9%86%D8%B3%D8%AE%D8%A9-%D9%85%D9%86-Artboard-1-copy.jpg",
-"https://www.magna-eg.com/wp-content/uploads/2026/08/%D9%86%D8%B3%D8%AE%D8%A9-%D9%85%D9%86-Artboard-1-copy-2.jpg",
-"https://www.magna-eg.com/wp-content/uploads/2026/08/%D9%86%D8%B3%D8%AE%D8%A9-%D9%85%D9%86-Artboard-1-copy-3.jpg",
-"https://www.magna-eg.com/wp-content/uploads/2026/08/%D9%86%D8%B3%D8%AE%D8%A9-%D9%85%D9%86-Artboard-1-copy-4.jpg",
-"https://www.magna-eg.com/wp-content/uploads/2026/08/%D9%86%D8%B3%D8%AE%D8%A9-%D9%85%D9%86-Artboard-1-copy-5.jpg",
-"https://www.magna-eg.com/wp-content/uploads/2026/08/%D9%86%D8%B3%D8%AE%D8%A9-%D9%85%D9%86-Artboard-1-copy-6.jpg"
+"https://www.magna-eg.com/wp-content/uploads/2026/08/Artboard-1-copy-3.jpg"
 ]
 },
 {
@@ -10309,20 +10303,21 @@
 ],
 "beds_en": "2 - 6",
 "images": [
-"https://www.era-eg.com/admin/upload/astoria1.jpg",
-"https://www.era-eg.com/admin/upload/astoria2.jpg",
-"https://www.era-eg.com/admin/upload/astoria3.jpg",
 "https://www.era-eg.com/admin/upload/astoria4.jpg",
-"https://www.era-eg.com/admin/upload/astoria5.jpg",
-"https://www.era-eg.com/admin/upload/astoria6.jpg",
+"https://www.era-eg.com/admin/upload/astoria3.jpg",
 "https://www.era-eg.com/admin/upload/astoria7.jpg",
-"https://www.era-eg.com/admin/upload/astoria8.jpg",
-"https://www.era-eg.com/admin/upload/astoria9.jpg",
+"https://www.era-eg.com/admin/upload/astoria1.jpg",
 "https://www.era-eg.com/admin/upload/astoria10.jpg",
-"https://www.era-eg.com/admin/upload/astoria11.jpg",
-"https://www.era-eg.com/admin/upload/astoria12.jpg",
+"https://www.era-eg.com/admin/upload/astoria9.jpg",
+"https://www.era-eg.com/admin/upload/astoria2.jpg",
+"https://www.era-eg.com/admin/upload/astoria8.jpg",
 "https://www.era-eg.com/admin/upload/astoria13.jpg",
-"https://www.era-eg.com/admin/upload/astoria14.jpg"
+"https://www.era-eg.com/admin/upload/astoria11.jpg",
+"https://www.era-eg.com/admin/upload/astoria6.jpg",
+"https://www.era-eg.com/admin/upload/astoria5.jpg"
+],
+"imageFit": [
+0
 ]
 },
 {
@@ -21422,16 +21417,8 @@
 ],
 "mapQuery": "Karmell SODIC New Zayed",
 "images": [
-"https://cms.sodic.com/uploads/Karmell_Masterplan_8a352b2f42.jpg",
 "https://cms.sodic.com/uploads/Scene_2_02_amends_1_01_m3_1_37fddd876c.jpg",
-"https://cms.sodic.com/uploads/Downtown_Karmell_7da5376a1f.png",
-"https://cms.sodic.com/uploads/Town_Center_1738835415.png",
-"https://cms.sodic.com/uploads/Commercial_Downtown_District_a332142e3f.png",
-"https://cms.sodic.com/uploads/Club_S_3_be7f3961e3.png",
-"https://cms.sodic.com/uploads/Oak_Grove_dd73808246.png",
-"https://cms.sodic.com/uploads/The_drive_5315eb19e1.png",
-"https://cms.sodic.com/uploads/The_walk_d36e228926.png",
-"https://cms.sodic.com/uploads/Vibrant_Convenience_d6c8618c39.png"
+"https://cms.sodic.com/uploads/Karmell_Masterplan_8a352b2f42.jpg"
 ],
 "videos": [],
 "sources": [
@@ -21469,7 +21456,7 @@
 }
 ],
 "imageFit": [
-0
+1
 ],
 "priceFrom": 8.49
 },
@@ -24390,16 +24377,31 @@
 "images": [
 "https://new-projects-media.propertyfinder.com/project/df483aba-a8e0-4773-9f4e-16d8d248cbdf/master_plan/image/eEFrXinCDRBokGS2lQb1Ak7f8H6BKCR5aMbiJ00xbpY=/original.webp",
 "https://new-projects-media.propertyfinder.com/project/df483aba-a8e0-4773-9f4e-16d8d248cbdf/gallery/image/vM_ySJ-_qS97Cz6aB98haH2i1ll6TTjtAqPdXBQ9FJo=/big.webp",
-"https://new-projects-media.propertyfinder.com/project/df483aba-a8e0-4773-9f4e-16d8d248cbdf/gallery/image/DW6neG4jL-ek__kuOAzLF0QbW-nGulUggflSHZOot_c=/medium.webp"
+"https://new-projects-media.propertyfinder.com/project/df483aba-a8e0-4773-9f4e-16d8d248cbdf/gallery/image/DW6neG4jL-ek__kuOAzLF0QbW-nGulUggflSHZOot_c=/medium.webp",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/rivervue-masterplan28042024011429.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/park28042024002411.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/rivers28042024002411.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/club28042024002411.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/strip28042024002411.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/townhous28042024011926.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/twin28042024011926.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/villa28042024011926.jpg",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/townhouse-middle28042024013000.png",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/twinhouse28042024013000.png",
+"https://assets.live.beyond-creation.net/tatweer-misr/media/library/villa28042024013423.png"
 ],
 "videos": [],
 "sources": [
 {
 "url": "https://www.propertyfinder.eg/en/new-projects/tatweer-misr/rivers",
 "date": "2026-11-15"
+},
+{
+"url": "https://tatweermisr.com/destinations/rivers/river-vue",
+"date": "2026-12-17"
 }
 ],
-"updatedAt": "2026-12-15",
+"updatedAt": "2026-12-17",
 "posted": false,
 "postedAt": null,
 "sample": false,
@@ -24553,13 +24555,13 @@
 "mapQuery": "Belle Vie Emaar New Zayed",
 "images": [
 "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Communities-Belle-Vie-Mar-26-Cover.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Beach-Residences-Photo.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Plaza-Nodes-Photo.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Plaza-Photo.jpg",
 "https://new-projects-media.propertyfinder.com/project/ccabf263-0819-4aae-977d-ca2fb4616fe9/gallery/image/A33XRJBqENcLZEMTP-R_G4WTwZdT0blQ8NUsCGwOmuI=/big.webp",
 "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Lake-Photo-scaled.jpg",
-"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Beach-Residences-Photo.jpg",
-"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Plaza-Photo.jpg",
-"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Plaza-Nodes-Photo.jpg",
-"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Gate-Photo.jpg",
 "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-BV-Gate-Night-Photo.jpg",
+"https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Gate-Photo.jpg",
 "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Mockup-Photo-scaled.jpg"
 ],
 "videos": [],
