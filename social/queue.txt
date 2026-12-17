@@ -1,5 +1,10 @@
-canary-new-obour carousel
-comuna-new-obour carousel
-noa-residence-obour carousel
-viale-residence-new-obour carousel
-waad-kayan carousel
+offer vie-halo all
+offer q-hills all
+offer gardens-modon all
+offer asl-new-cairo all
+offer gridline all
+offer vynt all
+offer waterway-west all
+offer windora all
+offer sol-square all
+offer taif all
