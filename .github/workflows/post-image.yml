@@ -30,6 +30,7 @@ jobs:
               if [ "$id" = "greet" ]; then python3 social/render_greeting.py "$idx" || true
               elif [ "$idx" = "sheet" ]; then python3 social/contact.py "$id" || true
               elif [ "$id" = "offer" ]; then python3 social/render_offer.py $idx || true
+              elif [ "$id" = "story" ]; then python3 social/render_story.py $idx || true
               else python3 social/render_photo.py "$id" "${idx:-carousel}" || true; fi
             done < social/queue.txt
           fi
