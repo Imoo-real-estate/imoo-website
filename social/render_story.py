@@ -50,10 +50,11 @@ yr_word = 'سنوات' if yrs <= 10 else 'سنة'
 yr_html = '<div class="lbl">تقسيط حتى</div><div class="big"><span class="num">%s</span><span class="unit">%s</span></div>' % (yrs, yr_word)
 wa = '<path fill="#D8C3A5" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.17.24-.64.8-.78.97-.15.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.22-.16-.47-.28Z"/>'
 W, H = 1080, 1920
-doc = '''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>
+doc = '''<!DOCTYPE html><html lang="ar"><head><meta charset="utf-8"><style>
 @font-face{font-family:T;font-weight:800;src:%s}@font-face{font-family:T;font-weight:500;src:%s}
 @font-face{font-family:M;font-weight:700;src:%s}@font-face{font-family:M;font-weight:600;src:%s}
-*{box-sizing:border-box;margin:0}body{width:%dpx;height:%dpx;overflow:hidden;position:relative;background:#0F2340;font-family:T}
+*{box-sizing:border-box;margin:0}body{width:%dpx;height:%dpx;overflow:hidden;position:relative;direction:rtl;background:#0F2340;font-family:T}
+.bgw{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
 .bg{position:absolute;left:0;right:0;top:0;height:1400px;transform:scale(1.12);background:url(@@IMG@@) center/cover no-repeat;filter:blur(28px) brightness(.55)}
 .ph{position:absolute;left:0;right:0;top:440px;height:840px;background:url(@@IMG@@) center/cover no-repeat;box-shadow:0 10px 40px #0009}
 .top{position:absolute;left:0;right:0;top:0;height:470px;background:linear-gradient(#0F2340e6,#0F234000)}
@@ -77,7 +78,7 @@ doc = '''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><s
 .foot img{height:70px}
 .pill{display:flex;align-items:center;gap:12px;border:2px solid #D8C3A5;border-radius:999px;padding:8px 26px 8px 18px;direction:ltr}
 .pill svg{width:40px;height:40px}.pill b{font-family:M;font-weight:700;font-size:40px;color:#fff;letter-spacing:.5px}
-</style></head><body><div class="bg"></div><div class="ph"></div><div class="top"></div><div class="fade"></div>
+</style></head><body><div class="bgw"><div class="bg"></div></div><div class="ph"></div><div class="top"></div><div class="fade"></div>
 <div class="tag">لونش جديد</div><div class="head">%s<div class="rule"></div><div class="city">%s</div></div>
 <div class="band"><div class="offer"><div class="blk">%s</div><div class="sep"></div><div class="blk">%s</div></div>
 <div class="cta">تواصل معنا الآن لمعرفة التفاصيل</div><div class="foot"><img src="data:image/svg+xml;base64,%s"><span class="pill"><svg viewBox="0 0 24 24">%s</svg><b>%s</b></span></div></div>
