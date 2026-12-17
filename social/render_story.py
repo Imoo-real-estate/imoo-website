@@ -54,16 +54,17 @@ doc = '''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><s
 @font-face{font-family:T;font-weight:800;src:%s}@font-face{font-family:T;font-weight:500;src:%s}
 @font-face{font-family:M;font-weight:700;src:%s}@font-face{font-family:M;font-weight:600;src:%s}
 *{box-sizing:border-box;margin:0}body{width:%dpx;height:%dpx;overflow:hidden;position:relative;background:#0F2340;font-family:T}
-.ph{position:absolute;left:0;right:0;top:0;height:1420px;background:url(@@IMG@@) center/cover no-repeat}
-.top{position:absolute;left:0;right:0;top:0;height:560px;background:linear-gradient(#0F2340e6,#0F234000)}
-.fade{position:absolute;left:0;right:0;top:1180px;height:240px;background:linear-gradient(#0F234000,#0F2340)}
+.bg{position:absolute;left:-60px;right:-60px;top:-60px;height:1500px;background:url(@@IMG@@) center/cover no-repeat;filter:blur(28px) brightness(.55)}
+.ph{position:absolute;left:0;right:0;top:440px;height:840px;background:url(@@IMG@@) center/cover no-repeat;box-shadow:0 10px 40px #0009}
+.top{position:absolute;left:0;right:0;top:0;height:470px;background:linear-gradient(#0F2340e6,#0F234000)}
+.fade{position:absolute;left:0;right:0;top:1200px;height:140px;background:linear-gradient(#0F234000,#0F2340)}
 .head{position:absolute;top:190px;left:0;right:0;text-align:center}
 .nm{color:#fff;text-shadow:0 3px 18px #000a;line-height:1.05}.nm.lat{font-family:M;font-weight:700;font-size:92px;letter-spacing:5px;text-transform:uppercase;direction:ltr}.nm.ar{font-weight:800;font-size:90px}
 .tag{position:absolute;top:110px;left:50%%;transform:translateX(-50%%);background:#D8C3A5;color:#0F2340;font-weight:800;font-size:34px;padding:6px 30px;border-radius:999px}
 .rule{width:120px;height:3px;background:#D8C3A5;margin:22px auto 16px}
 .city{font-weight:500;font-size:34px;color:#F3E9DC;text-shadow:0 2px 10px #000a}
 .plogo{max-width:520px;max-height:170px;object-fit:contain;filter:drop-shadow(0 3px 14px #000c)}.plogo.card{background:#fff;border-radius:20px;padding:14px 26px;max-height:150px;filter:none;box-shadow:0 6px 24px #0008}
-.band{position:absolute;left:0;right:0;bottom:0;height:520px;background:#0F2340}
+.band{position:absolute;left:0;right:0;bottom:0;height:580px;background:#0F2340}
 .band:before{content:"";position:absolute;left:70px;right:70px;top:0;height:2px;background:#D8C3A5}
 .offer{position:absolute;top:34px;left:60px;right:60px;display:flex;justify-content:center;align-items:center}
 .blk{flex:1;text-align:center}.sep{width:2px;height:150px;background:#D8C3A566}
@@ -71,12 +72,12 @@ doc = '''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><s
 .big{color:#D8C3A5;line-height:1;margin-top:6px;display:flex;justify-content:center;align-items:baseline;gap:10px;direction:rtl}
 .big .num{font-family:M;font-weight:700;font-size:136px}.big .pc{font-family:M;font-weight:700;font-size:84px;order:-1}
 .big .unit{font-weight:800;font-size:56px}
-.cta{position:absolute;left:0;right:0;top:210px;text-align:center;font-weight:800;font-size:44px;color:#fff}
-.foot{position:absolute;left:60px;right:60px;bottom:110px;display:flex;justify-content:space-between;align-items:center}
+.cta{position:absolute;left:0;right:0;top:300px;text-align:center;font-weight:800;font-size:44px;color:#fff}
+.foot{position:absolute;left:60px;right:60px;bottom:100px;display:flex;justify-content:space-between;align-items:center}
 .foot img{height:70px}
 .pill{display:flex;align-items:center;gap:12px;border:2px solid #D8C3A5;border-radius:999px;padding:8px 26px 8px 18px;direction:ltr}
 .pill svg{width:40px;height:40px}.pill b{font-family:M;font-weight:700;font-size:40px;color:#fff;letter-spacing:.5px}
-</style></head><body><div class="ph"></div><div class="top"></div><div class="fade"></div>
+</style></head><body><div class="bg"></div><div class="ph"></div><div class="top"></div><div class="fade"></div>
 <div class="tag">لونش جديد</div><div class="head">%s<div class="rule"></div><div class="city">%s</div></div>
 <div class="band"><div class="offer"><div class="blk">%s</div><div class="sep"></div><div class="blk">%s</div></div>
 <div class="cta">تواصل معنا الآن لمعرفة التفاصيل</div><div class="foot"><img src="data:image/svg+xml;base64,%s"><span class="pill"><svg viewBox="0 0 24 24">%s</svg><b>%s</b></span></div></div>
