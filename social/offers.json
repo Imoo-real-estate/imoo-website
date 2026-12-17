@@ -180,7 +180,8 @@
       "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/azlmH2zoZCsqUqJsVuPtrsXBErfsmMZKDQ42PJrSJ1M=/original.webp"
     ],
     "pick": 0,
-    "batch": "west-dec"
+    "batch": "west-dec",
+    "scheduled": "2026-12-25 15:00"
   },
   {
     "id": "la-quilla",
@@ -199,7 +200,8 @@
       "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/M7cTX6zVXxqu05BvJSjBgXVQQnFgZpDJHV9-P1J8gyo=/original.webp"
     ],
     "pick": 0,
-    "batch": "west-dec"
+    "batch": "west-dec",
+    "scheduled": "2026-12-26 15:00"
   },
   {
     "id": "girona-4",
@@ -216,7 +218,8 @@
       "https://new-projects-media.propertyfinder.com/project/b58e34b4-f3c5-4730-ad23-271c620e393f/gallery/image/spA6lCs7P_JdHPZyDWK7FPvPjJYIr4r9qWe2gPMpsCg=/original.webp"
     ],
     "pick": 1,
-    "batch": "west-dec"
+    "batch": "west-dec",
+    "scheduled": "2026-12-27 15:00"
   },
   {
     "id": "moon-hills-6",
@@ -235,7 +238,8 @@
       "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/9uyznxd3Xp-48iYeb-cM5FfgVxMP-Kv8muwO3RbZJXo=/original.webp"
     ],
     "pick": 4,
-    "batch": "west-dec"
+    "batch": "west-dec",
+    "scheduled": "2026-12-28 15:00"
   },
   {
     "id": "kenan",
@@ -254,7 +258,8 @@
       "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/3MHt5ho1nMmWl4dkooDEc_ZYzjKIYYDmxTYDXtoaZ2w=/original.webp"
     ],
     "pick": 0,
-    "batch": "west-dec"
+    "batch": "west-dec",
+    "scheduled": "2026-12-29 15:00"
   },
   {
     "id": "u-rexor",
@@ -273,7 +278,8 @@
       "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/8Fqc86rmJ7Ew-PTIKJVpC4Ckz9wUm0wWWYOCtS8lbnk=/original.webp"
     ],
     "pick": 1,
-    "batch": "west-dec"
+    "batch": "west-dec",
+    "scheduled": "2026-12-30 15:00"
   },
   {
     "id": "safw-residence",
@@ -289,7 +295,8 @@
       "https://new-projects-media.propertyfinder.com/project/93f3c9f6-2894-4ed1-8089-412de2046de8/gallery/image/JlosbfB_zr0v2mZqJr9La9BD50LU1OeWoQ2hZ0nljEU=/original.webp"
     ],
     "pick": 0,
-    "batch": "west-dec"
+    "batch": "west-dec",
+    "scheduled": "2026-12-31 15:00"
   },
   {
     "id": "t-lake-west",

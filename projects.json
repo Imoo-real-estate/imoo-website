@@ -19629,8 +19629,8 @@
   },
   {
     "soldOut": false,
-    "posted": false,
-    "postedAt": null,
+    "posted": true,
+    "postedAt": "2026-12-31",
     "sample": false,
     "updatedAt": "2026-12-11",
     "id": "safw-residence-sheikh-zayed",
