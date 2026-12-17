@@ -3791,7 +3791,7 @@
       }
     ],
     "updatedAt": "2026-12-17",
-    "posted": false,
+    "posted": true,
     "sample": false,
     "soldOut": false,
     "about_en": "Waad is a residential compound by Kayan in New Obour, on the extension of 90th Street and the Middle Ring Road. Buildings cover only about 30% of the land, with the rest given to man-made lakes, landscaping and green spaces. Apartments come semi-finished from 108 to 205 m², including ground-floor units with private gardens, and delivery is expected in 2028. The project holds a ministerial decree and a building permit, and sits close to El Shabab Axis and Belbeis Road.",
@@ -3828,7 +3828,8 @@
     ],
     "launchDate": "2026-05",
     "landArea": "22 فدان",
-    "landArea_en": "22 feddans"
+    "landArea_en": "22 feddans",
+    "postedAt": "2026-12-22"
   },
   {
     "id": "moment-obour",
@@ -18889,8 +18890,8 @@
   },
   {
     "soldOut": false,
-    "posted": false,
-    "postedAt": null,
+    "posted": true,
+    "postedAt": "2026-12-18",
     "sample": false,
     "updatedAt": "2026-12-17",
     "id": "canary-new-obour",
@@ -19709,8 +19710,8 @@
   },
   {
     "soldOut": false,
-    "posted": false,
-    "postedAt": null,
+    "posted": true,
+    "postedAt": "2026-12-19",
     "sample": false,
     "updatedAt": "2026-12-13",
     "id": "comuna-new-obour",
@@ -20238,8 +20239,8 @@
   },
   {
     "soldOut": false,
-    "posted": false,
-    "postedAt": null,
+    "posted": true,
+    "postedAt": "2026-12-21",
     "sample": false,
     "updatedAt": "2026-12-17",
     "id": "viale-residence-new-obour",
@@ -31931,8 +31932,8 @@
       }
     ],
     "soldOut": false,
-    "posted": false,
-    "postedAt": null,
+    "posted": true,
+    "postedAt": "2026-12-20",
     "sample": false,
     "updatedAt": "2026-12-17",
     "beds": "0 - 5",
