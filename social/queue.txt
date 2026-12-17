@@ -1,8 +1,1 @@
-mono-villa-october carousel
-etlala-new-october carousel
-palm-valley-2-new-zayed carousel
-white-sheikh-zayed carousel
-mouj-north-coast carousel
-park-west-new-zayed carousel
-v-west-new-zayed carousel
-ritz-new-zayed carousel
+ritz-new-zayed 0,1,3,4,5
