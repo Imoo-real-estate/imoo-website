@@ -59,7 +59,7 @@ doc = '''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><s
 .fade{position:absolute;left:0;right:0;top:1180px;height:240px;background:linear-gradient(#0F234000,#0F2340)}
 .head{position:absolute;top:190px;left:0;right:0;text-align:center}
 .nm{color:#fff;text-shadow:0 3px 18px #000a;line-height:1.05}.nm.lat{font-family:M;font-weight:700;font-size:92px;letter-spacing:5px;text-transform:uppercase;direction:ltr}.nm.ar{font-weight:800;font-size:90px}
-.tag{position:absolute;top:110px;left:50%;transform:translateX(-50%);background:#D8C3A5;color:#0F2340;font-weight:800;font-size:34px;padding:6px 30px;border-radius:999px}
+.tag{position:absolute;top:110px;left:50%%;transform:translateX(-50%%);background:#D8C3A5;color:#0F2340;font-weight:800;font-size:34px;padding:6px 30px;border-radius:999px}
 .rule{width:120px;height:3px;background:#D8C3A5;margin:22px auto 16px}
 .city{font-weight:500;font-size:34px;color:#F3E9DC;text-shadow:0 2px 10px #000a}
 .plogo{max-width:520px;max-height:170px;object-fit:contain;filter:drop-shadow(0 3px 14px #000c)}.plogo.card{background:#fff;border-radius:20px;padding:14px 26px;max-height:150px;filter:none;box-shadow:0 6px 24px #0008}
