@@ -10386,7 +10386,7 @@
    }
   ],
   "updatedAt": "2026-12-17",
-  "posted": false,
+  "posted": true,
   "sample": false,
   "district": "حدائق أكتوبر - قريب من المحور المركزي",
   "delivery": 2028,
@@ -10465,7 +10465,8 @@
    "BBQ area",
    "Cafeteria",
    "Security"
-  ]
+  ],
+  "postedAt": "2026-12-17"
  },
  {
   "id": "azha-north-coast",
@@ -13930,8 +13931,8 @@
    }
   ],
   "updatedAt": "2026-12-08",
-  "posted": false,
-  "postedAt": null,
+  "posted": true,
+  "postedAt": "2026-12-17",
   "sample": false,
   "launchDate": "2026-03",
   "brandName": "LIVYN",
@@ -15157,7 +15158,7 @@
  },
  {
   "updatedAt": "2026-12-06",
-  "posted": false,
+  "posted": true,
   "sample": false,
   "soldOut": false,
   "id": "sadaf-north-coast",
@@ -15311,7 +15312,8 @@
   ],
   "imageFit": [
    0
-  ]
+  ],
+  "postedAt": "2026-12-17"
  },
  {
   "updatedAt": "2026-12-11",
@@ -16023,9 +16025,9 @@
    }
   ],
   "updatedAt": "2026-12-16",
-  "posted": false,
+  "posted": true,
   "sample": false,
-  "postedAt": null,
+  "postedAt": "2026-12-17",
   "delivery": 2030
  },
  {
@@ -16198,14 +16200,14 @@
    }
   ],
   "updatedAt": "2026-12-07",
-  "posted": false,
+  "posted": true,
   "sample": false,
-  "postedAt": null,
+  "postedAt": "2026-12-17",
   "downPct": 3
  },
  {
   "updatedAt": "2026-12-16",
-  "posted": false,
+  "posted": true,
   "sample": false,
   "soldOut": false,
   "id": "prime-plaza-mall-october",
@@ -16351,7 +16353,7 @@
     "date": "2026-09-27"
    }
   ],
-  "postedAt": null,
+  "postedAt": "2026-12-17",
   "rooms": [
    2
   ],
@@ -20941,8 +20943,8 @@
    }
   ],
   "updatedAt": "2026-12-15",
-  "posted": false,
-  "postedAt": null,
+  "posted": true,
+  "postedAt": "2026-12-17",
   "sample": false,
   "constructionStart": "2026",
   "imageFit": [
@@ -30911,8 +30913,8 @@
    }
   ],
   "updatedAt": "2026-12-17",
-  "posted": false,
-  "postedAt": null,
+  "posted": true,
+  "postedAt": "2026-12-17",
   "soldOut": false,
   "ownership": "تمليك حر",
   "ownership_en": "Freehold",
@@ -31031,8 +31033,8 @@
    }
   ],
   "updatedAt": "2026-12-17",
-  "posted": false,
-  "postedAt": null,
+  "posted": true,
+  "postedAt": "2026-12-17",
   "soldOut": false,
   "ownership": "تمليك حر",
   "ownership_en": "Freehold",
@@ -31145,8 +31147,8 @@
    }
   ],
   "updatedAt": "2026-12-17",
-  "posted": false,
-  "postedAt": null,
+  "posted": true,
+  "postedAt": "2026-12-17",
   "soldOut": false,
   "ownership": "تمليك حر",
   "ownership_en": "Freehold",
@@ -31265,8 +31267,8 @@
    }
   ],
   "updatedAt": "2026-12-17",
-  "posted": false,
-  "postedAt": null,
+  "posted": true,
+  "postedAt": "2026-12-17",
   "soldOut": false,
   "ownership": "تمليك حر",
   "ownership_en": "Freehold",
@@ -31393,8 +31395,8 @@
    }
   ],
   "updatedAt": "2026-12-17",
-  "posted": false,
-  "postedAt": null,
+  "posted": true,
+  "postedAt": "2026-12-17",
   "soldOut": false,
   "ownership": "تمليك حر",
   "ownership_en": "Freehold",
@@ -31512,8 +31514,8 @@
    }
   ],
   "updatedAt": "2026-12-17",
-  "posted": false,
-  "postedAt": null,
+  "posted": true,
+  "postedAt": "2026-12-17",
   "soldOut": false,
   "ownership": "تمليك حر",
   "ownership_en": "Freehold",
@@ -31619,8 +31621,8 @@
    }
   ],
   "updatedAt": "2026-12-17",
-  "posted": false,
-  "postedAt": null,
+  "posted": true,
+  "postedAt": "2026-12-17",
   "soldOut": false,
   "ownership": "تمليك حر",
   "ownership_en": "Freehold",
@@ -31769,8 +31771,8 @@
    }
   ],
   "updatedAt": "2026-12-17",
-  "posted": false,
-  "postedAt": null,
+  "posted": true,
+  "postedAt": "2026-12-17",
   "soldOut": false,
   "ownership": "تمليك حر",
   "ownership_en": "Freehold",
