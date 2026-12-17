@@ -1,14 +1,2 @@
-hyde-park-signature carousel
-ojo-murano-ain-sokhna carousel
-town-center-2-shorouk carousel
-kinz-new-zayed carousel
-east-vale-mostakbal-city carousel
-perla-north-coast carousel
-vida-residence carousel
-telal-east carousel
-horya-north-coast carousel
-rock-green carousel
-rivers-new-zayed carousel
-the-islands-capital carousel
-palencia-plaza-shorouk carousel
-zed-west carousel
+azha-north-coast carousel
+al-burouj carousel
