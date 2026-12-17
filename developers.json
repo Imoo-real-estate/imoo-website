@@ -1,1260 +1,1282 @@
 {
- "إعمار مصر": {
-  "en": "Emaar Misr",
-  "slug": "emaar-misr",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/a105076f-9742-4562-8be1-c4d33653c5a8/logo/image/xTykPPVnJ0HWuj9z56mbC7gRE-CuJ72Ykcnh_imPyw0=/original.webp",
-  "website": "https://www.emaarmisr.com/",
-  "about": "الذراع المصري لإعمار العقارية، ومن أكبر المطورين في مصر. من مشاريعها أب تاون كايرو وميڤيدا وميڤيدا جاردنز في شرق القاهرة، ومراسي وسول في الساحل الشمالي، وكايرو جيت وبيل ڤي في غرب القاهرة، ومراسي ريد سي."
- },
- "بالم هيلز": {
-  "en": "Palm Hills Developments",
-  "slug": "palm-hills",
-  "logo": "https://www.palmhillsdevelopments.com/assets/images/header/Logo.svg",
-  "website": "https://www.palmhillsdevelopments.com/",
-  "about": "مطور عقاري مصري من 1997، عنده 34 مشروع في غرب وشرق القاهرة والإسكندرية والساحل الشمالي. أكبر مشاريعه باديا على 3000 فدان في قلب أكتوبر الجديدة، ومن مشاريعه في الساحل هاسيندا باي وهاسيندا حنيش."
- },
- "سوديك": {
-  "en": "SODIC",
-  "slug": "sodic",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/87bf6aea-4887-45d8-b524-b48369fe45e7/logo/image/9hq1MBRIKd8l4C6-pFr3kPQksa8ShShBGzCq2WISZEA=/original.png",
-  "website": "https://www.sodic.com/",
-  "about": "مطور عقاري مصري بخبرة أكتر من 30 سنة في غرب وشرق القاهرة والساحل الشمالي، وبيعمل مجتمعات متعددة الاستخدامات ساكن فيها أكتر من 30 ألف شخص. من مشاريعه ذا إستيتس في زايد الجديدة وسوديك إيست."
- },
- "أورا للتطوير": {
-  "en": "ORA Developers",
-  "slug": "ora",
-  "logo": "https://www.oradevelopers.com/_nuxt/img/ora-logo-greyer.52c8cfb.png",
-  "website": "https://www.oradevelopers.com/",
-  "about": "شركة المهندس نجيب ساويرس، وليها مشاريع في مصر والعراق وجرينادا. في مصر من مشاريعها زد الشيخ زايد وزد إيست وسيلفر ساندز في الساحل الشمالي."
- },
- "هايد بارك للتطوير العقاري": {
-  "en": "Hyde Park Developments",
-  "slug": "hyde-park",
-  "logo": "https://www.hydeparkdevelopments.com/icons/newLogoBlack.webp",
-  "website": "https://www.hydeparkdevelopments.com/",
-  "about": "مطور سكني وتجاري وترفيهي. أشهر مشاريعه هايد بارك القاهرة الجديدة على أكتر من 6 مليون متر مربع، وفي غرب القاهرة جاردن ليكس وتاوني وهايد بارك سيجنتشر."
- },
- "ماونتن فيو": {
-  "en": "Mountain View",
-  "slug": "mountain-view",
-  "logo": "https://www.mountainviewegypt.com/images/MV_Logo_Horizontal_mobile.png",
-  "website": "https://www.mountainviewegypt.com/",
-  "about": "مطور مصري بخبرة أكتر من 20 سنة، بيعمل كمبوندات متكاملة في القاهرة الجديدة وغرب القاهرة والساحل الشمالي والسخنة، وأشهر مشاريعه آي سيتي القاهرة الجديدة وآي سيتي أكتوبر."
- },
- "تطوير مصر": {
-  "en": "Tatweer Misr",
-  "slug": "tatweer-misr",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/9fe30b4b-9b42-4e4d-9a6c-cfd01ccfa5a0/logo/image/bh5XMVbJEfJr2gO6aAs-Em-ZwP1R9hhRZ3ncPL_xBxo=/original.webp",
-  "website": "https://tatweermisr.com/",
-  "about": "تطوير مصر اتأسست سنة 2014، وشغلها على المجتمعات المتكاملة متعددة الاستخدامات بتركيز على التصميم والاستدامة وجودة التنفيذ. من أشهر مشاريعها إل مونت جلالة في السخنة، وفوكا باي في رأس الحكمة، وبلوم فيلدز على 415 فدان في مستقبل سيتي، وD-Bay في الساحل الشمالي.",
-  "about_en": "Tatweer Misr was founded in 2014 and builds integrated mixed-use communities with a focus on design, sustainability and build quality. Its best-known projects include IL Monte Galala in Sokhna, Fouka Bay in Ras El Hekma, the 415-acre Bloomfields in Mostakbal City and D-Bay on the North Coast."
- },
- "مدينة مصر": {
-  "en": "Madinet Masr",
-  "slug": "madinet-masr",
-  "logo": "https://madinetmasr.com/images/white-logo.webp?w=1920&q=60&ext=webp",
-  "website": "https://madinetmasr.com/",
-  "about": "مدينة مصر من أقدم المطورين في البلد، اتأسست سنة 1959 عشان تطوّر حي مدينة نصر، وعندها خبرة أكتر من 65 سنة. أشهر مشاريعها النهارده تاج سيتي وسراي في شرق القاهرة، ومن مشاريعها كمان زهو وذا باترفلاي وتلالا.",
-  "about_en": "Madinet Masr is one of Egypt's oldest developers, founded in 1959 to develop Nasr City, with more than 65 years of experience. Its flagship projects today are Taj City and Sarai in East Cairo, alongside Zahw, The Butterfly and Talala."
- },
- "مصر إيطاليا": {
-  "en": "Misr Italia",
-  "slug": "misr-italia",
-  "logo": "",
-  "website": "https://www.misritaliaproperties.com/",
-  "about": "مصر إيطاليا شغالة في السوق من 1998، يعني خبرة أكتر من 20 سنة. من أشهر مشاريعها إل بوسكو في العاصمة وإل بوسكو سيتي في مستقبل سيتي وكاي السخنة وفينشي في التجمع.",
-  "about_en": "Misr Italia has been active since 1998, bringing more than 20 years of experience. Its best-known projects include IL Bosco in the New Capital, IL Bosco City in Mostakbal City, Kai Sokhna and Vinci in New Cairo."
- },
- "الأماكن للتطوير العقاري": {
-  "en": "Al Amaken Developments",
-  "slug": "al-amaken-developments",
-  "logo": "",
-  "website": "https://www.facebook.com/Alamaken.4.developments/",
-  "about": "شركة مصرية شغالة في السوق العقاري من 2001، ومركزة على غرب القاهرة. من أشهر مشاريعها جينيستا وروح في الشيخ زايد.",
-  "about_en": "An Egyptian developer active since 2001 with a focus on West Cairo. Its best-known projects include Genista and Rouh in Sheikh Zayed."
- },
- "إيجلز للتطوير العقاري": {
-  "en": "Eagles Developments",
-  "slug": "eagles-developments",
-  "logo": "",
-  "website": "https://www.facebook.com/EaglesDevelopments/",
-  "about": "مطور مصري بيقول إن وراه خبرة أكتر من 40 سنة، وبدأ يطلق مشاريع باسمه من 2022. من مشاريعه ڤيا وريزا في الشيخ زايد وجلوري جاردنز.",
-  "about_en": "An Egyptian developer that cites more than 40 years of experience behind it and has launched projects under its own name since 2022. Its projects include Via and Riza in Sheikh Zayed and Glory Gardens."
- },
- "الأولى للتطوير العقاري": {
-  "en": "Al-Oula Developments",
-  "slug": "al-oula-developments",
-  "logo": "",
-  "website": "https://www.facebook.com/al2ola/",
-  "about": "شركة تطوير عقاري مصرية خبرتها أكتر من 15 سنة في السوق. من أحدث مشاريعها أوري في قلب الشيخ زايد على طريق النزهة.",
-  "about_en": "An Egyptian developer with more than 15 years in the market. Its latest projects include ORI in the heart of Sheikh Zayed on El Nozha Road."
- },
- "رؤية للتطوير": {
-  "en": "Roya Developments",
-  "slug": "roya-developments",
-  "logo": "",
-  "website": "https://www.royadevelopments.com/",
-  "about": "رؤية للتطوير الذراع العقاري لمجموعة رؤية، شغالة من 2007 في السوق. من أشهر مشاريعها ستون بارك وتلال إيست في القاهرة الجديدة وتلال الساحل وتلال السخنة.",
-  "about_en": "Roya Developments is the real estate arm of Roya Group, active since 2007. Its best-known projects include Stone Park and Telal East in New Cairo, Telal North Coast and Telal Sokhna."
- },
- "مدار": {
-  "en": "Madaar Developments",
-  "slug": "madaar-developments",
-  "logo": "https://cdn.prod.website-files.com/685968882d1c97d0b4926080/68598592a1afeef44181b7ad_logo.svg",
-  "website": "https://www.madaar.com/",
-  "about": "مدار مطور جديد نسبيًا اتأسس سنة 2015، وقدر يعمل اسم كبير في المصايف. أشهر مشاريعه أزها في العين السخنة وأزها الساحل الشمالي وكمبوند كنز في زايد الجديدة.",
-  "about_en": "Madaar is a relatively young developer founded in 2015 that has built a strong name in resort destinations. Its best-known projects are Azha in Ain Sokhna, Azha North Coast and Kinz in New Zayed."
- },
- "الأشراف للتطوير العقاري": {
-  "en": "Al Ashraaf Developments",
-  "slug": "al-ashraaf-developments",
-  "logo": "",
-  "website": "https://www.facebook.com/alashraaf.dev/",
-  "about": "شركة تطوير عقاري شغالة في العبور الجديدة ومركزة على المولات التجارية والإدارية والطبية. من أشهر مشاريعها جذب بلازا وستيب مول في العبور الجديدة.",
-  "about_en": "A developer active in New Obour, focused on retail, office and medical malls. Its best-known projects are Jazb Plaza and Step Mall in New Obour."
- },
- "تراث للتطوير العقاري": {
-  "en": "Turath Developments",
-  "slug": "turath-developments",
-  "logo": "",
-  "website": "",
-  "about": "شركة تطوير عقاري ليها مشاريع سكنية وتجارية في مدينة العبور. من مشاريعها تراث مول وكمبوند تراث بارك وتراث فيلاز في العبور.",
-  "about_en": "A developer with residential and commercial projects in Obour City, including Turath Mall, Turath Park compound and Turath Villas."
- },
- "أركان بالم": {
-  "en": "Arkan Palm Development",
-  "slug": "arkan-palm-development",
-  "logo": "https://arkanpalm.com/wp-content/uploads/2025/10/Arkan-Palm-Logo-Wide-2.svg",
-  "website": "https://arkanpalm.com",
-  "about": "أركان بالم من أكبر المطورين في غرب القاهرة، شغلها على المجتمعات المتكاملة والمشاريع المختلطة. من أشهر مشاريعها أركان بلازا و205 و205 تاورز وكانال ووك ريزيدنس.",
-  "about_en": "Arkan Palm is one of West Cairo's largest developers, building integrated communities and mixed-use projects. Its best-known projects include Arkan Plaza, 205, 205 Towers and Canal Walk Residence."
- },
- "ريل مارك للتطوير": {
-  "en": "Real Mark Developments",
-  "slug": "real-mark-developments",
-  "logo": "",
-  "website": "https://www.facebook.com/RealMarkEgypt/",
-  "about": "ريل مارك شركة تطوير تجاري بدأت في السوق المصري بمشروع ويست مارك على محور 26 يوليو، وبتتولى تطوير وإدارة الأراضي التجارية في كمبوند جدار بأكتوبر.",
-  "about_en": "Real Mark is a commercial developer that entered the Egyptian market with West Mark on the 26th of July Corridor, and develops and manages the commercial plots in Gedar compound in October."
- },
- "ندرة للتطوير": {
-  "en": "Nudra Developments",
-  "slug": "nudra-developments",
-  "logo": "",
-  "website": "https://www.facebook.com/nudradevelopments/",
-  "about": "ندرة للتطوير شركة بيقودها المهندس محمد عز الدين، ومعروفة إنها بتبدأ الإنشاء قبل البيع. أشهر مشاريعها بيس مول على شارع الشباب في الشيخ زايد.",
-  "about_en": "Nudra Developments is led by Eng. Mohamed Ezz El Din and is known for starting construction before sales. Its best-known project is Pace Mall on El Shabab Street in Sheikh Zayed."
- },
- "زيتون للتطوير العقاري": {
-  "en": "Zeitoun Developments",
-  "slug": "zeitoun-developments",
-  "logo": "",
-  "website": "",
-  "about": "شركة تطوير عقاري شغالة في المشاريع التجارية والإدارية بالعاصمة الإدارية، ومن أشهر مشاريعها ذا مول (Za Mall) في الداون تاون.",
-  "about_en": "A developer focused on retail and office projects in the New Administrative Capital; its best-known project is Za Mall in the Downtown district."
- },
- "الفتح جروب": {
-  "en": "Al Fath Group",
-  "slug": "al-fath-group",
-  "logo": "",
-  "website": "",
-  "about": "مجموعة ليها حوالي 35 سنة خبرة منهم 15 سنة في السعودية، ودخلت السوق المصري من 2001. من أشهر مشاريعها أماز مول في داون تاون العاصمة الإدارية.",
-  "about_en": "A group with about 35 years of experience, 15 of them in Saudi Arabia, that entered the Egyptian market in 2001. Its best-known project is Amaz Mall in the New Capital's Downtown."
- },
- "صفوة للتنمية العمرانية": {
-  "en": "Safwa Urban Development (SUD)",
-  "slug": "safwa-urban-development-sud",
-  "logo": "",
-  "website": "https://www.facebook.com/SafwaEG/",
-  "about": "شركة صفوة للتنمية العمرانية شغالة من سنة 1996 في السوق المصري. من أشهر مشاريعها كابيتال هايتس 1 و2 وفاينانشال هاب في العاصمة الإدارية.",
-  "about_en": "Safwa Urban Development has been active in the Egyptian market since 1996. Its best-known projects include Capital Heights 1 and 2 and Financial Hub in the New Administrative Capital."
- },
- "إس تي إم للتطوير العقاري": {
-  "en": "STM Developments",
-  "slug": "stm-developments",
-  "logo": "",
-  "website": "https://www.facebook.com/stmdevelofficial/",
-  "about": "إس تي إم مطور عقاري شغال في شرق القاهرة. من مشاريعه كمبوند مايان في الشروق قصاد الرحاب.",
-  "about_en": "A real estate developer active in East Cairo. Its projects include Mayan compound in El Shorouk, opposite Al Rehab."
- },
- "ويست واي": {
-  "en": "West Way Developments",
-  "slug": "west-way-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/5c5009c5-23e0-4e74-bf41-3db659ed8cd2/logo/image/J9lhL7KwM8Udfg_BsXvwNVJwMNEtHOCxg3tJRa3sNuA=/original.png",
-  "website": "https://www.facebook.com/p/Westway-Developments-100094548248197/",
-  "about": "ويست واي اتكونت من دمج كذا كيان زي ديار هاني فرج وDIG ومعمار الفاروق، بخبرة أكتر من 20 سنة في غرب القاهرة. من أشهر مشاريعها ريفر ريزيدنس وريفر بارك وتاون بلازا وZ4 في الشيخ زايد.",
-  "about_en": "West Way was formed by merging several entities, including Diyar Hany Farag, DIG and Memar Al Farouk, with over 20 years of experience in West Cairo. Its best-known projects include River Residence, River Park, Town Plaza and Z4 in Sheikh Zayed."
- },
- "إيجي ديف": {
-  "en": "EgyDev Developments",
-  "slug": "egydev-developments",
-  "logo": "https://www.egydev.com/static/images/logo.png",
-  "website": "https://www.egydev.com/",
-  "about": "إيجي ديف جزء من مجموعة إيجي اللي بدأت سنة 1994 على إيد م. حسن بدراوي، ومركّزة في غرب القاهرة. من مشاريعها ويست بارك مول وهايڤ مول في 6 أكتوبر.",
-  "about_en": "EgyDev is part of the Egy group, started in 1994 by Eng. Hassan Badrawy, and focuses on West Cairo. Its projects include West Park Mall and Hive Mall in 6th of October."
- },
- "دبي للتطوير العقاري": {
-  "en": "Dubai Development",
-  "slug": "dubai-development",
-  "logo": "",
-  "website": "",
-  "about": "دبي للتطوير العقاري شركة اتأسست في السعودية سنة 2001، وسلّمت حوالي 10 آلاف وحدة في أكتر من 150 مشروع. في مصر بدأت بمول ووكن في أكتوبر، وجاية بمشاريع زي The Address Mall وDubai Mall وStrip 13.",
-  "about_en": "Founded in Saudi Arabia in 2001, Dubai Development has delivered about 10,000 units across more than 150 projects. In Egypt it started with Mall Walkn in October, followed by upcoming projects such as The Address Mall, Dubai Mall and Strip 13."
- },
- "ROI": {
-  "en": "R.O.I Development",
-  "slug": "r-o-i-development",
-  "logo": "https://roi-development.com/wp-content/uploads/2026/07/cropped-Roi-GREEN-1.png",
-  "website": "https://roi-development.com/en/",
-  "about": "ROI للتطوير العقاري عندها خبرة أكتر من 20 سنة في السوق، ومركّزة على المولات والمشاريع التجارية والسكنية في غرب القاهرة.\nمن أشهر مشاريعها داون تاون مول في الحي الأول بأكتوبر، وجالاكسي مول في حدائق أكتوبر، وجرين بلت ووان ديستريكت في الشيخ زايد.",
-  "about_en": "ROI has over 20 years of market experience and focuses on malls and on commercial and residential projects in West Cairo.\nIts best-known projects are Downtown Mall in October's 1st District, Galaxy Mall in Hadayek October, and Green Belt and One District in Sheikh Zayed."
- },
- "حربي جروب": {
-  "en": "Harby Group",
-  "slug": "harby-group",
-  "logo": "https://harbygroup.com.eg/wp-content/uploads/2025/09/%D8%A7HARBY-GROUP-logo-white.png",
-  "website": "https://harbygroup.com.eg/",
-  "about": "حربي جروب عندها خبرة أكتر من 15 سنة في التطوير العقاري بين القاهرة ودبي، ونفذت أكتر من 50 مشروع سكني وحكومي وقومي. من أحدث مشاريعها سيفن ريزيدنس في حدائق أكتوبر.",
-  "about_en": "Harby Group has over 15 years of real estate experience between Cairo and Dubai and has carried out more than 50 residential, governmental and national projects. Its latest projects include Seven Residence in Hadayek October."
- },
- "كاستوريا للتطوير العقاري": {
-  "en": "Kastoria Developments",
-  "slug": "kastoria-developments",
-  "logo": "https://kastoria.com.eg/wp-content/uploads/2025/10/kastoria_identity11_page-0001-removebg-preview-1.png",
-  "website": "https://kastoria.com.eg/",
-  "about": "كاستوريا شركة تطوير عقاري جديدة في السوق المصري ناوية تتوسع في السكني والتجاري والسياحي. أول مشاريعها ويسترا في حدائق أكتوبر باستثمارات حوالي 7 مليار جنيه.",
-  "about_en": "A new developer in the Egyptian market with plans to expand across residential, commercial and tourism projects. Its first project is Westra in Hadayek October, with investments of about EGP 7 billion."
- },
- "إيرا للتطوير العقاري": {
-  "en": "ERA Developments",
-  "slug": "era-developments",
-  "logo": "https://www.era-eg.com/structure/static/logo.svg",
-  "website": "https://www.era-eg.com/",
-  "about": "إيرا للتطوير العقاري شركة مصرية ليها كذا مشروع سكني وتجاري في غرب القاهرة.\nأشهر مشاريعها أستوريا بارك في حدائق أكتوبر، وواحة زايد 1 و2، وحي المنتزه، وكواترو مول.",
-  "about_en": "An Egyptian developer with several residential and commercial projects in West Cairo.\nIts best-known projects are Astoria Park in Hadayek October, Zayed Oasis 1 and 2, El Montazah District and Quattro Mall."
- },
- "بايونيرز للتطوير العقاري": {
-  "en": "PRE Developments (Pioneers Real Estate)",
-  "slug": "pre-developments-pioneers-real-estate",
-  "logo": "https://pregroup-eg.com/wp-content/uploads/2025/12/Pre-Group-3.png",
-  "website": "https://pregroup-eg.com/",
-  "about": "PRE Group (بايونيرز للتطوير العقاري) شغالة في السوق العقاري المصري من 2007، وبقت من الأسماء الكبيرة في السكني والساحلي والفندقي.\nمن أشهر مشاريعها جبال السخنة، وآيفوار إيست في القاهرة الجديدة، وآيفوار ويست في الشيخ زايد، وهضبة في أكتوبر.",
-  "about_en": "PRE Group (Pioneers Real Estate) has been active in Egypt since 2007 and is an established name in residential, coastal and hospitality projects.\nIts best-known projects include Jebal El Sokhna, Ivoire East in New Cairo, Ivoire West in Sheikh Zayed and Hadaba in October."
- },
- "التعمير والإسكان العقارية": {
-  "en": "Housing & Development Properties (HDP)",
-  "slug": "hdp",
-  "logo": "",
-  "website": "",
-  "about": "الذراع العقاري لبنك التعمير والإسكان، اللي ليه أكتر من 40 سنة في التنمية العمرانية في مصر. أطلقت كذا مشروع في سنين قليلة، منها تالدا في مستقبل سيتي ومشروعها في الشيخ زايد.",
-  "about_en": "The real estate arm of the Housing and Development Bank, which has over 40 years in urban development in Egypt. It has released several projects in a few years, including Talda in Mostakbal City and its Sheikh Zayed project."
- },
- "الريماس للتعمير": {
-  "en": "Al Remas Developments",
-  "slug": "al-remas-developments",
-  "logo": "https://alremasdev.com/wp-content/uploads/2025/01/logo-01-300x300.png",
-  "website": "https://alremasdev.com/",
-  "about": "مطور صغير شغال من 2003 ومتخصص في المولات الطبية والتجارية غرب القاهرة. من مشاريعه كراون ميديكال سنتر وكراون ميديكال بارك في الشيخ زايد وكراون بلازا مول في أكتوبر.",
-  "about_en": "A small developer active since 2003 and specialized in medical and commercial malls in West Cairo. Its projects include Crown Medical Center and Crown Medical Park in Sheikh Zayed and Crown Plaza Mall in October."
- },
- "كيان": {
-  "en": "Kayan Developments",
-  "slug": "kayan-developments",
-  "website": "https://kayandev.com/",
-  "about": "كيان بدأت سنة 2010 في تجارة الأراضي ودخلت التطوير العقاري من 2015، وليها شغل في العبور الجديدة و6 أكتوبر وأسيوط وبني سويف والمنيا. من مشاريعها كمبوند وعد في العبور الجديدة.",
-  "logo": "https://kayandev.com/assets/frontend/content/uploads/2023/04/kayan-logo-main.png",
-  "about_en": "Kayan started in land trading in 2010 and moved into real estate development in 2015, with work in New Obour, 6th of October, Assiut, Beni Suef and Minya. Its projects include Waad compound in New Obour."
- },
- "إيفرست للتطوير": {
-  "en": "Everest View Developments",
-  "slug": "everest-view-developments",
-  "about": "إيفرست فيو شركة تطوير ومقاولات اتأسست سنة 2004 وبيقودها م. محمد سمير الشناوي، وبتشتغل في المشاريع السكنية والتجارية.\nأشهر مشاريعها سلسلة مونتانيا في غرب القاهرة زي مونتانيا جيت ومونتانيا بارك ومونتانيا إيليت، وأبراج في طنطا زي برج مكة المكرمة وبرج المدينة المنورة.",
-  "website": "https://www.everestview.net/",
-  "logo": "https://www.everestview.net/storage/uploads/settings/01KXNQC5CZ6W7PBFDSTKE5RGZK.png",
-  "about_en": "Everest View is a development and contracting company founded in 2004 and led by Eng. Mohamed Samir El Shenawy, working on residential and commercial projects.\nIt is best known for the Montania series in West Cairo, including Montania Gate, Montania Park and Montania Elite, as well as towers in Tanta such as Makkah and Al Madinah towers."
- },
- "لافيستا": {
-  "en": "La Vista Developments",
-  "slug": "la-vista-developments",
-  "about": "لافيستا اتأسست سنة 1991 على إيد المعماري علاء هادي والمهندس محمد هادي، وبتعمل كمبوندات سكنية راقية ومنتجعات بفريق تصميم ولاندسكيب خاص بيها. من أشهر مشاريعها سلسلة الباتيو في التجمع والشروق، ولافيستا سيتي في العاصمة، ولافيستا باي في الساحل، ولافيستا راي وتوباز في السخنة.",
-  "website": "https://lavista-developments.com/",
-  "logo": "https://lavista-developments.com/wp-content/uploads/2022/02/cropped-lvdsmall-1.png",
-  "about_en": "Founded in 1991 by architect Alaa Hady and Eng. Mohamed Hady, La Vista builds upscale compounds and resorts with its own design and landscape team. Its best-known projects include the El Patio series in New Cairo and El Shorouk, La Vista City in the New Capital, La Vista Bay on the North Coast, and La Vista Ray and Topaz in Ain Sokhna."
- },
- "فويا": {
-  "en": "Voya Development",
-  "slug": "voya-development",
-  "about": "فويا للتطوير اتأسست سنة 2024 بقيادة م. عصام النجار، ووراها عيلة شغالة في المقاولات في زايد وأكتوبر من أكتر من 15 سنة.\nمن مشاريعها ZAT في حدائق أكتوبر، وUNOIA في الثورة الخضرا، وPAI في زايد الجديدة، وCOY في الشيخ زايد.",
-  "website": "https://voyadevelopment.com/",
-  "logo": "https://voyadevelopment.com/wp-content/uploads/voya-logo.svg",
-  "about_en": "Founded in 2024 and led by Eng. Essam El Naggar, Voya is backed by a family with over 15 years of contracting experience in Zayed and October.\nIts projects include ZAT in Hadayek October, UNOIA in the Green Revolution area, PAI in New Zayed and COY in Sheikh Zayed."
- },
- "إم سكويرد": {
-  "en": "M Squared Developments",
-  "slug": "m-squared-developments",
-  "website": "https://www.msquaredev.com/",
-  "about": "إم سكويرد الذراع العقاري لمجموعة إنترو للاستثمار، اتأسست سنة 2012 وسلّمت أكتر من 1100 وحدة. من مشاريعها تريو في التجمع الخامس، و41 بيزنس ديستريكت، ومصياف رأس الحكمة، و31WEST في 6 أكتوبر.",
-  "logo": "https://msquaredev.com/wp-content/uploads/2026/04/logo.svg",
-  "about_en": "The real estate arm of Intro Investment group, M Squared was founded in 2012 and has delivered more than 1,100 units. Its projects include Trio in the Fifth Settlement, 41 Business District, Masyaf Ras El Hekma and 31WEST in 6th of October."
- },
- "مباني إدريس": {
-  "en": "Mabany Edris",
-  "slug": "mabany-edris",
-  "about": "مباني إدريس اتأسست سنة 1998 على إيد م. محمد إدريس، ووراها عيلة شغالة في التطوير والمقاولات من الخمسينات. أشهر مشاريعها سلسلة جرين في أكتوبر والشيخ زايد، وسنترال أفينيو في زايد، وكون في رأس الحكمة، وأونس في زايد الجديدة.",
-  "website": "https://mabanyedris.com/",
-  "logo": "https://mabanyedris.com/wp-content/uploads/2022/09/Group-1.png",
-  "about_en": "Founded in 1998 by Eng. Mohamed Edris, with a family background in development and contracting since the 1950s. Its best-known projects include the Green series in October and Sheikh Zayed, Central Avenue in Zayed, Koun in Ras El Hekma and Ounce in New Zayed."
- },
- "زهور للتطوير": {
-  "en": "Zhour Developments",
-  "slug": "zhour-developments",
-  "about": "زهور للتطوير العقاري بيرأسها طارق نصر الدين، ودخلت السوق بمشروع فيوري في غرب القاهرة على حوالي 55 فدان باستثمارات أكتر من 10 مليار جنيه، على الدائري الأوسطي قريب من طريق الواحات.",
-  "website": "https://zhour.net/",
-  "logo": "https://zhour.net/wp-content/uploads/2026/09/Zhour-main-logo.png",
-  "about_en": "Chaired by Tarek Nasr El Din, Zhour Developments entered the market with Fiory in West Cairo, on about 55 feddans with investments of over EGP 10 billion, on the Middle Ring Road near Al Wahat Road."
- },
- "ماجنا": {
-  "en": "Magna Developments",
-  "slug": "magna-developments",
-  "about": "ماجنا شغالة من أكتر من 25 سنة، بدأت في المقاولات ورصف الطرق والبنية التحتية وبعدها دخلت التطوير السكني والتجاري. من مشاريعها كيوبس مول في داون تاون العاصمة الإدارية.",
-  "website": "https://www.magna-eg.com/",
-  "logo": "https://www.magna-eg.com/wp-content/uploads/2026/07/Magna-white-1-scaled.png",
-  "about_en": "Active for over 25 years, Magna started in contracting, road paving and infrastructure before moving into residential and commercial development. Its projects include Cubes Mall in Downtown New Capital."
- },
- "تاج مصر": {
-  "en": "Taj Misr Developments",
-  "slug": "taj-misr-developments",
-  "about": "تاج مصر الذراع العقاري لمجموعة EICC، اتأسست سنة 2006 وبتشتغل في السكني والتجاري في العاصمة الإدارية والشيخ زايد. من أشهر مشاريعها تاج تاور ودي جويا 1 لـ4 في العاصمة، ودي جويا ريزيدنس ودي جويا فيلاز في زايد الجديدة.",
-  "website": "https://www.tajmisr.com/",
-  "about_en": "The real estate arm of EICC Group, founded in 2006, working on residential and commercial projects in the New Capital and Sheikh Zayed. Its best-known projects include Taj Tower and De Joya 1 to 4 in the New Capital, and De Joya Residence and De Joya Villas in New Zayed."
- },
- "السعودية المصرية": {
-  "en": "Saudi Egyptian Developers (SED)",
-  "slug": "saudi-egyptian-developers",
-  "logo": "https://se-developers.com/wp-content/uploads/2025/08/Teal-logo-Website.png",
-  "website": "https://se-developers.com/",
-  "about": "السعودية المصرية للتعمير شراكة بين الحكومتين السعودية والمصرية من سنة 1975، وسلّمت حوالي 24 ألف وحدة في أكتر من 50 مشروع. من مشاريعها جايد في القاهرة الجديدة، وبلو فيرت في العاصمة الإدارية، وأبراج النيل في المعادي.",
-  "about_en": "A partnership between the Saudi and Egyptian governments since 1975, it has delivered about 24,000 units across more than 50 projects. Its projects include Jayd in New Cairo, Bleu Vert in the New Capital and Nile Towers in Maadi."
- },
- "المراسم": {
-  "en": "Al Marasem Development",
-  "slug": "al-marasem-development",
-  "about": "المراسم للتطوير العقاري طالعة من مجموعة المراسم الدولية اللي شغالة من 1997، ودخلت التطوير العقاري بقوة من 2017.\nأشهر مشاريعها فيفث سكوير في قلب التجمع الخامس، ومعاها مون ريزيدنسز في القاهرة الجديدة، ومارفيل في زايد الجديدة، ومار باي في رأس الحكمة.",
-  "website": "https://almarasemdevelopment.com/",
-  "logo": "https://almarasemdevelopment.com/assets/imgs/logo.svg",
-  "about_en": "Al Marasem Development grew out of Al Marasem International group, active since 1997, and moved strongly into real estate from 2017.\nIts best-known projects are Fifth Square in the heart of the Fifth Settlement, Moon Residences in New Cairo, Marville in New Zayed and Mar Bay in Ras El Hekma."
- },
- "إيجي جاب": {
-  "en": "EGYGAB Developments",
-  "slug": "egygab-developments",
-  "about": "جذور إيجي جاب بترجع لسنة 1977 لما م. سمير جاب الله أسس أول شركة مقاولات، وبعدها كبرت لمجموعة إيجي جاب القابضة. من مشاريعها ذا آيلاندز في العاصمة، وجراندا لايف في الشروق، وذا وينج وذا ميديان ريزيدنسز في القاهرة الجديدة، ومسايا في سيدي عبد الرحمن.",
-  "website": "https://egygab.com/",
-  "logo": "https://egygab.com/wp-content/uploads/2026/10/EGYGAB-Logo-Deep-Green.svg",
-  "about_en": "EGYGAB's roots go back to 1977, when Eng. Samir Gaballah founded his first contracting company, which grew into EGYGAB Holding. Its projects include The Islands in the New Capital, Granda Life in El Shorouk, The Wing and The Median Residences in New Cairo, and Masaya in Sidi Abdel Rahman."
- },
- "حسن علام": {
-  "en": "Hassan Allam Properties",
-  "slug": "hassan-allam-properties",
-  "website": "https://www.hap.com.eg/",
-  "about": "حسن علام العقارية اتأسست سنة 2000 من عيلة علام اللي شغالة في المقاولات من 1936، وبتركز على مجتمعات سكنية للعيلات برصيد أراضي حوالي 6 مليون متر. أشهر مشاريعها هاب تاون على 243 فدان في مستقبل سيتي وسوان ليك.",
-  "about_en": "Founded in 2000 by the Allam family, which has worked in contracting since 1936, Hassan Allam Properties focuses on family communities with a land bank of about 6 million m². Its best-known projects are Hap Town on 243 feddans in Mostakbal City and Swan Lake."
- },
- "إمكان": {
-  "en": "IMKAN Misr",
-  "slug": "imkan-misr",
-  "about": "إمكان مصر تابعة لإمكان أبوظبي (مجموعة أبوظبي كابيتال)، وكانت معروفة قبل كده باسم كابيتال جروب بروبرتيز. أشهر مشاريعها البروج في الشروق وهليوبوليس الجديدة، ومن مراحله الجديدة U by Clubside.",
-  "website": "https://www.imkan.eg/",
-  "logo": "https://epsilonstorage1.nyc3.digitaloceanspaces.com/stg/double_dose/files/15f7a140-a9cf-11f0-8a52-21880d635f26.png",
-  "about_en": "IMKAN Misr belongs to IMKAN Abu Dhabi (Abu Dhabi Capital Group) and was previously known as Capital Group Properties. Its best-known project is Al Burouj in El Shorouk and New Heliopolis, with newer phases including U by Clubside."
- },
- "بروق للتطوير": {
-  "en": "Brouq Developments",
-  "slug": "brouq-developments",
-  "about": "بروق للتطوير العقاري اتأسست سنة 2020 بتحالف بين NBS Holding وQatar High Speed باستثمارات مبدئية 8 مليار جنيه.\nأبرز مشاريعها بلينج كابيتال سنتر وسبارك كابيتال إنسايت مول في العاصمة الإدارية، ومعاهم أفيرا ريزيدنس وتيراسايد بيزنس بارك.",
-  "website": "https://www.brouq-eg.com/",
-  "logo": "https://www.brouq-eg.com/assets/image/brouqWhite1.png",
-  "about_en": "Founded in 2020 as an alliance between NBS Holding and Qatar High Speed with initial investments of EGP 8 billion.\nIts main projects are Bling Capital Center and Spark Capital Insight Mall in the New Capital, along with Avira Residence and Terraside Business Park."
- },
- "بتر هوم": {
-  "en": "Better Home",
-  "slug": "better-home",
-  "about": "بتر هوم شغالة في التطوير العقاري من 2003، وبقت مجموعة ليها شركات تابعة في الاستيراد والتصدير والخرسانة. أشهر مشاريعها سلسلة ميدتاون في العاصمة الإدارية زي ميدتاون سكاي وسولو وكوندو، وهايلاند بارك في القاهرة الجديدة.",
-  "website": "https://www.betterhome.com.eg/",
-  "about_en": "Active in real estate since 2003, Better Home has grown into a group with subsidiaries in import, export and concrete. Its best-known projects are the Midtown series in the New Capital, including Midtown Sky, Solo and Condo, and Highland Park in New Cairo."
- },
- "روك للتطوير العقاري": {
-  "en": "Rock Developments",
-  "slug": "rock-developments",
-  "logo": "https://rock-developments.com/wp-content/uploads/2026/08/rockdevelopments-logo.png",
-  "website": "https://rock-developments.com/",
-  "about": "روك (البطل للتطوير سابقًا) شركة مصرية بدأت من 1978 بالمقاولات على إيد م. سمير دوس، وبتعمل سكني وتجاري وإداري في شرق وغرب القاهرة. من مشاريعها روك إيدن في أكتوبر وروك ڤيرا في التجمع وروك وايت وروك جرين في هليوبوليس الجديدة.",
-  "about_en": "Rock (formerly El Batal Developments) is an Egyptian company that started in contracting in 1978 under Eng. Samir Doss and builds residential, commercial and office projects across East and West Cairo. Its projects include Rock Eden in October, Rock Vera in New Cairo, and Rock White and Rock Green in New Heliopolis."
- },
- "كيان للتطوير العقاري": {
-  "en": "Kayan Real Estate Development",
-  "slug": "kayan-real-estate",
-  "about": "مطور مصري شغله الأساسي في غرب القاهرة، بيعمل كمبوندات سكنية ومولات تجارية وإدارية وطبية. من مشاريعه ڤيدا ريزيدنس في أكتوبر وتوين بلازا مول وأقمار في حدائق أكتوبر.",
-  "about_en": "An Egyptian developer focused on West Cairo, building residential compounds and commercial, office and medical malls. Its projects include Vida Residence in October, and Twin Plaza Mall and Aqmar in Hadayek October."
- },
- "إيجيبشن ديفيلوبرز": {
-  "en": "Egyptian Developers",
-  "slug": "egyptian-developers",
-  "about": "شركة مصرية متخصصة في المولات التجارية والإدارية والطبية في الشروق، شغالة من 2019 وبتمول الإنشاءات من مواردها. من مشاريعها جايا إيست وجايا مارك وجايا بيزنس كومبلكس وأتراكتا وبلوم مول.",
-  "about_en": "An Egyptian company specialized in commercial, office and medical malls in El Shorouk, active since 2019 and funding construction from its own resources. Its projects include Gaia East, Gaia Mark, Gaia Business Complex, Attracta and Bloom Mall."
- },
- "كيو للتطوير العقاري": {
-  "en": "Q Developments",
-  "slug": "q-developments",
-  "about": "مطور عقاري مصري تبع مجموعة كيو، بيرأسه المهندس أحمد ثابت، وعنده ذراع مقاولات ومصانع خامات خاصة بيه.\nمن مشاريعه كيو نورث في سيدي عبد الرحمن بالساحل الشمالي وكيو هيلز في زايد الجديدة وكيو سان ستيفانو في إسكندرية.",
-  "about_en": "An Egyptian developer within Q Group, chaired by Eng. Ahmed Thabet, with its own contracting arm and building materials factories.\nIts projects include Q North in Sidi Abdel Rahman on the North Coast, Q Hills in New Zayed and Q San Stefano in Alexandria."
- },
- "أوربن لينز للتطوير العقاري": {
-  "en": "Urbnlanes Development",
-  "slug": "urbnlanes-development",
-  "about": "مطور عقاري بيشتغل في القاهرة الجديدة والعاصمة الإدارية، وتابع لمجموعة إميل عبد الله للاستثمار الكويتية اللي بدأت سنة 1994.\nمن مشاريعه ليڤلز بيزنس تاور في داون تاون العاصمة ويلو ريزيدنس ونوي ريزيدنس في القاهرة الجديدة.",
-  "about_en": "A developer working in New Cairo and the New Capital, part of the Kuwaiti Emile Abdallah Investment Group, which started in 1994.\nIts projects include Levels Business Tower in Downtown New Capital, and Yellow Residence and Noi Residence in New Cairo."
- },
- "ڤاليرو للتطوير العقاري": {
-  "en": "Valero Developments",
-  "slug": "valero-developments",
-  "about": "مطور عقاري جديد مركز شغله في العبور والعبور الجديدة، بيرأسه أحمد عبد السلام.\nمن مشاريعه سيركل 9 مول ووايت مول في العبور، وكمبوند سيتاليا في العبور الجديدة اللي مرحلته الأولى اتباعت في يومين.",
-  "about_en": "A new developer focused on Obour and New Obour, led by Ahmed Abdel Salam.\nIts projects include Circle 9 Mall and White Mall in Obour, and Citalia compound in New Obour, whose first phase sold out in two days."
- },
- "سيفيليا للتطوير العقاري": {
-  "en": "Civilia Developments",
-  "slug": "civilia-developments",
-  "logo": "https://civiliadevelopments.com/assets/civilia-logo-small.svg",
-  "website": "https://civiliadevelopments.com/en",
-  "about": "سيفيليا شركة مصرية بدأت في المقاولات من 1995 واشتغلت في مشاريع سكنية وتجارية وصناعية ورياضية، ودخلت التطوير العقاري في 2025. أول مشاريعها كمبوند سيف ويست في الثورة الخضراء بالشيخ زايد، وبعده ستيب مول التجاري الإداري الطبي في زايد.",
-  "about_en": "Civilia is an Egyptian company that started in contracting in 1995, working on residential, commercial, industrial and sports projects, and entered real estate development in 2025. Its first project is Civ West compound in the Green Revolution area of Sheikh Zayed, followed by Steep, a commercial, office and medical mall in Zayed."
- },
- "إيجي تاورز للتطوير العقاري": {
-  "en": "EG Towers Developments",
-  "slug": "eg-towers",
-  "logo": "",
-  "website": "",
-  "about": "إيجي تاورز شركة تطوير عقاري مصرية اتأسست في 2021، وبدأت في العاصمة الإدارية بأبراج إينز (Eins) الفندقية التجارية في منطقة المولات. بعدها دخلت التجمع الخامس بمول إي سكوير التجاري الطبي الإداري في حي الياسمين.",
-  "about_en": "An Egyptian developer founded in 2021 that started in the New Capital with the Eins hotel and commercial towers in the mall district. It then entered the Fifth Settlement with E Square, a commercial, medical and office mall in El Yasmeen."
- },
- "ريفلكت للتطوير العقاري": {
-  "en": "Reflect Developments",
-  "slug": "reflect-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور مصري مؤسسينه شغالين في العبور من 2005، وسلّم 8 مشاريع في 3 سنين. من مشاريعه أوبال وأو جيد ومومنت كوميونيتي في العبور، ومولات إنفينيتي وسيلكت.",
-  "about_en": "An Egyptian developer whose founders have been active in Obour since 2005, with 8 projects delivered in 3 years. Its projects include Opal, O Jade and Moment Community in Obour, and the Infinity and Select malls."
- },
- "بيبول آند بليسز": {
-  "en": "People & Places Developments",
-  "slug": "people-and-places",
-  "logo": "",
-  "website": "https://www.peopleandplacesint.com/",
-  "about": "مطور مصري اتأسس سنة 2022 وبيركز على مجتمعات سكنية وسياحية مستدامة معمولة للعيلة. أشهر مشاريعه ذا ميد في رأس الحكمة وهيلز أوف وان في زايد الجديدة.",
-  "about_en": "An Egyptian developer founded in 2022, focused on sustainable residential and resort communities designed for families. Its best-known projects are The Med in Ras El Hekma and Hills of One in New Zayed."
- },
- "كود للتطوير العقاري": {
-  "en": "Code Development",
-  "slug": "code-development",
-  "logo": "",
-  "website": "",
-  "about": "مطور عقاري مصري بيقدم مشاريع ساحلية في العلمين، وأبرزها قرية نورث كود قدام مارينا 1.",
-  "about_en": "An Egyptian developer of coastal projects in El Alamein, most notably North Code village opposite Marina 1."
- },
- "تي بي كيه للتطوير": {
-  "en": "TBK Developments",
-  "slug": "tbk-developments",
-  "logo": "https://tbkdevelopments.com/wp-content/uploads/2025/03/Layer_1.png",
-  "website": "https://tbkdevelopments.com/",
-  "about": "TBK (تبارك سابقًا) ذراع التطوير لتبارك القابضة، بخبرة عيلة في العقارات أكتر من 40 سنة وبنك أراضي فوق 4 مليون متر. من مشاريعها 90 أفنيو وKeyStone في القاهرة الجديدة وKey of Greens وBeginnings في زايد الجديدة.",
-  "about_en": "TBK (formerly Tabarak) is the development arm of Tabarak Holding, with over 40 years of family experience in real estate and a land bank of more than 4 million m². Its projects include 90 Avenue and KeyStone in New Cairo, and Key of Greens and Beginnings in New Zayed."
- },
- "نخيل للتطوير": {
-  "en": "Nakheel Developments",
-  "slug": "nakheel-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور بدأ في أبوظبي سنة 2008 ودخل مصر سنة 2017 برئاسة م. عماد الطباخ. اشتهر بأبراج Double Two Tower وTrio V في العاصمة الإدارية، وليفين أول مشروع سكني ليه في الشروق.",
-  "about_en": "A developer that started in Abu Dhabi in 2008 and entered Egypt in 2017 under Eng. Emad El Tabbakh. It is known for Double Two Tower and Trio V in the New Capital, and Livyn in El Shorouk is its first residential project."
- },
- "إل كازار للتطوير": {
-  "en": "IL Cazar Developments",
-  "slug": "il-cazar-developments",
-  "logo": "https://ilcazar.com/wp-content/uploads/2023/03/Logo_Logo-Alternative.png",
-  "website": "https://ilcazar.com/",
-  "about": "مطور مصري (جو خزام سابقًا) برئاسة نادر خزام، من مشاريعه السابقة كريك تاون وجو هليوبوليس. دخل الساحل الشمالي بصافية رأس الحكمة وبعدها مشروع The C.",
-  "about_en": "An Egyptian developer (formerly Go Khozam) chaired by Nader Khozam, whose earlier projects include Creek Town and Go Heliopolis. It entered the North Coast with Safia Ras El Hekma, followed by The C."
- },
- "ديماند للتطوير": {
-  "en": "Demand Developments",
-  "slug": "demand-developments",
-  "logo": "",
-  "website": "",
-  "about": ""
- },
- "الأهلي صبور": {
-  "en": "Al Ahly Sabbour Developments",
-  "slug": "al-ahly-sabbour-developments",
-  "logo": "https://www.alahlysabbour.com/assets/images/logo.svg",
-  "website": "https://www.alahlysabbour.com/",
-  "about": "من أكبر المطورين في مصر وليه محفظة كبيرة في الساحل الشمالي زي يود وجايا وأمواج وسمر وسانتيرا.\nوكمان ليه مشاريع في شرق القاهرة زي جرين سكوير في مستقبل سيتي وقطامية هيلز، وبيازيرا في العين السخنة.",
-  "about_en": "One of Egypt's largest developers, with a major North Coast portfolio including YOUD, Gaia, Amwaj, Summer and Sunterra. It also builds in East Cairo with Green Square in Mostakbal City and Katameya Hills, plus Piacera in Ain Sokhna."
- },
- "الوحيد للتطوير العقاري": {
-  "en": "AlWaheed Developments",
-  "slug": "alwaheed-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور برئاسة وحيد عثمان، شغّال من 2012 وليه مشاريع سكنية وتجارية وفندقية وطبية في الرياض وجدة والدمام.\nزاها ريزيدنس في 6 أكتوبر أول مشاريعه في غرب القاهرة، وناوي يكمّل في أكتوبر والشيخ زايد.",
-  "about_en": "A developer chaired by Waheed Othman, active since 2012 with residential, commercial, hospitality and medical projects in Riyadh, Jeddah and Dammam. ZAHA Residence in 6th of October is its first West Cairo project, with more planned in October and Sheikh Zayed."
- },
- "ميركون للتطوير العقاري": {
-  "en": "Mercon Developments",
-  "slug": "mercon-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور مصري اتأسس 2019 وراه خبرة أكتر من 15 سنة في المقاولات، ونفّذ أكتر من 70 مشروع.\nمن مشاريعه VX Golden Square ونوراي وريفرتون في القاهرة الجديدة، وبافو تاور في العاصمة، وDayz وMarsa في الساحل.",
-  "about_en": "An Egyptian developer founded in 2019 backed by over 15 years of construction experience and more than 70 completed projects. Its portfolio includes VX Golden Square, Nurai and Riverton in New Cairo, Pavo Tower in the New Capital, and Dayz and Marsa on the North Coast."
- },
- "القمزي للتطوير العقاري": {
-  "en": "Al Qamzi Developments",
-  "slug": "al-qamzi-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور عقاري ليه 3 مشاريع في مصر: سيتيزن في مستقبل سيتي وإيست شاير في القاهرة الجديدة وسيزن في الساحل الشمالي.\nبيركّز على كمبوندات قليلة الكثافة بمساحات خضرا كبيرة وخطط سداد طويلة.",
-  "about_en": "A real estate developer with three projects in Egypt: Cityzen in Mostakbal City, Eastshire in New Cairo and Seazen on the North Coast. It focuses on low-density communities with large green areas and long payment plans."
- },
- "سكاي أبوظبي للتطوير": {
-  "en": "SKY AD. Developments",
-  "slug": "sky-ad-developments",
-  "logo": "https://prod-images.nawy.com/processed/developer/logo_image/121/high.webp",
-  "website": "",
-  "about": "ذراع التطوير العقاري لمجموعة دايموند الإماراتية، دخل السوق المصري سنة 2021 وبيعمل مجتمعات متكاملة سكني وتجاري.\nمن مشاريعه ريزيدنس إيت وكابيتال أفينيو في العاصمة الإدارية، وبلو تري في التجمع الخامس، وفاليس في التجمع السادس.",
-  "about_en": "The real estate arm of the UAE's Diamond Group, which entered Egypt in 2021 and builds integrated residential and commercial communities. Its projects include Residence Eight and Capital Avenue in the New Capital, Bluetree in New Cairo and Vallis in the 6th Settlement."
- },
- "زايا للتطوير العقاري": {
-  "en": "ZAYA Developments",
-  "slug": "zaya-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/3a2e3c8f-32a0-4c4d-9188-b980df4dad7e/logo/image/NJHCyVmsD5bIxYZ9l-OyUENnnUVqsvjtyc5bv9gVdKw=/original.png",
-  "website": "",
-  "about": "مطور عقاري بيتوسع في غرب القاهرة، بدأ بمشروع لا كاستيل في زايد الجديدة بمراحله وبعده رودي في التوسعات الشمالية ووان ثري وان.\nبيعتمد على التمويل الذاتي، وأحدث مشاريعه كمبوند هوم في حدائق أكتوبر.",
-  "about_en": "A developer expanding across West Cairo, starting with the multi-phase La Castle in New Zayed, followed by Roudy in the Northern Expansions and One Three One. It is self-financed, and its latest project is HOM in Hadayek October."
- },
- "ڤي كوميونيتيز": {
-  "en": "VIE Communities",
-  "slug": "vie-communities",
-  "logo": "https://prod-images.nawy.com/processed/developer/logo_image/544/high.webp",
-  "website": "",
-  "about": "تحالف مصري إماراتي جديد اتأسس في 2026 بين فيوتشر أوف إيجيبت وجلامور للمجوهرات وداماس العقارية الإماراتية.\nأول مشاريعه ڤي كولكتيف على 186 فدان في التجمع الخامس، وڤي هالو المتعدد الاستخدامات في زمرة إيست.",
-  "about_en": "A new Egyptian-Emirati alliance formed in 2026 by Future of Egypt, Glamour Jewellery and UAE-based Damas Real Estate. Its first projects are Vie Collective on 186 feddans in the Fifth Settlement and the mixed-use Vie Halo in Zomra East."
- },
- "نيو بلان للتطوير": {
-  "en": "New Plan Developments",
-  "slug": "new-plan-developments",
-  "logo": "https://prod-images.nawy.com/processed/developer/logo_image/136/high.webp",
-  "website": "",
-  "about": "مطور عقاري تابع لمجموعة الراشد السعودية للمقاولات، وليه حوالي 9 مشاريع في العاصمة الإدارية والقاهرة الجديدة وبورسعيد والساحل.\nمن أشهر مشاريعه سيرانو وأتيكا وإليفن وتالا في العاصمة، وأمارا في القاهرة الجديدة، وصدف في الساحل الشمالي.",
-  "about_en": "A developer backed by Saudi Arabia's Al Rashed Construction, with about nine projects in the New Capital, New Cairo, Port Said and the North Coast. Its best-known projects include Serrano, Atika, Eleven and Talah in the New Capital, Amara in New Cairo and Sadaf on the North Coast."
- },
- "إيه دي للتطوير العقاري": {
-  "en": "AD Developments",
-  "slug": "ad-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/a1e6a2a8-04cc-441c-8f2f-a8e2e6b8cffe/logo/image/JK2e7trTszQF2v_rR9iAEEBKVawgGTEFDbYYRQMZaVk=/original.png",
-  "website": "",
-  "about": "شركة تطوير عقاري أسسها المهندس عصام أبو ضيف، ومركزة على المشاريع التجارية والطبية في الشيخ زايد، ومن مشاريعها إيه ميد مول على شارع الغول قصاد كايرو جيت.",
-  "about_en": "A real estate developer founded by Eng. Essam Abou Deif, focused on commercial and medical projects in Sheikh Zayed, including A MED Mall on El Ghoul Street opposite Cairo Gate."
- },
- "أرابيا هولدنج": {
-  "en": "Arabia Holding",
-  "slug": "arabia-holding",
-  "logo": "",
-  "website": "",
-  "about": "مطور مصري شغال من 1998 في السكني والتجاري والمشاريع المتعددة الاستخدامات. من مشاريعه جاليريا مول وجاليريا ريزيدنس في القاهرة الجديدة، وصن كابيتال في أكتوبر، وبانجلوز في الساحل الشمالي، وإلورا في زايد الجديدة.",
-  "about_en": "An Egyptian developer active since 1998 across residential, commercial and mixed-use projects. Its portfolio includes Galleria Mall and Galleria Residence in New Cairo, Sun Capital in October, Bungalows on the North Coast and Elora in New Zayed."
- },
- "سيلفر كوميونيتيز": {
-  "en": "Slvr Communities",
-  "slug": "slvr-communities",
-  "logo": "",
-  "website": "",
-  "about": "مطور جديد دخل السوق المصري في 2025 بمشروع RVR وخطة استثمارات حوالي 30 مليار جنيه على 5 سنين، وبعدها أطلق VYBE التجاري الإداري الطبي في التجمع الخامس.",
-  "about_en": "A new developer that entered the Egyptian market in 2025 with the RVR project and an investment plan of about EGP 30 billion over five years, followed by VYBE, a retail, office and medical project in the Fifth Settlement."
- },
- "أوليف تري للتطوير": {
-  "en": "Olive Tree Development",
-  "slug": "olive-tree-development",
-  "logo": "",
-  "website": "",
-  "about": "شركة تطوير تابعة لمجموعة أڤا مينا اللي بيرأسها أشرف عوض، وإن مول في داون تاون العاصمة الإدارية كان أول مشاريعها هناك.",
-  "about_en": "A development company within Ava Mina Group, chaired by Ashraf Awad, whose first New Capital project is N Mall in Downtown."
- },
- "بيراميدز للتطوير العقاري": {
-  "en": "Pyramids Developments",
-  "slug": "pyramids-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/aed25045-9e12-44e8-9ae4-26a5364330b4/logo/image/SJ0TawLk_-X7hOheZGWBglkQdC5W0QJKkjzLB44tUa0=/original.png",
-  "website": "",
-  "about": "مطور اتأسس في فرنسا سنة 2000 وبدأ شغله في مصر من 2013، وأغلب مشاريعه في العاصمة الإدارية زي باريس مول وشانزليزيه مول وجراند سكوير وبيراميدز بيزنس تاور ولا كابيتال وبيراميدز سيتي، وكمان سكاي سيتي في الجلالة.",
-  "about_en": "Founded in France in 2000 and operating in Egypt since 2013, with most of its projects in the New Capital, including Paris Mall, Champs Elysees Mall, Grand Square, Pyramids Business Tower, La Capitale and Pyramids City, plus Sky City in Galala."
- },
- "رين للتطوير العقاري": {
-  "en": "Rayn Developments",
-  "slug": "rayn-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور شغال من 2020 ومركز على المولات التجارية في العاصمة الإدارية، ومن مشاريعه ڤوكو مول وجليتز مول وليتز مول وبليتز مول.",
-  "about_en": "A developer active since 2020 that focuses on retail malls in the New Capital, including Voco Mall, Glitz Mall, Litz Mall and Blitz Mall."
- },
- "فالدا للتطوير العقاري": {
-  "en": "VALDA Developments",
-  "slug": "valda-developments",
-  "logo": "",
-  "website": "https://valdadevelopments.com/",
-  "about": "شراكة بين أكويا للتطوير ونيو أڤنيو للاستشارات العقارية بخبرة مجمعة أكتر من 25 سنة، سلّمت 5 من 6 مشاريع منهم روڤ (مع ماونتن فيو) وذا ليدج وليڤن سكوير وكمبوند أكويا وحياتي ريزيدنس، وآخر مشاريعها VALDA Village في مستقبل سيتي.",
-  "about_en": "A partnership between Akoya Developments and New Avenue Real Estate Consultancy with over 25 years of combined experience. It has delivered five of its six projects, including Rove (with Mountain View), The Ledge, Leven Square, Akoya Compound and Hayati Residence, and its latest is VALDA Village in Mostakbal City."
- },
- "إجيك للتطوير العقاري": {
-  "en": "AGEC Developments",
-  "slug": "agec-developments",
-  "logo": "",
-  "website": "https://agecdevelopments.com/",
-  "about": "مطور شغال في الشروق، بيطرح مراحل جديدة في المعادي فيو بالشراكة مع شركة المعادي للتنمية والتعمير، ومن مشاريعه كمان آيڤي ريزيدنس.",
-  "about_en": "A developer active in El Shorouk that markets new phases of Maadi View in partnership with Maadi Company for Development and Construction, and also developed IVY Residence."
- },
- "ابن سينا للفنادق والقرى السياحية": {
-  "en": "Ibn Sina for Hotels and Tourist Villages",
-  "slug": "ibn-sina",
-  "logo": "",
-  "website": "",
-  "about": "شركة سياحة وتطوير شغالة من 2013، وأشهر مشاريعها سيسيليا لاجونز على الكيلو 245 قبل مطروح بفندق ومارينا ولاجونات.",
-  "about_en": "A hospitality and development company active since 2013, best known for Cecilia Lagoons at Km 245 near Matrouh with its hotel, marina and lagoons."
- },
- "لاسيرينا جروب": {
-  "en": "Lasirena Group",
-  "slug": "lasirena-group",
-  "logo": "https://lasirenagroup.com/front/images/full-logo.svg",
-  "website": "https://lasirenagroup.com/en",
-  "about": "شركة سياحة وتطوير عقاري شغالة من 2006، وعندها أكتر من 15 مشروع ساحلي وسكني وإداري في العين السخنة ورأس سدر والساحل الشمالي والقاهرة، وأشهرها لاسيرينا بالم بيتش وميني إيجيبت وكيب باي.",
-  "about_en": "A tourism and real estate developer active since 2006 with more than 15 coastal, residential and office projects in Ain Sokhna, Ras Sudr, the North Coast and Cairo, best known for Lasirena Palm Beach, Mini Egypt and Cape Bay."
- },
- "ڤي آر إي للتطوير العقاري": {
-  "en": "VRE Developments",
-  "slug": "vre-developments",
-  "logo": "",
-  "website": "",
-  "about": "الاسم الجديد لفاليو للتطوير العقاري، متخصصة في المشاريع التجارية والإدارية والطبية شرق القاهرة، وسلّمت أكتر من 10 مشاريع في القاهرة الجديدة والشروق وزهراء المعادي منها تاون سنتر.",
-  "about_en": "The new name of Value Developments, focused on retail, office and medical projects in East Cairo, with more than 10 delivered projects in New Cairo, El Shorouk and Zahraa El Maadi, including Town Center."
- },
- "مزايا للتطوير العقاري": {
-  "en": "Mazaya Developments",
-  "slug": "mazaya-developments",
-  "logo": "",
-  "website": "",
-  "about": "شركة تأسست سنة 2017، وأغلب مشاريعها في العاصمة الإدارية والقاهرة الجديدة زي ذا روك وجيميناي تاورز، وتاون تن في العبور أول مشروع سكني ليها برة العاصمة.",
-  "about_en": "Founded in 2017, with most of its projects in the New Capital and New Cairo such as The Rook and Gemini Towers; Town Ten in Obour is its first residential project outside the New Capital."
- },
- "ويلث هولدينج": {
-  "en": "Wealth Holding",
-  "slug": "wealth-holding",
-  "logo": "",
-  "website": "",
-  "about": "مطور مصري خبرته أكتر من 20 سنة، اشتهر بالمشاريع التجارية والإدارية زي وينجيت وآي ڤي بيزنس بارك في القاهرة الجديدة وجيڤال مول في العاصمة، وسيترا ريزيدنس أول مشروع سكني ليه في غرب القاهرة.",
-  "about_en": "An Egyptian developer with over 20 years of experience, known for commercial and office projects such as Wingate and IV Business Park in New Cairo and Jeval Mall in the New Capital; Citra Residence is its first residential project in West Cairo."
- },
- "نيو إيفنت للتطوير العقاري": {
-  "en": "New Event Developments",
-  "slug": "new-event-developments",
-  "logo": "",
-  "website": "",
-  "about": "نيو إيفنت مطور أسسه مستثمرين عرب وبدأ شغله في الإمارات، ودخل السوق المصري سنة 2014 وركّز على العاصمة الإدارية من بدري.\nفي العاصمة عنده كمبوند قمري وكمبوند ليال في R8 ومولات زي H Mall وTrave Mall، غير مشاريع سكنية وتجارية في أبوظبي.",
-  "about_en": "New Event Developments was founded by Arab investors and started out in the UAE before entering Egypt in 2014, where it was an early investor in the New Capital.\nIts New Capital portfolio includes the Qamari and Layal compounds in R8 and malls such as H Mall and Trave Mall, alongside residential and commercial projects in Abu Dhabi."
- },
- "برايم هيلز للتطوير العقاري": {
-  "en": "Prime Hills Developments",
-  "slug": "prime-hills-developments",
-  "logo": "",
-  "website": "",
-  "about": "شركة تطوير مصرية برئاسة جمعة معروف، بتركز على المشاريع متعددة الاستخدامات في غرب القاهرة.\nبرايم بلازا مول على المحور المركزي في 6 أكتوبر من أحدث مشاريعها، والشركة بتدرس توسعات في الساحل الشمالي.",
-  "about_en": "An Egyptian developer chaired by Gomaa Marouf, focused on mixed-use projects in West Cairo. Prime Plaza Mall on the Central Axis in 6th of October is among its latest projects, and the company is studying expansion into the North Coast."
- },
- "ريبورتاج إيجيبت": {
-  "en": "Reportage Egypt",
-  "slug": "reportage-egypt",
-  "logo": "",
-  "website": "",
-  "about": "الذراع المصري لمجموعة ريبورتاج العقارية من أبوظبي، اللي عندها مشاريع سكنية كتير في الإمارات.\nفي مصر بدأت بمشاريع في مستقبل سيتي ومن مشاريعها مونت نابليون، وحورية في سيدي حنيش مشروعها الجديد في الساحل الشمالي.",
-  "about_en": "The Egyptian arm of Abu Dhabi-based Reportage Properties, which has many residential projects in the UAE. In Egypt it began with projects in Mostakbal City and its portfolio includes Montenapoleone, with Horya in Sidi Heneish as its new North Coast project."
- },
- "مرسوم للتطوير العقاري": {
-  "en": "Marsoum Developments",
-  "slug": "marsoum-developments",
-  "logo": "",
-  "website": "",
-  "about": "شركة تطوير عقاري بيرأسها أيمن أمبابي، بدأت بمشروع سموحة جيت في إسكندرية، وتاني مشاريعها ذا سنترال جيت على 80 فدان في حدائق أكتوبر، وبتخطط تتوسع في غرب القاهرة بمجتمعات متعددة الاستخدامات.",
-  "about_en": "Real estate developer chaired by Ayman Embaby. It started with Smouha Gate in Alexandria; its second project is The Central Gate, an 80-feddan mixed-use community in Hadayek October, and it plans to expand across West Cairo with mixed-use communities."
- },
- "درة جروب": {
-  "en": "Dorra Group",
-  "slug": "dorra-group",
-  "logo": "",
-  "website": "",
-  "about": "مجموعة مصرية بدأت كشركة مقاولات من 1943 ودخلت التطوير العقاري في 1994، ومن أوائل اللي طوروا في الشيخ زايد. من مشاريعها زايد 2000 وزايد ريزيدنس وفيليدج ويست وأدرس ويست وجرينز وذا كورت يارد في غرب القاهرة، وأدرس إيست في شرق القاهرة.",
-  "about_en": "Egyptian group that began as a contractor in 1943 and moved into real estate development in 1994, among the first developers in Sheikh Zayed. Its projects include Zayed 2000, Zayed Residence, Village West, Address West, Greens and The Courtyard in West Cairo, and Address East in East Cairo."
- },
- "كي للتطوير العقاري": {
-  "en": "K Developments",
-  "slug": "k-developments",
-  "logo": "https://k-developments.com/wp-content/uploads/2025/05/k-developments-logo-1.png",
-  "website": "https://k-developments.com/",
-  "about": "كي للتطوير مطور مصري برئاسة م. عمر الفيومي، بيشتغل في السكني والساحلي والتجاري.\nمن مشاريعه بالنسيا الشروق السكني وبالنسيا بلازا في الشروق وPause في الساحل الشمالي.",
-  "about_en": "K Developments is an Egyptian developer chaired by Eng. Omar El-Fayoumi, working across residential, coastal and commercial real estate. Its portfolio includes the residential Palencia Al Shorouk, Palencia Plaza in Shorouk and Pause on the North Coast."
- },
- "أركانيا للتطوير العقاري": {
-  "en": "Arkania Developments",
-  "slug": "arkania-developments",
-  "logo": "",
-  "website": "https://arkaniaeg.com",
-  "about": "أركانيا للتطوير مطور مصري استثماراته وصلت حوالي 9.4 مليار جنيه لآخر 2025، وبيتوسع في شرق القاهرة ومدن الدلتا.\nمن مشاريعه ريفاد ومشرق في القاهرة الجديدة، ولافيدا ومول المنصورة الجديدة، وأركانيا بيزنس هب.",
-  "about_en": "Arkania Developments is an Egyptian developer with investments of about EGP 9.4bn by end-2025, expanding across East Cairo and Delta cities. Its projects include Refad and Mashreq in New Cairo, LAVIDA and a mall in New Mansoura, and Arkania Business Hub."
- },
- "جدير للتطوير العقاري": {
-  "en": "Jadeer Developments",
-  "slug": "jadeer-developments",
-  "logo": "",
-  "website": "",
-  "about": "جدير مطور مصري شغال من 2006 برئاسة محمود أبو الخير، ونفّذ أكتر من 110 مشروع في القاهرة الجديدة والشيخ زايد، وشريك IHG في فنادق Hotel Indigo.\nمن مشاريعه OBEX وCODE وGarnet وRED G، وتشابترز ريزيدنس في العاصمة الإدارية.",
-  "about_en": "Jadeer is an Egyptian developer active since 2006, chaired by Mahmoud Abou El Kheir, with more than 110 projects in New Cairo and Sheikh Zayed and a Hotel Indigo partnership with IHG. Its projects include OBEX, CODE, Garnet, RED G and Chapters Residence in the New Capital."
- },
- "باراجون أدير": {
-  "en": "PARAGON | ADEER",
-  "slug": "paragon-adeer",
-  "logo": "",
-  "website": "https://adeerinternational.com/ar/",
-  "about": "تحالف مصري سعودي بين باراجون للتطوير وأدير إنترناشونال، الذراع الاستثماري لسمو القابضة السعودية.\nأول مشاريعه سمو بوليفارد في مستقبل سيتي باستثمارات 70 مليار جنيه.",
-  "about_en": "An Egyptian-Saudi alliance between Paragon Developments and Adeer International, the investment arm of Saudi Sumou Holding. Its first project is Sumou Boulevard in Mostakbal City, with EGP 70bn of investment."
- },
- "أجنا للتطوير العقاري": {
-  "en": "Ajna Developments",
-  "slug": "ajna-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور عقاري مصري اتأسس سنة 2019، وأشهر مشاريعه منتجع كارنيليا على 100 فدان في الجلالة بالعين السخنة.\nوعنده كمان كمبوند إيست ڤيل في القاهرة الجديدة، وبيطور المرحلة الرابعة من كارنيليا (سيلينا) بالشراكة مع مَنارة للتطوير.",
-  "about_en": "An Egyptian developer founded in 2019, best known for the 100-feddan Carnelia resort in El Galala, Ain Sokhna. It also develops Eastville in New Cairo, and is delivering Carnelia's fourth phase, Selina, in partnership with Manara Developments."
- },
- "رايات للتطوير العقاري": {
-  "en": "Rayat Developments",
-  "slug": "rayat-developments",
-  "logo": "",
-  "website": "",
-  "about": "شركة تطوير واستثمار عقاري دخلت السوق المصري في 2025 بتحالف مع مجموعة راشد علي الجابري الإماراتية ومستثمرين مصريين وعرب.\nأول مشاريعها ملاذ ريزيدنس على 42 فدان في التوسعات الشمالية بـ 6 أكتوبر باستثمارات أكتر من 20 مليار جنيه.",
-  "about_en": "A real estate investment and development company that entered Egypt in 2025 through an alliance with the UAE's Rashid Ali Al Jabri Group and Egyptian and Arab investors. Its first project is Malaz Residence, 42 feddans in the Northern Expansions of 6th of October with over EGP 20bn of investment."
- },
- "إتش بي دي للتطوير العقاري": {
-  "en": "HPD Developments",
-  "slug": "hpd-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور مصري سعودي بالشراكة مع مجموعة الزامل السعودية، دخل السوق المصري في نهاية 2024 بخطة استثمارات 8 مليار جنيه.\nمن مشاريعه مول ڤوك على محور السادات في القاهرة الجديدة، وڤوك توينز في الحي الإداري بالعاصمة الإدارية.",
-  "about_en": "An Egyptian-Saudi developer partnered with Saudi Arabia's Zamil Group, which entered Egypt in late 2024 with an EGP 8bn investment plan. Its projects include VOKE mall on Sadat Axis in New Cairo and VOKE Twins in the New Capital's Administrative District."
- },
- "ألارينوفا": {
-  "en": "Alarinova",
-  "slug": "alarinova",
-  "logo": "",
-  "website": "https://www.alarinova.com/",
-  "about": "شركة عائلية مصرية بريطانية للاستثمار العقاري والسياحي، أصحابها عندهم خبرة مجمعة أكتر من 175 سنة في مصر وبريطانيا والخليج.\nأول مشاريعها في مصر منتجع شتايجنبرجر أيالورا في العين السخنة بتشغيل شتايجنبرجر.",
-  "about_en": "An Egyptian-British, family-owned real estate and tourism investor whose founders bring over 175 years of combined experience across Egypt, the UK and the Gulf. Its first Egyptian project is Steigenberger Resort Ayalora in Ain Sokhna, operated by Steigenberger."
- },
- "عوده للتطوير العقاري": {
-  "en": "Ouda Developments",
-  "slug": "ouda-developments",
-  "logo": "",
-  "website": "https://ouda-developments.com/",
-  "about": "مطور من مجموعة خالد عوده اتأسس سنة 2019 في العبور، وأصحابه ليهم أكتر من 25 سنة شغل في المدينة وسلّموا أكتر من 1000 وحدة في حوالي 130 عمارة.\nمن مشاريعهم جولف سيتي وإيزيس كايرو وسولانا وديموند تاور، وأحدثها كمبوند كناري في العبور الجديدة.",
-  "about_en": "A Khaled Ouda Group developer founded in 2019 in Obour, whose founders have over 25 years of work in the city and have delivered more than 1,000 units across about 130 buildings. Its projects include Golf City, Isis Cairo, Solana and Diamond Tower, and most recently Canary in New Obour."
- },
- "قنديل للتطوير العقاري": {
-  "en": "Kandeel Developments",
-  "slug": "kandeel-developments",
-  "logo": "https://kandeeldevelopments.com/wp-content/uploads/2026/06/Asset-1.png",
-  "website": "https://kandeeldevelopments.com/",
-  "about": "ذراع التطوير العقاري لمجموعة قنديل اللي اتأسست سنة 2003 وعندها أكتر من 150 مشروع.\nأشهر مشاريعها KAY90 التجاري الإداري الطبي في التجمع الخامس، وجريد لاين أول مشروع ليها في العاصمة الإدارية.",
-  "about_en": "The real estate arm of Kandeel Group, founded in 2003 with more than 150 projects. It is known for KAY90, a commercial, office and medical project in the Fifth Settlement, and Gridline, its first New Capital project."
- },
- "باركسايد للتطوير العقاري": {
-  "en": "Parkside Developments",
-  "slug": "parkside-developments",
-  "logo": "",
-  "website": "https://parkside-dev.com/",
-  "about": "مطور جديد بيركز على الكمبوندات البوتيك، أسسه محمد جيوشي وم. محمود عيسى وم. أحمد إمام بخبرة في العمارة والمقاولات ومواد البناء.\nأول مشاريعه كمبوند كانوبي للفيلات في زايد الجديدة.",
-  "about_en": "A new developer focused on boutique communities, founded by Mohamed Gioshy, Eng. Mahmoud Eissa and Eng. Ahmed Emam, with backgrounds in architecture, contracting and building materials. Its first project is Canopy, a villa compound in New Zayed."
- },
- "سبيس شيبرز للتطوير العقاري": {
-  "en": "Space Shapers Developments",
-  "slug": "space-shapers-developments",
-  "logo": "",
-  "website": "",
-  "about": "شركة تطوير عقاري تابعة لمجموعة العجوز اللي شغالة في السوق المصري من 2005.\nأول مشاريعها رواج بيزنس كومبليكس التجاري الإداري الطبي على المحور المركزي في 6 أكتوبر.",
-  "about_en": "A real estate developer backed by Al Agouz Group, active in Egypt since 2005. Its first project is Rawaj Business Complex, a retail, office and medical building on the Central Axis in 6th of October City."
- },
- "نيشنز أوف سكاي": {
-  "en": "Nations of Sky",
-  "slug": "nations-of-sky",
-  "logo": "",
-  "website": "",
-  "about": "الذراع العقاري لجهاز مستقبل مصر للتنمية المستدامة، دخلت السوق سنة 2025.\nمن مشاريعها زمرد إيست في القاهرة الجديدة وجريان في زايد الجديدة وسكاي ريدج إكزكيوتيفز الإداري وبيرلا في الساحل الشمالي.",
-  "about_en": "The real estate arm of the Future of Egypt Authority for Sustainable Development, which entered the market in 2025. Its projects include Zomra East in New Cairo, Jirian in New Zayed, the SkyRidge Executives office hub and Perla on the North Coast."
- },
- "مصر الجديدة للإسكان والتعمير": {
-  "en": "Misr Al Gadida for Housing and Development",
-  "slug": "misr-al-gadida",
-  "logo": "",
-  "website": "",
-  "about": "من أقدم شركات التطوير في مصر، اتأسست سنة 1905 وهي اللي بنت حي مصر الجديدة، وتابعة للشركة القابضة للتشييد والتعمير.\nبتطور مدينة هليوبوليس الجديدة على 5,400 فدان، وأول مشروع بتطوره بنفسها جوه المدينة هو جادينة.",
-  "about_en": "One of Egypt's oldest developers, founded in 1905 as the builder of Heliopolis and now part of the state-owned Holding Company for Construction and Development. It owns and plans the 5,400-feddan New Heliopolis City, where Jadinah is its first self-developed project."
- },
- "أثر للتطوير العمراني": {
-  "en": "ATHAR Developments",
-  "slug": "athar-developments",
-  "logo": "",
-  "website": "",
-  "about": "شركة تطوير عمراني تابعة لمجموعة السيد شحاتة (ESG) اللي ليها خبرة أكتر من 50 سنة.\nأول مشاريعها السكنية صفو ريزيدنس في الشيخ زايد، وبتقدم مبادرة «العقد المتوازن» ببند الخروج الآمن للعملاء.",
-  "about_en": "An urban developer within El Sayed Shehata Group (ESG), which has more than 50 years of experience. Its first residential project is SAFW Residence in Sheikh Zayed, sold under its 'Balanced Contract' initiative with a Safe Exit clause."
- },
- "ماتر ميكرز للتطوير العقاري": {
-  "en": "Matter Makers Developments",
-  "slug": "matter-makers-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور عقاري مصري جديد بيقوده د. أحمد مصطفى مبروك، وبيشتغل في شرق القاهرة.\nمن مشاريعه جنوب هب في القاهرة الجديدة وكمبوند كومونا في العبور الجديدة.",
-  "about_en": "A new Egyptian developer chaired by Dr. Ahmed Mostafa Mabrouk, active in East Cairo. Its projects include Ganoub Hub in New Cairo and the COMUNA compound in New Obour."
- },
- "ابتكار للتطوير العقاري": {
-  "en": "Ebtikar Developments",
-  "slug": "ebtikar-developments",
-  "logo": "",
-  "website": "",
-  "about": "شركة شغالة في التسويق العقاري من 2003 ودخلت التطوير، ومتخصصة في المنتجات العقارية المتخصصة زي المجمعات الطبية.\nأحدث مشاريعها آي بي كلينكس الطبي في البنفسج بالتجمع الخامس.",
-  "about_en": "A firm active in real estate marketing since 2003 that moved into development, focusing on specialised products such as medical complexes. Its latest project is the IB Clinx medical complex in El Banafseg, Fifth Settlement."
- },
- "مونتيرا للتطوير العقاري": {
-  "en": "Monterra Developments",
-  "slug": "monterra-developments",
-  "logo": "",
-  "website": "",
-  "about": "شراكة مصرية روسية اتأسست في 2025، والشركات الشقيقة ليها شغل في المقاولات في مشروعات قومية منها محطة الضبعة النووية.\nأول مشاريعها مونتيرا باي في الضبعة بالساحل الشمالي.",
-  "about_en": "An Egyptian-Russian partnership founded in 2025, whose sister contracting companies have worked on national projects including the El Dabaa nuclear plant. Its first project is Monterra Bay in El Dabaa on the North Coast."
- },
- "تي ديفلوبمنتس": {
-  "en": "T Developments",
-  "slug": "t-developments",
-  "logo": "",
-  "website": "",
-  "about": "البراند العقاري الجديد لمجموعة تترا، اللي ليها أكتر من 20 سنة في الكويت وحوالي 40 مشروع سكني وطبي وإداري وفندقي هناك. دخلت مصر في 2026 بمشروع تي 19 في الحي المالي بالعاصمة الإدارية، ومستهدفة استثمارات 10 مليار جنيه لحد 2030.",
-  "about_en": "The new real estate brand of Tetra Group, which has more than 20 years in Kuwait and about 40 residential, medical, office and hospitality projects there. It entered Egypt in 2026 with T19 in the New Capital's Financial District and targets EGP 10 billion of investment by 2030."
- },
- "إم آر إس للتطوير العقاري": {
-  "en": "MRS Developments",
-  "slug": "mrs-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور عقاري بخبرة أكتر من 22 سنة في الإمارات، نفّذ هناك عشرات المشاريع السكنية والفندقية والصناعية. أول كمبوند ليه في مصر فيالي ريزيدنس في العبور الجديدة.",
-  "about_en": "A real estate developer with more than 22 years of experience in the UAE, where it has delivered dozens of residential, hospitality and industrial projects. Its first Egyptian compound is Viale Residence in New Obour."
- },
- "الإمارات للتطوير العقاري": {
-  "en": "Al Emarat Development",
-  "slug": "al-emarat-development",
-  "logo": "",
-  "website": "",
-  "about": "شركة تطوير عقاري جديدة في السوق المصري بيرأس مجلس إدارتها عبدالله المنشاوي، ودخلت السوق في 2026 بمشروع فيرست بلازا مول في حدائق أكتوبر.\nخطتها الخمسية فيها 3 مشروعات منهم مشروع عمراني متكامل، وبتشتغل مع حافظ للاستشارات وKAD لإدارة المولات.",
-  "about_en": "A new developer in the Egyptian market chaired by Abdallah El-Menshawy, which debuted in 2026 with First Plaza Mall in Hadayek October. Its five-year plan covers three projects, including an integrated urban development, working with Hafez Consultants and KAD Commercial Property Management."
- },
- "سيتي إيدج للتطوير العقاري": {
-  "en": "City Edge Developments",
-  "slug": "city-edge-developments",
-  "logo": "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2025/05/logo-1.svg",
-  "website": "https://cityedgedevelopments.com",
-  "about": "سيتي إيدج شركة تطوير وإدارة أصول عقارية اتأسست سنة 2017، ومملوكة لهيئة المجتمعات العمرانية الجديدة وبنك التعمير والإسكان.\nمن أشهر مشاريعها المقصد وجاردن سيتي الجديدة في العاصمة الإدارية، وأبراج نورث إيدج وداون تاون والعلمين الجديدة، وV40 ولاش فالي في القاهرة الجديدة.",
-  "about_en": "City Edge Developments is a real estate developer and asset manager founded in 2017 and owned by the New Urban Communities Authority and the Housing and Development Bank. Its best-known projects include Al Maqsad and New Garden City in the New Capital, North Edge Towers and Downtown in New Alamein, and V40 and Lush Valley in New Cairo."
- },
- "وادي دجلة للتطوير العقاري": {
-  "en": "Wadi Degla Developments",
-  "slug": "wadi-degla-developments",
-  "logo": "https://wadidegladevelopments.com/wp-content/uploads/2026/01/logo-1.webp",
-  "website": "https://wadidegladevelopments.com",
-  "about": "وادي دجلة للتطوير العقاري شغالة من 2005 وسلّمت أكتر من 18 ألف وحدة في حوالي 20 مشروع.\nمن أشهر مشاريعها مورانو وبلومار ومارينا وادي دجلة في العين السخنة، وبروميناد في القاهرة الجديدة وبيراميدز ووك في أكتوبر.",
-  "about_en": "Wadi Degla Developments has been active since 2005 and has delivered more than 18,000 units across about 20 projects. Its best-known projects include Murano, Blumar and Marina Wadi Degla in Ain Sokhna, Promenade in New Cairo and Pyramids Walk in 6th of October."
- },
- "بالمير للتطوير العقاري": {
-  "en": "Palmier Developments",
-  "slug": "palmier-developments",
-  "logo": "https://www.palmierdevelopments.com/assets/images/logo-lite.png",
-  "website": "https://www.palmierdevelopments.com",
-  "about": "بالمير للتطوير العقاري شركة مصرية اتأسست سنة 2016 ومركزة على غرب القاهرة، وكانت من أوائل الشركات اللي سلمت وحدات في الشيخ زايد الجديدة.\nمن أشهر مشاريعها سلسلة Zayard (زايارد فيلا، إيليت، أفينيو، نورث سترايك، ريزيدنس) وكمبوند الفيلات Vert.",
-  "about_en": "Palmier Developments is an Egyptian developer founded in 2016 and focused on West Cairo, and was among the first to hand over units in New Sheikh Zayed.\nIts best-known projects include the Zayard series (Zayard Villa, Elite, Avenue, North Strike, ResidenceZ) and the villa compound Vert."
- },
- "الجابري للتطوير": {
-  "en": "El Gabry Developments",
-  "slug": "el-gabry-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/8d6a5835-7759-42ac-bd21-93caf344fdd4/logo/image/OqSI1E6SDVluDfsmXtmInGfv2PPd66_4o8aRfKGyaQ4=/original.png",
-  "website": "https://elgabrydevelopments.com",
-  "about": "الجابري للتطوير ذراع التطوير العقاري لمجموعة الجابري اللي بدأت كشركة مقاولات، وليها أكتر من 15 سنة في السوق ودخلت الشيخ زايد وزايد الجديدة سنة 2019.\nمن أشهر مشاريعها ذا ايت وأيرا ولاك ڤيل وماجوريل و One50 في زايد الجديدة.",
-  "about_en": "El Gabry Developments is the real estate arm of El Gabry Group, which started as a contracting company; it has more than 15 years in the market and entered Sheikh Zayed and New Zayed in 2019.\nIts best-known projects include The 8, IRA, Lac Ville, Majorelle and One50 in New Zayed."
- },
- "أب وايد للتطوير العقاري": {
-  "en": "Upwyde Developments",
-  "slug": "upwyde-developments",
-  "logo": "",
-  "website": "",
-  "about": "أب وايد للتطوير العقاري بتقول إن وراها خبرة أكتر من 40 سنة في تطوير الأراضي، وعندها 9 مشاريع سكنية وتجارية وإدارية وطبية في شرق وغرب القاهرة.\nمن أشهر مشاريعها سكاي رامب في الشيخ زايد، ووايت ريزيدنس وسينكو وبارك ڤي في القاهرة الجديدة.",
-  "about_en": "Upwyde Developments cites more than 40 years of land development experience and has nine residential, commercial, administrative and medical projects across East and West Cairo.\nIts best-known projects include Skyramp in Sheikh Zayed, and White Residence, Cinco and Prk Vie in New Cairo."
- },
- "كرنك للتطوير العقاري": {
-  "en": "Karnak Developments",
-  "slug": "karnak-developments",
-  "logo": "",
-  "website": "",
-  "about": "كرنك للتطوير العقاري شركة مصرية اتأسست سنة 1990، طورت أكتر من 400 ألف متر مربع وسلمت أكتر من 3,150 وحدة سكنية.\nمن أشهر مشاريعها ميامي سيتي والمنتزه إليجانس وسموحة إليجانس في إسكندرية، وفيتالي مول في التجمع الخامس، وبلفا في الشيخ زايد.",
-  "about_en": "Karnak Developments is an Egyptian developer founded in 1990 that has developed more than 400,000 m² and delivered over 3,150 residential units.\nIts best-known projects include Miami City, Montazah Elegance and Smouha Elegance in Alexandria, Vitali Mall in the Fifth Settlement, and Belva in Sheikh Zayed."
- },
- "ديونز كابيتال جروب": {
-  "en": "Dunes Capital Group",
-  "slug": "dunes-capital-group",
-  "logo": "",
-  "website": "https://www.facebook.com/dunesdevelopments",
-  "about": "شركة تطوير عقاري مصرية (Dunes Developments) دخلت السوق سنة 2008، وشغلها مركز على الكمبوندات السكنية الفاخرة في غرب القاهرة.\nمن مشاريعها زايد ريجنسي وفي ليفلز في الشيخ زايد، وفي ريزيدنس في 6 أكتوبر.",
-  "about_en": "An Egyptian developer (Dunes Developments) in the market since 2008, focused on upscale residential compounds in West Cairo.\nIts projects include Zayed Regency and V Levels in Sheikh Zayed and V Residence in 6th of October."
- },
- "مجموعة الربوة": {
-  "en": "Al Rabwa Group",
-  "slug": "al-rabwa-group",
-  "logo": "",
-  "website": "https://www.facebook.com/rabwa.properties",
-  "about": "مطور عقاري مصري خاص اتأسس سنة 2009، وبيركز على مجتمعات سكنية متكاملة حوالين المدارس.\nأشهر مشاريعه زايد ديونز في الشيخ زايد، وماكانا سيتي ومجمع جلوبال بارادايم للمدارس في مستقبل سيتي.",
-  "about_en": "A private Egyptian developer founded in 2009, focused on integrated residential communities built around schools.\nIts best-known projects are Zayed Dunes in Sheikh Zayed, and Macana City and the Global Paradigm schools complex in Mostakbal City."
- },
- "ذا لاند ديفلوبرز": {
-  "en": "The Land Developers (TLD)",
-  "slug": "the-land-developers",
-  "logo": "",
-  "website": "https://www.facebook.com/TheLandDevelopers",
-  "about": "مطور عقاري مصري معروف بالمشاريع البوتيك قليلة الكثافة وبسياسة 80% مساحات مفتوحة و20% مباني.\nمن مشاريعه كوكون في مستقبل سيتي، وأرمونيا في العاصمة الإدارية، وإل بايو في سهل حشيش، وويستريكت في الشيخ زايد.",
-  "about_en": "An Egyptian developer known for boutique, low-density projects with an 80% open space, 20% built-up policy.\nIts projects include Kukun in Mostakbal City, Armonia in the New Capital, Il Bayou in Sahl Hasheesh and Westrict in Sheikh Zayed."
- },
- "بولاريس هومز": {
-  "en": "Polaris Homes",
-  "slug": "polaris-homes",
-  "logo": "",
-  "website": "https://homes.polarisparks.com/",
-  "about": "الذراع العقاري لبولاريس باركس، المطور الصناعي اللي شغال في مصر من 2007 وأول مطور خاص يترخّص من هيئة التنمية الصناعية.\nأول مشاريعه السكنية أوزيل ريزيدنسز وأوزيل فيلاز في الشيخ زايد، وبيركز على كمبوندات بوتيك قليلة الكثافة.",
-  "about_en": "The residential arm of Polaris Parks, an industrial developer active in Egypt since 2007 and the first private developer licensed by the Industrial Development Authority.\nIts first residential projects are Özel Residences and Özel Villas in Sheikh Zayed, focusing on low-density boutique compounds."
- },
- "جروفا للتطوير العقاري": {
-  "en": "Grova Developments",
-  "slug": "grova-developments",
-  "logo": "",
-  "website": "",
-  "about": "الذراع العقاري الجديد لحسن علام القابضة، من أكبر مجموعات المقاولات والبنية التحتية في مصر.\nأول مشاريعه جروفا إيست هيلز على 300 فدان في القاهرة الجديدة، واتطرح في يونيو 2026.",
-  "about_en": "The new real estate brand of Hassan Allam Holding, one of Egypt's largest construction and infrastructure groups.\nIts first community is Grova EastHills, 300 feddans in New Cairo, released in June 2026."
- },
- "دبي مصر للتطوير العقاري": {
-  "en": "Dubai Misr Developments",
-  "slug": "dubai-misr-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور مركز على المشاريع متعددة الاستخدامات بهوية معمارية واضحة في العاصمة الإدارية، ورئيس مجلس إدارته المهندس عبد الفتاح المر.\nمن مشاريعه برج أوبسيديير الحاصل على جايزة أفضل تصميم معماري في Arabian Property Awards 2025، وذا بايلون على النهر الأخضر.",
-  "about_en": "A developer focused on mixed-use destinations with a strong architectural identity in the New Capital, chaired by Eng. Abdel Fattah El-Mor.\nIts projects include Obsidier Tower, winner of Best Architectural Design at the 2025 Arabian Property Awards, and The Pylon on the Green River."
- },
- "نايا للتطوير العقاري": {
-  "en": "NAIA Developments",
-  "slug": "naia-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/cdb2dd2b-187f-4804-be1b-1e4a6524ac65/logo/image/4kehtwbr2aywR3AhDyGiWc03WmgYoAm72eusx1L-Uso=/original.webp",
-  "website": "",
-  "about": "جميرا إيجيبت سابقًا، وغيّرت اسمها لنايا حوالي 2021، وعندها محفظة أراضي حوالي 250 أكر.\nمشاريعها نايا ويست في زايد الجديدة ونايا باي في رأس الحكمة.",
-  "about_en": "Formerly Jumeirah Egypt, rebranded as NAIA around 2021, with a land portfolio of about 250 acres.\nIts projects are Naia West in New Zayed and Naia Bay in Ras El Hekma."
- },
- "إتش إم إيه للتطوير العقاري": {
-  "en": "HMA Developments",
-  "slug": "hma-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/aa64cc84-4e3a-4fce-ba2b-83f85728358d/logo/image/V4bjZv_QHKGlXhKhGon4f9qgTqLOM49RptTLZqvFEIY=/original.png",
-  "website": "",
-  "about": "تحالف بين مطورين شغالين في 6 أكتوبر، اتأسس سنة 2015.\nمن مشاريعه كمبوند بي ويست في حدائق أكتوبر.",
-  "about_en": "An alliance of developers active in 6th of October, established in 2015.\nIts projects include B West in Hadayek October."
- },
- "النصر للإسكان والتعمير": {
-  "en": "El Nasr Housing & Development",
-  "slug": "el-nasr-housing-and-development",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/bf86cac4-611f-4b7c-91f7-8f5ecddc63ee/logo/image/0JUFDpMR0yvVFCDuE_cC9uj__M6jA9s8P4_qZJi-Cng=/original.png",
-  "website": "",
-  "about": "شركة تابعة للشركة القابضة للتشييد والتعمير.\nمن مشاريعها كمبوند كالما في حدائق أكتوبر.",
-  "about_en": "A subsidiary of the Holding Company for Construction and Development (HCCD).\nIts projects include Calma in Hadayek October."
- },
- "دانا للتطوير العقاري": {
-  "en": "Dana Developments",
-  "slug": "dana-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/6980fbc9-c5a8-4904-b68d-810c48ab0f16/logo/image/UhxemDxKHgCPFL_kqvQGAwIgwWD3xOrAooAyXuj8O6w=/original.png",
-  "website": "",
-  "about": "مطور شغال في غرب القاهرة.\nمشروعه سكاي هيلز في حدائق أكتوبر، شقق وبنتهاوس بأسعار متوسطة.",
-  "about_en": "A developer active in West Cairo.\nIts project is Sky Hills in Hadayek October, offering mid-priced apartments and penthouses."
- },
- "أوراسكوم للتنمية": {
-  "en": "Orascom Development",
-  "slug": "orascom-development",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/dc42cfb9-ea46-4eae-b5c5-cbed85c0950c/logo/image/DbMzyJxS94hVoMg5bYjbd7f4m95AFicWVIT88ZvdOy0=/original.webp",
-  "website": "https://www.orascomdh.com/",
-  "about": "من أشهر مطوري المدن المتكاملة في مصر، وصاحبة مدينة الجونة على البحر الأحمر.\nمن مشاريعها كمان مكادي هايتس، وأو ويست في 6 أكتوبر.",
-  "about_en": "One of Egypt's best-known developers of integrated towns and the company behind El Gouna on the Red Sea.\nIts projects also include Makadi Heights and O West in 6th of October."
- },
- "بيتا إيجيبت": {
-  "en": "Beta Egypt",
-  "slug": "beta-egypt",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/498db365-0b1d-4342-98e7-21d428c04638/logo/image/JHmaiB08ZcVt2aKt_3uvV7G8EBwnwGj-BpmIS_Zf8yQ=/original.png",
-  "website": "",
-  "about": "مطور سكني شغال في شرق وغرب القاهرة.\nمن مشاريعه بيتا جرين في مستقبل سيتي وبيتا ريزيدنس في حدائق أكتوبر.",
-  "about_en": "A residential developer active in East and West Cairo.\nIts projects include Beta Green in Mostakbal City and Beta Residence in Hadayek October."
- },
- "تسلا للتطوير العقاري": {
-  "en": "Tesla Developments",
-  "slug": "tesla-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/a80b28c5-8dbb-4186-8a80-83e2eeb95ad6/logo/image/U77oYgiqYF-sP_Sjj3wvIq7_LMWIDBX19WTpJMAnrjs=/original.png",
-  "website": "",
-  "about": "مطور بدأ من حدائق أكتوبر وتوسّع في 6 أكتوبر وبدر، وأسسه المهندس ياسر صالح.\nسلّم جرين تاون وجرين بلازا وجرين لايف، وبينفذ جرين سيتي وتسلا ريزيدنس وتسلا أيلاند.",
-  "about_en": "A developer that started in Hadayek October and expanded to 6th of October and Badr City, founded by Eng. Yasser Saleh.\nIt has delivered Green Town, Green Plaza and Green Life, and is building Green City, Tesla Residence and Tesla Island."
- },
- "جيتس للتطوير العقاري": {
-  "en": "Gates Developments",
-  "slug": "gates-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/38a1c1c5-11e7-42a5-aff5-2824ec879bc2/logo/image/XZPJNxpA2Rc5nETn5OXUYpmrZUBx58OKCBADpFWn4NY=/original.webp",
-  "website": "",
-  "about": "مطور شغال في غرب القاهرة.\nمن مشاريعه جيتس بريفيه في الشيخ زايد ولوجار في زايد الجديدة.",
-  "about_en": "A developer active in West Cairo.\nIts projects include Gates Prive in Sheikh Zayed and Lugar in New Zayed."
- },
- "جي ديفلوبمنتس": {
-  "en": "G Developments",
-  "slug": "g-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/4c72ba36-dd40-4301-baeb-61b5919ee771/logo/image/pzI9z126LWMiLU2Gm4ALCabHPT1OShnnH-Kz_Tp_Evw=/original.png",
-  "website": "",
-  "about": "مطور عقاري شغال في غرب القاهرة.\nمن مشاريعه آيفي في زايد الجديدة على طريق الإسكندرية الصحراوي.",
-  "about_en": "A real estate developer active in West Cairo.\nIts projects include Ivy in New Zayed on the Alexandria Desert Road."
- },
- "نامية للتطوير العقاري": {
-  "en": "Namya Developments",
-  "slug": "namya-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/b674e8f9-8ab4-4df2-a14a-988fbb7c04a5/logo/image/awYSXvmKUFT9_0-JQoUO-D1PDRZKQflDIFAvkpgqERE=/original.png",
-  "website": "",
-  "about": "مطور سكني شغال في الشيخ زايد.\nمن مشاريعه نامية ويست.",
-  "about_en": "A residential developer active in Sheikh Zayed.\nIts projects include Namya West."
- },
- "مراكز": {
-  "en": "MARAKEZ",
-  "slug": "marakez",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/133cf6c4-8d53-4735-b967-d890f5cd1395/logo/image/nuPrissBc2nBYXNXUkranoG4poMFlxBUfN5zXaL0ALs=/original.webp",
-  "website": "",
-  "about": "مطور مشاريع متعددة الاستخدامات في مصر.\nمن مشاريعه إيون في 6 أكتوبر قدام مول العرب، ورملة على الساحل الشمالي.",
-  "about_en": "A developer of mixed-use projects in Egypt.\nIts projects include Aeon in 6th of October, facing Mall of Arabia, and Ramla on the North Coast."
- },
- "نايل ستون للتطوير العمراني": {
-  "en": "Nilestone Urban Development",
-  "slug": "nilestone-urban-development",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/a82d5eb0-f846-41f6-9690-ca2227be81c2/logo/image/EEuS1iRtVeOeP2R26-V1myCSXmsUzLExxdk9Lj5KtNU=/original.png",
-  "website": "",
-  "about": "مطور سكني شغال في حدائق أكتوبر.\nمن مشاريعه سمايا ريزيدنس.",
-  "about_en": "A residential developer active in Hadayek October.\nIts projects include Samaya Residence."
- },
- "دار المغربي": {
-  "en": "Dar El Maghraby",
-  "slug": "dar-el-maghraby",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/6337d0eb-fd65-48e5-bdce-b8e4fbaa508e/logo/image/fNWoZC8BQDFj25C2M8seWSuWl9XSVDnRcjkkc8nS1qw=/original.png",
-  "website": "",
-  "about": "مطور سكني شغال في 6 أكتوبر.\nمن مشاريعه المروج ورا مول العرب.",
-  "about_en": "A residential developer active in 6th of October.\nIts projects include Murooj, behind Mall of Arabia."
- },
- "مارجنز للتطوير العقاري": {
-  "en": "Margins Developments",
-  "slug": "margins-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/9198cdd0-5beb-4adb-b9bf-4ded0e36ffad/logo/image/_7Zwsx4owV7VfJ8ByNKOlfiL12UzNQvYOGuSeSykDG0=/original.png",
-  "website": "",
-  "about": "مطور شغال في العاصمة الإدارية.\nمن مشاريعه أوكس إيجيبت للشقق الفندقية بإدارة Minor Hotels.",
-  "about_en": "A developer active in the New Capital.\nIts projects include Oaks Egypt, serviced apartments operated by Minor Hotels."
- },
- "ماين ماركس للتطوير العقاري": {
-  "en": "Main Marks",
-  "slug": "main-marks",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/c0e7aa3d-3635-4133-a052-5b2f914a4e17/logo/image/97xTl5SltpTZl9420HommaO61oF_F_WtXsVyc_ANBfU=/original.png",
-  "website": "",
-  "about": "مطور شغال في القاهرة الجديدة.\nمن مشاريعه موراي في التجمع الخامس.",
-  "about_en": "A developer active in New Cairo.\nIts projects include Moray in the Fifth Settlement."
- },
- "سنترادا للتطوير العقاري": {
-  "en": "Centrada Developments",
-  "slug": "centrada-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/fdae74f6-87aa-47d0-be69-86de5d8c461b/logo/image/NNJfkDQehHTDdpTfvXAOj0tpPBx33sKOlbVdzoX9oBI=/original.webp",
-  "website": "",
-  "about": "مطور تأسس سنة 2013 باسم عمر عبد الله للتطوير، وشغال في 6 أكتوبر.\nمن مشاريعه كايت ريزيدنس وكايت كومبليكس وC9 وسنترادا رايز.",
-  "about_en": "Founded in 2013 as Omar Abdallah Developments and active in 6th of October.\nIts projects include Kite Residence, Kite Complex, C9 and Centrada Rise."
- },
- "جنيدي جروب للتطوير العقاري": {
-  "en": "Genedy Group Developments",
-  "slug": "genedy-group-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/56694520-2a7a-4262-9320-6d7abf4de76c/logo/image/CQPaSQa_21ddrlORzlq66h-UTWeXpxSVXIZKCQ075DY=/original.png",
-  "website": "",
-  "about": "مطور سكني شغال في زايد الجديدة.\nمن مشاريعه لا بلاس.",
-  "about_en": "A residential developer active in New Zayed.\nIts projects include La Place."
- },
- "بدر الدين للتطوير العقاري": {
-  "en": "Badreldin Developments",
-  "slug": "badreldin-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور شغال من 1995، نفذ أكتر من مليون متر مربع وأكتر من 10 مشاريع في غرب القاهرة.\nمن مشاريعه كيان وONE33.",
-  "about_en": "Active since 1995, with more than 1 million m² built and over 10 projects in West Cairo.\nIts projects include Kayan and ONE33."
- },
- "دي إم للتطوير العقاري": {
-  "en": "DM Developments",
-  "slug": "dm-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور شغال في مصر وعمان وألمانيا وإنجلترا، وعنده حوالي 3 مليون متر أراضي في مصر.\nمن مشاريعه ڤينت في زايد الجديدة وذا جروف في العين السخنة.",
-  "about_en": "A developer operating in Egypt, Oman, Germany and the UK, with about 3 million m² of land in Egypt.\nIts projects include VYNT in New Zayed and The Groove in Ain Sokhna."
- },
- "نايل للتطوير العقاري": {
-  "en": "Nile Developments",
-  "slug": "nile-developments",
-  "logo": "https://realestate.eg/images/developer/2021/nile-development.webp",
-  "website": "",
-  "about": "مطور شغال في العاصمة الإدارية ومعروف بالأبراج.\nمن مشاريعه ريفر ديستريكت وتايكون ونايل بيزنس سيتي.",
-  "about_en": "A New Capital developer known for its towers.\nIts projects include River District, Tycoon and Nile Business City."
- },
- "إم جي للتطوير العقاري": {
-  "en": "MG Developments",
-  "slug": "mg-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/609d6874-60c1-4021-ae9c-cfab2b5060a6/logo/image/xK2FcBxIOGXtMzq_uQiCYfQz7vzPLwrOssIyWTFBCgg=/original.png",
-  "website": "",
-  "about": "مطور شغال في المشاريع الساحلية بطابع فندقي.\nمن مشاريعه سولارا في العين السخنة، بالتعاون مع مكتب YBA وفنادق ريتاج القطرية.",
-  "about_en": "A developer focused on hospitality-style coastal projects.\nIts projects include Solara in Ain Sokhna, with YBA architects and Qatar's Retaj Hotels."
- },
- "وينفيستور للتطوير العقاري": {
-  "en": "Winvestor Developments",
-  "slug": "winvestor-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/76b40c74-0378-4f46-85be-1b41b1139574/logo/image/1kkmffpxbVyZjwL51u0OhQtk-8V-oX1zuSjhAOVzncQ=/original.png",
-  "website": "",
-  "about": "مطور شغال في السوق المصري من حوالي 5 سنين.\nمن مشاريعه iSheraton في مصر الجديدة وكابيلا ريزيدنس في المعادي وأوريفيا في التجمع السادس.",
-  "about_en": "A developer active in Egypt for about five years.\nIts projects include iSheraton in Heliopolis, Capella Residence in Maadi and Aurevia in the Sixth Settlement."
- },
- "ألكيمي للتطوير العقاري": {
-  "en": "Alchemy Developments",
-  "slug": "alchemy-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور برئاسة مؤمن حسن، ومن مشاريعه رواء في الساحل الشمالي عند الكيلو 75.",
-  "about_en": "A developer chaired by Moamen Hassan; its projects include Rowaa on the North Coast at km 75."
- },
- "جولدن هاوس للتطوير العقاري": {
-  "en": "Golden House",
-  "slug": "golden-house",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/1815c0ec-cc1d-486d-be95-771be46009a1/logo/image/l-xpm0B_zFrv-kn5HTyJY444sMROTszsZl7DX62j0A8=/original.png",
-  "website": "",
-  "about": "مطور شغال في العاصمة الإدارية، ومن مشاريعه كمبوند روزيس السكني.",
-  "about_en": "A developer working in the New Capital; its projects include the Roses residential compound."
- },
- "إتش آي جي للتطوير العقاري": {
-  "en": "HIG Development",
-  "slug": "hig-development",
-  "logo": "",
-  "website": "",
-  "about": "مطور شغال في حدائق أكتوبر، ومن مشاريعه براح ريزيدنس وكازا مول.",
-  "about_en": "A developer working in Hadayek October; its projects include Barah Residence and Caza Mall."
- },
- "مودون للتطوير العقاري": {
-  "en": "MODON Developments",
-  "slug": "modon-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/7322f551-9a42-432a-9ad6-bd3a2c7fd6e9/logo/image/ODGQ15jwCgklky-HoqSFkrfpdf1tnkTl1AP2sL3S_rc=/original.png",
-  "website": "",
-  "about": "مطور شغال في أكتوبر والقاهرة الجديدة والعاصمة الإدارية.\nمن مشاريعه فيلاجيو في أكتوبر ومودون جولف تاون في التجمع السادس.",
-  "about_en": "A developer working in October, New Cairo and the New Capital.\nIts projects include Villagio in October and Modon Golf Town in the Sixth Settlement."
- },
- "مجموعة المرشدي": {
-  "en": "Morshedy Group",
-  "slug": "morshedy-group",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/de86bfb0-4450-4f88-9c57-6118d81ba214/logo/image/0qhQ1upsP5ZMvKE7SAGDydeF2WoIy-ZtcG6DueZA6sc=/original.png",
-  "website": "",
-  "about": "مطور ليه مشاريع في أكتوبر الجديدة، منها ويست كورتس وبالمز وليك فرونت.",
-  "about_en": "A developer with projects in New October, including West Courts, Palms and Lakefront."
- },
- "ميراد للتطوير العقاري": {
-  "en": "Mirad Development",
-  "slug": "mirad-development",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/3c9d0a04-9942-4491-b52d-846b4ec71065/logo/image/3C0ckFlgJgyHnKDo82Xp7xYC8nF9wWs_AfmlE9mJVF8=/original.png",
-  "website": "",
-  "about": "مطور شغال في الشيخ زايد وزايد الجديدة، ومن مشاريعه ڤيلاريا وڤي تاون وإم أبارتمنتس.",
-  "about_en": "A developer working in Sheikh Zayed and New Zayed; its projects include Villaria, V Town and M Apartments."
- },
- "سيركل كوميونيتيز": {
-  "en": "Circle Communities",
-  "slug": "circle-communities",
-  "logo": "",
-  "website": "",
-  "about": "مطور شغال في الشيخ زايد وزايد الجديدة، ومن مشاريعه لومين هايتس وروڤا وألورا هاب.",
-  "about_en": "A developer working in Sheikh Zayed and New Zayed; its projects include Lumin Heights, Rova and Alora Hub."
- },
- "هيلز للتطوير العقاري": {
-  "en": "Hills Developments",
-  "slug": "hills-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور شغال في الشيخ زايد، ومن مشاريعه كلاود سايد وزيا بارك.\nعامل شراكة من 2025 مع بروتكشن للتطوير العقاري.",
-  "about_en": "A developer working in Sheikh Zayed; its projects include Cloudside and Zia Park.\nIt has partnered with Protection Real Estate Development since 2025."
- },
- "المجموعة السعودية للتطوير": {
-  "en": "Saudi Group Developments",
-  "slug": "saudi-group-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/4cef378d-0d84-41a9-b352-fbc897dc620c/logo/image/RJ0rKdhkAUEVhTgeJgQGnyL9XOeT8ltnZeFLjsFknKw=/original.png",
-  "website": "",
-  "about": "مطور شغال في الشيخ زايد، ومن مشاريعه ڤاليا قدام القرية الذكية.",
-  "about_en": "A developer working in Sheikh Zayed; its projects include Valea, facing Smart Village."
- },
- "تاج العقارية": {
-  "en": "Taj Real Estate",
-  "slug": "taj-real-estate",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/a039f96f-82f3-4718-ba9d-584c4d1010d0/logo/image/86wHpGYVXqUP3BtRq1XlvpBCdsSFxEfMBcAYxx4TFhk=/original.png",
-  "website": "",
-  "about": "مطور شغال في الشيخ زايد، ومن مشاريعه إيليت ويست.",
-  "about_en": "A developer working in Sheikh Zayed; its projects include Elite West."
- },
- "طيبة روز للتطوير العقاري": {
-  "en": "Tiba Rose",
-  "slug": "tiba-rose",
-  "logo": "",
-  "website": "",
-  "about": "مطور شغال في زايد الجديدة، ومن مشاريعه تمايا بتصميم YBA.",
-  "about_en": "A developer working in New Zayed; its projects include Tamaya, designed by YBA."
- },
- "نيو إيرا للتطوير العقاري": {
-  "en": "New Era Developments",
-  "slug": "new-era-developments",
-  "logo": "",
-  "website": "",
-  "about": "مطور شغال في زايد الجديدة، ومن مشاريعه ميراي 2 للفيلات.",
-  "about_en": "A developer working in New Zayed; its projects include the Meray 2 villa community."
- },
- "زد جي للتطوير العقاري": {
-  "en": "ZG Developments",
-  "slug": "zg-developments",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/6b3ee1f8-e7bf-4ae5-8ddb-89d8b04ac41f/logo/image/tAxsy7IiBoI7koxFeOvUoIWqPWXGQoV_c8ghfleAsBU=/original.png",
-  "website": "",
-  "about": "الجيل التاني من شركة النيل للإسكان والتعمير اللي اتأسست سنة 1987.\nمن مشاريعه زايد جرينز وتابا ويست وSVN Shades وSTAY في زايد.",
-  "about_en": "The second generation of El Nile for Housing and Urban Development, established in 1987.\nIts projects include Zayed Greens, Tabah West, SVN Shades and STAY in Zayed."
- },
- "بليدج للتطوير العقاري": {
-  "en": "Pledge Development (PLDG)",
-  "slug": "pledge-development",
-  "logo": "https://new-projects-media.propertyfinder.com/developer/bc5d0a3d-978a-45ed-9a5e-e2a0e8ebe5ba/logo/image/hQgxMIUNjlC30FvCwhLQnpQiFEBJ273_7qE8s4dd8mk=/original.png",
-  "website": "",
-  "about": "بليدج (PLDG Development) مطور عقاري مصري برئاسة م. محمد ماضي، مشاريعه في غرب القاهرة: الشيخ زايد وزايد الجديدة و6 أكتوبر وأكتوبر الجديدة، وكمان في الساحل الشمالي. أطلقت برنامج PLP لحماية استثمار العملاء وتوفير مخرج آمن ليهم."
- },
- "أرقى للتطوير العقاري": {
-  "en": "ARQA Development Group",
-  "slug": "arqa-development-group",
-  "logo": "",
-  "website": "https://arqadevelopments.com",
-  "about": "مجموعة أرقى للتطوير العقاري بدأت 2007 ومعروفة بالمولات التجارية في التجمع الخامس والعاصمة الإدارية زي I Business Park، ودخلت غرب القاهرة بمول Annex26 في أكتوبر وكمبوند Ritz في زايد الجديدة."
- }
+  "إعمار مصر": {
+    "en": "Emaar Misr",
+    "slug": "emaar-misr",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/a105076f-9742-4562-8be1-c4d33653c5a8/logo/image/xTykPPVnJ0HWuj9z56mbC7gRE-CuJ72Ykcnh_imPyw0=/original.webp",
+    "website": "https://www.emaarmisr.com/",
+    "about": "الذراع المصري لإعمار العقارية، ومن أكبر المطورين في مصر. من مشاريعها أب تاون كايرو وميڤيدا وميڤيدا جاردنز في شرق القاهرة، ومراسي وسول في الساحل الشمالي، وكايرو جيت وبيل ڤي في غرب القاهرة، ومراسي ريد سي."
+  },
+  "بالم هيلز": {
+    "en": "Palm Hills Developments",
+    "slug": "palm-hills",
+    "logo": "https://www.palmhillsdevelopments.com/assets/images/header/Logo.svg",
+    "website": "https://www.palmhillsdevelopments.com/",
+    "about": "مطور عقاري مصري من 1997، عنده 34 مشروع في غرب وشرق القاهرة والإسكندرية والساحل الشمالي. أكبر مشاريعه باديا على 3000 فدان في قلب أكتوبر الجديدة، ومن مشاريعه في الساحل هاسيندا باي وهاسيندا حنيش."
+  },
+  "سوديك": {
+    "en": "SODIC",
+    "slug": "sodic",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/87bf6aea-4887-45d8-b524-b48369fe45e7/logo/image/9hq1MBRIKd8l4C6-pFr3kPQksa8ShShBGzCq2WISZEA=/original.png",
+    "website": "https://www.sodic.com/",
+    "about": "مطور عقاري مصري بخبرة أكتر من 30 سنة في غرب وشرق القاهرة والساحل الشمالي، وبيعمل مجتمعات متعددة الاستخدامات ساكن فيها أكتر من 30 ألف شخص. من مشاريعه ذا إستيتس في زايد الجديدة وسوديك إيست."
+  },
+  "أورا للتطوير": {
+    "en": "ORA Developers",
+    "slug": "ora",
+    "logo": "https://www.oradevelopers.com/_nuxt/img/ora-logo-greyer.52c8cfb.png",
+    "website": "https://www.oradevelopers.com/",
+    "about": "شركة المهندس نجيب ساويرس، وليها مشاريع في مصر والعراق وجرينادا. في مصر من مشاريعها زد الشيخ زايد وزد إيست وسيلفر ساندز في الساحل الشمالي."
+  },
+  "هايد بارك للتطوير العقاري": {
+    "en": "Hyde Park Developments",
+    "slug": "hyde-park",
+    "logo": "https://www.hydeparkdevelopments.com/icons/newLogoBlack.webp",
+    "website": "https://www.hydeparkdevelopments.com/",
+    "about": "مطور سكني وتجاري وترفيهي. أشهر مشاريعه هايد بارك القاهرة الجديدة على أكتر من 6 مليون متر مربع، وفي غرب القاهرة جاردن ليكس وتاوني وهايد بارك سيجنتشر."
+  },
+  "ماونتن فيو": {
+    "en": "Mountain View",
+    "slug": "mountain-view",
+    "logo": "https://www.mountainviewegypt.com/images/MV_Logo_Horizontal_mobile.png",
+    "website": "https://www.mountainviewegypt.com/",
+    "about": "مطور مصري بخبرة أكتر من 20 سنة، بيعمل كمبوندات متكاملة في القاهرة الجديدة وغرب القاهرة والساحل الشمالي والسخنة، وأشهر مشاريعه آي سيتي القاهرة الجديدة وآي سيتي أكتوبر."
+  },
+  "تطوير مصر": {
+    "en": "Tatweer Misr",
+    "slug": "tatweer-misr",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/9fe30b4b-9b42-4e4d-9a6c-cfd01ccfa5a0/logo/image/bh5XMVbJEfJr2gO6aAs-Em-ZwP1R9hhRZ3ncPL_xBxo=/original.webp",
+    "website": "https://tatweermisr.com/",
+    "about": "تطوير مصر اتأسست سنة 2014، وشغلها على المجتمعات المتكاملة متعددة الاستخدامات بتركيز على التصميم والاستدامة وجودة التنفيذ. من أشهر مشاريعها إل مونت جلالة في السخنة، وفوكا باي في رأس الحكمة، وبلوم فيلدز على 415 فدان في مستقبل سيتي، وD-Bay في الساحل الشمالي.",
+    "about_en": "Tatweer Misr was founded in 2014 and builds integrated mixed-use communities with a focus on design, sustainability and build quality. Its best-known projects include IL Monte Galala in Sokhna, Fouka Bay in Ras El Hekma, the 415-acre Bloomfields in Mostakbal City and D-Bay on the North Coast."
+  },
+  "مدينة مصر": {
+    "en": "Madinet Masr",
+    "slug": "madinet-masr",
+    "logo": "https://madinetmasr.com/images/white-logo.webp?w=1920&q=60&ext=webp",
+    "website": "https://madinetmasr.com/",
+    "about": "مدينة مصر من أقدم المطورين في البلد، اتأسست سنة 1959 عشان تطوّر حي مدينة نصر، وعندها خبرة أكتر من 65 سنة. أشهر مشاريعها النهارده تاج سيتي وسراي في شرق القاهرة، ومن مشاريعها كمان زهو وذا باترفلاي وتلالا.",
+    "about_en": "Madinet Masr is one of Egypt's oldest developers, founded in 1959 to develop Nasr City, with more than 65 years of experience. Its flagship projects today are Taj City and Sarai in East Cairo, alongside Zahw, The Butterfly and Talala."
+  },
+  "مصر إيطاليا": {
+    "en": "Misr Italia",
+    "slug": "misr-italia",
+    "logo": "",
+    "website": "https://www.misritaliaproperties.com/",
+    "about": "مصر إيطاليا شغالة في السوق من 1998، يعني خبرة أكتر من 20 سنة. من أشهر مشاريعها إل بوسكو في العاصمة وإل بوسكو سيتي في مستقبل سيتي وكاي السخنة وفينشي في التجمع.",
+    "about_en": "Misr Italia has been active since 1998, bringing more than 20 years of experience. Its best-known projects include IL Bosco in the New Capital, IL Bosco City in Mostakbal City, Kai Sokhna and Vinci in New Cairo."
+  },
+  "الأماكن للتطوير العقاري": {
+    "en": "Al Amaken Developments",
+    "slug": "al-amaken-developments",
+    "logo": "",
+    "website": "https://www.facebook.com/Alamaken.4.developments/",
+    "about": "شركة مصرية شغالة في السوق العقاري من 2001، ومركزة على غرب القاهرة. من أشهر مشاريعها جينيستا وروح في الشيخ زايد.",
+    "about_en": "An Egyptian developer active since 2001 with a focus on West Cairo. Its best-known projects include Genista and Rouh in Sheikh Zayed."
+  },
+  "إيجلز للتطوير العقاري": {
+    "en": "Eagles Developments",
+    "slug": "eagles-developments",
+    "logo": "",
+    "website": "https://www.facebook.com/EaglesDevelopments/",
+    "about": "مطور مصري بيقول إن وراه خبرة أكتر من 40 سنة، وبدأ يطلق مشاريع باسمه من 2022. من مشاريعه ڤيا وريزا في الشيخ زايد وجلوري جاردنز.",
+    "about_en": "An Egyptian developer that cites more than 40 years of experience behind it and has launched projects under its own name since 2022. Its projects include Via and Riza in Sheikh Zayed and Glory Gardens."
+  },
+  "الأولى للتطوير العقاري": {
+    "en": "Al-Oula Developments",
+    "slug": "al-oula-developments",
+    "logo": "",
+    "website": "https://www.facebook.com/al2ola/",
+    "about": "شركة تطوير عقاري مصرية خبرتها أكتر من 15 سنة في السوق. من أحدث مشاريعها أوري في قلب الشيخ زايد على طريق النزهة.",
+    "about_en": "An Egyptian developer with more than 15 years in the market. Its latest projects include ORI in the heart of Sheikh Zayed on El Nozha Road."
+  },
+  "رؤية للتطوير": {
+    "en": "Roya Developments",
+    "slug": "roya-developments",
+    "logo": "",
+    "website": "https://www.royadevelopments.com/",
+    "about": "رؤية للتطوير الذراع العقاري لمجموعة رؤية، شغالة من 2007 في السوق. من أشهر مشاريعها ستون بارك وتلال إيست في القاهرة الجديدة وتلال الساحل وتلال السخنة.",
+    "about_en": "Roya Developments is the real estate arm of Roya Group, active since 2007. Its best-known projects include Stone Park and Telal East in New Cairo, Telal North Coast and Telal Sokhna."
+  },
+  "مدار": {
+    "en": "Madaar Developments",
+    "slug": "madaar-developments",
+    "logo": "https://cdn.prod.website-files.com/685968882d1c97d0b4926080/68598592a1afeef44181b7ad_logo.svg",
+    "website": "https://www.madaar.com/",
+    "about": "مدار مطور جديد نسبيًا اتأسس سنة 2015، وقدر يعمل اسم كبير في المصايف. أشهر مشاريعه أزها في العين السخنة وأزها الساحل الشمالي وكمبوند كنز في زايد الجديدة.",
+    "about_en": "Madaar is a relatively young developer founded in 2015 that has built a strong name in resort destinations. Its best-known projects are Azha in Ain Sokhna, Azha North Coast and Kinz in New Zayed."
+  },
+  "الأشراف للتطوير العقاري": {
+    "en": "Al Ashraaf Developments",
+    "slug": "al-ashraaf-developments",
+    "logo": "",
+    "website": "https://www.facebook.com/alashraaf.dev/",
+    "about": "شركة تطوير عقاري شغالة في العبور الجديدة ومركزة على المولات التجارية والإدارية والطبية. من أشهر مشاريعها جذب بلازا وستيب مول في العبور الجديدة.",
+    "about_en": "A developer active in New Obour, focused on retail, office and medical malls. Its best-known projects are Jazb Plaza and Step Mall in New Obour."
+  },
+  "تراث للتطوير العقاري": {
+    "en": "Turath Developments",
+    "slug": "turath-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير عقاري ليها مشاريع سكنية وتجارية في مدينة العبور. من مشاريعها تراث مول وكمبوند تراث بارك وتراث فيلاز في العبور.",
+    "about_en": "A developer with residential and commercial projects in Obour City, including Turath Mall, Turath Park compound and Turath Villas."
+  },
+  "أركان بالم": {
+    "en": "Arkan Palm Development",
+    "slug": "arkan-palm-development",
+    "logo": "https://arkanpalm.com/wp-content/uploads/2025/10/Arkan-Palm-Logo-Wide-2.svg",
+    "website": "https://arkanpalm.com",
+    "about": "أركان بالم من أكبر المطورين في غرب القاهرة، شغلها على المجتمعات المتكاملة والمشاريع المختلطة. من أشهر مشاريعها أركان بلازا و205 و205 تاورز وكانال ووك ريزيدنس.",
+    "about_en": "Arkan Palm is one of West Cairo's largest developers, building integrated communities and mixed-use projects. Its best-known projects include Arkan Plaza, 205, 205 Towers and Canal Walk Residence."
+  },
+  "ريل مارك للتطوير": {
+    "en": "Real Mark Developments",
+    "slug": "real-mark-developments",
+    "logo": "",
+    "website": "https://www.facebook.com/RealMarkEgypt/",
+    "about": "ريل مارك شركة تطوير تجاري بدأت في السوق المصري بمشروع ويست مارك على محور 26 يوليو، وبتتولى تطوير وإدارة الأراضي التجارية في كمبوند جدار بأكتوبر.",
+    "about_en": "Real Mark is a commercial developer that entered the Egyptian market with West Mark on the 26th of July Corridor, and develops and manages the commercial plots in Gedar compound in October."
+  },
+  "ندرة للتطوير": {
+    "en": "Nudra Developments",
+    "slug": "nudra-developments",
+    "logo": "",
+    "website": "https://www.facebook.com/nudradevelopments/",
+    "about": "ندرة للتطوير شركة بيقودها المهندس محمد عز الدين، ومعروفة إنها بتبدأ الإنشاء قبل البيع. أشهر مشاريعها بيس مول على شارع الشباب في الشيخ زايد.",
+    "about_en": "Nudra Developments is led by Eng. Mohamed Ezz El Din and is known for starting construction before sales. Its best-known project is Pace Mall on El Shabab Street in Sheikh Zayed."
+  },
+  "زيتون للتطوير العقاري": {
+    "en": "Zeitoun Developments",
+    "slug": "zeitoun-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير عقاري شغالة في المشاريع التجارية والإدارية بالعاصمة الإدارية، ومن أشهر مشاريعها ذا مول (Za Mall) في الداون تاون.",
+    "about_en": "A developer focused on retail and office projects in the New Administrative Capital; its best-known project is Za Mall in the Downtown district."
+  },
+  "الفتح جروب": {
+    "en": "Al Fath Group",
+    "slug": "al-fath-group",
+    "logo": "",
+    "website": "",
+    "about": "مجموعة ليها حوالي 35 سنة خبرة منهم 15 سنة في السعودية، ودخلت السوق المصري من 2001. من أشهر مشاريعها أماز مول في داون تاون العاصمة الإدارية.",
+    "about_en": "A group with about 35 years of experience, 15 of them in Saudi Arabia, that entered the Egyptian market in 2001. Its best-known project is Amaz Mall in the New Capital's Downtown."
+  },
+  "صفوة للتنمية العمرانية": {
+    "en": "Safwa Urban Development (SUD)",
+    "slug": "safwa-urban-development-sud",
+    "logo": "",
+    "website": "https://www.facebook.com/SafwaEG/",
+    "about": "شركة صفوة للتنمية العمرانية شغالة من سنة 1996 في السوق المصري. من أشهر مشاريعها كابيتال هايتس 1 و2 وفاينانشال هاب في العاصمة الإدارية.",
+    "about_en": "Safwa Urban Development has been active in the Egyptian market since 1996. Its best-known projects include Capital Heights 1 and 2 and Financial Hub in the New Administrative Capital."
+  },
+  "إس تي إم للتطوير العقاري": {
+    "en": "STM Developments",
+    "slug": "stm-developments",
+    "logo": "",
+    "website": "https://www.facebook.com/stmdevelofficial/",
+    "about": "إس تي إم مطور عقاري شغال في شرق القاهرة. من مشاريعه كمبوند مايان في الشروق قصاد الرحاب.",
+    "about_en": "A real estate developer active in East Cairo. Its projects include Mayan compound in El Shorouk, opposite Al Rehab."
+  },
+  "ويست واي": {
+    "en": "West Way Developments",
+    "slug": "west-way-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/5c5009c5-23e0-4e74-bf41-3db659ed8cd2/logo/image/J9lhL7KwM8Udfg_BsXvwNVJwMNEtHOCxg3tJRa3sNuA=/original.png",
+    "website": "https://www.facebook.com/p/Westway-Developments-100094548248197/",
+    "about": "ويست واي اتكونت من دمج كذا كيان زي ديار هاني فرج وDIG ومعمار الفاروق، بخبرة أكتر من 20 سنة في غرب القاهرة. من أشهر مشاريعها ريفر ريزيدنس وريفر بارك وتاون بلازا وZ4 في الشيخ زايد.",
+    "about_en": "West Way was formed by merging several entities, including Diyar Hany Farag, DIG and Memar Al Farouk, with over 20 years of experience in West Cairo. Its best-known projects include River Residence, River Park, Town Plaza and Z4 in Sheikh Zayed."
+  },
+  "إيجي ديف": {
+    "en": "EgyDev Developments",
+    "slug": "egydev-developments",
+    "logo": "https://www.egydev.com/static/images/logo.png",
+    "website": "https://www.egydev.com/",
+    "about": "إيجي ديف جزء من مجموعة إيجي اللي بدأت سنة 1994 على إيد م. حسن بدراوي، ومركّزة في غرب القاهرة. من مشاريعها ويست بارك مول وهايڤ مول في 6 أكتوبر.",
+    "about_en": "EgyDev is part of the Egy group, started in 1994 by Eng. Hassan Badrawy, and focuses on West Cairo. Its projects include West Park Mall and Hive Mall in 6th of October."
+  },
+  "دبي للتطوير العقاري": {
+    "en": "Dubai Development",
+    "slug": "dubai-development",
+    "logo": "",
+    "website": "",
+    "about": "دبي للتطوير العقاري شركة اتأسست في السعودية سنة 2001، وسلّمت حوالي 10 آلاف وحدة في أكتر من 150 مشروع. في مصر بدأت بمول ووكن في أكتوبر، وجاية بمشاريع زي The Address Mall وDubai Mall وStrip 13.",
+    "about_en": "Founded in Saudi Arabia in 2001, Dubai Development has delivered about 10,000 units across more than 150 projects. In Egypt it started with Mall Walkn in October, followed by upcoming projects such as The Address Mall, Dubai Mall and Strip 13."
+  },
+  "ROI": {
+    "en": "R.O.I Development",
+    "slug": "r-o-i-development",
+    "logo": "https://roi-development.com/wp-content/uploads/2026/07/cropped-Roi-GREEN-1.png",
+    "website": "https://roi-development.com/en/",
+    "about": "ROI للتطوير العقاري عندها خبرة أكتر من 20 سنة في السوق، ومركّزة على المولات والمشاريع التجارية والسكنية في غرب القاهرة.\nمن أشهر مشاريعها داون تاون مول في الحي الأول بأكتوبر، وجالاكسي مول في حدائق أكتوبر، وجرين بلت ووان ديستريكت في الشيخ زايد.",
+    "about_en": "ROI has over 20 years of market experience and focuses on malls and on commercial and residential projects in West Cairo.\nIts best-known projects are Downtown Mall in October's 1st District, Galaxy Mall in Hadayek October, and Green Belt and One District in Sheikh Zayed."
+  },
+  "حربي جروب": {
+    "en": "Harby Group",
+    "slug": "harby-group",
+    "logo": "https://harbygroup.com.eg/wp-content/uploads/2025/09/%D8%A7HARBY-GROUP-logo-white.png",
+    "website": "https://harbygroup.com.eg/",
+    "about": "حربي جروب عندها خبرة أكتر من 15 سنة في التطوير العقاري بين القاهرة ودبي، ونفذت أكتر من 50 مشروع سكني وحكومي وقومي. من أحدث مشاريعها سيفن ريزيدنس في حدائق أكتوبر.",
+    "about_en": "Harby Group has over 15 years of real estate experience between Cairo and Dubai and has carried out more than 50 residential, governmental and national projects. Its latest projects include Seven Residence in Hadayek October."
+  },
+  "كاستوريا للتطوير العقاري": {
+    "en": "Kastoria Developments",
+    "slug": "kastoria-developments",
+    "logo": "https://kastoria.com.eg/wp-content/uploads/2025/10/kastoria_identity11_page-0001-removebg-preview-1.png",
+    "website": "https://kastoria.com.eg/",
+    "about": "كاستوريا شركة تطوير عقاري جديدة في السوق المصري ناوية تتوسع في السكني والتجاري والسياحي. أول مشاريعها ويسترا في حدائق أكتوبر باستثمارات حوالي 7 مليار جنيه.",
+    "about_en": "A new developer in the Egyptian market with plans to expand across residential, commercial and tourism projects. Its first project is Westra in Hadayek October, with investments of about EGP 7 billion."
+  },
+  "إيرا للتطوير العقاري": {
+    "en": "ERA Developments",
+    "slug": "era-developments",
+    "logo": "https://www.era-eg.com/structure/static/logo.svg",
+    "website": "https://www.era-eg.com/",
+    "about": "إيرا للتطوير العقاري شركة مصرية ليها كذا مشروع سكني وتجاري في غرب القاهرة.\nأشهر مشاريعها أستوريا بارك في حدائق أكتوبر، وواحة زايد 1 و2، وحي المنتزه، وكواترو مول.",
+    "about_en": "An Egyptian developer with several residential and commercial projects in West Cairo.\nIts best-known projects are Astoria Park in Hadayek October, Zayed Oasis 1 and 2, El Montazah District and Quattro Mall."
+  },
+  "بايونيرز للتطوير العقاري": {
+    "en": "PRE Developments (Pioneers Real Estate)",
+    "slug": "pre-developments-pioneers-real-estate",
+    "logo": "https://pregroup-eg.com/wp-content/uploads/2025/12/Pre-Group-3.png",
+    "website": "https://pregroup-eg.com/",
+    "about": "PRE Group (بايونيرز للتطوير العقاري) شغالة في السوق العقاري المصري من 2007، وبقت من الأسماء الكبيرة في السكني والساحلي والفندقي.\nمن أشهر مشاريعها جبال السخنة، وآيفوار إيست في القاهرة الجديدة، وآيفوار ويست في الشيخ زايد، وهضبة في أكتوبر.",
+    "about_en": "PRE Group (Pioneers Real Estate) has been active in Egypt since 2007 and is an established name in residential, coastal and hospitality projects.\nIts best-known projects include Jebal El Sokhna, Ivoire East in New Cairo, Ivoire West in Sheikh Zayed and Hadaba in October."
+  },
+  "التعمير والإسكان العقارية": {
+    "en": "Housing & Development Properties (HDP)",
+    "slug": "hdp",
+    "logo": "",
+    "website": "",
+    "about": "الذراع العقاري لبنك التعمير والإسكان، اللي ليه أكتر من 40 سنة في التنمية العمرانية في مصر. أطلقت كذا مشروع في سنين قليلة، منها تالدا في مستقبل سيتي ومشروعها في الشيخ زايد.",
+    "about_en": "The real estate arm of the Housing and Development Bank, which has over 40 years in urban development in Egypt. It has released several projects in a few years, including Talda in Mostakbal City and its Sheikh Zayed project."
+  },
+  "الريماس للتعمير": {
+    "en": "Al Remas Developments",
+    "slug": "al-remas-developments",
+    "logo": "https://alremasdev.com/wp-content/uploads/2025/01/logo-01-300x300.png",
+    "website": "https://alremasdev.com/",
+    "about": "مطور صغير شغال من 2003 ومتخصص في المولات الطبية والتجارية غرب القاهرة. من مشاريعه كراون ميديكال سنتر وكراون ميديكال بارك في الشيخ زايد وكراون بلازا مول في أكتوبر.",
+    "about_en": "A small developer active since 2003 and specialized in medical and commercial malls in West Cairo. Its projects include Crown Medical Center and Crown Medical Park in Sheikh Zayed and Crown Plaza Mall in October."
+  },
+  "كيان": {
+    "en": "Kayan Developments",
+    "slug": "kayan-developments",
+    "website": "https://kayandev.com/",
+    "about": "كيان بدأت سنة 2010 في تجارة الأراضي ودخلت التطوير العقاري من 2015، وليها شغل في العبور الجديدة و6 أكتوبر وأسيوط وبني سويف والمنيا. من مشاريعها كمبوند وعد في العبور الجديدة.",
+    "logo": "https://kayandev.com/assets/frontend/content/uploads/2023/04/kayan-logo-main.png",
+    "about_en": "Kayan started in land trading in 2010 and moved into real estate development in 2015, with work in New Obour, 6th of October, Assiut, Beni Suef and Minya. Its projects include Waad compound in New Obour."
+  },
+  "إيفرست للتطوير": {
+    "en": "Everest View Developments",
+    "slug": "everest-view-developments",
+    "about": "إيفرست فيو شركة تطوير ومقاولات اتأسست سنة 2004 وبيقودها م. محمد سمير الشناوي، وبتشتغل في المشاريع السكنية والتجارية.\nأشهر مشاريعها سلسلة مونتانيا في غرب القاهرة زي مونتانيا جيت ومونتانيا بارك ومونتانيا إيليت، وأبراج في طنطا زي برج مكة المكرمة وبرج المدينة المنورة.",
+    "website": "https://www.everestview.net/",
+    "logo": "https://www.everestview.net/storage/uploads/settings/01KXNQC5CZ6W7PBFDSTKE5RGZK.png",
+    "about_en": "Everest View is a development and contracting company founded in 2004 and led by Eng. Mohamed Samir El Shenawy, working on residential and commercial projects.\nIt is best known for the Montania series in West Cairo, including Montania Gate, Montania Park and Montania Elite, as well as towers in Tanta such as Makkah and Al Madinah towers."
+  },
+  "لافيستا": {
+    "en": "La Vista Developments",
+    "slug": "la-vista-developments",
+    "about": "لافيستا اتأسست سنة 1991 على إيد المعماري علاء هادي والمهندس محمد هادي، وبتعمل كمبوندات سكنية راقية ومنتجعات بفريق تصميم ولاندسكيب خاص بيها. من أشهر مشاريعها سلسلة الباتيو في التجمع والشروق، ولافيستا سيتي في العاصمة، ولافيستا باي في الساحل، ولافيستا راي وتوباز في السخنة.",
+    "website": "https://lavista-developments.com/",
+    "logo": "https://lavista-developments.com/wp-content/uploads/2022/02/cropped-lvdsmall-1.png",
+    "about_en": "Founded in 1991 by architect Alaa Hady and Eng. Mohamed Hady, La Vista builds upscale compounds and resorts with its own design and landscape team. Its best-known projects include the El Patio series in New Cairo and El Shorouk, La Vista City in the New Capital, La Vista Bay on the North Coast, and La Vista Ray and Topaz in Ain Sokhna."
+  },
+  "فويا": {
+    "en": "Voya Development",
+    "slug": "voya-development",
+    "about": "فويا للتطوير اتأسست سنة 2024 بقيادة م. عصام النجار، ووراها عيلة شغالة في المقاولات في زايد وأكتوبر من أكتر من 15 سنة.\nمن مشاريعها ZAT في حدائق أكتوبر، وUNOIA في الثورة الخضرا، وPAI في زايد الجديدة، وCOY في الشيخ زايد.",
+    "website": "https://voyadevelopment.com/",
+    "logo": "https://voyadevelopment.com/wp-content/uploads/voya-logo.svg",
+    "about_en": "Founded in 2024 and led by Eng. Essam El Naggar, Voya is backed by a family with over 15 years of contracting experience in Zayed and October.\nIts projects include ZAT in Hadayek October, UNOIA in the Green Revolution area, PAI in New Zayed and COY in Sheikh Zayed."
+  },
+  "إم سكويرد": {
+    "en": "M Squared Developments",
+    "slug": "m-squared-developments",
+    "website": "https://www.msquaredev.com/",
+    "about": "إم سكويرد الذراع العقاري لمجموعة إنترو للاستثمار، اتأسست سنة 2012 وسلّمت أكتر من 1100 وحدة. من مشاريعها تريو في التجمع الخامس، و41 بيزنس ديستريكت، ومصياف رأس الحكمة، و31WEST في 6 أكتوبر.",
+    "logo": "https://msquaredev.com/wp-content/uploads/2026/04/logo.svg",
+    "about_en": "The real estate arm of Intro Investment group, M Squared was founded in 2012 and has delivered more than 1,100 units. Its projects include Trio in the Fifth Settlement, 41 Business District, Masyaf Ras El Hekma and 31WEST in 6th of October."
+  },
+  "مباني إدريس": {
+    "en": "Mabany Edris",
+    "slug": "mabany-edris",
+    "about": "مباني إدريس اتأسست سنة 1998 على إيد م. محمد إدريس، ووراها عيلة شغالة في التطوير والمقاولات من الخمسينات. أشهر مشاريعها سلسلة جرين في أكتوبر والشيخ زايد، وسنترال أفينيو في زايد، وكون في رأس الحكمة، وأونس في زايد الجديدة.",
+    "website": "https://mabanyedris.com/",
+    "logo": "https://mabanyedris.com/wp-content/uploads/2022/09/Group-1.png",
+    "about_en": "Founded in 1998 by Eng. Mohamed Edris, with a family background in development and contracting since the 1950s. Its best-known projects include the Green series in October and Sheikh Zayed, Central Avenue in Zayed, Koun in Ras El Hekma and Ounce in New Zayed."
+  },
+  "زهور للتطوير": {
+    "en": "Zhour Developments",
+    "slug": "zhour-developments",
+    "about": "زهور للتطوير العقاري بيرأسها طارق نصر الدين، ودخلت السوق بمشروع فيوري في غرب القاهرة على حوالي 55 فدان باستثمارات أكتر من 10 مليار جنيه، على الدائري الأوسطي قريب من طريق الواحات.",
+    "website": "https://zhour.net/",
+    "logo": "https://zhour.net/wp-content/uploads/2026/09/Zhour-main-logo.png",
+    "about_en": "Chaired by Tarek Nasr El Din, Zhour Developments entered the market with Fiory in West Cairo, on about 55 feddans with investments of over EGP 10 billion, on the Middle Ring Road near Al Wahat Road."
+  },
+  "ماجنا": {
+    "en": "Magna Developments",
+    "slug": "magna-developments",
+    "about": "ماجنا شغالة من أكتر من 25 سنة، بدأت في المقاولات ورصف الطرق والبنية التحتية وبعدها دخلت التطوير السكني والتجاري. من مشاريعها كيوبس مول في داون تاون العاصمة الإدارية.",
+    "website": "https://www.magna-eg.com/",
+    "logo": "https://www.magna-eg.com/wp-content/uploads/2026/07/Magna-white-1-scaled.png",
+    "about_en": "Active for over 25 years, Magna started in contracting, road paving and infrastructure before moving into residential and commercial development. Its projects include Cubes Mall in Downtown New Capital."
+  },
+  "تاج مصر": {
+    "en": "Taj Misr Developments",
+    "slug": "taj-misr-developments",
+    "about": "تاج مصر الذراع العقاري لمجموعة EICC، اتأسست سنة 2006 وبتشتغل في السكني والتجاري في العاصمة الإدارية والشيخ زايد. من أشهر مشاريعها تاج تاور ودي جويا 1 لـ4 في العاصمة، ودي جويا ريزيدنس ودي جويا فيلاز في زايد الجديدة.",
+    "website": "https://www.tajmisr.com/",
+    "about_en": "The real estate arm of EICC Group, founded in 2006, working on residential and commercial projects in the New Capital and Sheikh Zayed. Its best-known projects include Taj Tower and De Joya 1 to 4 in the New Capital, and De Joya Residence and De Joya Villas in New Zayed."
+  },
+  "السعودية المصرية": {
+    "en": "Saudi Egyptian Developers (SED)",
+    "slug": "saudi-egyptian-developers",
+    "logo": "https://se-developers.com/wp-content/uploads/2025/08/Teal-logo-Website.png",
+    "website": "https://se-developers.com/",
+    "about": "السعودية المصرية للتعمير شراكة بين الحكومتين السعودية والمصرية من سنة 1975، وسلّمت حوالي 24 ألف وحدة في أكتر من 50 مشروع. من مشاريعها جايد في القاهرة الجديدة، وبلو فيرت في العاصمة الإدارية، وأبراج النيل في المعادي.",
+    "about_en": "A partnership between the Saudi and Egyptian governments since 1975, it has delivered about 24,000 units across more than 50 projects. Its projects include Jayd in New Cairo, Bleu Vert in the New Capital and Nile Towers in Maadi."
+  },
+  "المراسم": {
+    "en": "Al Marasem Development",
+    "slug": "al-marasem-development",
+    "about": "المراسم للتطوير العقاري طالعة من مجموعة المراسم الدولية اللي شغالة من 1997، ودخلت التطوير العقاري بقوة من 2017.\nأشهر مشاريعها فيفث سكوير في قلب التجمع الخامس، ومعاها مون ريزيدنسز في القاهرة الجديدة، ومارفيل في زايد الجديدة، ومار باي في رأس الحكمة.",
+    "website": "https://almarasemdevelopment.com/",
+    "logo": "https://almarasemdevelopment.com/assets/imgs/logo.svg",
+    "about_en": "Al Marasem Development grew out of Al Marasem International group, active since 1997, and moved strongly into real estate from 2017.\nIts best-known projects are Fifth Square in the heart of the Fifth Settlement, Moon Residences in New Cairo, Marville in New Zayed and Mar Bay in Ras El Hekma."
+  },
+  "إيجي جاب": {
+    "en": "EGYGAB Developments",
+    "slug": "egygab-developments",
+    "about": "جذور إيجي جاب بترجع لسنة 1977 لما م. سمير جاب الله أسس أول شركة مقاولات، وبعدها كبرت لمجموعة إيجي جاب القابضة. من مشاريعها ذا آيلاندز في العاصمة، وجراندا لايف في الشروق، وذا وينج وذا ميديان ريزيدنسز في القاهرة الجديدة، ومسايا في سيدي عبد الرحمن.",
+    "website": "https://egygab.com/",
+    "logo": "https://egygab.com/wp-content/uploads/2026/10/EGYGAB-Logo-Deep-Green.svg",
+    "about_en": "EGYGAB's roots go back to 1977, when Eng. Samir Gaballah founded his first contracting company, which grew into EGYGAB Holding. Its projects include The Islands in the New Capital, Granda Life in El Shorouk, The Wing and The Median Residences in New Cairo, and Masaya in Sidi Abdel Rahman."
+  },
+  "حسن علام": {
+    "en": "Hassan Allam Properties",
+    "slug": "hassan-allam-properties",
+    "website": "https://www.hap.com.eg/",
+    "about": "حسن علام العقارية اتأسست سنة 2000 من عيلة علام اللي شغالة في المقاولات من 1936، وبتركز على مجتمعات سكنية للعيلات برصيد أراضي حوالي 6 مليون متر. أشهر مشاريعها هاب تاون على 243 فدان في مستقبل سيتي وسوان ليك.",
+    "about_en": "Founded in 2000 by the Allam family, which has worked in contracting since 1936, Hassan Allam Properties focuses on family communities with a land bank of about 6 million m². Its best-known projects are Hap Town on 243 feddans in Mostakbal City and Swan Lake."
+  },
+  "إمكان": {
+    "en": "IMKAN Misr",
+    "slug": "imkan-misr",
+    "about": "إمكان مصر تابعة لإمكان أبوظبي (مجموعة أبوظبي كابيتال)، وكانت معروفة قبل كده باسم كابيتال جروب بروبرتيز. أشهر مشاريعها البروج في الشروق وهليوبوليس الجديدة، ومن مراحله الجديدة U by Clubside.",
+    "website": "https://www.imkan.eg/",
+    "logo": "https://epsilonstorage1.nyc3.digitaloceanspaces.com/stg/double_dose/files/15f7a140-a9cf-11f0-8a52-21880d635f26.png",
+    "about_en": "IMKAN Misr belongs to IMKAN Abu Dhabi (Abu Dhabi Capital Group) and was previously known as Capital Group Properties. Its best-known project is Al Burouj in El Shorouk and New Heliopolis, with newer phases including U by Clubside."
+  },
+  "بروق للتطوير": {
+    "en": "Brouq Developments",
+    "slug": "brouq-developments",
+    "about": "بروق للتطوير العقاري اتأسست سنة 2020 بتحالف بين NBS Holding وQatar High Speed باستثمارات مبدئية 8 مليار جنيه.\nأبرز مشاريعها بلينج كابيتال سنتر وسبارك كابيتال إنسايت مول في العاصمة الإدارية، ومعاهم أفيرا ريزيدنس وتيراسايد بيزنس بارك.",
+    "website": "https://www.brouq-eg.com/",
+    "logo": "https://www.brouq-eg.com/assets/image/brouqWhite1.png",
+    "about_en": "Founded in 2020 as an alliance between NBS Holding and Qatar High Speed with initial investments of EGP 8 billion.\nIts main projects are Bling Capital Center and Spark Capital Insight Mall in the New Capital, along with Avira Residence and Terraside Business Park."
+  },
+  "بتر هوم": {
+    "en": "Better Home",
+    "slug": "better-home",
+    "about": "بتر هوم شغالة في التطوير العقاري من 2003، وبقت مجموعة ليها شركات تابعة في الاستيراد والتصدير والخرسانة. أشهر مشاريعها سلسلة ميدتاون في العاصمة الإدارية زي ميدتاون سكاي وسولو وكوندو، وهايلاند بارك في القاهرة الجديدة.",
+    "website": "https://www.betterhome.com.eg/",
+    "about_en": "Active in real estate since 2003, Better Home has grown into a group with subsidiaries in import, export and concrete. Its best-known projects are the Midtown series in the New Capital, including Midtown Sky, Solo and Condo, and Highland Park in New Cairo."
+  },
+  "روك للتطوير العقاري": {
+    "en": "Rock Developments",
+    "slug": "rock-developments",
+    "logo": "https://rock-developments.com/wp-content/uploads/2026/08/rockdevelopments-logo.png",
+    "website": "https://rock-developments.com/",
+    "about": "روك (البطل للتطوير سابقًا) شركة مصرية بدأت من 1978 بالمقاولات على إيد م. سمير دوس، وبتعمل سكني وتجاري وإداري في شرق وغرب القاهرة. من مشاريعها روك إيدن في أكتوبر وروك ڤيرا في التجمع وروك وايت وروك جرين في هليوبوليس الجديدة.",
+    "about_en": "Rock (formerly El Batal Developments) is an Egyptian company that started in contracting in 1978 under Eng. Samir Doss and builds residential, commercial and office projects across East and West Cairo. Its projects include Rock Eden in October, Rock Vera in New Cairo, and Rock White and Rock Green in New Heliopolis."
+  },
+  "كيان للتطوير العقاري": {
+    "en": "Kayan Real Estate Development",
+    "slug": "kayan-real-estate",
+    "about": "مطور مصري شغله الأساسي في غرب القاهرة، بيعمل كمبوندات سكنية ومولات تجارية وإدارية وطبية. من مشاريعه ڤيدا ريزيدنس في أكتوبر وتوين بلازا مول وأقمار في حدائق أكتوبر.",
+    "about_en": "An Egyptian developer focused on West Cairo, building residential compounds and commercial, office and medical malls. Its projects include Vida Residence in October, and Twin Plaza Mall and Aqmar in Hadayek October."
+  },
+  "إيجيبشن ديفيلوبرز": {
+    "en": "Egyptian Developers",
+    "slug": "egyptian-developers",
+    "about": "شركة مصرية متخصصة في المولات التجارية والإدارية والطبية في الشروق، شغالة من 2019 وبتمول الإنشاءات من مواردها. من مشاريعها جايا إيست وجايا مارك وجايا بيزنس كومبلكس وأتراكتا وبلوم مول.",
+    "about_en": "An Egyptian company specialized in commercial, office and medical malls in El Shorouk, active since 2019 and funding construction from its own resources. Its projects include Gaia East, Gaia Mark, Gaia Business Complex, Attracta and Bloom Mall."
+  },
+  "كيو للتطوير العقاري": {
+    "en": "Q Developments",
+    "slug": "q-developments",
+    "about": "مطور عقاري مصري تبع مجموعة كيو، بيرأسه المهندس أحمد ثابت، وعنده ذراع مقاولات ومصانع خامات خاصة بيه.\nمن مشاريعه كيو نورث في سيدي عبد الرحمن بالساحل الشمالي وكيو هيلز في زايد الجديدة وكيو سان ستيفانو في إسكندرية.",
+    "about_en": "An Egyptian developer within Q Group, chaired by Eng. Ahmed Thabet, with its own contracting arm and building materials factories.\nIts projects include Q North in Sidi Abdel Rahman on the North Coast, Q Hills in New Zayed and Q San Stefano in Alexandria."
+  },
+  "أوربن لينز للتطوير العقاري": {
+    "en": "Urbnlanes Development",
+    "slug": "urbnlanes-development",
+    "about": "مطور عقاري بيشتغل في القاهرة الجديدة والعاصمة الإدارية، وتابع لمجموعة إميل عبد الله للاستثمار الكويتية اللي بدأت سنة 1994.\nمن مشاريعه ليڤلز بيزنس تاور في داون تاون العاصمة ويلو ريزيدنس ونوي ريزيدنس في القاهرة الجديدة.",
+    "about_en": "A developer working in New Cairo and the New Capital, part of the Kuwaiti Emile Abdallah Investment Group, which started in 1994.\nIts projects include Levels Business Tower in Downtown New Capital, and Yellow Residence and Noi Residence in New Cairo."
+  },
+  "ڤاليرو للتطوير العقاري": {
+    "en": "Valero Developments",
+    "slug": "valero-developments",
+    "about": "مطور عقاري جديد مركز شغله في العبور والعبور الجديدة، بيرأسه أحمد عبد السلام.\nمن مشاريعه سيركل 9 مول ووايت مول في العبور، وكمبوند سيتاليا في العبور الجديدة اللي مرحلته الأولى اتباعت في يومين.",
+    "about_en": "A new developer focused on Obour and New Obour, led by Ahmed Abdel Salam.\nIts projects include Circle 9 Mall and White Mall in Obour, and Citalia compound in New Obour, whose first phase sold out in two days."
+  },
+  "سيفيليا للتطوير العقاري": {
+    "en": "Civilia Developments",
+    "slug": "civilia-developments",
+    "logo": "https://civiliadevelopments.com/assets/civilia-logo-small.svg",
+    "website": "https://civiliadevelopments.com/en",
+    "about": "سيفيليا شركة مصرية بدأت في المقاولات من 1995 واشتغلت في مشاريع سكنية وتجارية وصناعية ورياضية، ودخلت التطوير العقاري في 2025. أول مشاريعها كمبوند سيف ويست في الثورة الخضراء بالشيخ زايد، وبعده ستيب مول التجاري الإداري الطبي في زايد.",
+    "about_en": "Civilia is an Egyptian company that started in contracting in 1995, working on residential, commercial, industrial and sports projects, and entered real estate development in 2025. Its first project is Civ West compound in the Green Revolution area of Sheikh Zayed, followed by Steep, a commercial, office and medical mall in Zayed."
+  },
+  "إيجي تاورز للتطوير العقاري": {
+    "en": "EG Towers Developments",
+    "slug": "eg-towers",
+    "logo": "",
+    "website": "",
+    "about": "إيجي تاورز شركة تطوير عقاري مصرية اتأسست في 2021، وبدأت في العاصمة الإدارية بأبراج إينز (Eins) الفندقية التجارية في منطقة المولات. بعدها دخلت التجمع الخامس بمول إي سكوير التجاري الطبي الإداري في حي الياسمين.",
+    "about_en": "An Egyptian developer founded in 2021 that started in the New Capital with the Eins hotel and commercial towers in the mall district. It then entered the Fifth Settlement with E Square, a commercial, medical and office mall in El Yasmeen."
+  },
+  "ريفلكت للتطوير العقاري": {
+    "en": "Reflect Developments",
+    "slug": "reflect-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور مصري مؤسسينه شغالين في العبور من 2005، وسلّم 8 مشاريع في 3 سنين. من مشاريعه أوبال وأو جيد ومومنت كوميونيتي في العبور، ومولات إنفينيتي وسيلكت.",
+    "about_en": "An Egyptian developer whose founders have been active in Obour since 2005, with 8 projects delivered in 3 years. Its projects include Opal, O Jade and Moment Community in Obour, and the Infinity and Select malls."
+  },
+  "بيبول آند بليسز": {
+    "en": "People & Places Developments",
+    "slug": "people-and-places",
+    "logo": "",
+    "website": "https://www.peopleandplacesint.com/",
+    "about": "مطور مصري اتأسس سنة 2022 وبيركز على مجتمعات سكنية وسياحية مستدامة معمولة للعيلة. أشهر مشاريعه ذا ميد في رأس الحكمة وهيلز أوف وان في زايد الجديدة.",
+    "about_en": "An Egyptian developer founded in 2022, focused on sustainable residential and resort communities designed for families. Its best-known projects are The Med in Ras El Hekma and Hills of One in New Zayed."
+  },
+  "كود للتطوير العقاري": {
+    "en": "Code Development",
+    "slug": "code-development",
+    "logo": "",
+    "website": "",
+    "about": "مطور عقاري مصري بيقدم مشاريع ساحلية في العلمين، وأبرزها قرية نورث كود قدام مارينا 1.",
+    "about_en": "An Egyptian developer of coastal projects in El Alamein, most notably North Code village opposite Marina 1."
+  },
+  "تي بي كيه للتطوير": {
+    "en": "TBK Developments",
+    "slug": "tbk-developments",
+    "logo": "https://tbkdevelopments.com/wp-content/uploads/2025/03/Layer_1.png",
+    "website": "https://tbkdevelopments.com/",
+    "about": "TBK (تبارك سابقًا) ذراع التطوير لتبارك القابضة، بخبرة عيلة في العقارات أكتر من 40 سنة وبنك أراضي فوق 4 مليون متر. من مشاريعها 90 أفنيو وKeyStone في القاهرة الجديدة وKey of Greens وBeginnings في زايد الجديدة.",
+    "about_en": "TBK (formerly Tabarak) is the development arm of Tabarak Holding, with over 40 years of family experience in real estate and a land bank of more than 4 million m². Its projects include 90 Avenue and KeyStone in New Cairo, and Key of Greens and Beginnings in New Zayed."
+  },
+  "نخيل للتطوير": {
+    "en": "Nakheel Developments",
+    "slug": "nakheel-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور بدأ في أبوظبي سنة 2008 ودخل مصر سنة 2017 برئاسة م. عماد الطباخ. اشتهر بأبراج Double Two Tower وTrio V في العاصمة الإدارية، وليفين أول مشروع سكني ليه في الشروق.",
+    "about_en": "A developer that started in Abu Dhabi in 2008 and entered Egypt in 2017 under Eng. Emad El Tabbakh. It is known for Double Two Tower and Trio V in the New Capital, and Livyn in El Shorouk is its first residential project."
+  },
+  "إل كازار للتطوير": {
+    "en": "IL Cazar Developments",
+    "slug": "il-cazar-developments",
+    "logo": "https://ilcazar.com/wp-content/uploads/2023/03/Logo_Logo-Alternative.png",
+    "website": "https://ilcazar.com/",
+    "about": "مطور مصري (جو خزام سابقًا) برئاسة نادر خزام، من مشاريعه السابقة كريك تاون وجو هليوبوليس. دخل الساحل الشمالي بصافية رأس الحكمة وبعدها مشروع The C.",
+    "about_en": "An Egyptian developer (formerly Go Khozam) chaired by Nader Khozam, whose earlier projects include Creek Town and Go Heliopolis. It entered the North Coast with Safia Ras El Hekma, followed by The C."
+  },
+  "ديماند للتطوير": {
+    "en": "Demand Developments",
+    "slug": "demand-developments",
+    "logo": "",
+    "website": "",
+    "about": ""
+  },
+  "الأهلي صبور": {
+    "en": "Al Ahly Sabbour Developments",
+    "slug": "al-ahly-sabbour-developments",
+    "logo": "https://www.alahlysabbour.com/assets/images/logo.svg",
+    "website": "https://www.alahlysabbour.com/",
+    "about": "من أكبر المطورين في مصر وليه محفظة كبيرة في الساحل الشمالي زي يود وجايا وأمواج وسمر وسانتيرا.\nوكمان ليه مشاريع في شرق القاهرة زي جرين سكوير في مستقبل سيتي وقطامية هيلز، وبيازيرا في العين السخنة.",
+    "about_en": "One of Egypt's largest developers, with a major North Coast portfolio including YOUD, Gaia, Amwaj, Summer and Sunterra. It also builds in East Cairo with Green Square in Mostakbal City and Katameya Hills, plus Piacera in Ain Sokhna."
+  },
+  "الوحيد للتطوير العقاري": {
+    "en": "AlWaheed Developments",
+    "slug": "alwaheed-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور برئاسة وحيد عثمان، شغّال من 2012 وليه مشاريع سكنية وتجارية وفندقية وطبية في الرياض وجدة والدمام.\nزاها ريزيدنس في 6 أكتوبر أول مشاريعه في غرب القاهرة، وناوي يكمّل في أكتوبر والشيخ زايد.",
+    "about_en": "A developer chaired by Waheed Othman, active since 2012 with residential, commercial, hospitality and medical projects in Riyadh, Jeddah and Dammam. ZAHA Residence in 6th of October is its first West Cairo project, with more planned in October and Sheikh Zayed."
+  },
+  "ميركون للتطوير العقاري": {
+    "en": "Mercon Developments",
+    "slug": "mercon-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور مصري اتأسس 2019 وراه خبرة أكتر من 15 سنة في المقاولات، ونفّذ أكتر من 70 مشروع.\nمن مشاريعه VX Golden Square ونوراي وريفرتون في القاهرة الجديدة، وبافو تاور في العاصمة، وDayz وMarsa في الساحل.",
+    "about_en": "An Egyptian developer founded in 2019 backed by over 15 years of construction experience and more than 70 completed projects. Its portfolio includes VX Golden Square, Nurai and Riverton in New Cairo, Pavo Tower in the New Capital, and Dayz and Marsa on the North Coast."
+  },
+  "القمزي للتطوير العقاري": {
+    "en": "Al Qamzi Developments",
+    "slug": "al-qamzi-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور عقاري ليه 3 مشاريع في مصر: سيتيزن في مستقبل سيتي وإيست شاير في القاهرة الجديدة وسيزن في الساحل الشمالي.\nبيركّز على كمبوندات قليلة الكثافة بمساحات خضرا كبيرة وخطط سداد طويلة.",
+    "about_en": "A real estate developer with three projects in Egypt: Cityzen in Mostakbal City, Eastshire in New Cairo and Seazen on the North Coast. It focuses on low-density communities with large green areas and long payment plans."
+  },
+  "سكاي أبوظبي للتطوير": {
+    "en": "SKY AD. Developments",
+    "slug": "sky-ad-developments",
+    "logo": "https://prod-images.nawy.com/processed/developer/logo_image/121/high.webp",
+    "website": "",
+    "about": "ذراع التطوير العقاري لمجموعة دايموند الإماراتية، دخل السوق المصري سنة 2021 وبيعمل مجتمعات متكاملة سكني وتجاري.\nمن مشاريعه ريزيدنس إيت وكابيتال أفينيو في العاصمة الإدارية، وبلو تري في التجمع الخامس، وفاليس في التجمع السادس.",
+    "about_en": "The real estate arm of the UAE's Diamond Group, which entered Egypt in 2021 and builds integrated residential and commercial communities. Its projects include Residence Eight and Capital Avenue in the New Capital, Bluetree in New Cairo and Vallis in the 6th Settlement."
+  },
+  "زايا للتطوير العقاري": {
+    "en": "ZAYA Developments",
+    "slug": "zaya-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/3a2e3c8f-32a0-4c4d-9188-b980df4dad7e/logo/image/NJHCyVmsD5bIxYZ9l-OyUENnnUVqsvjtyc5bv9gVdKw=/original.png",
+    "website": "",
+    "about": "مطور عقاري بيتوسع في غرب القاهرة، بدأ بمشروع لا كاستيل في زايد الجديدة بمراحله وبعده رودي في التوسعات الشمالية ووان ثري وان.\nبيعتمد على التمويل الذاتي، وأحدث مشاريعه كمبوند هوم في حدائق أكتوبر.",
+    "about_en": "A developer expanding across West Cairo, starting with the multi-phase La Castle in New Zayed, followed by Roudy in the Northern Expansions and One Three One. It is self-financed, and its latest project is HOM in Hadayek October."
+  },
+  "ڤي كوميونيتيز": {
+    "en": "VIE Communities",
+    "slug": "vie-communities",
+    "logo": "https://prod-images.nawy.com/processed/developer/logo_image/544/high.webp",
+    "website": "",
+    "about": "تحالف مصري إماراتي جديد اتأسس في 2026 بين فيوتشر أوف إيجيبت وجلامور للمجوهرات وداماس العقارية الإماراتية.\nأول مشاريعه ڤي كولكتيف على 186 فدان في التجمع الخامس، وڤي هالو المتعدد الاستخدامات في زمرة إيست.",
+    "about_en": "A new Egyptian-Emirati alliance formed in 2026 by Future of Egypt, Glamour Jewellery and UAE-based Damas Real Estate. Its first projects are Vie Collective on 186 feddans in the Fifth Settlement and the mixed-use Vie Halo in Zomra East."
+  },
+  "نيو بلان للتطوير": {
+    "en": "New Plan Developments",
+    "slug": "new-plan-developments",
+    "logo": "https://prod-images.nawy.com/processed/developer/logo_image/136/high.webp",
+    "website": "",
+    "about": "مطور عقاري تابع لمجموعة الراشد السعودية للمقاولات، وليه حوالي 9 مشاريع في العاصمة الإدارية والقاهرة الجديدة وبورسعيد والساحل.\nمن أشهر مشاريعه سيرانو وأتيكا وإليفن وتالا في العاصمة، وأمارا في القاهرة الجديدة، وصدف في الساحل الشمالي.",
+    "about_en": "A developer backed by Saudi Arabia's Al Rashed Construction, with about nine projects in the New Capital, New Cairo, Port Said and the North Coast. Its best-known projects include Serrano, Atika, Eleven and Talah in the New Capital, Amara in New Cairo and Sadaf on the North Coast."
+  },
+  "إيه دي للتطوير العقاري": {
+    "en": "AD Developments",
+    "slug": "ad-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/a1e6a2a8-04cc-441c-8f2f-a8e2e6b8cffe/logo/image/JK2e7trTszQF2v_rR9iAEEBKVawgGTEFDbYYRQMZaVk=/original.png",
+    "website": "",
+    "about": "شركة تطوير عقاري أسسها المهندس عصام أبو ضيف، ومركزة على المشاريع التجارية والطبية في الشيخ زايد، ومن مشاريعها إيه ميد مول على شارع الغول قصاد كايرو جيت.",
+    "about_en": "A real estate developer founded by Eng. Essam Abou Deif, focused on commercial and medical projects in Sheikh Zayed, including A MED Mall on El Ghoul Street opposite Cairo Gate."
+  },
+  "أرابيا هولدنج": {
+    "en": "Arabia Holding",
+    "slug": "arabia-holding",
+    "logo": "",
+    "website": "",
+    "about": "مطور مصري شغال من 1998 في السكني والتجاري والمشاريع المتعددة الاستخدامات. من مشاريعه جاليريا مول وجاليريا ريزيدنس في القاهرة الجديدة، وصن كابيتال في أكتوبر، وبانجلوز في الساحل الشمالي، وإلورا في زايد الجديدة.",
+    "about_en": "An Egyptian developer active since 1998 across residential, commercial and mixed-use projects. Its portfolio includes Galleria Mall and Galleria Residence in New Cairo, Sun Capital in October, Bungalows on the North Coast and Elora in New Zayed."
+  },
+  "سيلفر كوميونيتيز": {
+    "en": "Slvr Communities",
+    "slug": "slvr-communities",
+    "logo": "",
+    "website": "",
+    "about": "مطور جديد دخل السوق المصري في 2025 بمشروع RVR وخطة استثمارات حوالي 30 مليار جنيه على 5 سنين، وبعدها أطلق VYBE التجاري الإداري الطبي في التجمع الخامس.",
+    "about_en": "A new developer that entered the Egyptian market in 2025 with the RVR project and an investment plan of about EGP 30 billion over five years, followed by VYBE, a retail, office and medical project in the Fifth Settlement."
+  },
+  "أوليف تري للتطوير": {
+    "en": "Olive Tree Development",
+    "slug": "olive-tree-development",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير تابعة لمجموعة أڤا مينا اللي بيرأسها أشرف عوض، وإن مول في داون تاون العاصمة الإدارية كان أول مشاريعها هناك.",
+    "about_en": "A development company within Ava Mina Group, chaired by Ashraf Awad, whose first New Capital project is N Mall in Downtown."
+  },
+  "بيراميدز للتطوير العقاري": {
+    "en": "Pyramids Developments",
+    "slug": "pyramids-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/aed25045-9e12-44e8-9ae4-26a5364330b4/logo/image/SJ0TawLk_-X7hOheZGWBglkQdC5W0QJKkjzLB44tUa0=/original.png",
+    "website": "",
+    "about": "مطور اتأسس في فرنسا سنة 2000 وبدأ شغله في مصر من 2013، وأغلب مشاريعه في العاصمة الإدارية زي باريس مول وشانزليزيه مول وجراند سكوير وبيراميدز بيزنس تاور ولا كابيتال وبيراميدز سيتي، وكمان سكاي سيتي في الجلالة.",
+    "about_en": "Founded in France in 2000 and operating in Egypt since 2013, with most of its projects in the New Capital, including Paris Mall, Champs Elysees Mall, Grand Square, Pyramids Business Tower, La Capitale and Pyramids City, plus Sky City in Galala."
+  },
+  "رين للتطوير العقاري": {
+    "en": "Rayn Developments",
+    "slug": "rayn-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور شغال من 2020 ومركز على المولات التجارية في العاصمة الإدارية، ومن مشاريعه ڤوكو مول وجليتز مول وليتز مول وبليتز مول.",
+    "about_en": "A developer active since 2020 that focuses on retail malls in the New Capital, including Voco Mall, Glitz Mall, Litz Mall and Blitz Mall."
+  },
+  "فالدا للتطوير العقاري": {
+    "en": "VALDA Developments",
+    "slug": "valda-developments",
+    "logo": "",
+    "website": "https://valdadevelopments.com/",
+    "about": "شراكة بين أكويا للتطوير ونيو أڤنيو للاستشارات العقارية بخبرة مجمعة أكتر من 25 سنة، سلّمت 5 من 6 مشاريع منهم روڤ (مع ماونتن فيو) وذا ليدج وليڤن سكوير وكمبوند أكويا وحياتي ريزيدنس، وآخر مشاريعها VALDA Village في مستقبل سيتي.",
+    "about_en": "A partnership between Akoya Developments and New Avenue Real Estate Consultancy with over 25 years of combined experience. It has delivered five of its six projects, including Rove (with Mountain View), The Ledge, Leven Square, Akoya Compound and Hayati Residence, and its latest is VALDA Village in Mostakbal City."
+  },
+  "إجيك للتطوير العقاري": {
+    "en": "AGEC Developments",
+    "slug": "agec-developments",
+    "logo": "",
+    "website": "https://agecdevelopments.com/",
+    "about": "مطور شغال في الشروق، بيطرح مراحل جديدة في المعادي فيو بالشراكة مع شركة المعادي للتنمية والتعمير، ومن مشاريعه كمان آيڤي ريزيدنس.",
+    "about_en": "A developer active in El Shorouk that markets new phases of Maadi View in partnership with Maadi Company for Development and Construction, and also developed IVY Residence."
+  },
+  "ابن سينا للفنادق والقرى السياحية": {
+    "en": "Ibn Sina for Hotels and Tourist Villages",
+    "slug": "ibn-sina",
+    "logo": "",
+    "website": "",
+    "about": "شركة سياحة وتطوير شغالة من 2013، وأشهر مشاريعها سيسيليا لاجونز على الكيلو 245 قبل مطروح بفندق ومارينا ولاجونات.",
+    "about_en": "A hospitality and development company active since 2013, best known for Cecilia Lagoons at Km 245 near Matrouh with its hotel, marina and lagoons."
+  },
+  "لاسيرينا جروب": {
+    "en": "Lasirena Group",
+    "slug": "lasirena-group",
+    "logo": "https://lasirenagroup.com/front/images/full-logo.svg",
+    "website": "https://lasirenagroup.com/en",
+    "about": "شركة سياحة وتطوير عقاري شغالة من 2006، وعندها أكتر من 15 مشروع ساحلي وسكني وإداري في العين السخنة ورأس سدر والساحل الشمالي والقاهرة، وأشهرها لاسيرينا بالم بيتش وميني إيجيبت وكيب باي.",
+    "about_en": "A tourism and real estate developer active since 2006 with more than 15 coastal, residential and office projects in Ain Sokhna, Ras Sudr, the North Coast and Cairo, best known for Lasirena Palm Beach, Mini Egypt and Cape Bay."
+  },
+  "ڤي آر إي للتطوير العقاري": {
+    "en": "VRE Developments",
+    "slug": "vre-developments",
+    "logo": "",
+    "website": "",
+    "about": "الاسم الجديد لفاليو للتطوير العقاري، متخصصة في المشاريع التجارية والإدارية والطبية شرق القاهرة، وسلّمت أكتر من 10 مشاريع في القاهرة الجديدة والشروق وزهراء المعادي منها تاون سنتر.",
+    "about_en": "The new name of Value Developments, focused on retail, office and medical projects in East Cairo, with more than 10 delivered projects in New Cairo, El Shorouk and Zahraa El Maadi, including Town Center."
+  },
+  "مزايا للتطوير العقاري": {
+    "en": "Mazaya Developments",
+    "slug": "mazaya-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة تأسست سنة 2017، وأغلب مشاريعها في العاصمة الإدارية والقاهرة الجديدة زي ذا روك وجيميناي تاورز، وتاون تن في العبور أول مشروع سكني ليها برة العاصمة.",
+    "about_en": "Founded in 2017, with most of its projects in the New Capital and New Cairo such as The Rook and Gemini Towers; Town Ten in Obour is its first residential project outside the New Capital."
+  },
+  "ويلث هولدينج": {
+    "en": "Wealth Holding",
+    "slug": "wealth-holding",
+    "logo": "",
+    "website": "",
+    "about": "مطور مصري خبرته أكتر من 20 سنة، اشتهر بالمشاريع التجارية والإدارية زي وينجيت وآي ڤي بيزنس بارك في القاهرة الجديدة وجيڤال مول في العاصمة، وسيترا ريزيدنس أول مشروع سكني ليه في غرب القاهرة.",
+    "about_en": "An Egyptian developer with over 20 years of experience, known for commercial and office projects such as Wingate and IV Business Park in New Cairo and Jeval Mall in the New Capital; Citra Residence is its first residential project in West Cairo."
+  },
+  "نيو إيفنت للتطوير العقاري": {
+    "en": "New Event Developments",
+    "slug": "new-event-developments",
+    "logo": "",
+    "website": "",
+    "about": "نيو إيفنت مطور أسسه مستثمرين عرب وبدأ شغله في الإمارات، ودخل السوق المصري سنة 2014 وركّز على العاصمة الإدارية من بدري.\nفي العاصمة عنده كمبوند قمري وكمبوند ليال في R8 ومولات زي H Mall وTrave Mall، غير مشاريع سكنية وتجارية في أبوظبي.",
+    "about_en": "New Event Developments was founded by Arab investors and started out in the UAE before entering Egypt in 2014, where it was an early investor in the New Capital.\nIts New Capital portfolio includes the Qamari and Layal compounds in R8 and malls such as H Mall and Trave Mall, alongside residential and commercial projects in Abu Dhabi."
+  },
+  "برايم هيلز للتطوير العقاري": {
+    "en": "Prime Hills Developments",
+    "slug": "prime-hills-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير مصرية برئاسة جمعة معروف، بتركز على المشاريع متعددة الاستخدامات في غرب القاهرة.\nبرايم بلازا مول على المحور المركزي في 6 أكتوبر من أحدث مشاريعها، والشركة بتدرس توسعات في الساحل الشمالي.",
+    "about_en": "An Egyptian developer chaired by Gomaa Marouf, focused on mixed-use projects in West Cairo. Prime Plaza Mall on the Central Axis in 6th of October is among its latest projects, and the company is studying expansion into the North Coast."
+  },
+  "ريبورتاج إيجيبت": {
+    "en": "Reportage Egypt",
+    "slug": "reportage-egypt",
+    "logo": "",
+    "website": "",
+    "about": "الذراع المصري لمجموعة ريبورتاج العقارية من أبوظبي، اللي عندها مشاريع سكنية كتير في الإمارات.\nفي مصر بدأت بمشاريع في مستقبل سيتي ومن مشاريعها مونت نابليون، وحورية في سيدي حنيش مشروعها الجديد في الساحل الشمالي.",
+    "about_en": "The Egyptian arm of Abu Dhabi-based Reportage Properties, which has many residential projects in the UAE. In Egypt it began with projects in Mostakbal City and its portfolio includes Montenapoleone, with Horya in Sidi Heneish as its new North Coast project."
+  },
+  "مرسوم للتطوير العقاري": {
+    "en": "Marsoum Developments",
+    "slug": "marsoum-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير عقاري بيرأسها أيمن أمبابي، بدأت بمشروع سموحة جيت في إسكندرية، وتاني مشاريعها ذا سنترال جيت على 80 فدان في حدائق أكتوبر، وبتخطط تتوسع في غرب القاهرة بمجتمعات متعددة الاستخدامات.",
+    "about_en": "Real estate developer chaired by Ayman Embaby. It started with Smouha Gate in Alexandria; its second project is The Central Gate, an 80-feddan mixed-use community in Hadayek October, and it plans to expand across West Cairo with mixed-use communities."
+  },
+  "درة جروب": {
+    "en": "Dorra Group",
+    "slug": "dorra-group",
+    "logo": "",
+    "website": "",
+    "about": "مجموعة مصرية بدأت كشركة مقاولات من 1943 ودخلت التطوير العقاري في 1994، ومن أوائل اللي طوروا في الشيخ زايد. من مشاريعها زايد 2000 وزايد ريزيدنس وفيليدج ويست وأدرس ويست وجرينز وذا كورت يارد في غرب القاهرة، وأدرس إيست في شرق القاهرة.",
+    "about_en": "Egyptian group that began as a contractor in 1943 and moved into real estate development in 1994, among the first developers in Sheikh Zayed. Its projects include Zayed 2000, Zayed Residence, Village West, Address West, Greens and The Courtyard in West Cairo, and Address East in East Cairo."
+  },
+  "كي للتطوير العقاري": {
+    "en": "K Developments",
+    "slug": "k-developments",
+    "logo": "https://k-developments.com/wp-content/uploads/2025/05/k-developments-logo-1.png",
+    "website": "https://k-developments.com/",
+    "about": "كي للتطوير مطور مصري برئاسة م. عمر الفيومي، بيشتغل في السكني والساحلي والتجاري.\nمن مشاريعه بالنسيا الشروق السكني وبالنسيا بلازا في الشروق وPause في الساحل الشمالي.",
+    "about_en": "K Developments is an Egyptian developer chaired by Eng. Omar El-Fayoumi, working across residential, coastal and commercial real estate. Its portfolio includes the residential Palencia Al Shorouk, Palencia Plaza in Shorouk and Pause on the North Coast."
+  },
+  "أركانيا للتطوير العقاري": {
+    "en": "Arkania Developments",
+    "slug": "arkania-developments",
+    "logo": "",
+    "website": "https://arkaniaeg.com",
+    "about": "أركانيا للتطوير مطور مصري استثماراته وصلت حوالي 9.4 مليار جنيه لآخر 2025، وبيتوسع في شرق القاهرة ومدن الدلتا.\nمن مشاريعه ريفاد ومشرق في القاهرة الجديدة، ولافيدا ومول المنصورة الجديدة، وأركانيا بيزنس هب.",
+    "about_en": "Arkania Developments is an Egyptian developer with investments of about EGP 9.4bn by end-2025, expanding across East Cairo and Delta cities. Its projects include Refad and Mashreq in New Cairo, LAVIDA and a mall in New Mansoura, and Arkania Business Hub."
+  },
+  "جدير للتطوير العقاري": {
+    "en": "Jadeer Developments",
+    "slug": "jadeer-developments",
+    "logo": "",
+    "website": "",
+    "about": "جدير مطور مصري شغال من 2006 برئاسة محمود أبو الخير، ونفّذ أكتر من 110 مشروع في القاهرة الجديدة والشيخ زايد، وشريك IHG في فنادق Hotel Indigo.\nمن مشاريعه OBEX وCODE وGarnet وRED G، وتشابترز ريزيدنس في العاصمة الإدارية.",
+    "about_en": "Jadeer is an Egyptian developer active since 2006, chaired by Mahmoud Abou El Kheir, with more than 110 projects in New Cairo and Sheikh Zayed and a Hotel Indigo partnership with IHG. Its projects include OBEX, CODE, Garnet, RED G and Chapters Residence in the New Capital."
+  },
+  "باراجون أدير": {
+    "en": "PARAGON | ADEER",
+    "slug": "paragon-adeer",
+    "logo": "",
+    "website": "https://adeerinternational.com/ar/",
+    "about": "تحالف مصري سعودي بين باراجون للتطوير وأدير إنترناشونال، الذراع الاستثماري لسمو القابضة السعودية.\nأول مشاريعه سمو بوليفارد في مستقبل سيتي باستثمارات 70 مليار جنيه.",
+    "about_en": "An Egyptian-Saudi alliance between Paragon Developments and Adeer International, the investment arm of Saudi Sumou Holding. Its first project is Sumou Boulevard in Mostakbal City, with EGP 70bn of investment."
+  },
+  "أجنا للتطوير العقاري": {
+    "en": "Ajna Developments",
+    "slug": "ajna-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور عقاري مصري اتأسس سنة 2019، وأشهر مشاريعه منتجع كارنيليا على 100 فدان في الجلالة بالعين السخنة.\nوعنده كمان كمبوند إيست ڤيل في القاهرة الجديدة، وبيطور المرحلة الرابعة من كارنيليا (سيلينا) بالشراكة مع مَنارة للتطوير.",
+    "about_en": "An Egyptian developer founded in 2019, best known for the 100-feddan Carnelia resort in El Galala, Ain Sokhna. It also develops Eastville in New Cairo, and is delivering Carnelia's fourth phase, Selina, in partnership with Manara Developments."
+  },
+  "رايات للتطوير العقاري": {
+    "en": "Rayat Developments",
+    "slug": "rayat-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير واستثمار عقاري دخلت السوق المصري في 2025 بتحالف مع مجموعة راشد علي الجابري الإماراتية ومستثمرين مصريين وعرب.\nأول مشاريعها ملاذ ريزيدنس على 42 فدان في التوسعات الشمالية بـ 6 أكتوبر باستثمارات أكتر من 20 مليار جنيه.",
+    "about_en": "A real estate investment and development company that entered Egypt in 2025 through an alliance with the UAE's Rashid Ali Al Jabri Group and Egyptian and Arab investors. Its first project is Malaz Residence, 42 feddans in the Northern Expansions of 6th of October with over EGP 20bn of investment."
+  },
+  "إتش بي دي للتطوير العقاري": {
+    "en": "HPD Developments",
+    "slug": "hpd-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور مصري سعودي بالشراكة مع مجموعة الزامل السعودية، دخل السوق المصري في نهاية 2024 بخطة استثمارات 8 مليار جنيه.\nمن مشاريعه مول ڤوك على محور السادات في القاهرة الجديدة، وڤوك توينز في الحي الإداري بالعاصمة الإدارية.",
+    "about_en": "An Egyptian-Saudi developer partnered with Saudi Arabia's Zamil Group, which entered Egypt in late 2024 with an EGP 8bn investment plan. Its projects include VOKE mall on Sadat Axis in New Cairo and VOKE Twins in the New Capital's Administrative District."
+  },
+  "ألارينوفا": {
+    "en": "Alarinova",
+    "slug": "alarinova",
+    "logo": "",
+    "website": "https://www.alarinova.com/",
+    "about": "شركة عائلية مصرية بريطانية للاستثمار العقاري والسياحي، أصحابها عندهم خبرة مجمعة أكتر من 175 سنة في مصر وبريطانيا والخليج.\nأول مشاريعها في مصر منتجع شتايجنبرجر أيالورا في العين السخنة بتشغيل شتايجنبرجر.",
+    "about_en": "An Egyptian-British, family-owned real estate and tourism investor whose founders bring over 175 years of combined experience across Egypt, the UK and the Gulf. Its first Egyptian project is Steigenberger Resort Ayalora in Ain Sokhna, operated by Steigenberger."
+  },
+  "عوده للتطوير العقاري": {
+    "en": "Ouda Developments",
+    "slug": "ouda-developments",
+    "logo": "",
+    "website": "https://ouda-developments.com/",
+    "about": "مطور من مجموعة خالد عوده اتأسس سنة 2019 في العبور، وأصحابه ليهم أكتر من 25 سنة شغل في المدينة وسلّموا أكتر من 1000 وحدة في حوالي 130 عمارة.\nمن مشاريعهم جولف سيتي وإيزيس كايرو وسولانا وديموند تاور، وأحدثها كمبوند كناري في العبور الجديدة.",
+    "about_en": "A Khaled Ouda Group developer founded in 2019 in Obour, whose founders have over 25 years of work in the city and have delivered more than 1,000 units across about 130 buildings. Its projects include Golf City, Isis Cairo, Solana and Diamond Tower, and most recently Canary in New Obour."
+  },
+  "قنديل للتطوير العقاري": {
+    "en": "Kandeel Developments",
+    "slug": "kandeel-developments",
+    "logo": "https://kandeeldevelopments.com/wp-content/uploads/2026/06/Asset-1.png",
+    "website": "https://kandeeldevelopments.com/",
+    "about": "ذراع التطوير العقاري لمجموعة قنديل اللي اتأسست سنة 2003 وعندها أكتر من 150 مشروع.\nأشهر مشاريعها KAY90 التجاري الإداري الطبي في التجمع الخامس، وجريد لاين أول مشروع ليها في العاصمة الإدارية.",
+    "about_en": "The real estate arm of Kandeel Group, founded in 2003 with more than 150 projects. It is known for KAY90, a commercial, office and medical project in the Fifth Settlement, and Gridline, its first New Capital project."
+  },
+  "باركسايد للتطوير العقاري": {
+    "en": "Parkside Developments",
+    "slug": "parkside-developments",
+    "logo": "",
+    "website": "https://parkside-dev.com/",
+    "about": "مطور جديد بيركز على الكمبوندات البوتيك، أسسه محمد جيوشي وم. محمود عيسى وم. أحمد إمام بخبرة في العمارة والمقاولات ومواد البناء.\nأول مشاريعه كمبوند كانوبي للفيلات في زايد الجديدة.",
+    "about_en": "A new developer focused on boutique communities, founded by Mohamed Gioshy, Eng. Mahmoud Eissa and Eng. Ahmed Emam, with backgrounds in architecture, contracting and building materials. Its first project is Canopy, a villa compound in New Zayed."
+  },
+  "سبيس شيبرز للتطوير العقاري": {
+    "en": "Space Shapers Developments",
+    "slug": "space-shapers-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير عقاري تابعة لمجموعة العجوز اللي شغالة في السوق المصري من 2005.\nأول مشاريعها رواج بيزنس كومبليكس التجاري الإداري الطبي على المحور المركزي في 6 أكتوبر.",
+    "about_en": "A real estate developer backed by Al Agouz Group, active in Egypt since 2005. Its first project is Rawaj Business Complex, a retail, office and medical building on the Central Axis in 6th of October City."
+  },
+  "نيشنز أوف سكاي": {
+    "en": "Nations of Sky",
+    "slug": "nations-of-sky",
+    "logo": "",
+    "website": "",
+    "about": "الذراع العقاري لجهاز مستقبل مصر للتنمية المستدامة، دخلت السوق سنة 2025.\nمن مشاريعها زمرد إيست في القاهرة الجديدة وجريان في زايد الجديدة وسكاي ريدج إكزكيوتيفز الإداري وبيرلا في الساحل الشمالي.",
+    "about_en": "The real estate arm of the Future of Egypt Authority for Sustainable Development, which entered the market in 2025. Its projects include Zomra East in New Cairo, Jirian in New Zayed, the SkyRidge Executives office hub and Perla on the North Coast."
+  },
+  "مصر الجديدة للإسكان والتعمير": {
+    "en": "Misr Al Gadida for Housing and Development",
+    "slug": "misr-al-gadida",
+    "logo": "",
+    "website": "",
+    "about": "من أقدم شركات التطوير في مصر، اتأسست سنة 1905 وهي اللي بنت حي مصر الجديدة، وتابعة للشركة القابضة للتشييد والتعمير.\nبتطور مدينة هليوبوليس الجديدة على 5,400 فدان، وأول مشروع بتطوره بنفسها جوه المدينة هو جادينة.",
+    "about_en": "One of Egypt's oldest developers, founded in 1905 as the builder of Heliopolis and now part of the state-owned Holding Company for Construction and Development. It owns and plans the 5,400-feddan New Heliopolis City, where Jadinah is its first self-developed project."
+  },
+  "أثر للتطوير العمراني": {
+    "en": "ATHAR Developments",
+    "slug": "athar-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير عمراني تابعة لمجموعة السيد شحاتة (ESG) اللي ليها خبرة أكتر من 50 سنة.\nأول مشاريعها السكنية صفو ريزيدنس في الشيخ زايد، وبتقدم مبادرة «العقد المتوازن» ببند الخروج الآمن للعملاء.",
+    "about_en": "An urban developer within El Sayed Shehata Group (ESG), which has more than 50 years of experience. Its first residential project is SAFW Residence in Sheikh Zayed, sold under its 'Balanced Contract' initiative with a Safe Exit clause."
+  },
+  "ماتر ميكرز للتطوير العقاري": {
+    "en": "Matter Makers Developments",
+    "slug": "matter-makers-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور عقاري مصري جديد بيقوده د. أحمد مصطفى مبروك، وبيشتغل في شرق القاهرة.\nمن مشاريعه جنوب هب في القاهرة الجديدة وكمبوند كومونا في العبور الجديدة.",
+    "about_en": "A new Egyptian developer chaired by Dr. Ahmed Mostafa Mabrouk, active in East Cairo. Its projects include Ganoub Hub in New Cairo and the COMUNA compound in New Obour."
+  },
+  "ابتكار للتطوير العقاري": {
+    "en": "Ebtikar Developments",
+    "slug": "ebtikar-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة شغالة في التسويق العقاري من 2003 ودخلت التطوير، ومتخصصة في المنتجات العقارية المتخصصة زي المجمعات الطبية.\nأحدث مشاريعها آي بي كلينكس الطبي في البنفسج بالتجمع الخامس.",
+    "about_en": "A firm active in real estate marketing since 2003 that moved into development, focusing on specialised products such as medical complexes. Its latest project is the IB Clinx medical complex in El Banafseg, Fifth Settlement."
+  },
+  "مونتيرا للتطوير العقاري": {
+    "en": "Monterra Developments",
+    "slug": "monterra-developments",
+    "logo": "",
+    "website": "",
+    "about": "شراكة مصرية روسية اتأسست في 2025، والشركات الشقيقة ليها شغل في المقاولات في مشروعات قومية منها محطة الضبعة النووية.\nأول مشاريعها مونتيرا باي في الضبعة بالساحل الشمالي.",
+    "about_en": "An Egyptian-Russian partnership founded in 2025, whose sister contracting companies have worked on national projects including the El Dabaa nuclear plant. Its first project is Monterra Bay in El Dabaa on the North Coast."
+  },
+  "تي ديفلوبمنتس": {
+    "en": "T Developments",
+    "slug": "t-developments",
+    "logo": "",
+    "website": "",
+    "about": "البراند العقاري الجديد لمجموعة تترا، اللي ليها أكتر من 20 سنة في الكويت وحوالي 40 مشروع سكني وطبي وإداري وفندقي هناك. دخلت مصر في 2026 بمشروع تي 19 في الحي المالي بالعاصمة الإدارية، ومستهدفة استثمارات 10 مليار جنيه لحد 2030.",
+    "about_en": "The new real estate brand of Tetra Group, which has more than 20 years in Kuwait and about 40 residential, medical, office and hospitality projects there. It entered Egypt in 2026 with T19 in the New Capital's Financial District and targets EGP 10 billion of investment by 2030."
+  },
+  "إم آر إس للتطوير العقاري": {
+    "en": "MRS Developments",
+    "slug": "mrs-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور عقاري بخبرة أكتر من 22 سنة في الإمارات، نفّذ هناك عشرات المشاريع السكنية والفندقية والصناعية. أول كمبوند ليه في مصر فيالي ريزيدنس في العبور الجديدة.",
+    "about_en": "A real estate developer with more than 22 years of experience in the UAE, where it has delivered dozens of residential, hospitality and industrial projects. Its first Egyptian compound is Viale Residence in New Obour."
+  },
+  "الإمارات للتطوير العقاري": {
+    "en": "Al Emarat Development",
+    "slug": "al-emarat-development",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير عقاري جديدة في السوق المصري بيرأس مجلس إدارتها عبدالله المنشاوي، ودخلت السوق في 2026 بمشروع فيرست بلازا مول في حدائق أكتوبر.\nخطتها الخمسية فيها 3 مشروعات منهم مشروع عمراني متكامل، وبتشتغل مع حافظ للاستشارات وKAD لإدارة المولات.",
+    "about_en": "A new developer in the Egyptian market chaired by Abdallah El-Menshawy, which debuted in 2026 with First Plaza Mall in Hadayek October. Its five-year plan covers three projects, including an integrated urban development, working with Hafez Consultants and KAD Commercial Property Management."
+  },
+  "سيتي إيدج للتطوير العقاري": {
+    "en": "City Edge Developments",
+    "slug": "city-edge-developments",
+    "logo": "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2025/05/logo-1.svg",
+    "website": "https://cityedgedevelopments.com",
+    "about": "سيتي إيدج شركة تطوير وإدارة أصول عقارية اتأسست سنة 2017، ومملوكة لهيئة المجتمعات العمرانية الجديدة وبنك التعمير والإسكان.\nمن أشهر مشاريعها المقصد وجاردن سيتي الجديدة في العاصمة الإدارية، وأبراج نورث إيدج وداون تاون والعلمين الجديدة، وV40 ولاش فالي في القاهرة الجديدة.",
+    "about_en": "City Edge Developments is a real estate developer and asset manager founded in 2017 and owned by the New Urban Communities Authority and the Housing and Development Bank. Its best-known projects include Al Maqsad and New Garden City in the New Capital, North Edge Towers and Downtown in New Alamein, and V40 and Lush Valley in New Cairo."
+  },
+  "وادي دجلة للتطوير العقاري": {
+    "en": "Wadi Degla Developments",
+    "slug": "wadi-degla-developments",
+    "logo": "https://wadidegladevelopments.com/wp-content/uploads/2026/01/logo-1.webp",
+    "website": "https://wadidegladevelopments.com",
+    "about": "وادي دجلة للتطوير العقاري شغالة من 2005 وسلّمت أكتر من 18 ألف وحدة في حوالي 20 مشروع.\nمن أشهر مشاريعها مورانو وبلومار ومارينا وادي دجلة في العين السخنة، وبروميناد في القاهرة الجديدة وبيراميدز ووك في أكتوبر.",
+    "about_en": "Wadi Degla Developments has been active since 2005 and has delivered more than 18,000 units across about 20 projects. Its best-known projects include Murano, Blumar and Marina Wadi Degla in Ain Sokhna, Promenade in New Cairo and Pyramids Walk in 6th of October."
+  },
+  "بالمير للتطوير العقاري": {
+    "en": "Palmier Developments",
+    "slug": "palmier-developments",
+    "logo": "https://www.palmierdevelopments.com/assets/images/logo-lite.png",
+    "website": "https://www.palmierdevelopments.com",
+    "about": "بالمير للتطوير العقاري شركة مصرية اتأسست سنة 2016 ومركزة على غرب القاهرة، وكانت من أوائل الشركات اللي سلمت وحدات في الشيخ زايد الجديدة.\nمن أشهر مشاريعها سلسلة Zayard (زايارد فيلا، إيليت، أفينيو، نورث سترايك، ريزيدنس) وكمبوند الفيلات Vert.",
+    "about_en": "Palmier Developments is an Egyptian developer founded in 2016 and focused on West Cairo, and was among the first to hand over units in New Sheikh Zayed.\nIts best-known projects include the Zayard series (Zayard Villa, Elite, Avenue, North Strike, ResidenceZ) and the villa compound Vert."
+  },
+  "الجابري للتطوير": {
+    "en": "El Gabry Developments",
+    "slug": "el-gabry-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/8d6a5835-7759-42ac-bd21-93caf344fdd4/logo/image/OqSI1E6SDVluDfsmXtmInGfv2PPd66_4o8aRfKGyaQ4=/original.png",
+    "website": "https://elgabrydevelopments.com",
+    "about": "الجابري للتطوير ذراع التطوير العقاري لمجموعة الجابري اللي بدأت كشركة مقاولات، وليها أكتر من 15 سنة في السوق ودخلت الشيخ زايد وزايد الجديدة سنة 2019.\nمن أشهر مشاريعها ذا ايت وأيرا ولاك ڤيل وماجوريل و One50 في زايد الجديدة.",
+    "about_en": "El Gabry Developments is the real estate arm of El Gabry Group, which started as a contracting company; it has more than 15 years in the market and entered Sheikh Zayed and New Zayed in 2019.\nIts best-known projects include The 8, IRA, Lac Ville, Majorelle and One50 in New Zayed."
+  },
+  "أب وايد للتطوير العقاري": {
+    "en": "Upwyde Developments",
+    "slug": "upwyde-developments",
+    "logo": "",
+    "website": "",
+    "about": "أب وايد للتطوير العقاري بتقول إن وراها خبرة أكتر من 40 سنة في تطوير الأراضي، وعندها 9 مشاريع سكنية وتجارية وإدارية وطبية في شرق وغرب القاهرة.\nمن أشهر مشاريعها سكاي رامب في الشيخ زايد، ووايت ريزيدنس وسينكو وبارك ڤي في القاهرة الجديدة.",
+    "about_en": "Upwyde Developments cites more than 40 years of land development experience and has nine residential, commercial, administrative and medical projects across East and West Cairo.\nIts best-known projects include Skyramp in Sheikh Zayed, and White Residence, Cinco and Prk Vie in New Cairo."
+  },
+  "كرنك للتطوير العقاري": {
+    "en": "Karnak Developments",
+    "slug": "karnak-developments",
+    "logo": "",
+    "website": "",
+    "about": "كرنك للتطوير العقاري شركة مصرية اتأسست سنة 1990، طورت أكتر من 400 ألف متر مربع وسلمت أكتر من 3,150 وحدة سكنية.\nمن أشهر مشاريعها ميامي سيتي والمنتزه إليجانس وسموحة إليجانس في إسكندرية، وفيتالي مول في التجمع الخامس، وبلفا في الشيخ زايد.",
+    "about_en": "Karnak Developments is an Egyptian developer founded in 1990 that has developed more than 400,000 m² and delivered over 3,150 residential units.\nIts best-known projects include Miami City, Montazah Elegance and Smouha Elegance in Alexandria, Vitali Mall in the Fifth Settlement, and Belva in Sheikh Zayed."
+  },
+  "ديونز كابيتال جروب": {
+    "en": "Dunes Capital Group",
+    "slug": "dunes-capital-group",
+    "logo": "",
+    "website": "https://www.facebook.com/dunesdevelopments",
+    "about": "شركة تطوير عقاري مصرية (Dunes Developments) دخلت السوق سنة 2008، وشغلها مركز على الكمبوندات السكنية الفاخرة في غرب القاهرة.\nمن مشاريعها زايد ريجنسي وفي ليفلز في الشيخ زايد، وفي ريزيدنس في 6 أكتوبر.",
+    "about_en": "An Egyptian developer (Dunes Developments) in the market since 2008, focused on upscale residential compounds in West Cairo.\nIts projects include Zayed Regency and V Levels in Sheikh Zayed and V Residence in 6th of October."
+  },
+  "مجموعة الربوة": {
+    "en": "Al Rabwa Group",
+    "slug": "al-rabwa-group",
+    "logo": "",
+    "website": "https://www.facebook.com/rabwa.properties",
+    "about": "مطور عقاري مصري خاص اتأسس سنة 2009، وبيركز على مجتمعات سكنية متكاملة حوالين المدارس.\nأشهر مشاريعه زايد ديونز في الشيخ زايد، وماكانا سيتي ومجمع جلوبال بارادايم للمدارس في مستقبل سيتي.",
+    "about_en": "A private Egyptian developer founded in 2009, focused on integrated residential communities built around schools.\nIts best-known projects are Zayed Dunes in Sheikh Zayed, and Macana City and the Global Paradigm schools complex in Mostakbal City."
+  },
+  "ذا لاند ديفلوبرز": {
+    "en": "The Land Developers (TLD)",
+    "slug": "the-land-developers",
+    "logo": "",
+    "website": "https://www.facebook.com/TheLandDevelopers",
+    "about": "مطور عقاري مصري معروف بالمشاريع البوتيك قليلة الكثافة وبسياسة 80% مساحات مفتوحة و20% مباني.\nمن مشاريعه كوكون في مستقبل سيتي، وأرمونيا في العاصمة الإدارية، وإل بايو في سهل حشيش، وويستريكت في الشيخ زايد.",
+    "about_en": "An Egyptian developer known for boutique, low-density projects with an 80% open space, 20% built-up policy.\nIts projects include Kukun in Mostakbal City, Armonia in the New Capital, Il Bayou in Sahl Hasheesh and Westrict in Sheikh Zayed."
+  },
+  "بولاريس هومز": {
+    "en": "Polaris Homes",
+    "slug": "polaris-homes",
+    "logo": "",
+    "website": "https://homes.polarisparks.com/",
+    "about": "الذراع العقاري لبولاريس باركس، المطور الصناعي اللي شغال في مصر من 2007 وأول مطور خاص يترخّص من هيئة التنمية الصناعية.\nأول مشاريعه السكنية أوزيل ريزيدنسز وأوزيل فيلاز في الشيخ زايد، وبيركز على كمبوندات بوتيك قليلة الكثافة.",
+    "about_en": "The residential arm of Polaris Parks, an industrial developer active in Egypt since 2007 and the first private developer licensed by the Industrial Development Authority.\nIts first residential projects are Özel Residences and Özel Villas in Sheikh Zayed, focusing on low-density boutique compounds."
+  },
+  "جروفا للتطوير العقاري": {
+    "en": "Grova Developments",
+    "slug": "grova-developments",
+    "logo": "",
+    "website": "",
+    "about": "الذراع العقاري الجديد لحسن علام القابضة، من أكبر مجموعات المقاولات والبنية التحتية في مصر.\nأول مشاريعه جروفا إيست هيلز على 300 فدان في القاهرة الجديدة، واتطرح في يونيو 2026.",
+    "about_en": "The new real estate brand of Hassan Allam Holding, one of Egypt's largest construction and infrastructure groups.\nIts first community is Grova EastHills, 300 feddans in New Cairo, released in June 2026."
+  },
+  "دبي مصر للتطوير العقاري": {
+    "en": "Dubai Misr Developments",
+    "slug": "dubai-misr-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور مركز على المشاريع متعددة الاستخدامات بهوية معمارية واضحة في العاصمة الإدارية، ورئيس مجلس إدارته المهندس عبد الفتاح المر.\nمن مشاريعه برج أوبسيديير الحاصل على جايزة أفضل تصميم معماري في Arabian Property Awards 2025، وذا بايلون على النهر الأخضر.",
+    "about_en": "A developer focused on mixed-use destinations with a strong architectural identity in the New Capital, chaired by Eng. Abdel Fattah El-Mor.\nIts projects include Obsidier Tower, winner of Best Architectural Design at the 2025 Arabian Property Awards, and The Pylon on the Green River."
+  },
+  "نايا للتطوير العقاري": {
+    "en": "NAIA Developments",
+    "slug": "naia-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/cdb2dd2b-187f-4804-be1b-1e4a6524ac65/logo/image/4kehtwbr2aywR3AhDyGiWc03WmgYoAm72eusx1L-Uso=/original.webp",
+    "website": "",
+    "about": "جميرا إيجيبت سابقًا، وغيّرت اسمها لنايا حوالي 2021، وعندها محفظة أراضي حوالي 250 أكر.\nمشاريعها نايا ويست في زايد الجديدة ونايا باي في رأس الحكمة.",
+    "about_en": "Formerly Jumeirah Egypt, rebranded as NAIA around 2021, with a land portfolio of about 250 acres.\nIts projects are Naia West in New Zayed and Naia Bay in Ras El Hekma."
+  },
+  "إتش إم إيه للتطوير العقاري": {
+    "en": "HMA Developments",
+    "slug": "hma-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/aa64cc84-4e3a-4fce-ba2b-83f85728358d/logo/image/V4bjZv_QHKGlXhKhGon4f9qgTqLOM49RptTLZqvFEIY=/original.png",
+    "website": "",
+    "about": "تحالف بين مطورين شغالين في 6 أكتوبر، اتأسس سنة 2015.\nمن مشاريعه كمبوند بي ويست في حدائق أكتوبر.",
+    "about_en": "An alliance of developers active in 6th of October, established in 2015.\nIts projects include B West in Hadayek October."
+  },
+  "النصر للإسكان والتعمير": {
+    "en": "El Nasr Housing & Development",
+    "slug": "el-nasr-housing-and-development",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/bf86cac4-611f-4b7c-91f7-8f5ecddc63ee/logo/image/0JUFDpMR0yvVFCDuE_cC9uj__M6jA9s8P4_qZJi-Cng=/original.png",
+    "website": "",
+    "about": "شركة تابعة للشركة القابضة للتشييد والتعمير.\nمن مشاريعها كمبوند كالما في حدائق أكتوبر.",
+    "about_en": "A subsidiary of the Holding Company for Construction and Development (HCCD).\nIts projects include Calma in Hadayek October."
+  },
+  "دانا للتطوير العقاري": {
+    "en": "Dana Developments",
+    "slug": "dana-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/6980fbc9-c5a8-4904-b68d-810c48ab0f16/logo/image/UhxemDxKHgCPFL_kqvQGAwIgwWD3xOrAooAyXuj8O6w=/original.png",
+    "website": "",
+    "about": "مطور شغال في غرب القاهرة.\nمشروعه سكاي هيلز في حدائق أكتوبر، شقق وبنتهاوس بأسعار متوسطة.",
+    "about_en": "A developer active in West Cairo.\nIts project is Sky Hills in Hadayek October, offering mid-priced apartments and penthouses."
+  },
+  "أوراسكوم للتنمية": {
+    "en": "Orascom Development",
+    "slug": "orascom-development",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/dc42cfb9-ea46-4eae-b5c5-cbed85c0950c/logo/image/DbMzyJxS94hVoMg5bYjbd7f4m95AFicWVIT88ZvdOy0=/original.webp",
+    "website": "https://www.orascomdh.com/",
+    "about": "من أشهر مطوري المدن المتكاملة في مصر، وصاحبة مدينة الجونة على البحر الأحمر.\nمن مشاريعها كمان مكادي هايتس، وأو ويست في 6 أكتوبر.",
+    "about_en": "One of Egypt's best-known developers of integrated towns and the company behind El Gouna on the Red Sea.\nIts projects also include Makadi Heights and O West in 6th of October."
+  },
+  "بيتا إيجيبت": {
+    "en": "Beta Egypt",
+    "slug": "beta-egypt",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/498db365-0b1d-4342-98e7-21d428c04638/logo/image/JHmaiB08ZcVt2aKt_3uvV7G8EBwnwGj-BpmIS_Zf8yQ=/original.png",
+    "website": "",
+    "about": "مطور سكني شغال في شرق وغرب القاهرة.\nمن مشاريعه بيتا جرين في مستقبل سيتي وبيتا ريزيدنس في حدائق أكتوبر.",
+    "about_en": "A residential developer active in East and West Cairo.\nIts projects include Beta Green in Mostakbal City and Beta Residence in Hadayek October."
+  },
+  "تسلا للتطوير العقاري": {
+    "en": "Tesla Developments",
+    "slug": "tesla-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/a80b28c5-8dbb-4186-8a80-83e2eeb95ad6/logo/image/U77oYgiqYF-sP_Sjj3wvIq7_LMWIDBX19WTpJMAnrjs=/original.png",
+    "website": "",
+    "about": "مطور بدأ من حدائق أكتوبر وتوسّع في 6 أكتوبر وبدر، وأسسه المهندس ياسر صالح.\nسلّم جرين تاون وجرين بلازا وجرين لايف، وبينفذ جرين سيتي وتسلا ريزيدنس وتسلا أيلاند.",
+    "about_en": "A developer that started in Hadayek October and expanded to 6th of October and Badr City, founded by Eng. Yasser Saleh.\nIt has delivered Green Town, Green Plaza and Green Life, and is building Green City, Tesla Residence and Tesla Island."
+  },
+  "جيتس للتطوير العقاري": {
+    "en": "Gates Developments",
+    "slug": "gates-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/38a1c1c5-11e7-42a5-aff5-2824ec879bc2/logo/image/XZPJNxpA2Rc5nETn5OXUYpmrZUBx58OKCBADpFWn4NY=/original.webp",
+    "website": "",
+    "about": "مطور شغال في غرب القاهرة.\nمن مشاريعه جيتس بريفيه في الشيخ زايد ولوجار في زايد الجديدة.",
+    "about_en": "A developer active in West Cairo.\nIts projects include Gates Prive in Sheikh Zayed and Lugar in New Zayed."
+  },
+  "جي ديفلوبمنتس": {
+    "en": "G Developments",
+    "slug": "g-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/4c72ba36-dd40-4301-baeb-61b5919ee771/logo/image/pzI9z126LWMiLU2Gm4ALCabHPT1OShnnH-Kz_Tp_Evw=/original.png",
+    "website": "",
+    "about": "مطور عقاري شغال في غرب القاهرة.\nمن مشاريعه آيفي في زايد الجديدة على طريق الإسكندرية الصحراوي.",
+    "about_en": "A real estate developer active in West Cairo.\nIts projects include Ivy in New Zayed on the Alexandria Desert Road."
+  },
+  "نامية للتطوير العقاري": {
+    "en": "Namya Developments",
+    "slug": "namya-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/b674e8f9-8ab4-4df2-a14a-988fbb7c04a5/logo/image/awYSXvmKUFT9_0-JQoUO-D1PDRZKQflDIFAvkpgqERE=/original.png",
+    "website": "",
+    "about": "مطور سكني شغال في الشيخ زايد.\nمن مشاريعه نامية ويست.",
+    "about_en": "A residential developer active in Sheikh Zayed.\nIts projects include Namya West."
+  },
+  "مراكز": {
+    "en": "MARAKEZ",
+    "slug": "marakez",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/133cf6c4-8d53-4735-b967-d890f5cd1395/logo/image/nuPrissBc2nBYXNXUkranoG4poMFlxBUfN5zXaL0ALs=/original.webp",
+    "website": "",
+    "about": "مطور مشاريع متعددة الاستخدامات في مصر.\nمن مشاريعه إيون في 6 أكتوبر قدام مول العرب، ورملة على الساحل الشمالي.",
+    "about_en": "A developer of mixed-use projects in Egypt.\nIts projects include Aeon in 6th of October, facing Mall of Arabia, and Ramla on the North Coast."
+  },
+  "نايل ستون للتطوير العمراني": {
+    "en": "Nilestone Urban Development",
+    "slug": "nilestone-urban-development",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/a82d5eb0-f846-41f6-9690-ca2227be81c2/logo/image/EEuS1iRtVeOeP2R26-V1myCSXmsUzLExxdk9Lj5KtNU=/original.png",
+    "website": "",
+    "about": "مطور سكني شغال في حدائق أكتوبر.\nمن مشاريعه سمايا ريزيدنس.",
+    "about_en": "A residential developer active in Hadayek October.\nIts projects include Samaya Residence."
+  },
+  "دار المغربي": {
+    "en": "Dar El Maghraby",
+    "slug": "dar-el-maghraby",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/6337d0eb-fd65-48e5-bdce-b8e4fbaa508e/logo/image/fNWoZC8BQDFj25C2M8seWSuWl9XSVDnRcjkkc8nS1qw=/original.png",
+    "website": "",
+    "about": "مطور سكني شغال في 6 أكتوبر.\nمن مشاريعه المروج ورا مول العرب.",
+    "about_en": "A residential developer active in 6th of October.\nIts projects include Murooj, behind Mall of Arabia."
+  },
+  "مارجنز للتطوير العقاري": {
+    "en": "Margins Developments",
+    "slug": "margins-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/9198cdd0-5beb-4adb-b9bf-4ded0e36ffad/logo/image/_7Zwsx4owV7VfJ8ByNKOlfiL12UzNQvYOGuSeSykDG0=/original.png",
+    "website": "",
+    "about": "مطور شغال في العاصمة الإدارية.\nمن مشاريعه أوكس إيجيبت للشقق الفندقية بإدارة Minor Hotels.",
+    "about_en": "A developer active in the New Capital.\nIts projects include Oaks Egypt, serviced apartments operated by Minor Hotels."
+  },
+  "ماين ماركس للتطوير العقاري": {
+    "en": "Main Marks",
+    "slug": "main-marks",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/c0e7aa3d-3635-4133-a052-5b2f914a4e17/logo/image/97xTl5SltpTZl9420HommaO61oF_F_WtXsVyc_ANBfU=/original.png",
+    "website": "",
+    "about": "مطور شغال في القاهرة الجديدة.\nمن مشاريعه موراي في التجمع الخامس.",
+    "about_en": "A developer active in New Cairo.\nIts projects include Moray in the Fifth Settlement."
+  },
+  "سنترادا للتطوير العقاري": {
+    "en": "Centrada Developments",
+    "slug": "centrada-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/fdae74f6-87aa-47d0-be69-86de5d8c461b/logo/image/NNJfkDQehHTDdpTfvXAOj0tpPBx33sKOlbVdzoX9oBI=/original.webp",
+    "website": "",
+    "about": "مطور تأسس سنة 2013 باسم عمر عبد الله للتطوير، وشغال في 6 أكتوبر.\nمن مشاريعه كايت ريزيدنس وكايت كومبليكس وC9 وسنترادا رايز.",
+    "about_en": "Founded in 2013 as Omar Abdallah Developments and active in 6th of October.\nIts projects include Kite Residence, Kite Complex, C9 and Centrada Rise."
+  },
+  "جنيدي جروب للتطوير العقاري": {
+    "en": "Genedy Group Developments",
+    "slug": "genedy-group-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/56694520-2a7a-4262-9320-6d7abf4de76c/logo/image/CQPaSQa_21ddrlORzlq66h-UTWeXpxSVXIZKCQ075DY=/original.png",
+    "website": "",
+    "about": "مطور سكني شغال في زايد الجديدة.\nمن مشاريعه لا بلاس.",
+    "about_en": "A residential developer active in New Zayed.\nIts projects include La Place."
+  },
+  "بدر الدين للتطوير العقاري": {
+    "en": "Badreldin Developments",
+    "slug": "badreldin-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور شغال من 1995، نفذ أكتر من مليون متر مربع وأكتر من 10 مشاريع في غرب القاهرة.\nمن مشاريعه كيان وONE33.",
+    "about_en": "Active since 1995, with more than 1 million m² built and over 10 projects in West Cairo.\nIts projects include Kayan and ONE33."
+  },
+  "دي إم للتطوير العقاري": {
+    "en": "DM Developments",
+    "slug": "dm-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور شغال في مصر وعمان وألمانيا وإنجلترا، وعنده حوالي 3 مليون متر أراضي في مصر.\nمن مشاريعه ڤينت في زايد الجديدة وذا جروف في العين السخنة.",
+    "about_en": "A developer operating in Egypt, Oman, Germany and the UK, with about 3 million m² of land in Egypt.\nIts projects include VYNT in New Zayed and The Groove in Ain Sokhna."
+  },
+  "نايل للتطوير العقاري": {
+    "en": "Nile Developments",
+    "slug": "nile-developments",
+    "logo": "https://realestate.eg/images/developer/2021/nile-development.webp",
+    "website": "",
+    "about": "مطور شغال في العاصمة الإدارية ومعروف بالأبراج.\nمن مشاريعه ريفر ديستريكت وتايكون ونايل بيزنس سيتي.",
+    "about_en": "A New Capital developer known for its towers.\nIts projects include River District, Tycoon and Nile Business City."
+  },
+  "إم جي للتطوير العقاري": {
+    "en": "MG Developments",
+    "slug": "mg-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/609d6874-60c1-4021-ae9c-cfab2b5060a6/logo/image/xK2FcBxIOGXtMzq_uQiCYfQz7vzPLwrOssIyWTFBCgg=/original.png",
+    "website": "",
+    "about": "مطور شغال في المشاريع الساحلية بطابع فندقي.\nمن مشاريعه سولارا في العين السخنة، بالتعاون مع مكتب YBA وفنادق ريتاج القطرية.",
+    "about_en": "A developer focused on hospitality-style coastal projects.\nIts projects include Solara in Ain Sokhna, with YBA architects and Qatar's Retaj Hotels."
+  },
+  "وينفيستور للتطوير العقاري": {
+    "en": "Winvestor Developments",
+    "slug": "winvestor-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/76b40c74-0378-4f46-85be-1b41b1139574/logo/image/1kkmffpxbVyZjwL51u0OhQtk-8V-oX1zuSjhAOVzncQ=/original.png",
+    "website": "",
+    "about": "مطور شغال في السوق المصري من حوالي 5 سنين.\nمن مشاريعه iSheraton في مصر الجديدة وكابيلا ريزيدنس في المعادي وأوريفيا في التجمع السادس.",
+    "about_en": "A developer active in Egypt for about five years.\nIts projects include iSheraton in Heliopolis, Capella Residence in Maadi and Aurevia in the Sixth Settlement."
+  },
+  "ألكيمي للتطوير العقاري": {
+    "en": "Alchemy Developments",
+    "slug": "alchemy-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور برئاسة مؤمن حسن، ومن مشاريعه رواء في الساحل الشمالي عند الكيلو 75.",
+    "about_en": "A developer chaired by Moamen Hassan; its projects include Rowaa on the North Coast at km 75."
+  },
+  "جولدن هاوس للتطوير العقاري": {
+    "en": "Golden House",
+    "slug": "golden-house",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/1815c0ec-cc1d-486d-be95-771be46009a1/logo/image/l-xpm0B_zFrv-kn5HTyJY444sMROTszsZl7DX62j0A8=/original.png",
+    "website": "",
+    "about": "مطور شغال في العاصمة الإدارية، ومن مشاريعه كمبوند روزيس السكني.",
+    "about_en": "A developer working in the New Capital; its projects include the Roses residential compound."
+  },
+  "إتش آي جي للتطوير العقاري": {
+    "en": "HIG Development",
+    "slug": "hig-development",
+    "logo": "",
+    "website": "",
+    "about": "مطور شغال في حدائق أكتوبر، ومن مشاريعه براح ريزيدنس وكازا مول.",
+    "about_en": "A developer working in Hadayek October; its projects include Barah Residence and Caza Mall."
+  },
+  "مودون للتطوير العقاري": {
+    "en": "MODON Developments",
+    "slug": "modon-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/7322f551-9a42-432a-9ad6-bd3a2c7fd6e9/logo/image/ODGQ15jwCgklky-HoqSFkrfpdf1tnkTl1AP2sL3S_rc=/original.png",
+    "website": "",
+    "about": "مطور شغال في أكتوبر والقاهرة الجديدة والعاصمة الإدارية.\nمن مشاريعه فيلاجيو في أكتوبر ومودون جولف تاون في التجمع السادس.",
+    "about_en": "A developer working in October, New Cairo and the New Capital.\nIts projects include Villagio in October and Modon Golf Town in the Sixth Settlement."
+  },
+  "مجموعة المرشدي": {
+    "en": "Morshedy Group",
+    "slug": "morshedy-group",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/de86bfb0-4450-4f88-9c57-6118d81ba214/logo/image/0qhQ1upsP5ZMvKE7SAGDydeF2WoIy-ZtcG6DueZA6sc=/original.png",
+    "website": "",
+    "about": "مطور ليه مشاريع في أكتوبر الجديدة، منها ويست كورتس وبالمز وليك فرونت.",
+    "about_en": "A developer with projects in New October, including West Courts, Palms and Lakefront."
+  },
+  "ميراد للتطوير العقاري": {
+    "en": "Mirad Development",
+    "slug": "mirad-development",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/3c9d0a04-9942-4491-b52d-846b4ec71065/logo/image/3C0ckFlgJgyHnKDo82Xp7xYC8nF9wWs_AfmlE9mJVF8=/original.png",
+    "website": "",
+    "about": "مطور شغال في الشيخ زايد وزايد الجديدة، ومن مشاريعه ڤيلاريا وڤي تاون وإم أبارتمنتس.",
+    "about_en": "A developer working in Sheikh Zayed and New Zayed; its projects include Villaria, V Town and M Apartments."
+  },
+  "سيركل كوميونيتيز": {
+    "en": "Circle Communities",
+    "slug": "circle-communities",
+    "logo": "",
+    "website": "",
+    "about": "مطور شغال في الشيخ زايد وزايد الجديدة، ومن مشاريعه لومين هايتس وروڤا وألورا هاب.",
+    "about_en": "A developer working in Sheikh Zayed and New Zayed; its projects include Lumin Heights, Rova and Alora Hub."
+  },
+  "هيلز للتطوير العقاري": {
+    "en": "Hills Developments",
+    "slug": "hills-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور شغال في الشيخ زايد، ومن مشاريعه كلاود سايد وزيا بارك.\nعامل شراكة من 2025 مع بروتكشن للتطوير العقاري.",
+    "about_en": "A developer working in Sheikh Zayed; its projects include Cloudside and Zia Park.\nIt has partnered with Protection Real Estate Development since 2025."
+  },
+  "المجموعة السعودية للتطوير": {
+    "en": "Saudi Group Developments",
+    "slug": "saudi-group-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/4cef378d-0d84-41a9-b352-fbc897dc620c/logo/image/RJ0rKdhkAUEVhTgeJgQGnyL9XOeT8ltnZeFLjsFknKw=/original.png",
+    "website": "",
+    "about": "مطور شغال في الشيخ زايد، ومن مشاريعه ڤاليا قدام القرية الذكية.",
+    "about_en": "A developer working in Sheikh Zayed; its projects include Valea, facing Smart Village."
+  },
+  "تاج العقارية": {
+    "en": "Taj Real Estate",
+    "slug": "taj-real-estate",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/a039f96f-82f3-4718-ba9d-584c4d1010d0/logo/image/86wHpGYVXqUP3BtRq1XlvpBCdsSFxEfMBcAYxx4TFhk=/original.png",
+    "website": "",
+    "about": "مطور شغال في الشيخ زايد، ومن مشاريعه إيليت ويست.",
+    "about_en": "A developer working in Sheikh Zayed; its projects include Elite West."
+  },
+  "طيبة روز للتطوير العقاري": {
+    "en": "Tiba Rose",
+    "slug": "tiba-rose",
+    "logo": "",
+    "website": "",
+    "about": "مطور شغال في زايد الجديدة، ومن مشاريعه تمايا بتصميم YBA.",
+    "about_en": "A developer working in New Zayed; its projects include Tamaya, designed by YBA."
+  },
+  "نيو إيرا للتطوير العقاري": {
+    "en": "New Era Developments",
+    "slug": "new-era-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور شغال في زايد الجديدة، ومن مشاريعه ميراي 2 للفيلات.",
+    "about_en": "A developer working in New Zayed; its projects include the Meray 2 villa community."
+  },
+  "زد جي للتطوير العقاري": {
+    "en": "ZG Developments",
+    "slug": "zg-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/6b3ee1f8-e7bf-4ae5-8ddb-89d8b04ac41f/logo/image/tAxsy7IiBoI7koxFeOvUoIWqPWXGQoV_c8ghfleAsBU=/original.png",
+    "website": "",
+    "about": "الجيل التاني من شركة النيل للإسكان والتعمير اللي اتأسست سنة 1987.\nمن مشاريعه زايد جرينز وتابا ويست وSVN Shades وSTAY في زايد.",
+    "about_en": "The second generation of El Nile for Housing and Urban Development, established in 1987.\nIts projects include Zayed Greens, Tabah West, SVN Shades and STAY in Zayed."
+  },
+  "بليدج للتطوير العقاري": {
+    "en": "Pledge Development (PLDG)",
+    "slug": "pledge-development",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/bc5d0a3d-978a-45ed-9a5e-e2a0e8ebe5ba/logo/image/hQgxMIUNjlC30FvCwhLQnpQiFEBJ273_7qE8s4dd8mk=/original.png",
+    "website": "",
+    "about": "بليدج (PLDG Development) مطور عقاري مصري برئاسة م. محمد ماضي، مشاريعه في غرب القاهرة: الشيخ زايد وزايد الجديدة و6 أكتوبر وأكتوبر الجديدة، وكمان في الساحل الشمالي. أطلقت برنامج PLP لحماية استثمار العملاء وتوفير مخرج آمن ليهم."
+  },
+  "أرقى للتطوير العقاري": {
+    "en": "ARQA Development Group",
+    "slug": "arqa-development-group",
+    "logo": "",
+    "website": "https://arqadevelopments.com",
+    "about": "مجموعة أرقى للتطوير العقاري بدأت 2007 ومعروفة بالمولات التجارية في التجمع الخامس والعاصمة الإدارية زي I Business Park، ودخلت غرب القاهرة بمول Annex26 في أكتوبر وكمبوند Ritz في زايد الجديدة."
+  },
+  "مدن للتطوير العقاري": {
+    "en": "MODON Developments",
+    "slug": "modon-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/7322f551-9a42-432a-9ad6-bd3a2c7fd6e9/logo/image/ODGQ15jwCgklky-HoqSFkrfpdf1tnkTl1AP2sL3S_rc=/original.png",
+    "about": "مطور عقاري مصري من مشاريعه Gardens في الحي السكني الثامن بالعاصمة الإدارية."
+  },
+  "أركس للتطوير العقاري": {
+    "en": "ARX Developments",
+    "slug": "arx-developments",
+    "about": "مطور عقاري مصري أطلق مشروع Asl في التجمع السادس على 43 فدان في نوفمبر 2026."
+  },
+  "ووتر واي للتطوير العقاري": {
+    "en": "Waterway Developments",
+    "slug": "waterway-developments",
+    "logo": "https://new-projects-media.propertyfinder.com/developer/322b8fcf-8a3b-4703-9283-9b8bc0d09fba/logo/image/zGv565qjEOuObCqu8dWyC-y88hAZaxxeV2VegyqBHwU=/original.png",
+    "about": "مطور عقاري مصري من مشاريعه The Waterway في القاهرة الجديدة وWaterway East وWaterway West في الشيخ زايد."
+  },
+  "جراوند آند سكاي للتطوير العقاري": {
+    "en": "Ground and Sky Developments",
+    "slug": "ground-and-sky-developments",
+    "about": "مطور عقاري مقره الشيخ زايد، أطلق مشروع TAIF في ديسمبر 2026."
+  }
 }

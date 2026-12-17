@@ -234,6 +234,10 @@
 - [V West](https://imoo-real-estate.github.io/imoo-website/en/p/v-west-new-zayed/): apartments & villas in New Zayed
 - [Ritz](https://imoo-real-estate.github.io/imoo-website/en/p/ritz-new-zayed/): apartments in New Zayed
 - [NOA Residence](https://imoo-real-estate.github.io/imoo-website/en/p/noa-residence-obour/): apartments & villas in New Obour
+- [Gardens](https://imoo-real-estate.github.io/imoo-website/en/p/gardens-modon-new-capital/): apartments in New Capital
+- [Asl](https://imoo-real-estate.github.io/imoo-website/en/p/asl-new-cairo/): apartments in New Cairo
+- [Waterway West](https://imoo-real-estate.github.io/imoo-website/en/p/waterway-west-sheikh-zayed/): apartments in Sheikh Zayed
+- [TAIF](https://imoo-real-estate.github.io/imoo-website/en/p/taif-sheikh-zayed/): apartments in Sheikh Zayed
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -396,3 +400,6 @@
 - [ZG Developments](https://imoo-real-estate.github.io/imoo-website/en/d/zg-developments/)
 - [Pledge Development (PLDG)](https://imoo-real-estate.github.io/imoo-website/en/d/pledge-development/)
 - [ARQA Development Group](https://imoo-real-estate.github.io/imoo-website/en/d/arqa-development-group/)
+- [ARX Developments](https://imoo-real-estate.github.io/imoo-website/en/d/arx-developments/)
+- [Waterway Developments](https://imoo-real-estate.github.io/imoo-website/en/d/waterway-developments/)
+- [Ground and Sky Developments](https://imoo-real-estate.github.io/imoo-website/en/d/ground-and-sky-developments/)

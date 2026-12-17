@@ -31938,5 +31938,422 @@
     "updatedAt": "2026-12-17",
     "beds": "0 - 5",
     "beds_en": "0 - 5"
+  },
+  {
+    "id": "gardens-modon-new-capital",
+    "name": "جاردنز",
+    "nameEn": "Gardens",
+    "brandName": "Gardens",
+    "developer": "مدن للتطوير العقاري",
+    "city": "العاصمة الإدارية",
+    "district": "العاصمة الإدارية - الحي السكني الثامن R8",
+    "district_en": "New Capital - R8 residential district",
+    "types": [
+      "شقة",
+      "دوبلكس",
+      "تاون هاوس"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 2.015,
+    "areaFrom": 100,
+    "areaTo": 200,
+    "downPct": 5,
+    "years": 10,
+    "delivery": 2030,
+    "launchDate": "2026-11",
+    "landArea": "23 فدان",
+    "landArea_en": "23 feddans",
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "2 - 3",
+        "areaFrom": 100,
+        "areaTo": 145,
+        "priceFrom": 2.015
+      },
+      {
+        "type": "دوبلكس",
+        "areaFrom": 150,
+        "priceFrom": 3.12
+      },
+      {
+        "type": "تاون هاوس",
+        "areaFrom": 200,
+        "priceFrom": 7.085
+      }
+    ],
+    "about": "Gardens مشروع سكني من مدن للتطوير العقاري في الحي السكني الثامن بالعاصمة الإدارية على 23 فدان، على أرض مرتفعة بين المحور المركزي والمحور الشرقي. فيه شقق غرفتين و3 غرف ودوبلكس وتاون هاوس، وسط حدائق وبحيرات ومسطحات مائية، مع كلوب هاوس وفندق بوتيك وحمامات سباحة وملاعب تنس وبادل. الأسعار بتبدأ من حوالي 2 مليون جنيه بمقدم 5% وتقسيط لحد 10 سنين، والتسليم المتوقع 2030.",
+    "about_en": "Gardens is a residential compound by MODON Developments in the R8 district of the New Capital on 23 feddans of elevated land between the Central and Eastern axes. It offers two- and three-bedroom apartments, duplexes and townhouses amid gardens, lakes and water features, with a clubhouse, boutique hotel, pools, and tennis and padel courts. Prices start from about EGP 2 million with 5% down and up to 10 years of installments; delivery is expected in 2030.",
+    "highlights": [
+      "23 فدان بحدائق وبحيرات",
+      "مقدم يبدأ من 5% وتقسيط لحد 10 سنين",
+      "كلوب هاوس وفندق بوتيك"
+    ],
+    "highlights_en": [
+      "23 feddans with gardens and lakes",
+      "5% down, up to 10 years",
+      "Clubhouse and boutique hotel"
+    ],
+    "amenities": [
+      "كلوب هاوس",
+      "فندق بوتيك",
+      "حمامات سباحة",
+      "جيم",
+      "ملاعب تنس وبادل",
+      "تراك جري",
+      "منطقة أطفال",
+      "مطاعم وكافيهات",
+      "أمن 24 ساعة"
+    ],
+    "amenities_en": [
+      "Clubhouse",
+      "Boutique hotel",
+      "Swimming pools",
+      "Gym",
+      "Tennis and padel courts",
+      "Running track",
+      "Kids' area",
+      "Restaurants and cafés",
+      "24/7 security"
+    ],
+    "nearby": [
+      "المحور المركزي",
+      "المحور الشرقي",
+      "الحي الحكومي",
+      "النهر الأخضر"
+    ],
+    "nearby_en": [
+      "Central Axis",
+      "Eastern Axis",
+      "Government District",
+      "Green River"
+    ],
+    "features": [
+      "pool",
+      "club",
+      "green"
+    ],
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/master_plan/image/jIfFky9N7QKwgStPjhVXkHD3ME6qrM53XrSSWjrqhgM=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/FBNJeaAgJs9ots124ugJz9SWLDvV6ha0eJqUanykl9c=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/eCQWAjU4mmuHCS5HfFdPtYUA_VUggficiHL9K9Ma6eE=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/UHVxv1ZDXSn1t1sS2tBPOZUAJatt60EEF5HpZdaQZNk=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/oxBObtbnmW-pGeJWK1RTANbaPYROaI1FMzb6fNgQVTQ=/original.webp"
+    ],
+    "mapQuery": "Gardens Modon R8 New Capital",
+    "sources": [
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/modon-developments/gardens",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://shary.eg/en/new-post-details/modon-developments-launches-gardens-al-asema-on-23-feddans-in-r8-new-administrative-capit",
+        "date": "2026-11-08"
+      }
+    ],
+    "soldOut": false,
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "asl-new-cairo",
+    "name": "أصل",
+    "nameEn": "Asl",
+    "brandName": "Asl",
+    "developer": "أركس للتطوير العقاري",
+    "city": "القاهرة الجديدة",
+    "district": "القاهرة الجديدة - التجمع السادس",
+    "district_en": "New Cairo - 6th Settlement",
+    "types": [
+      "شقة"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 2.4,
+    "areaFrom": 60,
+    "areaTo": 140,
+    "downPct": 10,
+    "years": 10,
+    "delivery": 2030,
+    "launchDate": "2026-11",
+    "landArea": "43 فدان، والمباني على 20% بس",
+    "landArea_en": "43 feddans, only 20% built",
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "1 - 3",
+        "areaFrom": 60,
+        "areaTo": 140,
+        "priceFrom": 2.4
+      }
+    ],
+    "about": "Asl مشروع سكني من أركس للتطوير العقاري في التجمع السادس على 43 فدان، والمباني واخدة 20% بس والباقي حدايق ومسطحات مائية وممرات مشي. الشقق من غرفة لـ 3 غرف بمساحات من 60 لـ 140 متر، والأسعار بتبدأ من 2.4 مليون جنيه بمقدم 10% وتقسيط لحد 10 سنين، والتسليم المتوقع آخر 2030.",
+    "about_en": "Asl is a residential compound by ARX Developments in the 6th Settlement on 43 feddans, with only 20% built and the rest given to parks, water features and walkways. Apartments range from one to three bedrooms and 60 to 140 m², with prices from EGP 2.4 million, 10% down and up to 10 years of installments; delivery is expected by the end of 2030.",
+    "highlights": [
+      "المباني على 20% بس من 43 فدان",
+      "أسعار تبدأ من 2.4 مليون جنيه",
+      "مقدم 10% وتقسيط لحد 10 سنين"
+    ],
+    "highlights_en": [
+      "Only 20% built on 43 feddans",
+      "Prices from EGP 2.4 million",
+      "10% down, up to 10 years"
+    ],
+    "amenities": [
+      "كلوب هاوس",
+      "حمام سباحة",
+      "تراك جري",
+      "ممرات مشي",
+      "حدايق",
+      "منطقة أطفال",
+      "محلات",
+      "أمن وكاميرات"
+    ],
+    "amenities_en": [
+      "Clubhouse",
+      "Swimming pool",
+      "Running track",
+      "Walkways",
+      "Parks",
+      "Kids' area",
+      "Retail",
+      "Security and CCTV"
+    ],
+    "nearby": [
+      "التجمع الخامس",
+      "العاصمة الإدارية",
+      "الطريق الدائري الإقليمي"
+    ],
+    "nearby_en": [
+      "Fifth Settlement",
+      "New Capital",
+      "Regional Ring Road"
+    ],
+    "features": [
+      "pool",
+      "club",
+      "green"
+    ],
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/master_plan/image/MYXuXj-CJme0FJ8y7xU0g3ld8OOgqMTTDEzXghuJLqE=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/jnIZh1oz7iojVtN72j1q4s5PkYDv5emLtMLvtVh0KDY=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/vrvAI_GVG0OE6eeDwOwpEV2plvtNCpoWFJ4QqD2jvE4=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/mObeZVOjcmGz4aO806o4xwAoma6JrT8zMSHcnUacebQ=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/FCopADn-sz-3UX5RcYAswiB8C5EwP_biTH3zIqazBfg=/original.webp"
+    ],
+    "mapQuery": "Asl ARX Developments 6th Settlement New Cairo",
+    "sources": [
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/arx-developments/asl",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://almotawwer.com/developers-and-builders/334678/",
+        "date": "2026-11-18"
+      }
+    ],
+    "soldOut": false,
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "waterway-west-sheikh-zayed",
+    "name": "ووتر واي ويست",
+    "nameEn": "Waterway West",
+    "brandName": "Waterway West",
+    "developer": "ووتر واي للتطوير العقاري",
+    "city": "الشيخ زايد",
+    "district": "الشيخ زايد",
+    "district_en": "Sheikh Zayed",
+    "types": [
+      "شقة"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 10.0,
+    "areaFrom": 85,
+    "areaTo": 195,
+    "downPct": 5,
+    "years": 9,
+    "delivery": 2030,
+    "launchDate": "2026-11",
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "1 - 4",
+        "areaFrom": 85,
+        "areaTo": 195,
+        "priceFrom": 10.0
+      }
+    ],
+    "about": "Waterway West أول مشروع لووتر واي في الشيخ زايد، كمبوند سكني هادي وسط لاندسكيب ومسطحات مائية. الشقق من غرفة لـ 4 غرف بمساحات من 85 لـ 195 متر، والأسعار بتبدأ من حوالي 10 مليون جنيه، والسداد بمقدم يبدأ من 5% وتقسيط لحد 9 سنين حسب النظام، والتسليم المتوقع آخر 2030.",
+    "about_en": "Waterway West is Waterway Developments' first project in Sheikh Zayed, a calm residential compound set among landscaping and water features. Apartments range from one to four bedrooms and 85 to 195 m², with prices from about EGP 10 million, down payments from 5% and installments up to 9 years depending on the plan; delivery is expected by the end of 2030.",
+    "highlights": [
+      "أول مشروع لووتر واي في زايد",
+      "مقدم يبدأ من 5% وتقسيط لحد 9 سنين",
+      "لاندسكيب ومسطحات مائية"
+    ],
+    "highlights_en": [
+      "Waterway's first project in Zayed",
+      "5% down, up to 9 years",
+      "Landscaping and water features"
+    ],
+    "amenities": [
+      "حدايق ولاندسكيب",
+      "مسطحات مائية",
+      "منطقة أطفال",
+      "أمن وكاميرات"
+    ],
+    "amenities_en": [
+      "Gardens and landscaping",
+      "Water features",
+      "Kids' area",
+      "Security and CCTV"
+    ],
+    "nearby": [
+      "محور 26 يوليو",
+      "طريق القاهرة الإسكندرية الصحراوي"
+    ],
+    "nearby_en": [
+      "26th of July Axis",
+      "Cairo-Alexandria Desert Road"
+    ],
+    "features": [
+      "green"
+    ],
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/master_plan/image/BHYUGry68iZ3N42rXv-_C1Em2XHGsGok1iOt3pNgulQ=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/ZahE_38eL9bsgD9SnL2oh25eXMn9cvQfU2uxwpFSIcU=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/epaqO3deXtfmpFJojZrGjH_pacUFmgAvWFY66RLDqcE=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/6GufXBOJ5t5TdVTuqi1P2B-JIj0rx8q7QKxvuAyoEpY=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/JBON5WYxl9PcNDyvdNBh6ResfBK-3cDqkJEsfSgPOgE=/original.webp"
+    ],
+    "mapQuery": "Waterway West Sheikh Zayed",
+    "sources": [
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/waterway-developments/waterway-west",
+        "date": "2026-12-18"
+      }
+    ],
+    "soldOut": false,
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "taif-sheikh-zayed",
+    "name": "طيف",
+    "nameEn": "TAIF",
+    "brandName": "TAIF",
+    "developer": "جراوند آند سكاي للتطوير العقاري",
+    "city": "الشيخ زايد",
+    "district": "الشيخ زايد",
+    "district_en": "Sheikh Zayed",
+    "types": [
+      "شقة",
+      "دوبلكس"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 3.9,
+    "areaFrom": 76,
+    "areaTo": 241,
+    "downPct": 10,
+    "years": 10,
+    "launchDate": "2026-12",
+    "landArea": "10 أفدنة",
+    "landArea_en": "10 feddans",
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "1 - 3",
+        "areaFrom": 76,
+        "areaTo": 163
+      },
+      {
+        "type": "دوبلكس",
+        "beds": "3",
+        "areaFrom": 241
+      }
+    ],
+    "about": "TAIF مشروع سكني من جراوند آند سكاي في الشيخ زايد على 10 أفدنة. كل دور متصمم بميزة: الأرضي بحدايق خاصة، والأدوار المتكررة شقق واسعة، والدور الأخير دوبلكسات برووف مفتوح. المساحات من 76 لـ 241 متر، والأسعار بتبدأ من حوالي 3.9 مليون جنيه بمقدم 10% وتقسيط لحد 10 سنين.",
+    "about_en": "TAIF is a residential project by Ground and Sky Developments in Sheikh Zayed on 10 feddans. Each level has its own advantage: ground-floor homes with private gardens, spacious apartments on typical floors, and duplexes with open roof terraces on top. Sizes run from 76 to 241 m², with prices from about EGP 3.9 million, 10% down and up to 10 years of installments.",
+    "highlights": [
+      "أرضي بحديقة ودوبلكس برووف",
+      "مقدم 10% وتقسيط لحد 10 سنين",
+      "على 10 أفدنة في الشيخ زايد"
+    ],
+    "highlights_en": [
+      "Garden ground floors and roof duplexes",
+      "10% down, up to 10 years",
+      "10 feddans in Sheikh Zayed"
+    ],
+    "amenities": [
+      "إنفينيتي بول",
+      "حدايق ولاندسكيب",
+      "منطقة أطفال",
+      "جراجات",
+      "أمن وكاميرات"
+    ],
+    "amenities_en": [
+      "Infinity pool",
+      "Gardens and landscaping",
+      "Kids' area",
+      "Parking",
+      "Security and CCTV"
+    ],
+    "nearby": [
+      "محور 26 يوليو",
+      "طريق القاهرة الإسكندرية الصحراوي"
+    ],
+    "nearby_en": [
+      "26th of July Axis",
+      "Cairo-Alexandria Desert Road"
+    ],
+    "features": [
+      "pool",
+      "green"
+    ],
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/master_plan/image/P1VnVGU0vBaFjdqkH0O-Z72WSeFLQe16c9mZXuZ7tdo=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/5-N_fvKqSlhxpBMAgEigqHlR9TQjP5uVspt8yNj1_g0=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/sv3rUEf7NJpMK-_nlddKNi3wce0q7b9FBcP-PzVZ2JI=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/xuhm6IDw5tA3j7ySV3Ifioh-lzgPNBHtLNVe54lA8ME=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/6VUZ-Dr27Hr1mryy9IboyaBEMmFvzWN8BRPfNiS94Es=/original.webp"
+    ],
+    "mapQuery": "TAIF Ground and Sky Sheikh Zayed",
+    "sources": [
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/ground-and-sky-developments/taif",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://www.alaqaratalyoum.com/2026/12/ground-and-sky.html",
+        "date": "2026-12-15"
+      }
+    ],
+    "soldOut": false,
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "updatedAt": "2026-12-18"
   }
 ]

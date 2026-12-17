@@ -1,10 +1,6 @@
-offer vie-halo all
-offer q-hills all
-offer gardens-modon all
-offer asl-new-cairo all
-offer gridline all
-offer vynt all
-offer waterway-west all
-offer windora all
-offer sol-square all
-offer taif all
+offer q-hills
+offer gardens-modon
+offer asl-new-cairo
+offer vynt
+offer waterway-west
+offer taif

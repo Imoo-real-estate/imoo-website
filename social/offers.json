@@ -13,14 +13,15 @@
    "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123639/high.webp",
    "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123711/high.webp",
    "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123835/high.webp"
-  ]
+  ],
+  "skip": "no usable render found yet"
  },
  {
   "id": "q-hills",
   "date": "2026-11-08",
   "name": "Q Hills",
   "city": "زايد الجديدة",
-  "dp": 5,
+  "dp": 10,
   "years": 10,
   "kind": "سكني",
   "site": "q-hills",
@@ -29,7 +30,8 @@
    "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/XPonI_U6nCHB-huniEXfN0gdDnpW8Bv6imkRfLTgEBc=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/lhvIDg4mjJ5ceM3bbxHmxplNGk2mHW2OUmkciUUgIn8=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/iFYOySjzvrEDDdFSAff5Dn9h_-pIgcC-UYSppZ-qTkA=/original.webp"
-  ]
+  ],
+  "pick": 0
  },
  {
   "id": "gardens-modon",
@@ -44,7 +46,9 @@
    "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/eCQWAjU4mmuHCS5HfFdPtYUA_VUggficiHL9K9Ma6eE=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/UHVxv1ZDXSn1t1sS2tBPOZUAJatt60EEF5HpZdaQZNk=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/oxBObtbnmW-pGeJWK1RTANbaPYROaI1FMzb6fNgQVTQ=/original.webp"
-  ]
+  ],
+  "pick": 0,
+  "site": "gardens-modon-new-capital"
  },
  {
   "id": "asl-new-cairo",
@@ -59,7 +63,9 @@
    "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/vrvAI_GVG0OE6eeDwOwpEV2plvtNCpoWFJ4QqD2jvE4=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/mObeZVOjcmGz4aO806o4xwAoma6JrT8zMSHcnUacebQ=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/FCopADn-sz-3UX5RcYAswiB8C5EwP_biTH3zIqazBfg=/original.webp"
-  ]
+  ],
+  "pick": 0,
+  "site": "asl-new-cairo"
  },
  {
   "id": "gridline",
@@ -74,7 +80,8 @@
    "https://eltaameer.com/wp-content/uploads/2026/11/a6b9af44-5aa2-40ad-ba00-223cf4ce9f6b.jpeg",
    "https://eltaameer.com/wp-content/uploads/2026/11/6c64b513-9e1d-4c76-92e5-54527a3703fc.jpeg",
    "https://eltaameer.com/wp-content/uploads/2026/11/2515d61e-a10a-41a6-9683-07af066d3a22.jpeg"
-  ]
+  ],
+  "skip": "no usable render found yet"
  },
  {
   "id": "vynt",
@@ -90,7 +97,8 @@
    "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/_kbK_IICLrYd2l5JHJ0sirt--uU0Ww2k3LYAtQvlZpM=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/Bp8kASzaogLFZ9N_wHWJTH3XwQdmReuqikkqJJlsJxs=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/GfgyFf5nS8U29h6h2sD94-T4nlQpj--ewMSf7HLzA5I=/original.webp"
-  ]
+  ],
+  "pick": 1
  },
  {
   "id": "waterway-west",
@@ -105,7 +113,9 @@
    "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/epaqO3deXtfmpFJojZrGjH_pacUFmgAvWFY66RLDqcE=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/6GufXBOJ5t5TdVTuqi1P2B-JIj0rx8q7QKxvuAyoEpY=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/JBON5WYxl9PcNDyvdNBh6ResfBK-3cDqkJEsfSgPOgE=/original.webp"
-  ]
+  ],
+  "pick": 0,
+  "site": "waterway-west-sheikh-zayed"
  },
  {
   "id": "windora",
@@ -120,7 +130,8 @@
   "images": [
    "https://new-projects-media.propertyfinder.com/project/630dd280-4a90-4857-9271-401b5a340e30/gallery/image/tNKDuNDSkfdCldCcFk_c10hcB6WwSSz822FV4xSiXDM=/original.webp",
    "https://lasirenagroup.com/storage/projects/42/6aeaf765de30e_Windora%20Ain%20Sokhna.png"
-  ]
+  ],
+  "skip": "no usable render found yet"
  },
  {
   "id": "sol-square",
@@ -132,7 +143,8 @@
   "kind": "تجاري وطبي",
   "images": [
    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0StyHl83gTxSbp49hYsN6tLrN7qbn8uv1WXe1_Vwib3HHi_izKrPXYZ-J7ssdBy0rdpUrhPLZdPyiY6DhyphenhyphenZyrJglPpKOpeURDwwxfKvsWH255SjLqpvVlhj5xWiRdj0GYYe61kpPqsGyP14n9TAbs6rgLoVLc6dMC4F9Duc_bFbe9rAfUmDiDn_3RA20/s1500/1000120422.jpg"
-  ]
+  ],
+  "skip": "no usable render found yet"
  },
  {
   "id": "taif",
@@ -147,6 +159,8 @@
    "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/sv3rUEf7NJpMK-_nlddKNi3wce0q7b9FBcP-PzVZ2JI=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/xuhm6IDw5tA3j7ySV3Ifioh-lzgPNBHtLNVe54lA8ME=/original.webp",
    "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/6VUZ-Dr27Hr1mryy9IboyaBEMmFvzWN8BRPfNiS94Es=/original.webp"
-  ]
+  ],
+  "pick": 0,
+  "site": "taif-sheikh-zayed"
  }
 ]
