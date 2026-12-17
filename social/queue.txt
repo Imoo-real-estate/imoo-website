@@ -1,8 +1,2 @@
-offer haus-residence
-offer la-quilla
-offer girona-4
-offer moon-hills-6
-offer kenan
 offer u-rexor
 offer safw-residence
-offer t-lake-west
