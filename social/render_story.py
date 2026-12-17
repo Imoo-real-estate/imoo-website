@@ -36,8 +36,8 @@ doc = '''<!DOCTYPE html><html lang="ar"><head><meta charset="utf-8"><style>
 @font-face{font-family:M;font-weight:700;src:%s}
 *{box-sizing:border-box;margin:0}
 body{width:1080px;height:1920px;overflow:hidden;position:relative;direction:rtl;font-family:T;background:linear-gradient(#E9EFF5 0,#F6F2EC 900px,#F6F2EC 1000px)}
-.ph{position:absolute;left:0;right:0;bottom:0;height:1000px;background:url(@@IMG@@) center/cover no-repeat}
-.fd{position:absolute;left:0;right:0;top:920px;height:300px;background:linear-gradient(#F6F2EC,#F6F2EC00)}
+.ph{position:absolute;left:0;right:0;bottom:0;height:900px;background:url(@@IMG@@) center/cover no-repeat}
+.fd{position:absolute;left:0;right:0;top:1020px;height:260px;background:linear-gradient(#F6F2EC,#F6F2EC00)}
 .bt{position:absolute;left:0;right:0;bottom:0;height:520px;background:linear-gradient(#0F234000,#0F2340e0 70%%,#0F2340)}
 .hdr{position:absolute;top:150px;left:70px;right:70px;display:flex;justify-content:space-between;align-items:center;direction:ltr}
 .hdr img{height:66px}.ph1{display:flex;align-items:center;gap:10px;font-family:M;font-weight:700;font-size:38px;color:#0F2340}.ph1 svg{width:38px;height:38px}

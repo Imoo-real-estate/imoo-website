@@ -1,3 +1,13 @@
-story haus-residence
+story q-hills
+story gardens-modon
+story asl-new-cairo
 story vynt
+story waterway-west
+story taif
+story haus-residence
+story la-quilla
+story girona-4
+story moon-hills-6
+story kenan
 story u-rexor
+story safw-residence
