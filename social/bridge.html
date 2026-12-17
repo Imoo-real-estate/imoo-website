@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>IMOO bridge</title></head><body>
+<p id="s">IMOO image bridge</p>
+<script>
+// صفحة مساعدة: بتبعت صور البوستات للصفحة اللي فتحتها (Meta Business Suite) عشان ترفعها
+const q=new URLSearchParams(location.search); const files=(q.get('f')||'').split(',').filter(Boolean);
+(async()=>{const out=[];for(const f of files){const r=await fetch('posts/'+f);out.push({name:f,type:r.headers.get('content-type')||'image/jpeg',buf:await r.arrayBuffer()});}
+ document.getElementById('s').textContent='sent '+out.length;
+ if(window.opener){window.opener.postMessage({imoo:true,files:out},'*');}})();
+</script></body></html>
