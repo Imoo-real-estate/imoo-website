@@ -228,7 +228,7 @@
 - [Mono Villa](https://imoo-real-estate.github.io/imoo-website/en/p/mono-villa-october/): apartments & villas in 6th of October
 - [Etlala](https://imoo-real-estate.github.io/imoo-website/en/p/etlala-new-october/): apartments in Hadayek October
 - [Palm Valley 2](https://imoo-real-estate.github.io/imoo-website/en/p/palm-valley-2-new-zayed/): apartments & villas in New Zayed
-- [White Residence](https://imoo-real-estate.github.io/imoo-website/en/p/white-sheikh-zayed/): apartments in Sheikh Zayed
+- [White Residence](https://imoo-real-estate.github.io/imoo-website/en/p/white-sheikh-zayed/): apartments in New Zayed
 - [Mouj](https://imoo-real-estate.github.io/imoo-website/en/p/mouj-north-coast/): chalets & villas in North Coast
 - [Park West](https://imoo-real-estate.github.io/imoo-website/en/p/park-west-new-zayed/): apartments & villas in New Zayed
 - [V West](https://imoo-real-estate.github.io/imoo-website/en/p/v-west-new-zayed/): apartments & villas in New Zayed

@@ -31161,9 +31161,9 @@
   "nameEn": "White Residence",
   "brandName": "White",
   "developer": "بليدج للتطوير العقاري",
-  "city": "الشيخ زايد",
-  "district": "الشيخ زايد - منطقة الثورة الخضرا قريب من زد بارك وهايبر وان",
-  "district_en": "Sheikh Zayed - Green Revolution area near ZED Park and Hyper One",
+  "city": "زايد الجديدة",
+  "district": "زايد الجديدة (منطقة الثورة الخضراء سابقًا)، قريب من زد بارك وهايبر وان",
+  "district_en": "New Zayed (formerly the Green Revolution area), near ZED Park and Hyper One",
   "types": [
    "شقة"
   ],
@@ -31209,8 +31209,8 @@
   "features": [
    "green"
   ],
-  "about": "وايت ريزيدنس كمبوند سكني من بليدج في الشيخ زايد بمنطقة الثورة الخضرا، قريب من زد بارك وهايبر وان وجامعة النيل. المشروع على حوالي 9 فدان، وحوالي 80% من الأرض مساحات خضرا ومسطحات مية، والمباني متباعدة عشان الخصوصية والإطلالات المفتوحة. الشقق من غرفة لتلات غرف بمساحات من 85 لحد 185 متر، والمقدم بيبدأ من 10%، والاستلام مستهدف آخر 2028. الوصول سهل لطريق مصر إسكندرية الصحراوي ومحور 26 يوليو.",
-  "about_en": "White Residence is a residential compound by Pledge in Sheikh Zayed's Green Revolution area, close to ZED Park, Hyper One and Nile University. It spans about 9 acres with around 80% of the land given to greenery and water features, and widely spaced buildings for privacy and open views. Apartments range from one to three bedrooms, 85 to 185 m², with down payments from 10% and handover targeted for late 2028. It has easy access to the Cairo-Alexandria Desert Road and the 26th of July Corridor.",
+  "about": "وايت ريزيدنس كمبوند سكني من بليدج في زايد الجديدة (منطقة الثورة الخضراء سابقًا)، قريب من زد بارك وهايبر وان وجامعة النيل. المشروع على حوالي 9 فدان، وحوالي 80% من الأرض مساحات خضرا ومسطحات مية، والمباني متباعدة عشان الخصوصية والإطلالات المفتوحة. الشقق من غرفة لتلات غرف بمساحات من 85 لحد 185 متر، والمقدم بيبدأ من 10%، والاستلام مستهدف آخر 2028. الوصول سهل لطريق مصر إسكندرية الصحراوي ومحور 26 يوليو.",
+  "about_en": "White Residence is a residential compound by Pledge in New Zayed (formerly the Green Revolution area), close to ZED Park, Hyper One and Nile University. It spans about 9 acres with around 80% of the land given to greenery and water features, and widely spaced buildings for privacy and open views. Apartments range from one to three bedrooms, 85 to 185 m², with down payments from 10% and handover targeted for late 2028. It has easy access to the Cairo-Alexandria Desert Road and the 26th of July Corridor.",
   "highlights": [
    "80% مساحات خضرا ومسطحات مية",
    "مقدم يبدأ من 10%",
@@ -31270,7 +31270,7 @@
   "soldOut": false,
   "ownership": "تمليك حر",
   "ownership_en": "Freehold",
-  "mapQuery": "White Residence Sheikh Zayed, Egypt"
+  "mapQuery": "White Residence New Zayed, Egypt"
  },
  {
   "id": "mouj-north-coast",
