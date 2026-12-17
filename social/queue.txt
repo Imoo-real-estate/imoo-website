@@ -1,5 +1,2 @@
-lush-valley-new-cairo carousel
-prime-plaza-mall-october carousel
-sadaf-north-coast carousel
-layal-residence-new-capital carousel
-livyn-shorouk carousel
+prime-plaza-mall-october 0,1,3,4,5
+livyn-shorouk 0,1,2,4,5
