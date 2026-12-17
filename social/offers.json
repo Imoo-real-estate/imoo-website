@@ -31,7 +31,8 @@
       "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/lhvIDg4mjJ5ceM3bbxHmxplNGk2mHW2OUmkciUUgIn8=/original.webp",
       "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/iFYOySjzvrEDDdFSAff5Dn9h_-pIgcC-UYSppZ-qTkA=/original.webp"
     ],
-    "pick": 0
+    "pick": 0,
+    "price": 4290000
   },
   {
     "id": "gardens-modon",
@@ -48,7 +49,8 @@
       "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/oxBObtbnmW-pGeJWK1RTANbaPYROaI1FMzb6fNgQVTQ=/original.webp"
     ],
     "pick": 0,
-    "site": "gardens-modon-new-capital"
+    "site": "gardens-modon-new-capital",
+    "price": 2010000
   },
   {
     "id": "asl-new-cairo",
@@ -65,7 +67,8 @@
       "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/FCopADn-sz-3UX5RcYAswiB8C5EwP_biTH3zIqazBfg=/original.webp"
     ],
     "pick": 0,
-    "site": "asl-new-cairo"
+    "site": "asl-new-cairo",
+    "price": 2400000
   },
   {
     "id": "gridline",
@@ -98,7 +101,8 @@
       "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/Bp8kASzaogLFZ9N_wHWJTH3XwQdmReuqikkqJJlsJxs=/original.webp",
       "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/GfgyFf5nS8U29h6h2sD94-T4nlQpj--ewMSf7HLzA5I=/original.webp"
     ],
-    "pick": 1
+    "pick": 1,
+    "areaFrom": 120
   },
   {
     "id": "waterway-west",
@@ -115,7 +119,8 @@
       "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/JBON5WYxl9PcNDyvdNBh6ResfBK-3cDqkJEsfSgPOgE=/original.webp"
     ],
     "pick": 0,
-    "site": "waterway-west-sheikh-zayed"
+    "site": "waterway-west-sheikh-zayed",
+    "price": 10000000
   },
   {
     "id": "windora",
@@ -161,7 +166,8 @@
       "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/6VUZ-Dr27Hr1mryy9IboyaBEMmFvzWN8BRPfNiS94Es=/original.webp"
     ],
     "pick": 0,
-    "site": "taif-sheikh-zayed"
+    "site": "taif-sheikh-zayed",
+    "price": 3900000
   },
   {
     "id": "haus-residence",
@@ -181,7 +187,8 @@
     ],
     "pick": 0,
     "batch": "west-dec",
-    "scheduled": "2026-12-25 15:00"
+    "scheduled": "2026-12-25 15:00",
+    "price": 9200000
   },
   {
     "id": "la-quilla",
@@ -201,7 +208,8 @@
     ],
     "pick": 0,
     "batch": "west-dec",
-    "scheduled": "2026-12-26 15:00"
+    "scheduled": "2026-12-26 15:00",
+    "price": 2970000
   },
   {
     "id": "girona-4",
@@ -219,7 +227,8 @@
     ],
     "pick": 1,
     "batch": "west-dec",
-    "scheduled": "2026-12-27 15:00"
+    "scheduled": "2026-12-27 15:00",
+    "price": 7950000
   },
   {
     "id": "moon-hills-6",
@@ -239,7 +248,8 @@
     ],
     "pick": 4,
     "batch": "west-dec",
-    "scheduled": "2026-12-28 15:00"
+    "scheduled": "2026-12-28 15:00",
+    "price": 10300000
   },
   {
     "id": "kenan",
@@ -259,7 +269,8 @@
     ],
     "pick": 0,
     "batch": "west-dec",
-    "scheduled": "2026-12-29 15:00"
+    "scheduled": "2026-12-29 15:00",
+    "price": 3580000
   },
   {
     "id": "u-rexor",
@@ -279,7 +290,8 @@
     ],
     "pick": 1,
     "batch": "west-dec",
-    "scheduled": "2026-12-30 15:00"
+    "scheduled": "2026-12-30 15:00",
+    "price": 4890000
   },
   {
     "id": "safw-residence",
@@ -296,7 +308,8 @@
     ],
     "pick": 0,
     "batch": "west-dec",
-    "scheduled": "2026-12-31 15:00"
+    "scheduled": "2026-12-31 15:00",
+    "price": 4500000
   },
   {
     "id": "t-lake-west",
@@ -315,6 +328,7 @@
       "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/ieKpQcR8rVO41-Jfs_4VSYsIet8o0WJwDQkdMGZqc8I=/original.webp"
     ],
     "pick": 2,
-    "batch": "west-dec"
+    "batch": "west-dec",
+    "price": 16000000
   }
 ]
