@@ -8747,9 +8747,13 @@
       {
         "url": "https://aqarmap.com.eg/en/listing/7291463-for-sale-cairo-6th-of-october-compounds-hive-mall-egy/",
         "date": "2026-11-27"
+      },
+      {
+        "url": "https://invest-gate.me/news/egydev-launches-hive-its-latest-project-in-6th-of-october-city-with-targeted-sales-value-of-egp-750-mn/",
+        "date": "2025-05-04"
       }
     ],
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "sample": false,
     "downPct": 10,
@@ -8804,7 +8808,8 @@
       {
         "type": "طبي"
       }
-    ]
+    ],
+    "launchDate": "2025-05"
   },
   {
     "id": "downtown-mall-october",
@@ -9416,9 +9421,13 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/voya/zat",
         "date": "2026-12-02"
+      },
+      {
+        "url": "https://amwalalghad.com/2025/05/20/%D8%B4%D8%B1%D9%83%D8%A9-voya-development-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-coy-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D9%84/",
+        "date": "2025-05-20"
       }
     ],
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "sample": false,
     "downPct": 10,
@@ -9532,7 +9541,8 @@
     ],
     "imageFit": [
       0
-    ]
+    ],
+    "launchDate": "2024-11"
   },
   {
     "id": "rock-eden",
@@ -10825,9 +10835,17 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/code-development/north-code",
         "date": "2026-12-02"
+      },
+      {
+        "url": "https://eleqtisadenews.com/?p=138366",
+        "date": "2024-05-26"
+      },
+      {
+        "url": "https://amwalalghad.com/u1nh",
+        "date": "2024-05-26"
       }
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "sample": false,
     "areaFrom": 42,
@@ -10918,7 +10936,8 @@
       "24/7 security",
       "Roman-style amphitheater",
       "First-aid center"
-    ]
+    ],
+    "launchDate": "2024-05"
   },
   {
     "id": "seashore",
@@ -12956,9 +12975,13 @@
       {
         "url": "https://aqarmap.com.eg/en/listing/7380973-projects-aqmar/",
         "date": "2026-12-06"
+      },
+      {
+        "url": "https://invest-gate.me/news/kayan-and-elaf-launch-the-landmark-aqmar-residence-project-in-west-cairo-with-egp-20bn-in-investments/",
+        "date": "2025-10-02"
       }
     ],
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -13004,7 +13027,8 @@
     "district_en": "Hadayek October - on Al Wahat Road opposite MSA University",
     "landArea_en": "About 41 acres",
     "finishing_en": "Semi-finished",
-    "ownership_en": "Freehold"
+    "ownership_en": "Freehold",
+    "launchDate": "2025-10"
   },
   {
     "id": "attracta-mall-shorouk",
@@ -14873,7 +14897,7 @@
     ]
   },
   {
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "sample": false,
     "soldOut": false,
@@ -14981,7 +15005,13 @@
     ],
     "mapQuery": "HOM Zaya Developments October Gardens",
     "launchDate": "2025-12",
-    "images": [],
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220605/high.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220631/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220648/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220704/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220719/default.webp"
+    ],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/1944-hom",
@@ -19632,7 +19662,7 @@
     "posted": true,
     "postedAt": "2026-12-31",
     "sample": false,
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-18",
     "id": "safw-residence-sheikh-zayed",
     "name": "صفو ريزيدنس",
     "nameEn": "SAFW Residence",
@@ -19642,7 +19672,8 @@
     "district": "منطقة الثورة الخضرا - قصاد كمبوند الربوة",
     "district_en": "Green Revolution area - opposite Al Rabwa compound",
     "types": [
-      "شقة"
+      "شقة",
+      "استوديو"
     ],
     "purposes": [
       "سكن",
@@ -19654,10 +19685,16 @@
     "areaTo": 173,
     "unitTypes": [
       {
-        "type": "شقة",
+        "type": "استوديو",
+        "beds": "1",
         "areaFrom": 50,
-        "areaTo": 173,
-        "priceFrom": 3
+        "areaTo": 75
+      },
+      {
+        "type": "شقة",
+        "beds": "2 - 3",
+        "areaFrom": 106,
+        "areaTo": 173
       }
     ],
     "downPct": 5,
@@ -19690,7 +19727,10 @@
       "Al Rabwa compound",
       "Green Revolution area"
     ],
-    "features": [],
+    "features": [
+      "pool",
+      "club"
+    ],
     "mapQuery": "Al Rabwa Compound Sheikh Zayed Green Revolution",
     "images": [],
     "sources": [
@@ -19705,7 +19745,52 @@
       {
         "url": "https://menafn.com/1112074192/ATHAR-Developments-Introduces-Safe-Exit-Clause-To-Protect-SAFW-Residence-Buyers",
         "date": "2026-12-07"
+      },
+      {
+        "url": "https://developer-eg.com/2026/11/18/%D9%83%D9%85%D8%A8%D9%88%D9%86%D8%AF-%D8%A3%D8%AB%D8%B1-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D8%B2%D8%A7%D9%8A%D8%AF-compound-athar-compound-new-zayed-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AD%D8%AC/",
+        "date": "2026-11-18"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-504529134.html",
+        "date": "2026-12-04"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-504452108.html",
+        "date": "2026-11-19"
+      },
+      {
+        "url": "https://dailynewsegypt.com/2026/12/06/athar-developments-introduces-safe-exit-clause-to-protect-safw-residence-buyers/",
+        "date": "2026-12-06"
       }
+    ],
+    "rooms": [
+      1,
+      2,
+      3
+    ],
+    "amenities": [
+      "كلوب هاوس",
+      "حمامات سباحة",
+      "هيلث كلوب فيه سبا وجاكوزي وساونا",
+      "جيم",
+      "مطاعم وكافيهات",
+      "منطقة ألعاب للأطفال",
+      "ملاعب رياضية",
+      "ممشى للمشي",
+      "مسجد كبير",
+      "أمن وكاميرات مراقبة"
+    ],
+    "amenities_en": [
+      "Clubhouse",
+      "Swimming pools",
+      "Health club with spa, jacuzzi and sauna",
+      "Gym",
+      "Restaurants and cafés",
+      "Kids' play area",
+      "Sports courts",
+      "Walking paths",
+      "Large mosque",
+      "Security and CCTV"
     ]
   },
   {
@@ -20536,7 +20621,7 @@
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-18",
     "id": "mawj-lasirena-north-coast",
     "name": "موج لاسيرينا",
     "nameEn": "Mawj Lasirena",
@@ -20636,7 +20721,13 @@
       "green"
     ],
     "mapQuery": "Lasirena North Coast El Dabaa Km 165",
-    "images": [],
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/2584/cover-images/Mawj/high.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2584/gallery-images/Mawj/default.webp",
+      "https://prod-images.cooingestate.com/processed/inventory/brochure_images/Lasirena%20Group/mawjlasirena/Mawj%201/default.webp",
+      "https://prod-images.cooingestate.com/processed/inventory/brochure_images/Lasirena%20Group/mawjlasirena/Mawj%202/default.webp",
+      "https://prod-images.cooingestate.com/processed/inventory/brochure_images/Lasirena%20Group/mawjlasirena/Screenshot%202026-08-06%20170503/default.webp"
+    ],
     "videos": [],
     "sources": [
       {
@@ -20662,6 +20753,10 @@
       {
         "url": "https://www.nawy.com/compound/2584-mawj-lasirena/property/131783-chalet-for-sale-in-mawj-lasirena-with-5-bedrooms-in-al-dabaa-by-lasirena-group",
         "date": "2026-12-14"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2584-mawj-lasirena",
+        "date": "2026-12-18"
       }
     ],
     "delivery": 2031,
@@ -21340,7 +21435,7 @@
     "sample": false
   },
   {
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -21500,12 +21595,21 @@
       {
         "url": "https://www.sodic.com/our-developments/sodic-new-zayed/karmell",
         "date": "2026-12-17"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/2020/12/17/sodic-sells-out-karmells-first-phase-in-new-zayed/",
+        "date": "2020-12-17"
+      },
+      {
+        "url": "https://invest-gate.me/news/sodic-relaunches-karmell-project-in-new-zayed/",
+        "date": "2022-09-08"
       }
     ],
     "imageFit": [
       1
     ],
-    "priceFrom": 8.49
+    "priceFrom": 8.49,
+    "launchDate": "2020-12"
   },
   {
     "updatedAt": "2026-12-15",
@@ -23213,7 +23317,21 @@
       "green"
     ],
     "mapQuery": "Ozel Polaris Homes Al Nozha Street Sheikh Zayed",
-    "images": [],
+    "images": [
+      "https://static.wixstatic.com/media/f27e0b_7cbe49015a84414d8d1d0d0a4283db05~mv2.jpg",
+      "https://static.wixstatic.com/media/f27e0b_fb3c7b0e5baa4c03bfb80a9cc3927e78~mv2.jpg",
+      "https://static.wixstatic.com/media/253de8_c6709ca504d9490ba54ed9e847612169~mv2.png",
+      "https://static.wixstatic.com/media/253de8_b7941031a596453680fb044893113560~mv2.png",
+      "https://static.wixstatic.com/media/253de8_04edffdf653140b3915a9a835f20f791~mv2.png",
+      "https://static.wixstatic.com/media/253de8_28f96df5095f49ebacec10f1c8c35e45~mv2.png",
+      "https://static.wixstatic.com/media/253de8_031adf1278674373803adfcfce632dd1~mv2.jpg",
+      "https://static.wixstatic.com/media/253de8_53ea143df77e4c029f561da282db8334~mv2.png",
+      "https://static.wixstatic.com/media/253de8_96c7f4d99a69417e8a1055da70dbf351~mv2.png",
+      "https://static.wixstatic.com/media/f27e0b_03742ed589c4489394ba0706e3030a0d~mv2.jpg",
+      "https://static.wixstatic.com/media/253de8_e7de0a04381144a7be3935be8c288890~mv2.png",
+      "https://static.wixstatic.com/media/253de8_9644832818f847969c7335d4665d34dc~mv2.png",
+      "https://static.wixstatic.com/media/253de8_9d0c2509f24c44cab906994ccf279bdb~mv2.png"
+    ],
     "videos": [],
     "sources": [
       {
@@ -23231,9 +23349,13 @@
       {
         "url": "https://www.propertyfinder.eg/en/broker/polaris-parks-4019",
         "date": "2026-11-17"
+      },
+      {
+        "url": "https://homes.polarisparks.com/",
+        "date": "2026-12-18"
       }
     ],
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -24291,13 +24413,18 @@
       {
         "url": "https://www.sodic.com/news/sodic-delivers-vye-6-months-ahead-of-schedule",
         "date": "2025-06-17"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/?p=717339",
+        "date": "2019-12-23"
       }
     ],
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "launchDate": "2019-12"
   },
   {
     "id": "rivers-new-zayed",
@@ -24740,13 +24867,18 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/ad-developer/bona-nova",
         "date": "2026-10-26"
+      },
+      {
+        "url": "https://invest-gate.me/news/ad-developments-launches-bona-nova-in-sheikh-zayed/",
+        "date": "2025-02-16"
       }
     ],
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "launchDate": "2025-02"
   },
   {
     "id": "naia-west-new-zayed",
@@ -28378,19 +28510,41 @@
       "green"
     ],
     "mapQuery": "Moray Fifth Settlement",
-    "images": [],
+    "images": [
+      "https://prod-images.nawy.com/processed/compound_image/image/8373/high.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/8374/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/8375/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/8377/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/8936/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/8937/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/8938/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/8942/default.webp"
+    ],
     "videos": [],
     "sources": [
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/main-marks/moray",
         "date": "2026-11-05"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1119-moray",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/?p=809098",
+        "date": "2024-01-23"
+      },
+      {
+        "url": "https://invest-gate.me/?p=59557",
+        "date": "2024-01-22"
       }
     ],
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "launchDate": "2024-01"
   },
   {
     "id": "solara-ain-sokhna",
@@ -28976,21 +29130,26 @@
     "district": "حدائق أكتوبر",
     "district_en": "Hadayek October",
     "types": [
-      "شقة"
+      "شقة",
+      "شقة فندقية"
     ],
     "purposes": [
       "سكن",
       "استثمار"
     ],
     "tag": "residential",
-    "areaFrom": 57,
-    "areaTo": 57,
+    "areaFrom": 35,
+    "areaTo": 170,
     "unitTypes": [
       {
         "type": "شقة",
-        "beds": "1",
         "areaFrom": 57,
-        "areaTo": 57
+        "areaTo": 170
+      },
+      {
+        "type": "شقة فندقية",
+        "areaFrom": 35,
+        "areaTo": 45
       }
     ],
     "rooms": [
@@ -29061,13 +29220,34 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/hig-development/barah-residence",
         "date": "2026-10-09"
+      },
+      {
+        "url": "https://www.egygatenews.com/2026/04/hig-developments-launches-barah.html",
+        "date": "2026-04-22"
+      },
+      {
+        "url": "https://invest-gate.me/news/hig-developments-launches-barah-residence-its-latest-project-in-a-prime-location-in-october-gardens/",
+        "date": "2026-04-23"
+      },
+      {
+        "url": "https://realty-eg.net/barah-residence-hig-development/",
+        "date": "2026-05-14"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/2026/05/17/hig-development-launches-barah-residence-in-west-cairo-with-egp-3bn-investment/",
+        "date": "2026-05-17"
       }
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "years": 10,
+    "launchDate": "2026-04",
+    "units": 350,
+    "landArea": "8 فدان، والمباني على 25% بس منها",
+    "landArea_en": "8 feddans, with only 25% built footprint"
   },
   {
     "id": "villagio-6-october",
@@ -29976,13 +30156,18 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/voya/coy",
         "date": "2026-10-18"
+      },
+      {
+        "url": "https://amwalalghad.com/2025/05/20/%D8%B4%D8%B1%D9%83%D8%A9-voya-development-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-coy-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D9%84/",
+        "date": "2025-05-20"
       }
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "launchDate": "2025-05"
   },
   {
     "id": "valea-sheikh-zayed",
@@ -30108,13 +30293,18 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/saudi-group-developments/valea",
         "date": "2026-11-01"
+      },
+      {
+        "url": "https://invest-gate.me/news/saudi-group-developments-launches-egp-3-bn-valea-project-in-sheikh-zayed/",
+        "date": "2025-05-21"
       }
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "launchDate": "2025-05"
   },
   {
     "id": "elite-west-sheikh-zayed",
@@ -30419,9 +30609,14 @@
       "استثمار"
     ],
     "tag": "residential",
-    "areaFrom": 324,
+    "areaFrom": 252,
     "areaTo": 375,
     "unitTypes": [
+      {
+        "type": "توين هاوس",
+        "areaFrom": 252,
+        "areaTo": 252
+      },
       {
         "type": "فيلا",
         "beds": "3 - 4",
@@ -30511,9 +30706,13 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/new-era-developments/meray-2",
         "date": "2026-11-03"
+      },
+      {
+        "url": "https://masharf.com/en/projects/meray-compound-new-zayed-by-new-era",
+        "date": "2026-10-23"
       }
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -32355,5 +32554,533 @@
     "postedAt": "2026-12-24",
     "sample": false,
     "updatedAt": "2026-12-18"
+  },
+  {
+    "id": "rosail-city-mostakbal-city",
+    "name": "روسيل سيتي",
+    "nameEn": "Rosail City",
+    "brandName": "Rosail City",
+    "developer": "خالد صبري للتطوير العقاري",
+    "city": "مستقبل سيتي",
+    "district": "مستقبل سيتي - قصاد ذا سباين في مدينتي",
+    "district_en": "Mostakbal City - opposite The Spine, Madinaty",
+    "types": [
+      "شقة",
+      "دوبلكس",
+      "فيلا",
+      "توين هاوس",
+      "تاون هاوس"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "areaFrom": 87,
+    "areaTo": 360,
+    "rooms": [
+      2,
+      3,
+      4
+    ],
+    "baths": [
+      3
+    ],
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "2 - 4",
+        "areaFrom": 87,
+        "areaTo": 209
+      },
+      {
+        "type": "فيلا",
+        "areaFrom": 200,
+        "areaTo": 360,
+        "priceFrom": 14
+      }
+    ],
+    "downPct": 5,
+    "years": 10,
+    "delivery": 2028,
+    "launchDate": "2023-04",
+    "soldOut": false,
+    "landArea": "61 فدان",
+    "landArea_en": "61 feddans",
+    "floors": "أرضي + 6",
+    "floors_en": "Ground + 6",
+    "finishing": "الشقق متشطبة بالكامل",
+    "finishing_en": "Apartments fully finished",
+    "about": "روسيل سيتي كمبوند من خالد صبري للتطوير العقاري على 61 فدان في مستقبل سيتي، قصاد ذا سباين في مدينتي. حوالي 87% من الأرض مساحات خضرا وبحيرات ومجاري مية، والمباني 13% بس. المشروع فيه 225 فيلا (لاك هاوس وستاندالون وتوين وتاون) بمساحات من 200 لـ 360 متر بدأت من 14 مليون جنيه واتباعت مرحلتها الأولى، وجنبها حوالي 50 عمارة شقق متشطبة بالكامل من 87 لـ 209 متر، تسليمها بيبدأ من منتصف 2028. أنظمة السداد من المطور بتبدأ بمقدم 5% على 10 سنين، أو 10% على 12 سنة.",
+    "about_en": "Rosail City is a 61-feddan compound by Khaled Sabry Developments in Mostakbal City, opposite The Spine in Madinaty. About 87% of the land is green space, lakes and waterways, with only 13% built up. It combines 225 villas (Lakehouse, standalone, twin and townhouse models) of 200 to 360 m², which started from EGP 14 million and whose first phase has sold out, with around 50 apartment buildings of fully finished units from 87 to 209 m², due for handover from mid-2028. Developer plans start at 5% down over 10 years, or 10% down over 12 years.",
+    "highlights": [
+      "87% مساحات خضرا وبحيرات",
+      "قصاد ذا سباين في مدينتي",
+      "مقدم يبدأ من 5% وتقسيط لحد 12 سنة"
+    ],
+    "highlights_en": [
+      "87% green space and lakes",
+      "Opposite The Spine, Madinaty",
+      "From 5% down, up to 12 years"
+    ],
+    "nearby": [
+      "مدينتي",
+      "طريق السويس",
+      "العاصمة الإدارية الجديدة",
+      "الطريق الدائري الإقليمي الشرقي",
+      "شارع التسعين",
+      "مطار القاهرة الدولي"
+    ],
+    "nearby_en": [
+      "Madinaty",
+      "Suez Road",
+      "New Administrative Capital",
+      "East Ring Road",
+      "90th Street",
+      "Cairo International Airport"
+    ],
+    "amenities": [
+      "بحيرات ومجاري مية",
+      "حمامات سباحة منها مدفأة",
+      "كلوب هاوس",
+      "جيم داخلي وخارجي وسبا",
+      "تراك جري وعجل",
+      "حضانة ومنطقة أطفال",
+      "مركز طبي",
+      "ممشى تجاري ومطاعم وكافيهات",
+      "بيزنس هاب",
+      "أمن 24 ساعة وكاميرات"
+    ],
+    "amenities_en": [
+      "Lakes and waterways",
+      "Swimming pools, including heated pools",
+      "Clubhouse",
+      "Indoor and outdoor gyms and spa",
+      "Jogging and cycling tracks",
+      "Nursery and kids' area",
+      "Medical center",
+      "Retail strip, restaurants and cafés",
+      "Business hub",
+      "24/7 security and CCTV"
+    ],
+    "features": [
+      "lagoon",
+      "pool",
+      "club",
+      "green",
+      "finished"
+    ],
+    "mapQuery": "Rosail City Mostakbal City",
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/962/gallery/image_6dec5873/high.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7186/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7187/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7188/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7189/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7190/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7191/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7199/default.webp"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nawy.com/compound/962-rosail",
+        "date": "2026-11-28"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/2026/08/23/khaled-sabry-developments-sells-out-first-phase-of-waterside-villas-deliveries-begin-october/",
+        "date": "2026-08-23"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/2026/05/10/khaled-sabry-developments-launches-waterside-villas-in-rosail-city-with-immediate-delivery/",
+        "date": "2026-05-10"
+      },
+      {
+        "url": "https://www.youm7.com/story/2026/4/27/خالد-صبري-للتطوير-العقاري-تطلق-مرحلة-كاملة-من-الفيلات-للتسليم/7392806",
+        "date": "2026-04-27"
+      },
+      {
+        "url": "https://www.zawya.com/en/projects/construction/egypts-khaled-sabry-developments-targets-delivery-of-425-units-in-2026-vatbrpf5",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://www.nawy.com/compound/962-rosail/property/40171-apartment-ground-for-sale-in-rosail-with-3-bedrooms-in-mostakbal-city-by-khaled-sabry-holding",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://www.bayut.eg/en/cairo/apartments-for-sale-in-mostakbal-city-rosail-city/",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://www.elwatannews.com/news/details/6544226",
+        "date": "2023-04-30"
+      }
+    ],
+    "updatedAt": "2026-12-18",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "baymount-ain-sokhna",
+    "name": "باي ماونت",
+    "nameEn": "Baymount",
+    "brandName": "Baymount",
+    "developer": "مافن للتطوير العقاري",
+    "city": "العين السخنة",
+    "district": "العين السخنة - على طريق الجلالة",
+    "district_en": "Ain Sokhna - on Galala Road",
+    "types": [
+      "شاليه",
+      "شقة فندقية",
+      "توين هاوس",
+      "فيلا"
+    ],
+    "purposes": [
+      "مصيف",
+      "استثمار"
+    ],
+    "tag": "coastal",
+    "priceFrom": 4.62,
+    "areaFrom": 42,
+    "areaTo": 251,
+    "rooms": [
+      1,
+      2,
+      3
+    ],
+    "baths": [
+      1,
+      2
+    ],
+    "unitTypes": [
+      {
+        "type": "شاليه",
+        "beds": "1 - 3",
+        "areaFrom": 49,
+        "areaTo": 173,
+        "priceFrom": 4.62
+      },
+      {
+        "type": "شقة فندقية",
+        "beds": "1",
+        "areaFrom": 42,
+        "areaTo": 52,
+        "priceFrom": 6.09
+      },
+      {
+        "type": "توين هاوس",
+        "beds": "3",
+        "areaFrom": 145,
+        "areaTo": 191,
+        "priceFrom": 8.09
+      },
+      {
+        "type": "فيلا",
+        "areaFrom": 175,
+        "areaTo": 251
+      }
+    ],
+    "downPct": 5,
+    "years": 9,
+    "soldOut": false,
+    "about": "باي ماونت منتجع من مافن للتطوير العقاري في العين السخنة على 76 فدان، متبني على ارتفاع حوالي 240 متر فوق سطح البحر عشان كل وحدة تطل على البحر الأحمر. المباني واخدة 15% بس من الأرض والباقي لاندسكيب ومسارات وحمامات سباحة وشاطئ مساحته حوالي 9.4 فدان. فيه شاليهات من 49 لـ 173 متر بتبدأ من 4.62 مليون جنيه، وتوين هاوس من 145 لـ 191 متر، وفيلات لحد 251 متر، بمقدم يبدأ من 5% وتقسيط لحد 9 سنين.",
+    "about_en": "Baymount is a 76-feddan resort by MAVEN Developments in Ain Sokhna, set about 240 m above sea level so every unit looks out over the Red Sea. Buildings take up only 15% of the land; the rest is landscaping, trails, pools and a beach of about 9.4 feddans. It offers chalets from 49 to 173 m² starting at EGP 4.62 million, twin houses from 145 to 191 m² and villas up to 251 m², with plans from 5% down and up to 9 years of installments.",
+    "highlights": [
+      "إطلالة على البحر من كل وحدة",
+      "85% من الأرض لاندسكيب وخدمات",
+      "مقدم يبدأ من 5% وتقسيط لحد 9 سنين"
+    ],
+    "highlights_en": [
+      "Sea view from every unit",
+      "85% of the land for landscape and amenities",
+      "From 5% down, up to 9 years"
+    ],
+    "nearby": [
+      "الجلالة",
+      "بورتو السخنة",
+      "طريق القاهرة - السخنة",
+      "طريق الجلالة"
+    ],
+    "nearby_en": [
+      "Galala City",
+      "Porto Sokhna",
+      "Cairo-Sokhna Road",
+      "Galala Road"
+    ],
+    "amenities": [
+      "شاطئ خاص ومطعم عائم ومرسى قوارب",
+      "كلوب هاوس بإنفينيتي بول وجيم وسبا",
+      "ملاعب بادل",
+      "أكوا بارك",
+      "أدفنتشر بارك (تسلق وزيب لاين)",
+      "فندق 5 نجوم",
+      "مسجد ومسرح مكشوف",
+      "أسانسيرات جبلية",
+      "منطقة أطفال",
+      "أمن 24 ساعة"
+    ],
+    "amenities_en": [
+      "Private beach, floating restaurant and boat docks",
+      "Clubhouse with infinity pool, gym and spa",
+      "Padel courts",
+      "Aquatix water park",
+      "Adventure park (rock climbing and zipline)",
+      "Five-star hotel",
+      "Mosque and amphitheater",
+      "Mountain elevators",
+      "Kids' area",
+      "24/7 security"
+    ],
+    "features": [
+      "sea",
+      "pool",
+      "club",
+      "green"
+    ],
+    "mapQuery": "Baymount Sokhna Maven Developments",
+    "images": [
+      "https://prod-images.nawy.com/processed/compound/cover_image/355/high.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10021/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10022/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10023/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10024/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10025/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10026/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10033/default.webp"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nawy.com/compound/355-baymount",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://www.bayut.eg/en/suez/1-bedroom-chalets-for-sale-in-ain-sukhna-baymount/",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://www.bayut.eg/en/suez/2-bedroom-chalets-for-sale-in-ain-sukhna-baymount/",
+        "date": "2026-12-18"
+      },
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/maven-developments/baymount",
+        "date": "2026-12-18"
+      }
+    ],
+    "updatedAt": "2026-12-18",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "point-hub-mall-shorouk",
+    "name": "بوينت هب مول",
+    "nameEn": "POINT HUB Mall",
+    "brandName": "POINT HUB",
+    "developer": "تي آي جي للتطوير العقاري",
+    "city": "الشروق / هليوبوليس الجديدة",
+    "district": "الشروق - على محور جمال عبد الناصر (المحور الثالث) جنب محطة بترومين ومدخل سوديك",
+    "district_en": "El Shorouk - on the Gamal Abdel Nasser Axis (Third Axis), next to the Petromin station and the SODIC entrance",
+    "types": [
+      "تجاري",
+      "طبي",
+      "إداري"
+    ],
+    "purposes": [
+      "استثمار"
+    ],
+    "tag": "commercial",
+    "areaFrom": 26,
+    "unitTypes": [
+      {
+        "type": "تجاري",
+        "areaFrom": 26
+      },
+      {
+        "type": "طبي",
+        "areaFrom": 29
+      },
+      {
+        "type": "إداري",
+        "areaFrom": 29
+      }
+    ],
+    "downPct": 5,
+    "years": 4,
+    "launchDate": "2026-08",
+    "soldOut": false,
+    "landArea": "2,200 متر",
+    "landArea_en": "2,200 m²",
+    "floors": "بدروم + أرضي + 3 أدوار",
+    "floors_en": "Basement + ground + 3 floors",
+    "finishing": "العيادات والمكاتب متشطبة بالكامل",
+    "finishing_en": "Clinics and offices fully finished",
+    "about": "POINT HUB مول تجاري وطبي وإداري من TIG Developments في مدينة الشروق، على أرض 2,200 متر بواجهة على محور جمال عبد الناصر (المحور التالت) جنب محطة بترومين والممشى السياحي ومدخل سوديك. المبنى بدروم وأرضي و3 أدوار: الأرضي والأول محلات من 26 متر، والتاني عيادات متشطبة بالكامل، والتالت مكاتب إدارية متشطبة، والعيادات والمكاتب بتبدأ من 29 متر. السداد بمقدم يبدأ من 5% على 4 سنين، أو 10% على 5 سنين، أو 20% على 6 سنين، أو 30% على 7 سنين، والتراخيص طلعت والحفر بدأ.",
+    "about_en": "POINT HUB is a retail, medical and office mall by TIG Developments in El Shorouk City, on a 2,200 m² plot fronting the Gamal Abdel Nasser Axis (Third Axis), next to the Petromin station, the tourist promenade and the SODIC entrance. The building has a basement, ground and three upper floors: shops from 26 m² on the ground and first floors, fully finished clinics on the second and fully finished offices on the third, with clinics and offices from 29 m². Payment starts at 5% down over 4 years, or 10% over 5, 20% over 6 or 30% over 7 years. Permits are in place and excavation has started.",
+    "highlights": [
+      "واجهة على محور جمال عبد الناصر في الشروق",
+      "عيادات ومكاتب متشطبة تبدأ من 29 متر",
+      "مقدم يبدأ من 5% وتقسيط لحد 7 سنين"
+    ],
+    "highlights_en": [
+      "Frontage on the Gamal Abdel Nasser Axis in El Shorouk",
+      "Finished clinics and offices from 29 m²",
+      "From 5% down, up to 7 years of installments"
+    ],
+    "nearby": [
+      "محور جمال عبد الناصر (المحور التالت)",
+      "محطة بترومين",
+      "الممشى السياحي في الشروق",
+      "مدخل سوديك"
+    ],
+    "nearby_en": [
+      "Gamal Abdel Nasser Axis (Third Axis)",
+      "Petromin station",
+      "El Shorouk tourist promenade",
+      "SODIC entrance"
+    ],
+    "amenities": [
+      "دورين محلات تجارية",
+      "دور كامل للعيادات",
+      "دور كامل للمكاتب الإدارية",
+      "بدروم"
+    ],
+    "amenities_en": [
+      "Two retail floors",
+      "A full floor of clinics",
+      "A full floor of offices",
+      "Basement level"
+    ],
+    "features": [],
+    "mapQuery": "Gamal Abdel Nasser Axis Petromin El Shorouk City",
+    "images": [
+      "https://invest-gate.me/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-03-at-10.28.01-AM.jpeg"
+    ],
+    "videos": [],
+    "sources": [
+      {
+        "url": "https://invest-gate.me/?p=101717",
+        "date": "2026-08-03"
+      },
+      {
+        "url": "https://almalnews.com/2127564/",
+        "date": "2026-08-02"
+      }
+    ],
+    "updatedAt": "2026-12-18",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "greek-town-hadayek-october",
+    "name": "جريك تاون",
+    "nameEn": "Greek Town",
+    "brandName": "Greek Town",
+    "developer": "نيو دريم للتطوير العقاري",
+    "city": "حدائق أكتوبر",
+    "district": "حدائق أكتوبر - شارع النوادي",
+    "district_en": "Hadayek October - Al Nawadi (Clubs) Street",
+    "types": [
+      "شقة"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "areaFrom": 90,
+    "areaTo": 180,
+    "rooms": [
+      2,
+      3
+    ],
+    "baths": [
+      1,
+      2
+    ],
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "2 - 3",
+        "areaFrom": 90,
+        "areaTo": 180
+      }
+    ],
+    "downPct": 0,
+    "years": 10,
+    "launchDate": "2026-05",
+    "soldOut": false,
+    "landArea": "4 أفدنة",
+    "landArea_en": "4 feddans",
+    "floors": "أرضي + 5",
+    "floors_en": "Ground + 5",
+    "about": "Greek Town كمبوند سكني من New Dream في حدائق أكتوبر على شارع النوادي، على 4 أفدنة بطابع معماري يوناني. المباني بتشغل حوالي 45% بس من الأرض، والباقي سنترال بارك ومساحات خضرا وبحيرات صناعية، وتحت المشروع كله جراج متكامل. الشقق من 90 لـ 180 متر بغرفتين أو 3 غرف، في عمارات أرضي + 5، والسداد بيبدأ من غير مقدم وتقسيط لحد 10 سنين، فهو اختيار اقتصادي في غرب القاهرة.",
+    "about_en": "Greek Town is a residential compound by New Dream in Hadayek October on Al Nawadi (Clubs) Street, set on 4 feddans with Greek-inspired architecture. Buildings take up only about 45% of the land, leaving room for a central park, green spaces and artificial lakes, with a full underground garage beneath the site. Apartments range from 90 to 180 m² with two or three bedrooms in ground-plus-five blocks, and payment starts with no down payment and up to 10 years of installments, making it an affordable option in West Cairo.",
+    "highlights": [
+      "من غير مقدم وتقسيط لحد 10 سنين",
+      "شقق من 90 لـ 180 متر",
+      "سنترال بارك وبحيرات على 55% من الأرض"
+    ],
+    "highlights_en": [
+      "No down payment, up to 10 years",
+      "Apartments from 90 to 180 m²",
+      "Central park and lakes on 55% of the land"
+    ],
+    "nearby": [
+      "شارع النوادي",
+      "نادي الزمالك ونادي الشرطة",
+      "مدينة زويل",
+      "مول مصر"
+    ],
+    "nearby_en": [
+      "Al Nawadi (Clubs) Street",
+      "Zamalek Club and Police Club",
+      "Zewail City",
+      "Mall of Egypt"
+    ],
+    "amenities": [
+      "سنترال بارك",
+      "بحيرات صناعية ومساحات خضرا",
+      "جراج تحت المشروع بالكامل",
+      "4 بوابات رئيسية",
+      "ممرات للمشي والعجل"
+    ],
+    "amenities_en": [
+      "Central park",
+      "Artificial lakes and green spaces",
+      "Underground garage across the whole site",
+      "4 main gates",
+      "Walking and cycling tracks"
+    ],
+    "features": [
+      "green"
+    ],
+    "mapQuery": "Greek Town Al Nawadi Street Hadayek October",
+    "images": [
+      "https://businesselitenews.com/wp-content/uploads/2026/05/IMG-20260502-WA0004.jpg"
+    ],
+    "videos": [],
+    "sources": [
+      {
+        "url": "https://businesselitenews.com/%D8%B4%D8%B1%D9%83%D8%A9-new-dream-%D8%AA%D8%B7%D9%84%D9%82-greek-town-%D8%A8%D8%AD%D8%AF%D8%A7%D8%A6%D9%82-%D8%A3%D9%83%D8%AA%D9%88%D8%A8%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B9/",
+        "date": "2026-05-03"
+      },
+      {
+        "url": "https://insiteooh.com/article/13910-new-dream-developments-launches-greek-town-ooh-campaign-across-cairo",
+        "date": "2026-05-11"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-504421814.html",
+        "date": "2026-11-14"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-503791292.html",
+        "date": "2026-07-15"
+      }
+    ],
+    "updatedAt": "2026-12-18",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
   }
 ]
