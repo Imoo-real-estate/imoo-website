@@ -15005,13 +15005,7 @@
     ],
     "mapQuery": "HOM Zaya Developments October Gardens",
     "launchDate": "2025-12",
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220605/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220631/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220648/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220704/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220719/default.webp"
-    ],
+    "images": [],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/1944-hom",
@@ -20721,13 +20715,7 @@
       "green"
     ],
     "mapQuery": "Lasirena North Coast El Dabaa Km 165",
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/2584/cover-images/Mawj/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2584/gallery-images/Mawj/default.webp",
-      "https://prod-images.cooingestate.com/processed/inventory/brochure_images/Lasirena%20Group/mawjlasirena/Mawj%201/default.webp",
-      "https://prod-images.cooingestate.com/processed/inventory/brochure_images/Lasirena%20Group/mawjlasirena/Mawj%202/default.webp",
-      "https://prod-images.cooingestate.com/processed/inventory/brochure_images/Lasirena%20Group/mawjlasirena/Screenshot%202026-08-06%20170503/default.webp"
-    ],
+    "images": [],
     "videos": [],
     "sources": [
       {
@@ -23318,17 +23306,14 @@
     ],
     "mapQuery": "Ozel Polaris Homes Al Nozha Street Sheikh Zayed",
     "images": [
-      "https://static.wixstatic.com/media/f27e0b_7cbe49015a84414d8d1d0d0a4283db05~mv2.jpg",
-      "https://static.wixstatic.com/media/f27e0b_fb3c7b0e5baa4c03bfb80a9cc3927e78~mv2.jpg",
-      "https://static.wixstatic.com/media/253de8_c6709ca504d9490ba54ed9e847612169~mv2.png",
-      "https://static.wixstatic.com/media/253de8_b7941031a596453680fb044893113560~mv2.png",
-      "https://static.wixstatic.com/media/253de8_04edffdf653140b3915a9a835f20f791~mv2.png",
       "https://static.wixstatic.com/media/253de8_28f96df5095f49ebacec10f1c8c35e45~mv2.png",
-      "https://static.wixstatic.com/media/253de8_031adf1278674373803adfcfce632dd1~mv2.jpg",
+      "https://static.wixstatic.com/media/253de8_04edffdf653140b3915a9a835f20f791~mv2.png",
       "https://static.wixstatic.com/media/253de8_53ea143df77e4c029f561da282db8334~mv2.png",
+      "https://static.wixstatic.com/media/253de8_031adf1278674373803adfcfce632dd1~mv2.jpg",
+      "https://static.wixstatic.com/media/253de8_c6709ca504d9490ba54ed9e847612169~mv2.png",
       "https://static.wixstatic.com/media/253de8_96c7f4d99a69417e8a1055da70dbf351~mv2.png",
-      "https://static.wixstatic.com/media/f27e0b_03742ed589c4489394ba0706e3030a0d~mv2.jpg",
       "https://static.wixstatic.com/media/253de8_e7de0a04381144a7be3935be8c288890~mv2.png",
+      "https://static.wixstatic.com/media/253de8_b7941031a596453680fb044893113560~mv2.png",
       "https://static.wixstatic.com/media/253de8_9644832818f847969c7335d4665d34dc~mv2.png",
       "https://static.wixstatic.com/media/253de8_9d0c2509f24c44cab906994ccf279bdb~mv2.png"
     ],
@@ -28510,16 +28495,7 @@
       "green"
     ],
     "mapQuery": "Moray Fifth Settlement",
-    "images": [
-      "https://prod-images.nawy.com/processed/compound_image/image/8373/high.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8374/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8375/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8377/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8936/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8937/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8938/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8942/default.webp"
-    ],
+    "images": [],
     "videos": [],
     "sources": [
       {
@@ -32671,16 +32647,7 @@
       "finished"
     ],
     "mapQuery": "Rosail City Mostakbal City",
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/962/gallery/image_6dec5873/high.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7186/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7187/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7188/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7189/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7190/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7191/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7199/default.webp"
-    ],
+    "images": [],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/962-rosail",
@@ -32838,16 +32805,7 @@
       "green"
     ],
     "mapQuery": "Baymount Sokhna Maven Developments",
-    "images": [
-      "https://prod-images.nawy.com/processed/compound/cover_image/355/high.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10021/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10022/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10023/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10024/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10025/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10026/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10033/default.webp"
-    ],
+    "images": [],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/355-baymount",
@@ -32952,9 +32910,7 @@
     ],
     "features": [],
     "mapQuery": "Gamal Abdel Nasser Axis Petromin El Shorouk City",
-    "images": [
-      "https://invest-gate.me/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-03-at-10.28.01-AM.jpeg"
-    ],
+    "images": [],
     "videos": [],
     "sources": [
       {
@@ -33056,9 +33012,7 @@
       "green"
     ],
     "mapQuery": "Greek Town Al Nawadi Street Hadayek October",
-    "images": [
-      "https://businesselitenews.com/wp-content/uploads/2026/05/IMG-20260502-WA0004.jpg"
-    ],
+    "images": [],
     "videos": [],
     "sources": [
       {
