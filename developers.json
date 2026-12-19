@@ -1310,5 +1310,29 @@
     "slug": "new-dream-developments",
     "about": "مطور سكني في غرب القاهرة، سلّم حوالي 1,600 وحدة في مشاريعه اللي فاتت. أحدث مشاريعه Greek Town في حدائق أكتوبر بطابع معماري يوناني.",
     "about_en": "A residential developer in West Cairo that has delivered about 1,600 units across its earlier projects. Its latest project is Greek Town in Hadayek October, with Greek-inspired architecture."
+  },
+  "سام للتطوير العقاري": {
+    "en": "Sam Developments",
+    "slug": "sam-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير عقاري أسسها ويرأسها سامر البيك، وبتمتلك أراضي مشاريعها وبتموّل البناء من مواردها بدل ما تعتمد على فلوس المبيعات بس. من مشاريعها Ninety Gate وIslands 30 وMazarin Boulevard مع City Edge، وSOL Square في التجمع الخامس.",
+    "about_en": "A developer founded and chaired by Samer Elbaick that owns its land and funds construction largely from its own resources rather than sales proceeds. Its projects include Ninety Gate, Islands 30, Mazarin Boulevard with City Edge, and SOL Square in the Fifth Settlement."
+  },
+  "إمباير ستيت للتطوير العقاري": {
+    "en": "Empire State Developments",
+    "slug": "empire-state-developments",
+    "logo": "https://prod-images.nawy.com/processed/developer/logo_image/167/high.webp",
+    "website": "",
+    "about": "براند تطوير عقاري اتأسس سنة 2021 تحت مجموعة Empire Group اللي شغالة من 2001، ورئيس مجلس إدارتها محمود السراج. من مشاريعها El Centro Business Complex وEvet Mall وUpmount في العاصمة الإدارية، وCyan في رأس سدر.",
+    "about_en": "A real estate brand launched in 2021 under Empire Group, which has been active since 2001, chaired by Mahmoud El-Sarrag. Its projects include El Centro Business Complex, Evet Mall and Upmount in the New Capital, and Cyan in Ras Sudr."
+  },
+  "بريفان للتطوير العقاري": {
+    "en": "Brevan Developments",
+    "slug": "brevan-developments",
+    "logo": "",
+    "website": "",
+    "about": "شركة تطوير عقاري رئيسها التنفيذي سعيد صقر، ومن مؤسسيها صابر زهران وإبراهيم عبد العظيم. مشروعها الأساسي ليك هاوس في العبور على 9.5 فدان باستثمارات حوالي 1.5 مليار جنيه.",
+    "about_en": "A developer led by CEO Saeed Sakr, with Saber Zahran and Ibrahim Abdel-Azim among its founding partners. Its flagship is Lake House, a 9.5-feddan compound in Obour with around EGP 1.5bn of investment."
   }
 }

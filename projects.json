@@ -2082,7 +2082,7 @@
         "date": "2026-12-02"
       }
     ],
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-19",
     "ownership": "تمليك حر",
     "finishing": "متشطب بالكامل",
     "units": 30000,
@@ -2107,7 +2107,15 @@
     "areaTo": 750,
     "images": [
       "https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/71863c1e-d651-4f32-a6ec-9c607384e79e/Badya_Stills14.png",
-      "https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/ac12de0a-8a58-45dd-88e6-82c90ab2135d/Thumb.jpg"
+      "https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/ac12de0a-8a58-45dd-88e6-82c90ab2135d/Thumb.jpg",
+      "https://prod-images.nawy.com/processed/compound_image/image/13630/high.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13629/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13631/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13632/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13633/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13634/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13635/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13645/default.webp"
     ],
     "launchDate": "2018-05",
     "brandName": "Badya",
@@ -8357,7 +8365,7 @@
         "date": "2026-12-06"
       }
     ],
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-19",
     "posted": false,
     "sample": false,
     "downPct": 10,
@@ -8464,7 +8472,12 @@
     "delivery": 2027,
     "images": [
       "https://new-projects-media.propertyfinder.com/project/b61aea76-843e-4868-81c4-12cc9dd731c6/master_plan/image/QgLvEt5w2Q0a8GSG9eBZlDZybnHQcP3NuxU25x0Rbp8=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/b61aea76-843e-4868-81c4-12cc9dd731c6/gallery/image/1SyQFU49sMJAWlr4YjorzNW9vLUlQ7tNRJeD4j2KhIo=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/b61aea76-843e-4868-81c4-12cc9dd731c6/gallery/image/1SyQFU49sMJAWlr4YjorzNW9vLUlQ7tNRJeD4j2KhIo=/big.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2479/gallery/Screenshot%202026-07-08%20172355/high.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2479/gallery/img72/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2479/gallery/img60/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2479/gallery/img23/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2479/gallery/img29/default.webp"
     ]
   },
   {
@@ -11707,7 +11720,7 @@
         "date": "2021-04-06"
       }
     ],
-    "updatedAt": "2026-12-13",
+    "updatedAt": "2026-12-19",
     "posted": false,
     "sample": false,
     "downPct": 5,
@@ -11831,7 +11844,13 @@
     "beds_en": "1 - 5",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/3bbb374c-8801-4dbe-90fa-0eb7d6d0efa7/master_plan/image/U5SJ4tRpqU0qeR0F5vNsSfzzOx3CPfy9JaswnyyIB60=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/3bbb374c-8801-4dbe-90fa-0eb7d6d0efa7/gallery/image/WzJGQLra8DSs-ilmRgr_A-7HipGeEC5eHUJT9HmqumI=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/3bbb374c-8801-4dbe-90fa-0eb7d6d0efa7/gallery/image/WzJGQLra8DSs-ilmRgr_A-7HipGeEC5eHUJT9HmqumI=/big.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/522/high.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/517/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/518/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/519/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/520/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/521/default.webp"
     ],
     "imageFit": [
       0
@@ -12045,7 +12064,7 @@
         "date": "2026-11-12"
       }
     ],
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-19",
     "posted": false,
     "sample": false,
     "downPct": 5,
@@ -12137,7 +12156,17 @@
       "Maintenance and cleaning"
     ],
     "delivery": 2027,
-    "priceFrom": 4.41
+    "priceFrom": 4.41,
+    "images": [
+      "https://prod-images.nawy.com/processed/compound_image/image/7971/high.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7964/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7965/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7966/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7967/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7968/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7969/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7981/default.webp"
+    ]
   },
   {
     "id": "galala-city",
@@ -18092,7 +18121,7 @@
     "postedAt": null,
     "sample": false,
     "soldOut": false,
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-19",
     "id": "sumou-boulevard-mostakbal-city",
     "name": "سمو بوليفارد",
     "nameEn": "Sumou Boulevard",
@@ -18230,7 +18259,15 @@
     ],
     "images": [
       "https://new-projects-media.propertyfinder.com/project/094f13af-d03c-4143-b31b-37658a27dc57/master_plan/image/FGPetybuhMGTGX8ANiwhbklMoytVpbxV-a_cjYHK3Zg=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/094f13af-d03c-4143-b31b-37658a27dc57/gallery/image/ToIqCpoxccR5SNrnMeIQeQbotNCs77BUZhSN99lNbb0=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/094f13af-d03c-4143-b31b-37658a27dc57/gallery/image/ToIqCpoxccR5SNrnMeIQeQbotNCs77BUZhSN99lNbb0=/big.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184257/high.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184312/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184511/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184242/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184345/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184456/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2072/gallery/Screenshot%202026-07-13%20184418/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/brochure_images/Paragon%20Adeer/sumouboulevard/brochure-v2-6b156eb3bc6dc7d7decd1e6e/gallery-6b156edabc6dc7d7decd2ca0/default.webp"
     ],
     "delivery": 2028
   },
@@ -19159,7 +19196,7 @@
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "updatedAt": "2026-12-12",
+    "updatedAt": "2026-12-19",
     "id": "canopy-new-zayed",
     "name": "كانوبي",
     "nameEn": "Canopy",
@@ -19188,7 +19225,8 @@
       },
       {
         "type": "فيلا",
-        "areaTo": 525
+        "areaTo": 525,
+        "areaFrom": 286.7
       }
     ],
     "launchDate": "2026-12",
@@ -19246,6 +19284,10 @@
     "mapQuery": "Dahshur Link New Zayed opposite Sheikh Zayed Gate 4",
     "images": [],
     "sources": [
+      {
+        "url": "https://dailynewsegypt.com/2026/12/09/parkside-developments-launches-egp-2-8bn-canopy-project-in-new-zayed/",
+        "date": "2026-12-09"
+      },
       {
         "url": "https://invest-gate.me/news/parkside-developments-unveils-its-egypt-strategy-and-details-first-project-canopy-in-new-zayed/",
         "date": "2026-12-08"
@@ -28272,7 +28314,13 @@
     ],
     "mapQuery": "River District New Capital",
     "images": [
-      "https://realestate.eg/images/project/2026-08/river-district-new-capital-6a6de6d8055b9.webp"
+      "https://realestate.eg/images/project/2026-08/river-district-new-capital-6a6de6d8055b9.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20182920/high.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20183248/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20183409/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20183333/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20183351/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2510/gallery/Screenshot%202026-08-03%20183108/default.webp"
     ],
     "videos": [],
     "sources": [
@@ -28285,7 +28333,7 @@
         "date": "2026-12-16"
       }
     ],
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-19",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -33033,6 +33081,403 @@
       }
     ],
     "updatedAt": "2026-12-18",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "sol-square-new-cairo",
+    "name": "سول سكوير",
+    "nameEn": "SOL Square",
+    "brandName": "SOL Square",
+    "developer": "سام للتطوير العقاري",
+    "city": "القاهرة الجديدة",
+    "district": "التجمع الخامس - محور 79 قريب من شارع التسعين",
+    "district_en": "Fifth Settlement - Axis 79, near 90th Street",
+    "types": [
+      "تجاري",
+      "طبي"
+    ],
+    "purposes": [
+      "استثمار"
+    ],
+    "tag": "commercial",
+    "areaFrom": 19,
+    "areaTo": 112,
+    "unitTypes": [
+      {
+        "type": "تجاري",
+        "areaFrom": 19,
+        "areaTo": 112
+      },
+      {
+        "type": "طبي",
+        "areaFrom": 25,
+        "areaTo": 75
+      }
+    ],
+    "downPct": 10,
+    "years": 6,
+    "delivery": 2029,
+    "launchDate": "2026-12",
+    "soldOut": false,
+    "landArea": "3,500 متر",
+    "landArea_en": "3,500 m²",
+    "floors": "أرضي دبل هايت + 3 أدوار",
+    "floors_en": "Double-height ground + 3 floors",
+    "about": "SOL Square مشروع تجاري وطبي من Sam Developments على محور 79 في التجمع الخامس، على مساحة 3,500 متر في آخر قطعة متاحة للتطوير على المحور، وقريب من شارع التسعين و3 مستشفيات ومجمعين عيادات. المبنى أرضي بسقف دبل هايت و3 أدوار فوقه: محلات من 19 لـ 112 متر وعيادات من 25 لـ 75 متر، والشركة بتتفاوض مع مشغلين متخصصين يديروا الجزء التجاري والطبي. السداد بمقدم 10% على 6 سنين أو 15% على 7 سنين، والحفر بدأ والتسليم مستهدف خلال 3 سنين.",
+    "about_en": "SOL Square is a retail and medical project by Sam Developments on Axis 79 in the Fifth Settlement, covering 3,500 m² on the last plot available for development along the axis, close to 90th Street, three hospitals and two clinic complexes. The building has a double-height ground floor and three upper floors, with shops from 19 to 112 m² and clinics from 25 to 75 m², and the developer is negotiating with specialised operators to run the retail and medical components. Payment is 10% down over 6 years or 15% down over 7 years; excavation has started and handover is targeted within three years.",
+    "highlights": [
+      "آخر قطعة للتطوير على محور 79",
+      "عيادات من 25 متر جنب 3 مستشفيات",
+      "مقدم يبدأ من 10% وتقسيط لحد 7 سنين"
+    ],
+    "highlights_en": [
+      "Last development plot on Axis 79",
+      "Clinics from 25 m² near three hospitals",
+      "From 10% down, up to 7 years"
+    ],
+    "nearby": [
+      "شارع التسعين",
+      "محور 79",
+      "3 مستشفيات ومجمعين عيادات"
+    ],
+    "nearby_en": [
+      "90th Street",
+      "Axis 79",
+      "Three hospitals and two clinic complexes"
+    ],
+    "amenities": [
+      "أرضي بسقف دبل هايت",
+      "إدارة وتشغيل متخصص للتجاري والطبي"
+    ],
+    "amenities_en": [
+      "Double-height ground floor",
+      "Specialised operators for the retail and medical space"
+    ],
+    "features": [],
+    "mapQuery": "Axis 79 Fifth Settlement New Cairo",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://dailynewsegypt.com/2026/12/13/sam-developments-launches-egp-1-7bn-sol-square-project-in-fifth-settlement/",
+        "date": "2026-12-13"
+      }
+    ],
+    "updatedAt": "2026-12-19",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "upmount-new-capital",
+    "name": "أب ماونت",
+    "nameEn": "Upmount",
+    "brandName": "Upmount",
+    "developer": "إمباير ستيت للتطوير العقاري",
+    "city": "العاصمة الإدارية",
+    "district": "العاصمة الإدارية - R8 على ناصية ميدان رئيسي بواجهتين على شارعين 60 متر",
+    "district_en": "New Capital - R8, on a main-square corner fronting two 60 m roads",
+    "types": [
+      "لوفت",
+      "شقة"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "areaFrom": 84,
+    "areaTo": 230,
+    "rooms": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "unitTypes": [
+      {
+        "type": "لوفت",
+        "beds": "1 - 4",
+        "areaFrom": 84,
+        "areaTo": 230
+      },
+      {
+        "type": "شقة",
+        "beds": "1 - 4",
+        "areaFrom": 84,
+        "areaTo": 230
+      }
+    ],
+    "units": 1100,
+    "delivery": 2030,
+    "launchDate": "2026-01",
+    "soldOut": false,
+    "about": "Upmount مشروع سكني من Empire State Developments في R8 بالعاصمة الإدارية، على ناصية ميدان رئيسي بواجهتين على شارعين 60 متر، والمباني 17.5% بس من الأرض. فكرته الأساسية اللوفتات: حوالي 70% من الوحدات لوفت بأسقف بتوصل لـ 6 متر في أماكن مختارة، والباقي شقق عادية، بغرف من 1 لـ 4 ومساحات من 84 لـ 230 متر. المشروع حوالي 1,100 وحدة، والمرحلة الأولى (حوالي 30%) اتباع معظمها، والتسليم بيبدأ سنة 2030، ومراحله الجاية هيبقى فيها شقق فندقية.",
+    "about_en": "Upmount is a residential project by Empire State Developments in R8, New Capital, on a main-square corner with frontage on two 60 m roads and a built-up ratio of just 17.5%. Its core idea is lofts: about 70% of units are lofts, with ceilings of up to 6 m in selected areas, and the rest are conventional apartments, with 1 to 4 bedrooms and sizes from 84 to 230 m². The project has about 1,100 units, most of the first phase (around 30%) has sold, handover starts in 2030, and later phases will add serviced apartments.",
+    "highlights": [
+      "لوفتات بأسقف لحد 6 متر",
+      "مباني على 17.5% بس من الأرض",
+      "ناصية ميدان في R8 بواجهتين"
+    ],
+    "highlights_en": [
+      "Lofts with ceilings up to 6 m",
+      "Only 17.5% of the land built up",
+      "Corner plot in R8 with two frontages"
+    ],
+    "nearby": [
+      "الحي السكني R8",
+      "شارعين بعرض 60 متر"
+    ],
+    "nearby_en": [
+      "R8 residential district",
+      "Two 60 m wide roads"
+    ],
+    "amenities": [
+      "أسقف دبل هايت لحد 6 متر",
+      "شقق فندقية في المراحل الجاية"
+    ],
+    "amenities_en": [
+      "Double-height ceilings up to 6 m",
+      "Serviced apartments in later phases"
+    ],
+    "features": [
+      "green"
+    ],
+    "mapQuery": "R8 New Administrative Capital",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.dailynewsegypt.com/2026/07/12/empire-state-developments-targets-egp-5-6bn-sales-from-upmount-at-new-capital/",
+        "date": "2026-07-12"
+      },
+      {
+        "url": "https://invest-gate.me/news/empire-state-developments-introduces-loft-units-at-upmount-with-a-distinctive-concept-in-the-new-capital/",
+        "date": "2026-01-13"
+      }
+    ],
+    "updatedAt": "2026-12-19",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "maison-solare-ras-el-hekma",
+    "name": "ميزون سولاري",
+    "nameEn": "Maison Solare",
+    "brandName": "Maison Solare",
+    "developer": "مصر إيطاليا",
+    "city": "الساحل الشمالي",
+    "district": "رأس الحكمة - داون تاون سولاري، الكيلو 199",
+    "district_en": "Ras El Hekma - Solare Downtown, Km 199",
+    "types": [
+      "شقة فندقية"
+    ],
+    "purposes": [
+      "مصيف",
+      "استثمار"
+    ],
+    "tag": "coastal",
+    "areaFrom": 93,
+    "rooms": [
+      1,
+      2,
+      3
+    ],
+    "unitTypes": [
+      {
+        "type": "شقة فندقية",
+        "beds": "1 - 3",
+        "areaFrom": 93
+      }
+    ],
+    "downPct": 5,
+    "years": 9,
+    "launchDate": "2026-05",
+    "soldOut": false,
+    "landArea": "7 فدان",
+    "landArea_en": "7 feddans",
+    "finishing": "متشطب بالكامل بالمطبخ والتكييفات",
+    "finishing_en": "Fully finished with kitchen and A/C",
+    "about": "Maison Solare مشروع شقق فندقية وبوتيك أوتيل من Misr Italia Properties بالشراكة مع Maison 69 بتاع أمير فايو، جوه داون تاون سولاري في رأس الحكمة. المشروع على 7 فدان في 5 بلوكات حوالين بوتيك أوتيل في النص، وعلى مستوى 34 متر فوق سطح البحر، وفيه كريستال لاجون حوالي 3,000 متر ومنطقة تجارية. الوحدات من غرفة لـ 3 غرف بتبدأ من 93 متر، متشطبة بالكامل بالمطبخ والتكييفات، وفيها وحدات دبل هايت وتراسات واسعة، والسداد بمقدم 5% على 9 سنين.",
+    "about_en": "Maison Solare is a boutique hotel and serviced residences project by Misr Italia Properties in partnership with Amir Fayo's Maison 69, inside Solare Downtown in Ras El Hekma. It spans 7 feddans in five blocks around a central boutique hotel, sits 34 m above sea level, and includes a crystal lagoon of about 3,000 m² and a retail area. Units have 1 to 3 bedrooms from 93 m², come fully finished with kitchen and A/C, and include double-height units and large terraces. Payment is 5% down over 9 years.",
+    "highlights": [
+      "شقق فندقية حوالين بوتيك أوتيل",
+      "كريستال لاجون 3,000 متر",
+      "مقدم يبدأ من 5% وتقسيط على 9 سنين"
+    ],
+    "highlights_en": [
+      "Serviced residences around a boutique hotel",
+      "3,000 m² crystal lagoon",
+      "From 5% down over 9 years"
+    ],
+    "nearby": [
+      "مطار العلمين الدولي",
+      "طريق فوكة",
+      "لوفتس تاون في سولاري",
+      "الإسكندرية",
+      "القاهرة"
+    ],
+    "nearby_en": [
+      "El Alamein International Airport",
+      "Fouka Road",
+      "Lofts Town in Solare",
+      "Alexandria",
+      "Cairo"
+    ],
+    "amenities": [
+      "بوتيك أوتيل",
+      "كريستال لاجون",
+      "منطقة تجارية ومحلات مختارة",
+      "كلوب هاوس",
+      "تراسات واسعة"
+    ],
+    "amenities_en": [
+      "Boutique hotel",
+      "Crystal lagoon",
+      "Curated retail area",
+      "Clubhouse",
+      "Large terraces"
+    ],
+    "features": [
+      "finished",
+      "lagoon",
+      "club"
+    ],
+    "mapQuery": "Solare Ras El Hekma North Coast",
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193457/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193257/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193345/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193239/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193023/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20192959/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20192853/default.webp"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nawy.com/compound/2116-maison-solare",
+        "date": "2026-12-19"
+      },
+      {
+        "url": "https://intlbm.com/2026/05/18/misr-italia-launches-maison-solare-boutique-hotel-serviced-residences/",
+        "date": "2026-05-18"
+      }
+    ],
+    "updatedAt": "2026-12-19",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "lake-house-new-obour",
+    "name": "ليك هاوس",
+    "nameEn": "Lake House",
+    "brandName": "Lake House",
+    "developer": "بريفان للتطوير العقاري",
+    "city": "العبور الجديدة",
+    "district": "العبور - محور خط 10 قصاد فيلات الحي الثامن جنب جهاز العبور الجديدة",
+    "district_en": "Obour - Line 10 Axis, opposite the District 8 villas, next to the New Obour City Authority",
+    "types": [
+      "شقة",
+      "دوبلكس",
+      "استوديو"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "areaFrom": 47,
+    "areaTo": 350,
+    "rooms": [
+      2
+    ],
+    "baths": [
+      2
+    ],
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "areaFrom": 47,
+        "areaTo": 350
+      },
+      {
+        "type": "دوبلكس"
+      }
+    ],
+    "downPct": 15,
+    "years": 6,
+    "delivery": 2027,
+    "launchDate": "2025-01",
+    "soldOut": false,
+    "landArea": "9.5 فدان",
+    "landArea_en": "9.5 feddans",
+    "about": "ليك هاوس كمبوند سكني هادي من Brevan Developments في العبور على 9.5 فدان، على محور خط 10 قصاد فيلات الحي الثامن وجنب جهاز مدينة العبور الجديدة. فيه 19 عمارة وسط لاندسكيب وبحيرات صناعية وحمامين سباحة، ومول تجاري حوالي 6,000 متر. الوحدات استوديوهات وشقق وأرضي بجاردن ودوبلكسات بمساحات من 47 لـ 350 متر، والمرحلة التانية نزلت في يونيو 2026 بمقدم 15% وتقسيط لحد 6 سنين، والتسليم مستهدف نهاية 2027.",
+    "about_en": "Lake House is a low-density residential compound by Brevan Developments in Obour on 9.5 feddans, on the Line 10 Axis opposite the District 8 villas and next to the New Obour City Authority. It has 19 buildings set among landscaping, artificial lakes and two swimming pools, plus a commercial mall of about 6,000 m². Units include studios, apartments, ground-floor units with gardens and duplexes from 47 to 350 m². The second phase launched in June 2026 with 15% down and up to 6 years of installments, and handover is targeted for the end of 2027.",
+    "highlights": [
+      "بحيرات صناعية وحمامين سباحة",
+      "مول تجاري 6,000 متر جوه الكمبوند",
+      "مقدم يبدأ من 15% وتقسيط لحد 6 سنين"
+    ],
+    "highlights_en": [
+      "Artificial lakes and two pools",
+      "6,000 m² mall inside the compound",
+      "From 15% down, up to 6 years"
+    ],
+    "nearby": [
+      "فيلات الحي الثامن",
+      "جهاز مدينة العبور الجديدة",
+      "كارفور العبور"
+    ],
+    "nearby_en": [
+      "District 8 villas",
+      "New Obour City Authority",
+      "Carrefour Obour"
+    ],
+    "amenities": [
+      "بحيرات صناعية",
+      "حمامين سباحة",
+      "كلوب هاوس",
+      "مول تجاري",
+      "مناطق أطفال",
+      "ممشى",
+      "جراج",
+      "بوابات إلكترونية وأمن 24 ساعة"
+    ],
+    "amenities_en": [
+      "Artificial lakes",
+      "Two swimming pools",
+      "Clubhouse",
+      "Commercial mall",
+      "Kids' areas",
+      "Walking tracks",
+      "Parking",
+      "Electronic gates and 24/7 security"
+    ],
+    "features": [
+      "lagoon",
+      "pool",
+      "club",
+      "green"
+    ],
+    "mapQuery": "Lake House Brevan Obour City",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://www.dailynewsegypt.com/2026/06/28/brevan-development-opens-second-phase-of-lake-house-targets-over-egp-1bn-in-sales/",
+        "date": "2026-06-28"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-502561009.html",
+        "date": "2025-09-14"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/?p=826568",
+        "date": "2025-01-12"
+      }
+    ],
+    "updatedAt": "2026-12-19",
     "posted": false,
     "postedAt": null,
     "sample": false

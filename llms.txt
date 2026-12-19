@@ -242,6 +242,10 @@
 - [Baymount](https://imoo-real-estate.github.io/imoo-website/en/p/baymount-ain-sokhna/): chalets & villas in Ain Sokhna
 - [POINT HUB Mall](https://imoo-real-estate.github.io/imoo-website/en/p/point-hub-mall-shorouk/): shops, offices & clinics in El Shorouk / New Heliopolis
 - [Greek Town](https://imoo-real-estate.github.io/imoo-website/en/p/greek-town-hadayek-october/): apartments in Hadayek October
+- [SOL Square](https://imoo-real-estate.github.io/imoo-website/en/p/sol-square-new-cairo/): shops, offices & clinics in New Cairo
+- [Upmount](https://imoo-real-estate.github.io/imoo-website/en/p/upmount-new-capital/): apartments in New Capital
+- [Maison Solare](https://imoo-real-estate.github.io/imoo-website/en/p/maison-solare-ras-el-hekma/): chalets & villas in North Coast
+- [Lake House](https://imoo-real-estate.github.io/imoo-website/en/p/lake-house-new-obour/): apartments in New Obour
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -411,3 +415,6 @@
 - [MAVEN Developments](https://imoo-real-estate.github.io/imoo-website/en/d/maven-developments/)
 - [TIG Developments](https://imoo-real-estate.github.io/imoo-website/en/d/tig-developments/)
 - [New Dream Developments](https://imoo-real-estate.github.io/imoo-website/en/d/new-dream-developments/)
+- [Sam Developments](https://imoo-real-estate.github.io/imoo-website/en/d/sam-developments/)
+- [Empire State Developments](https://imoo-real-estate.github.io/imoo-website/en/d/empire-state-developments/)
+- [Brevan Developments](https://imoo-real-estate.github.io/imoo-website/en/d/brevan-developments/)
