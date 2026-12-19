@@ -1,0 +1,2341 @@
+{
+ "url": "index.html",
+ "at": "2026-12-19T21:15:01.915Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    1,
+    0.61,
+    0.74,
+    1,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 3,
+    "css": 2,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 4495,
+     "screens": 5,
+     "words": 499,
+     "img": 184,
+     "video": 0,
+     "canvas": 0,
+     "svg": 495,
+     "sections": 11,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+     "words": 7,
+     "chars": 46,
+     "lines": 3,
+     "size": 58,
+     "vw": 4,
+     "font": "Tajawal",
+     "weight": 800,
+     "tracking": -0.01,
+     "leading": 1.12,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "right",
+     "widthRatio": 0.37,
+     "top": 250,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+     "words": 7,
+     "lines": 3,
+     "size": 58,
+     "font": "Tajawal"
+    },
+    "headings": [
+     {
+      "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+      "words": 7,
+      "chars": 46,
+      "lines": 3,
+      "size": 58,
+      "vw": 4,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.37,
+      "top": 250,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "+20,000",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Tenor Sans",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.07,
+      "top": 555,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "٢٣٦",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Tenor Sans",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.04,
+      "top": 555,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "١٧١",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Tenor Sans",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.04,
+      "top": 555,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "3 خطوات وتوصل لوحدتك",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 902,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "مشاريع اتضافت جديد",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.23,
+      "top": 1255,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "اختار المنطقة",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.86,
+      "top": 1903,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 7,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Tajawal",
+       "share": 0.99,
+       "mono": false
+      },
+      {
+       "family": "Tenor Sans",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      26,
+      32,
+      38,
+      58
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Tajawal",
+      "size": 20,
+      "leading": 1.65,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 12.7
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 58,
+      "vw": 4,
+      "font": "Tajawal",
+      "text": "قولّنا بتدوّر على إيه،ونوصّلك للمشروع ال"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0.19,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f5f1ea",
+     "bodyBgHsl": {
+      "h": 38,
+      "s": 0.35,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0f2340",
+       "top": 61,
+       "hsl": {
+        "h": 216,
+        "s": 0.62,
+        "l": 0.15
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 838,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5d6472",
+       "share": 0.27
+      },
+      {
+       "color": "#9c7f57",
+       "share": 0.17
+      },
+      {
+       "color": "#0f2340",
+       "share": 0.14
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.11
+      },
+      {
+       "color": "#dde3ec",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#d8c3a5",
+      "hsl": {
+       "h": 35,
+       "s": 0.4,
+       "l": 0.75
+      },
+      "fg": "#0f2340"
+     },
+     "lowContrast": [
+      {
+       "text": "واتساب",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#ffffff",
+       "bg": "#1fa855"
+      },
+      {
+       "text": "يبدأ من ٧٫١ مليون · مقدم 10%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "يبدأ من ٩٫٦ مليون · مقدم 5%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "يبدأ من ١١٫٨ مليون",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "يبدأ من ٢٠٫٢ مليون · مقدم 10%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "عند التواصل · مقدم 0%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 16,
+     "inHero": 14,
+     "radius": "pill",
+     "height": 40,
+     "withShadow": 1,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "واتساب",
+      "الشيخ زايد",
+      "حدائق أكتوبر",
+      "القاهرة الجديدة",
+      "الشروق / هليوبوليس الجديدة"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 16,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.panel → rgba(0, 0, 0, 0.467) 0px 24px 60px 0px",
+      "svg → rgb(255, 255, 255) 0px 0px 0px 8px",
+      "svg → rgb(255, 255, 255) 0px 0px 0px 8px",
+      "svg → rgb(255, 255, 255) 0px 0px 0px 8px"
+     ],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 2,
+     "hairlineSamples": [
+      "header 1440px",
+      "details.full.more 593px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 13,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 27,
+     "mediaRadius": 14,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 12,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1323
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 10,
+     "fixed": true,
+     "height": 61,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 4495,
+    "margins": {
+     "left": 100,
+     "right": 100
+    },
+    "sections": [
+     {
+      "sel": "section#advisor.hero",
+      "tag": "section",
+      "top": 61,
+      "height": 777,
+      "words": 81,
+      "media": 0,
+      "middle": 156,
+      "heading": {
+       "text": "قولّنا بتدوّر على إيه،",
+       "size": 58,
+       "tag": "h1"
+      },
+      "left": 127,
+      "right": 100,
+      "textLeft": 174,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#how.band.how",
+      "tag": "section",
+      "top": 838,
+      "height": 334,
+      "words": 29,
+      "media": 0,
+      "middle": 194,
+      "heading": {
+       "text": "3 خطوات وتوصل لوحدتك",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 180,
+      "right": 100,
+      "textLeft": 180,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#featured.band.feat",
+      "tag": "section",
+      "top": 1171,
+      "height": 648,
+      "words": 77,
+      "media": 17,
+      "middle": 18,
+      "heading": {
+       "text": "مشاريع اتضافت جديد",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 100,
+      "textLeft": 100,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#cities.band.cities",
+      "tag": "section",
+      "top": 1819,
+      "height": 960,
+      "words": 44,
+      "media": 10,
+      "middle": 14,
+      "heading": {
+       "text": "اختار المنطقة",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 100,
+      "right": 100,
+      "textLeft": 162,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.devs",
+      "tag": "section",
+      "top": 2778,
+      "height": 181,
+      "words": 4,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "مشاريع من كل المطورين",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 585,
+      "right": 585,
+      "textLeft": 585,
+      "textRight": 585,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.band.leadb",
+      "tag": "section",
+      "top": 2959,
+      "height": 640,
+      "words": 40,
+      "media": 0,
+      "middle": 99,
+      "heading": {
+       "text": "سيبلنا رقمك ومستشار IMOO يكلمك",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 130,
+      "right": 100,
+      "textLeft": 346,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#guide.band.seo",
+      "tag": "section",
+      "top": 3600,
+      "height": 639,
+      "words": 185,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "أسئلة بتتسأل كتير",
+       "size": 38,
+       "tag": "h2"
+      },
+      "left": 102,
+      "right": 100,
+      "textLeft": 102,
+      "textRight": 100,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 4239,
+      "height": 256,
+      "words": 27,
+      "media": 0,
+      "middle": 121,
+      "heading": null,
+      "left": 100,
+      "right": 100,
+      "textLeft": 100,
+      "textRight": 322,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+      "size": 58,
+      "top": 250,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 116,
+      "n": 2
+     },
+     {
+      "x": 525,
+      "n": 2
+     },
+     {
+      "x": 763,
+      "n": 2
+     },
+     {
+      "x": 940,
+      "n": 2
+     },
+     {
+      "x": 102,
+      "n": 1
+     },
+     {
+      "x": 186,
+      "n": 1
+     },
+     {
+      "x": 440,
+      "n": 1
+     },
+     {
+      "x": 467,
+      "n": 1
+     },
+     {
+      "x": 575,
+      "n": 1
+     },
+     {
+      "x": 643,
+      "n": 1
+     },
+     {
+      "x": 879,
+      "n": 1
+     },
+     {
+      "x": 916,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 21,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.08,
+    "voidBox": {
+     "x": 0,
+     "y": 120,
+     "w": 540,
+     "h": 180
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    1,
+    0.7,
+    0.81,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 3,
+    "css": 2,
+    "transitions": 1,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 4860,
+     "screens": 4.7,
+     "words": 492,
+     "img": 193,
+     "video": 0,
+     "canvas": 0,
+     "svg": 495,
+     "sections": 11,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 1,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+     "words": 7,
+     "chars": 46,
+     "lines": 2,
+     "size": 35.3,
+     "vw": 4.6,
+     "font": "Tajawal",
+     "weight": 800,
+     "tracking": -0.01,
+     "leading": 1.12,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 126,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+     "words": 7,
+     "lines": 2,
+     "size": 35.3,
+     "font": "Tajawal"
+    },
+    "headings": [
+     {
+      "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+      "words": 7,
+      "chars": 46,
+      "lines": 2,
+      "size": 35.3,
+      "vw": 4.6,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 126,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "8 مليون جنيه",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 26,
+      "vw": 3.4,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.85,
+      "top": 521,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3 خطوات وتوصل لوحدتك",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 26.1,
+      "vw": 3.4,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1084,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "مشاريع اتضافت جديد",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 26.1,
+      "vw": 3.4,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.3,
+      "top": 1397,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "اختار المنطقة",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 26.1,
+      "vw": 3.4,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1954,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 5,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Tajawal",
+       "share": 0.99,
+       "mono": false
+      },
+      {
+       "family": "Tenor Sans",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      24,
+      26,
+      35
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Tajawal",
+      "size": 17,
+      "leading": 1.65,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 12.7
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 35.3,
+      "vw": 4.6,
+      "font": "Tajawal",
+      "text": "قولّنا بتدوّر على إيه،ونوصّلك للمشروع ال"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0.2,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f5f1ea",
+     "bodyBgHsl": {
+      "h": 38,
+      "s": 0.35,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0f2340",
+       "top": 65,
+       "hsl": {
+        "h": 216,
+        "s": 0.62,
+        "l": 0.15
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5d6472",
+       "share": 0.28
+      },
+      {
+       "color": "#9c7f57",
+       "share": 0.17
+      },
+      {
+       "color": "#0f2340",
+       "share": 0.15
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.11
+      },
+      {
+       "color": "#dde3ec",
+       "share": 0.09
+      }
+     ],
+     "button": {
+      "bg": "#d8c3a5",
+      "hsl": {
+       "h": 35,
+       "s": 0.4,
+       "l": 0.75
+      },
+      "fg": "#0f2340"
+     },
+     "lowContrast": [
+      {
+       "text": "واتساب",
+       "ratio": 3.1,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#ffffff",
+       "bg": "#1fa855"
+      },
+      {
+       "text": "يبدأ من ٧٫١ مليون · مقدم 10%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "يبدأ من ٩٫٦ مليون · مقدم 5%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "يبدأ من ١١٫٨ مليون",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "يبدأ من ٢٠٫٢ مليون · مقدم 10%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "عند التواصل · مقدم 0%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 16,
+     "inHero": 14,
+     "radius": "pill",
+     "height": 40,
+     "withShadow": 1,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "واتساب",
+      "الشيخ زايد",
+      "حدائق أكتوبر",
+      "القاهرة الجديدة",
+      "الشروق / هليوبوليس الجديدة"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 16,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.panel → rgba(0, 0, 0, 0.467) 0px 24px 60px 0px",
+      "svg → rgb(255, 255, 255) 0px 0px 0px 8px",
+      "svg → rgb(255, 255, 255) 0px 0px 0px 8px",
+      "svg → rgb(255, 255, 255) 0px 0px 0px 8px"
+     ],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 2,
+     "hairlineSamples": [
+      "header 768px",
+      "details.full.more 652px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 13,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 29,
+     "mediaRadius": 14,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 12,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1450
+      },
+      {
+       "count": 8,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2318
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 4860,
+    "margins": {
+     "left": 38,
+     "right": 38
+    },
+    "sections": [
+     {
+      "sel": "section#advisor.hero",
+      "tag": "section",
+      "top": 65,
+      "height": 979,
+      "words": 81,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "قولّنا بتدوّر على إيه،",
+       "size": 35,
+       "tag": "h1"
+      },
+      "left": 56,
+      "right": 38,
+      "textLeft": 90,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#how.band.how",
+      "tag": "section",
+      "top": 1044,
+      "height": 294,
+      "words": 29,
+      "media": 0,
+      "middle": 64,
+      "heading": {
+       "text": "3 خطوات وتوصل لوحدتك",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 48,
+      "right": 38,
+      "textLeft": 48,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#featured.band.feat",
+      "tag": "section",
+      "top": 1338,
+      "height": 570,
+      "words": 53,
+      "media": 19,
+      "middle": 18,
+      "heading": {
+       "text": "مشاريع اتضافت جديد",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 38,
+      "textLeft": 38,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#cities.band.cities",
+      "tag": "section",
+      "top": 1908,
+      "height": 1057,
+      "words": 44,
+      "media": 10,
+      "middle": 0,
+      "heading": {
+       "text": "اختار المنطقة",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 38,
+      "right": 38,
+      "textLeft": 146,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.devs",
+      "tag": "section",
+      "top": 2966,
+      "height": 187,
+      "words": 4,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "مشاريع من كل المطورين",
+       "size": 20,
+       "tag": "h2"
+      },
+      "left": 280,
+      "right": 280,
+      "textLeft": 280,
+      "textRight": 280,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.band.leadb",
+      "tag": "section",
+      "top": 3152,
+      "height": 799,
+      "words": 40,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "سيبلنا رقمك ومستشار IMOO يكلمك",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 61,
+      "right": 38,
+      "textLeft": 330,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#guide.band.seo",
+      "tag": "section",
+      "top": 3952,
+      "height": 549,
+      "words": 184,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "أسئلة بتتسأل كتير",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 39,
+      "right": 38,
+      "textLeft": 39,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 4501,
+      "height": 359,
+      "words": 27,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 50,
+      "right": 38,
+      "textLeft": 50,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+      "size": 35,
+      "top": 126,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 39,
+      "n": 3
+     },
+     {
+      "x": 82,
+      "n": 2
+     },
+     {
+      "x": 93,
+      "n": 2
+     },
+     {
+      "x": 335,
+      "n": 2
+     },
+     {
+      "x": 390,
+      "n": 2
+     },
+     {
+      "x": 449,
+      "n": 2
+     },
+     {
+      "x": 672,
+      "n": 2
+     },
+     {
+      "x": 216,
+      "n": 1
+     },
+     {
+      "x": 405,
+      "n": 1
+     },
+     {
+      "x": 502,
+      "n": 1
+     },
+     {
+      "x": 540,
+      "n": 1
+     },
+     {
+      "x": 563,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 21,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    1,
+    0.95,
+    0.67,
+    0.9,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 2,
+    "css": 2,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 4867,
+     "screens": 5.8,
+     "words": 489,
+     "img": 228,
+     "video": 0,
+     "canvas": 0,
+     "svg": 495,
+     "sections": 11,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 2,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+     "words": 7,
+     "chars": 46,
+     "lines": 3,
+     "size": 34,
+     "vw": 8.7,
+     "font": "Tajawal",
+     "weight": 800,
+     "tracking": -0.01,
+     "leading": 1.12,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.9,
+     "top": 121,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+     "words": 7,
+     "lines": 3,
+     "size": 34,
+     "font": "Tajawal"
+    },
+    "headings": [
+     {
+      "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+      "words": 7,
+      "chars": 46,
+      "lines": 3,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": -0.01,
+      "leading": 1.12,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 121,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "+20,000",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Tenor Sans",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.2,
+      "top": 335,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "٢٣٦",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Tenor Sans",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.12,
+      "top": 335,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "١٧١",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Tenor Sans",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.1,
+      "top": 335,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "8 مليون جنيه",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.8,
+      "top": 543,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3 خطوات وتوصل لوحدتك",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1014,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "مشاريع اتضافت جديد",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.58,
+      "top": 1378,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "اختار المنطقة",
+      "words": 2,
+      "chars": 13,
+      "lines": 1,
+      "size": 26,
+      "vw": 6.7,
+      "font": "Tajawal",
+      "weight": 800,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1923,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 8,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 2,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Tajawal",
+       "share": 0.99,
+       "mono": false
+      },
+      {
+       "family": "Tenor Sans",
+       "share": 0.01,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      24,
+      26,
+      34
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Tajawal",
+      "size": 17,
+      "leading": 1.65,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 12.7
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 34,
+      "vw": 8.7,
+      "font": "Tajawal",
+      "text": "قولّنا بتدوّر على إيه،ونوصّلك للمشروع ال"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0.02,
+     "centerShare": 0.11,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f5f1ea",
+     "bodyBgHsl": {
+      "h": 38,
+      "s": 0.35,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#0f2340",
+       "top": 65,
+       "hsl": {
+        "h": 216,
+        "s": 0.62,
+        "l": 0.15
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 974,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#5d6472",
+       "share": 0.28
+      },
+      {
+       "color": "#9c7f57",
+       "share": 0.17
+      },
+      {
+       "color": "#0f2340",
+       "share": 0.15
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.11
+      },
+      {
+       "color": "#dde3ec",
+       "share": 0.09
+      }
+     ],
+     "button": {
+      "bg": "#d8c3a5",
+      "hsl": {
+       "h": 35,
+       "s": 0.4,
+       "l": 0.75
+      },
+      "fg": "#0f2340"
+     },
+     "lowContrast": [
+      {
+       "text": "يبدأ من ٧٫١ مليون · مقدم 10%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "يبدأ من ٩٫٦ مليون · مقدم 5%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "يبدأ من ١١٫٨ مليون",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "يبدأ من ٢٠٫٢ مليون · مقدم 10%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "عند التواصل · مقدم 0%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      },
+      {
+       "text": "عند التواصل · مقدم 25%",
+       "ratio": 3.8,
+       "need": 4.5,
+       "size": 14,
+       "fg": "#9c7f57",
+       "bg": "#ffffff"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 12,
+     "radius": "pill",
+     "height": 40,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "الشيخ زايد",
+      "حدائق أكتوبر",
+      "القاهرة الجديدة",
+      "الشروق / هليوبوليس الجديدة",
+      "زايد الجديدة"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 16,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.panel → rgba(0, 0, 0, 0.467) 0px 24px 60px 0px",
+      "svg → rgb(255, 255, 255) 0px 0px 0px 8px",
+      "svg → rgb(255, 255, 255) 0px 0px 0px 8px",
+      "svg → rgb(255, 255, 255) 0px 0px 0px 8px"
+     ],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 2,
+     "hairlineSamples": [
+      "header 390px",
+      "details.full.more 313px"
+     ],
+     "outlinedBoxes": 1,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 21,
+     "boxRadius": 14,
+     "squareMedia": 0,
+     "roundedMedia": 22,
+     "mediaRadius": 14,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 12,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 1431
+      },
+      {
+       "count": 8,
+       "iconTopped": false,
+       "rounded": true,
+       "top": 2286
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 4867,
+    "margins": {
+     "left": 20,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section#advisor.hero",
+      "tag": "section",
+      "top": 65,
+      "height": 909,
+      "words": 63,
+      "media": 0,
+      "middle": 8,
+      "heading": {
+       "text": "قولّنا بتدوّر على إيه،",
+       "size": 34,
+       "tag": "h1"
+      },
+      "left": 0,
+      "right": 20,
+      "textLeft": 31,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#how.band.how",
+      "tag": "section",
+      "top": 974,
+      "height": 351,
+      "words": 29,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "3 خطوات وتوصل لوحدتك",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 34,
+      "right": 20,
+      "textLeft": 34,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#featured.band.feat",
+      "tag": "section",
+      "top": 1325,
+      "height": 558,
+      "words": 40,
+      "media": 20,
+      "middle": 0,
+      "heading": {
+       "text": "مشاريع اتضافت جديد",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 0,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#cities.band.cities",
+      "tag": "section",
+      "top": 1883,
+      "height": 1045,
+      "words": 44,
+      "media": 10,
+      "middle": 0,
+      "heading": {
+       "text": "اختار المنطقة",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 53,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.devs",
+      "tag": "section",
+      "top": 2928,
+      "height": 182,
+      "words": 4,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "مشاريع من كل المطورين",
+       "size": 20,
+       "tag": "h2"
+      },
+      "left": 91,
+      "right": 91,
+      "textLeft": 91,
+      "textRight": 91,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.band.leadb",
+      "tag": "section",
+      "top": 3110,
+      "height": 808,
+      "words": 40,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "سيبلنا رقمك ومستشار IMOO يكلمك",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 38,
+      "right": 20,
+      "textLeft": 48,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#guide.band.seo",
+      "tag": "section",
+      "top": 3919,
+      "height": 537,
+      "words": 181,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "أسئلة بتتسأل كتير",
+       "size": 26,
+       "tag": "h2"
+      },
+      "left": 22,
+      "right": 20,
+      "textLeft": 22,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 4455,
+      "height": 412,
+      "words": 27,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 46,
+      "right": 20,
+      "textLeft": 46,
+      "textRight": 20,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب",
+      "size": 34,
+      "top": 121,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 22,
+      "n": 5
+     },
+     {
+      "x": 32,
+      "n": 4
+     },
+     {
+      "x": 97,
+      "n": 2
+     },
+     {
+      "x": 122,
+      "n": 2
+     },
+     {
+      "x": 205,
+      "n": 2
+     },
+     {
+      "x": 313,
+      "n": 2
+     },
+     {
+      "x": 46,
+      "n": 1
+     },
+     {
+      "x": 144,
+      "n": 1
+     },
+     {
+      "x": 181,
+      "n": 1
+     },
+     {
+      "x": 225,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 21,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "1 headline(s) wrap past two lines at 1440px: \"قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب\" → 3 lines (7 words, 58px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "16 box-shadow(s) on elements at rest: div.panel → rgba(0, 0, 0, 0.467) 0px 24px 60px 0px | svg → rgb(255, 255, 255) 0px 0px 0px 8px | svg → rgb(255, 255, 255) 0px 0px 0px 8px",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "button-fx",
+   "width": 1440,
+   "message": "Buttons with shadow/glow.",
+   "fix": "Flat fill, one colour.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "2 thin rule(s)/divider line(s): header 1440px | details.full.more 593px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "1 box(es) drawn with a 1px outline.",
+   "fix": "Prefer a filled surface or no box.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #f5f1ea).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"واتساب\" 3.1:1 needs 4.5:1; \"يبدأ من ٧٫١ مليون · مقدم 10%\" 3.8:1 needs 4.5:1; \"يبدأ من ٩٫٦ مليون · مقدم 5%\" 3.8:1 needs 4.5:1; \"يبدأ من ١١٫٨ مليون\" 3.8:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "10 different font sizes (14, 15, 16, 18, 19, 20, 26, 32, 38, 58).",
+   "fix": "A page needs about five: display, heading, lead, body, small."
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 0 picture(s) on the page (0 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "side-scroll",
+   "width": 1440,
+   "message": "1 row(s) scroll sideways with content past their edge.",
+   "fix": "Jurors and most visitors read a row cut at the edge as clipped, not as scrollable. Wrap it onto more lines, or end it inside the grid.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "focal-point",
+   "width": 1440,
+   "message": "The first screen has no dominant element: the largest type is 58px (4vw) and no single picture holds a third of the viewport.",
+   "fix": "Make one thing lead: the headline at display size, or one large picture. A grid of many small pictures is not one thing; in blind tests jurors marked a first screen without a headline down every time. On the strongest studied sites the largest type has a median of 8.4vw."
+  },
+  {
+   "level": "WARN",
+   "id": "ragged-edges",
+   "width": 1440,
+   "message": "Left-aligned text starts at 12 different lines (116px, 525px, 763px, 940px, 102px, 186px, 440px); the three most used hold only 29% of it.",
+   "fix": "Pick two or three anchor lines from the grid and start every heading and paragraph on one of them.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 3 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 768,
+   "message": "2 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "1 headline(s) wrap past two lines at 390px: \"قولّنا بتدوّر على إيه، ونوصّلك للمشروع المناسب\" → 3 lines (7 words, 34px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/claude/imoo-website/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/home/claude/imoo-website/.taste-skill/inspect/desktop-page-01.jpg",
+    "/home/claude/imoo-website/.taste-skill/inspect/desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/claude/imoo-website/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/home/claude/imoo-website/.taste-skill/inspect/tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/claude/imoo-website/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/home/claude/imoo-website/.taste-skill/inspect/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
