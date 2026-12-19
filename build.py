@@ -35,6 +35,7 @@ def to_en(p):
     q['features'] = feat_keys(p)
     q['name'], q['nameEn'] = p.get('nameEn') or p['name'], p['name']
     q['city'] = tr(p['city']) or p['city']
+    q['cityAr'], q['typesAr'] = p['city'], p['types']
     q['district'] = p.get('district_en') or tr(p.get('district')) if p.get('district') else None
     q['types'] = [tr(x) or x for x in p['types']]
     q['purposes'] = [tr(x) or x for x in p.get('purposes', [])]
@@ -112,7 +113,9 @@ def build_index(lang):
     t = t.replace('__FAQ_HTML__', faq_html).replace('__SITE_URL__', e(base))
     t = t.replace('content="' + e(base) + 'assets/og-image', 'content="' + e(URL) + 'assets/og-image')
     for k in ['WHATSAPP', 'FACEBOOK', 'INSTAGRAM']: t = t.replace('__%s__' % k, C[k])
-    t = t.replace('__WEBHOOK__', C.get('LEADS_WEBHOOK', ''))
+    t = t.replace('__WEBHOOK__', C.get('LEADS_WEBHOOK', '')).replace('__AIEP__', C.get('AI_ENDPOINT', ''))
+    DL = [{'name': (dv.get('en') if lang == 'en' and dv.get('en') else dn), 'slug': dv.get('slug', ''), 'logo': dv.get('logo', '')} for dn, dv in D.items() if isinstance(dv, dict) and dv.get('logo', '').startswith('https://') and dv.get('slug')]
+    t = t.replace('__DEVS__', json.dumps(DL, ensure_ascii=False).replace('<', '\\u003c'))
     out = os.path.join(d, 'index.html') if lang == 'ar' else os.path.join(d, 'en', 'index.html')
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, 'w', encoding='utf-8').write(t)

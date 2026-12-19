@@ -204,6 +204,120 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 @media(max-width:600px){.cbar{left:auto;right:12px;transform:none;border-radius:18px;max-width:calc(100vw - 100px)}}
 .admin{display:none}.admin.on{display:block}
 .hide{display:none!important}
+/* ===== v3: أوضح، أقل كلام، صور وحركة ===== */
+::selection{background:var(--champ);color:var(--navy)}
+html{scrollbar-color:var(--bronze) transparent}
+body:not(.pv) .pv-sec{display:none!important}
+body:not(.pv):not(.has-cmp) #compare{display:none}
+body.pv #how,body.pv #featured,body.pv #cities,body.pv .devs,body.pv #contact{display:none!important}
+.anchor{position:absolute;top:0}
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--navy);color:var(--off);padding:clamp(56px,8vw,112px) max(5vw,16px) clamp(48px,6vw,84px);min-height:min(88vh,760px);display:flex;align-items:center}
+.hero>.wrap{position:relative;z-index:2;width:100%}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.6s ease,transform 7.5s linear}
+.hero-bg img.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,#0F2340f2 0%,#0F2340c7 42%,#0F234066 100%),linear-gradient(0deg,#0F2340d9 0%,transparent 40%)}
+.hero h1{font-size:clamp(34px,4.6vw,58px);line-height:1.12;letter-spacing:-.01em;color:#fff;max-width:18ch}
+.hero p.sub{color:#E3E7EF;font-size:clamp(17px,1.5vw,20px);max-width:40ch;margin:18px 0 0}
+.proof{display:flex;flex-wrap:wrap;gap:6px 26px;margin:26px 0 0;color:#C9D1DF;font-size:15px}
+.proof b{display:block;font:400 clamp(24px,2.4vw,32px)/1.1 'Tenor Sans',serif;color:var(--champ)}
+.hero-now{display:inline-flex;gap:8px;align-items:center;margin-top:34px;font-size:14px;color:#E3E7EF;text-decoration:none;border-bottom:1px solid #D8C3A566;padding-bottom:3px}
+.hero-now span{color:var(--champ)}
+.hero-now:hover{color:#fff;border-color:var(--champ)}
+.panel{background:#0F234099;border:1px solid #D8C3A54d;border-radius:20px;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 24px 60px #0007}
+.panel h3{font-size:19px}
+details.more{border-top:1px solid #ffffff1f;padding-top:10px}
+details.more summary{cursor:pointer;color:var(--champ);font-size:14px;font-weight:700;list-style:none;display:flex;align-items:center;gap:6px}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::before{content:"+";display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1px solid currentColor;font-size:14px;line-height:1}
+details.more[open] summary::before{content:"−"}
+@media(max-width:900px){.hero{min-height:0}.hero h1{max-width:none}.hero-now{margin-top:20px}}
+/* steps */
+.how{background:var(--card);padding-block:clamp(40px,5vw,64px)}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;position:relative;counter-reset:st}
+.steps::before{content:"";position:absolute;top:27px;inset-inline:8% 8%;height:2px;background:var(--line)}
+.steps::after{content:"";position:absolute;top:27px;inset-inline-start:8%;width:0;height:2px;background:var(--bronze);transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.steps.go::after{width:84%}
+.steps li{position:relative;text-align:center;counter-increment:st}
+.steps .si{width:56px;height:56px;padding:15px;border-radius:50%;background:var(--navy);color:var(--champ);position:relative;z-index:1;box-shadow:0 0 0 8px var(--card)}
+.steps h3{font-size:19px;margin:16px 0 4px;color:light-dark(var(--navy),var(--champ))}
+.steps h3::before{content:counter(st,arabic-indic) ". ";color:var(--bronze)}
+.steps p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:760px){.steps{grid-template-columns:1fr;gap:22px}.steps::before,.steps::after{display:none}.steps li{display:grid;grid-template-columns:56px 1fr;column-gap:16px;text-align:start;align-items:center}.steps .si{grid-row:span 2}.steps h3{margin:0}}
+/* featured rail */
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:16px}
+.arrows{display:flex;gap:8px}
+.arr{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.arr svg{width:20px;height:20px}.arr:hover{border-color:var(--bronze);color:var(--bronze)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,300px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:22px 2px 10px;scrollbar-width:thin}
+.rail:focus-visible{outline:3px solid var(--champ);outline-offset:4px;border-radius:8px}
+.mc{scroll-snap-align:start;display:flex;flex-direction:column;background:var(--card);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 8px 24px light-dark(#0f23401a,#0006)}
+.mc-img{aspect-ratio:4/3;background:var(--navy) url(assets/IMOO-pattern-tile-navy.svg);background-size:160px;overflow:hidden}
+.mc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.mc:hover .mc-img img{transform:scale(1.05)}
+.mc-b{padding:14px 16px 16px;display:grid;gap:3px}
+.mc-b b{font-size:18px;color:light-dark(var(--navy),var(--champ))}
+.mc-b span{font-size:14px;color:var(--mute)}
+.mc-b .mc-p{color:var(--acc);font-weight:700;margin-top:4px}
+/* cities */
+.cgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:170px;gap:14px;margin-top:24px}
+.ct{position:relative;border-radius:14px;overflow:hidden;background:var(--navy) url(assets/IMOO-pattern-tile-navy.svg);background-size:180px;color:#fff;text-decoration:none;display:flex;align-items:flex-end}
+.ct.big{grid-column:span 2;grid-row:span 2}
+.ct img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.ct::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0F2340e6,#0F234000 65%)}
+.ct span{position:relative;z-index:1;padding:16px 18px;display:grid}
+.ct b{font-size:clamp(18px,1.8vw,26px)}.ct small{color:var(--champ);font-size:14px}
+.ct:hover img{transform:scale(1.06)}
+.ct:focus-visible{outline:3px solid var(--champ);outline-offset:3px}
+@media(max-width:900px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:140px}.ct.big{grid-column:span 2;grid-row:span 1}}
+/* developers marquee */
+.devs{padding:clamp(36px,5vw,64px) 0;background:var(--card);overflow:hidden}
+.devs h2{font-size:clamp(20px,2.2vw,26px);padding:0 max(5vw,16px);text-align:center}
+.marq{margin-top:22px;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mtrack{display:flex;width:max-content;animation:marq 60s linear infinite}
+.mtrack .dup{display:flex}
+.marq:hover .mtrack{animation-play-state:paused}
+.dl{display:grid;place-items:center;height:64px;min-width:140px;padding:0 26px}
+.dl img{max-height:44px;max-width:130px;object-fit:contain;filter:grayscale(1);opacity:.7;transition:filter .3s,opacity .3s}
+.dl:hover img{filter:none;opacity:1}
+:root[data-theme=dark] .dl img{filter:grayscale(1) invert(1)}
+@keyframes marq{to{transform:translateX(50%)}}
+/* page sections tidy */
+.leadb .lead{margin-bottom:6px}
+details.about-seo{margin-top:30px;border-top:1px solid var(--line);padding-top:14px}
+details.about-seo summary{cursor:pointer;font-weight:700;color:var(--acc)}
+/* chatbot */
+.chatfab{position:fixed;z-index:56;bottom:20px;right:20px;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 20px 0 18px;border-radius:999px;border:1px solid #D8C3A566;background:var(--navy);color:var(--champ);font:700 16px 'Tajawal';cursor:pointer;box-shadow:0 12px 30px #0f234066}
+.chatfab svg{width:22px;height:22px}
+.chatfab:hover{background:var(--navy2)}
+.chatfab:focus-visible{outline:3px solid var(--champ);outline-offset:3px}
+body.chat-on .chatfab{display:none}
+.chatw{position:fixed;z-index:57;bottom:20px;right:20px;width:min(400px,calc(100vw - 24px));height:min(600px,calc(100vh - 110px));display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 30px 70px #0f234059;animation:cwin .28s cubic-bezier(.2,.8,.2,1)}
+.chatw[hidden]{display:none}
+@keyframes cwin{from{opacity:0;transform:translateY(16px) scale(.98)}}
+.cw-h{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;background:var(--navy);color:var(--off)}
+.cw-h b{display:block;color:var(--champ)}.cw-h small{font-size:13px;color:#C9D1DF}
+.cw-h button{width:40px;height:40px;border-radius:50%;border:1px solid #ffffff33;background:none;color:#fff;font-size:22px;cursor:pointer}
+.chatw .chat{flex:1;display:flex;flex-direction:column;min-height:0;border:0;border-radius:0;background:none;box-shadow:none;margin:0;height:auto}
+.chatw .msgs{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px;max-height:none;height:auto}
+.chatw .m{max-width:88%;white-space:pre-line;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.6}
+.chatw .m.a{background:var(--card);align-self:flex-start;border:1px solid var(--line)}
+.chatw .m.u{background:var(--navy);color:#fff;align-self:flex-end}
+.chatw .m.cards{background:none;border:0;padding:0;max-width:100%;width:100%;display:grid;gap:8px}
+.cc{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;text-decoration:none;color:inherit}
+.cc img{width:64px;height:52px;object-fit:cover;border-radius:8px;flex:none}
+.cc b{display:block;font-size:15px;color:light-dark(var(--navy),var(--champ))}.cc small{color:var(--mute);font-size:13px}
+.cc:hover{border-color:var(--bronze)}
+.m.cards .btn{justify-self:start}
+.chatw .sugg{display:flex;gap:6px;overflow-x:auto;padding:0 14px 10px;flex-wrap:nowrap}
+.chatw .sugg button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 12px;font:500 13px 'Tajawal';cursor:pointer}
+.chatw #cf{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line);background:var(--card)}
+.chatw #cf input{flex:1;min-height:44px;border-radius:999px;padding:0 16px}
+@media(max-width:520px){.chatw{inset:auto 0 0 0;width:100%;height:85vh;border-radius:20px 20px 0 0}.chatfab span{display:none}.chatfab{padding:0;width:52px;justify-content:center}}
+
+@media(prefers-reduced-motion:reduce){.hero-bg img{transition:none;transform:none}.mtrack{animation:none;flex-wrap:wrap;justify-content:center;width:auto}.mtrack .dup{display:none}.steps::after{transition:none}.chatw{animation:none}html{scroll-behavior:auto}}
+@media(max-width:640px){#cityc{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}#cityc .chip{flex:none}}
 </style>
 </head>
 <body>
@@ -217,7 +331,7 @@ body:not(.pv) .pv-only{display:none!important}body.pv .hv-only,body.pv #advisor,
 <header>
 <div class="hd">
 <a class="logo" href="#top" aria-label="IMOO Real Estate"><img src="assets/IMOO-horizontal-white-transparent.svg" alt="IMOO Real Estate"></a>
-<nav aria-label="القائمة" id="mnav"><a href="#advisor">المستشار الذكي</a><a href="#all-projects">كل المشروعات</a><a href="#compare">قارن</a><a href="#ask">اسأل IMOO</a><a href="#contact">كلمني</a></nav>
+<nav aria-label="القائمة" id="mnav"><a href="#all-projects">كل المشروعات</a><a href="#cities">المناطق</a><a href="#compare">قارن</a><a href="#ask">اسأل IMOO</a><a href="#contact">كلّمني</a></nav>
 __LANGSW__
 <button type="button" class="menu" id="menub" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 <div class="soc"><a class="js-fb" href="#" target="_blank" rel="noopener" aria-label="فيسبوك"><svg><use href="#fb"/></svg></a><a class="js-ig" href="#" target="_blank" rel="noopener" aria-label="إنستجرام"><svg><use href="#ig"/></svg></a></div>
@@ -226,24 +340,26 @@ __LANGSW__
 </header>
 
 <main id="top">
-<section class="hero band" id="advisor">
+<section class="hero" id="advisor">
+<div class="hero-bg" id="herobg" aria-hidden="true"></div>
 <div class="wrap hero-g">
-<div>
-<h1>قولّنا بتدوّر على إيه،<br>والذكاء الاصطناعي يرشّحلك الوحدة المناسبة</h1>
-<p class="sub">شقة أو فيلا أو شاليه، محل تجاري أو مكتب إداري أو عيادة: IMOO بيقارنلك مشاريع كل المطورين في المدن الجديدة، من الكمبوندات الاقتصادية لحد الفاخرة، في التجمع الخامس والشيخ زايد وأكتوبر والعاصمة الإدارية والساحل الشمالي، على ميزانيتك ونظام السداد اللي يناسبك. وبعدها مستشار من فريقنا يكلمك ويكمّل معاك لحد الاستلام.</p>
-<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-p" href="#contact">سيبلنا رقمك ونكلمك</a><a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>كلمنا واتساب</a></div>
-<div class="trust"><span><b>+20,000</b> وحدة سكنية وتجارية وإدارية وطبية متاحة</span><span><b>مجانًا</b> استشارة وترشيح</span><span><b>بدون</b> عمولة على العميل</span></div>
+<div class="hero-copy">
+<h1>قولّنا بتدوّر على إيه،<br>ونوصّلك للمشروع المناسب</h1>
+<p class="sub">مشاريع كل المطورين في مكان واحد، والذكاء الاصطناعي بيرشّحلك على ميزانيتك. بدون عمولة.</p>
+<p class="proof"><span><b>+20,000</b> وحدة متاحة</span><span><b id="nproj">0</b> مشروع</span><span><b id="ndev">0</b> مطور</span></p>
+<a class="hero-now" id="heronow" href="#all-projects"></a>
 </div>
-
 <div class="panel" aria-live="polite">
-<h3><span class="dot"></span>مستشار IMOO الذكي</h3>
+<h3><span class="dot"></span>المستشار الذكي</h3>
 <form id="mf" class="fgrid">
-<div class="full"><label for="bud">ميزانيتك الإجمالية</label><div class="budget-out"><span id="budv">8</span> مليون جنيه</div><input id="bud" type="range" min="1" max="60" step="0.5" value="8"></div>
-<div class="full"><label>عايزها فين؟</label><div class="chips" id="cityc"></div></div>
-<div><label for="typ">نوع الوحدة</label><select id="typ"><option value="">أي نوع</option></select></div>
+<div class="full"><label for="bud">ميزانيتك</label><div class="budget-out"><span id="budv">8</span> مليون جنيه</div><input id="bud" type="range" min="1" max="60" step="0.5" value="8"></div>
+<div class="full"><label>المنطقة</label><div class="chips" id="cityc"></div></div>
+<div class="full"><label for="typ">نوع الوحدة</label><select id="typ"><option value="">أي نوع</option></select></div>
+<details class="full more"><summary>الغرض والمقدم والتقسيط</summary><div class="fgrid" style="margin-top:10px">
 <div><label for="pur">الغرض</label><select id="pur"><option value="">أي غرض</option><option>سكن</option><option>استثمار</option><option>مصيف</option><option value="استثمار">نشاط تجاري / إداري / طبي</option></select></div>
-<div><label for="dp">المقدم المتاح معاك (مليون)</label><input id="dp" type="number" inputmode="decimal" min="0" step="0.1" value="1.5"></div>
-<div><label for="yrs">أقصى مدة تقسيط</label><select id="yrs"><option value="0">أي مدة</option><option value="5">5 سنين</option><option value="8">8 سنين</option><option value="10">10 سنين</option></select></div>
+<div><label for="dp">المقدم المتاح (مليون)</label><input id="dp" type="number" inputmode="decimal" min="0" step="0.1" value="1.5"></div>
+<div class="full"><label for="yrs">أقصى مدة تقسيط</label><select id="yrs"><option value="0">أي مدة</option><option value="5">5 سنين</option><option value="8">8 سنين</option><option value="10">10 سنين</option></select></div>
+</div></details>
 <div class="full"><button class="btn btn-p" style="width:100%" type="submit">رشّحلي أنسب 3 مشاريع</button></div>
 </form>
 <div class="res" id="res"></div>
@@ -251,11 +367,42 @@ __LANGSW__
 </div>
 </section>
 
-<section class="band" id="projects">
+<section class="band how" id="how">
+<div class="wrap">
+<h2>3 خطوات وتوصل لوحدتك</h2>
+<ol class="steps" id="steps">
+<li><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>قولّنا ميزانيتك والمنطقة</h3><p>من المستشار الذكي أو الشات</p></li>
+<li><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg><h3>الذكاء الاصطناعي يرشّح ويقارن</h3><p>بين مشاريع كل المطورين</p></li>
+<li><svg class="si" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><h3>مستشار IMOO يكمّل معاك</h3><p>من المعاينة لحد الاستلام، ببلاش</p></li>
+</ol>
+</div>
+</section>
+
+<section class="band feat" id="featured">
+<div class="wrap">
+<div class="sec-h"><h2>مشاريع اتضافت جديد</h2><div class="arrows"><button type="button" class="arr" id="railp" aria-label="السابق"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="arr" id="railn" aria-label="التالي"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+<div class="rail" id="rail" tabindex="0" aria-label="مشاريع جديدة"></div>
+<a class="btn btn-o" href="#all-projects" style="margin-top:22px">تصفّح كل المشروعات</a>
+</div>
+</section>
+
+<section class="band cities" id="cities">
+<div class="wrap">
+<h2>اختار المنطقة</h2>
+<div class="cgrid" id="cgrid"></div>
+</div>
+</section>
+
+<section class="devs" aria-labelledby="devh">
+<div class="wrap"><h2 id="devh">مشاريع من كل المطورين</h2></div>
+<div class="marq"><div class="mtrack" id="mtrack"></div></div>
+</section>
+
+<section class="band pv-sec" id="projects">
 <div class="wrap">
 <a class="back pv-only" href="#top">→ الرجوع للرئيسية</a>
-<h2>مشاريع سكنية وتجارية وإدارية وطبية للبيع بالتقسيط</h2>
-<p class="lead">شقق وفيلات في كمبوندات التجمع وزايد وأكتوبر، ومحلات ومكاتب وعيادات في المولات التجارية والإدارية والطبية، وشاليهات في الساحل والسخنة. كل مشروع عليه المساحات والمقدم ومدة التقسيط. اختار لحد 3 مشاريع وقارن بينهم، أو اسأل عن أي مشروع على واتساب.</p>
+<h2>كل المشروعات</h2>
+<p class="lead">فلتر بالمنطقة والسعر والمقدم، واختار لحد 3 مشاريع تقارن بينهم.</p>
 <div class="bar" id="fbar" role="group" aria-label="فلتر المدينة"></div>
 <div class="pv-only filters" id="filters">
 <div class="seg" id="fcat" role="group" aria-label="الفئة"><button type="button" data-v="" aria-pressed="true">الكل</button><button type="button" data-v="residential" aria-pressed="false">سكني</button><button type="button" data-v="commercial" aria-pressed="false">تجاري وإداري وطبي</button><button type="button" data-v="coastal" aria-pressed="false">مصايف</button></div>
@@ -273,7 +420,6 @@ __LANGSW__
 <div class="fmore"><label>مزايا</label><div class="chips fchips" id="ffeat"></div></div>
 <div class="fend"><button type="button" class="btn btn-p" id="fsearch" style="flex:1;min-width:160px">بحث</button><button type="button" class="btn btn-o btn-sm" id="freset">امسح الفلاتر</button><span id="fcount" hidden></span></div>
 </div>
-<div class="hv-only"><a class="btn btn-p" href="#all-projects">تصفّح كل المشروعات</a></div>
 <div class="grid pv-only" id="grid"></div>
 <p class="note pv-only">الأسعار ونسب المقدم المعروضة مبدئية للعرض، وبتتأكد مع المستشار حسب آخر قائمة أسعار من المطور.</p>
 </div>
@@ -282,38 +428,19 @@ __LANGSW__
 <section class="band cmp" id="compare">
 <div class="wrap">
 <h2>قارن بين المشاريع قبل ما تقرر</h2>
-<p class="lead">سعر المتر، المقدم، القسط السنوي، ميعاد الاستلام. علّم على "ضيف للمقارنة" في أي مشروع، وهتلاقي المقارنة هنا مع رأي المستشار الذكي.</p>
+<p class="lead">السعر والمقدم والقسط والاستلام جنب بعض، ومعاهم رأي المستشار الذكي.</p>
 <div class="tbl" id="ctbl"><a class="empty" href="#all-projects" style="display:block;text-decoration:none;color:inherit;cursor:pointer">لسه ماختارتش مشاريع للمقارنة.<br><span class="btn btn-p" style="margin-top:12px">اختار مشاريع للمقارنة</span></a></div>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn btn-p hide" id="cmpai" type="button">إيه الأنسب ليا؟ اسأل المستشار</button><button class="btn btn-o hide" id="cmpclr" type="button">امسح المقارنة</button></div>
 <div class="ai-note hide" id="cmpnote" style="margin-top:14px;color:var(--ink);background:var(--card);border-color:var(--line)"></div>
 </div>
 </section>
 
-<section class="band" id="ask">
-<div class="wrap chat-g">
-<div>
-<h2>اسأل IMOO أي سؤال</h2>
-<p class="lead">أشتري في التجمع ولا زايد؟ شقة للسكن ولا محل للاستثمار؟ مقدم قليل وتقسيط طويل ولا استلام فوري؟ الساحل ولا السخنة؟ المستشار الذكي بيرد عليك حالًا، ولو حبيت تكمل مع حد من فريقنا الواتساب موجود.</p>
-<div class="sugg" id="sugg"></div>
-</div>
-<div>
-<div class="chat" id="chat">
-<div class="msgs" id="msgs"><div class="m a">أهلًا بيك في IMOO 👋
-قولّي بتدوّر على إيه (سكني، محل، مكتب، عيادة)، وميزانيتك تقريبًا والمنطقة اللي في بالك، وأنا أرشحلك.</div></div>
-<form id="cf"><input id="ci" placeholder="اكتب سؤالك هنا…" autocomplete="off" aria-label="سؤالك"><button class="btn btn-p" type="submit">ابعت</button></form>
-</div>
-<div class="ai-note hide" id="chatoff" style="color:var(--ink);background:var(--card);border-color:var(--line)">المستشار الذكي مش متاح دلوقتي. كلمنا على واتساب وهنرد عليك فورًا.
-<a class="btn btn-wa js-wa" style="margin-top:10px" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#wa"/></svg>كلمنا واتساب</a></div>
-</div>
-</div>
-</section>
-
 <section class="band leadb" id="contact">
 <div class="wrap lead-g">
 <div>
-<h2>سيبلنا بياناتك ومستشار IMOO يكلمك</h2>
-<p class="lead">في الوقت اللي يناسبك. بنرشحلك الوحدة المناسبة لميزانيتك، سواء سكني أو تجاري أو إداري أو طبي، وبنفاوض المطور على أحسن عرض، وبنتابع معاك لحد الاستلام.</p>
-<ul class="perks"><li><svg class="i"><use href="#chk"/></svg>مكالمة استشارية مجانية بدون أي التزام</li><li><svg class="i"><use href="#chk"/></svg>نفس أسعار المطور، وساعات عروض حصرية</li><li><svg class="i"><use href="#chk"/></svg>متابعة من الحجز لحد الاستلام</li></ul>
+<h2>سيبلنا رقمك ومستشار IMOO يكلمك</h2>
+<p class="lead">في الوقت اللي يناسبك، ومن غير أي التزام.</p>
+<ul class="perks"><li><svg class="i"><use href="#chk"/></svg>استشارة مجانية وبدون عمولة على العميل</li><li><svg class="i"><use href="#chk"/></svg>نفس أسعار المطور، وساعات عروض حصرية</li><li><svg class="i"><use href="#chk"/></svg>متابعة من الحجز لحد الاستلام</li></ul>
 </div>
 <form class="lform" id="lf" novalidate>
 <div><label for="ln">الاسم</label><input id="ln" required autocomplete="name"></div>
@@ -330,14 +457,15 @@ __LANGSW__
 
 <section class="band seo" id="guide">
 <div class="wrap">
-<h2>عقارات للبيع بالتقسيط في المدن الجديدة لكل الميزانيات</h2>
+<h2>أسئلة بتتسأل كتير</h2>
+<div class="faq">__FAQ_HTML__</div>
+<details class="about-seo"><summary>عن عقارات المدن الجديدة</summary>
 <div class="seo-g">
 <div><h3>سكني</h3><p>شقق للبيع بالتقسيط في التجمع الخامس والقاهرة الجديدة، وفيلات وتاون هاوس وتوين هاوس في كمبوندات الشيخ زايد و6 أكتوبر، وشقق في العاصمة الإدارية الجديدة ومستقبل سيتي والشروق. من الكمبوندات الاقتصادية والمتوسطة لحد الفاخرة، بمقدمات تبدأ من 5% وتقسيط لحد 10 سنين أو أكتر، ووحدات استلام فوري.</p></div>
 <div><h3>تجاري وإداري وطبي</h3><p>محلات تجارية للبيع ومكاتب إدارية وعيادات ووحدات طبية في مولات الشيخ زايد وحدائق أكتوبر والتجمع والعاصمة. أنظمة سداد بمقدم يبدأ من 0% لبعض المشاريع، ومساحات صغيرة تبدأ من 30 متر، وفرص استثمار بعائد إيجاري.</p></div>
 <div><h3>مصايف</h3><p>شاليهات وفيلات للبيع في الساحل الشمالي والعين السخنة، في قرى ومنتجعات لمطورين من كل الشرائح، للمصيف أو للاستثمار والإيجار الصيفي.</p></div>
 </div>
-<h2 style="margin-top:40px">أسئلة بتتسأل كتير</h2>
-<div class="faq">__FAQ_HTML__</div>
+</details>
 </div>
 </section>
 
@@ -363,8 +491,21 @@ __LANGSW__
 <div class="cbar hide" id="cbar" role="region" aria-label="المقارنة"><span id="cbart"></span><button type="button" class="btn btn-p btn-sm" id="cbargo">قارن بالذكاء الاصطناعي</button><button type="button" class="btn btn-o btn-sm" id="cbarclr">امسح</button></div>
 
 <a class="fab js-wa" href="#" target="_blank" rel="noopener" aria-label="كلمنا على واتساب"><svg><use href="#wa"/></svg></a>
+<span id="ask" class="anchor"></span>
+<button type="button" class="chatfab" id="chatopen" aria-expanded="false" aria-controls="chatw"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.6L18.5 9.4l-4.7 1.8L12 16l-1.8-4.8L5.5 9.4l4.7-1.8Z" fill="currentColor"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8Z" fill="currentColor"/></svg><span>اسأل IMOO</span></button>
+<section class="chatw" id="chatw" hidden aria-label="مساعد IMOO الذكي">
+<div class="cw-h"><div><b>مساعد IMOO الذكي</b><small id="cwsub">بيرد من بيانات المشاريع المتاحة</small></div><button type="button" id="chatx" aria-label="قفل الشات">×</button></div>
+<div class="chat" id="chat">
+<div class="msgs" id="msgs"><div class="m a">أهلًا بيك في IMOO.
+قولّي ميزانيتك والمنطقة ونوع الوحدة، أو اسأل عن أي مشروع بالاسم.</div></div>
+<div class="sugg" id="sugg"></div>
+<form id="cf"><input id="ci" placeholder="مثلًا: شقة في زايد بـ 8 مليون" autocomplete="off" aria-label="سؤالك"><button class="btn btn-p" type="submit">ابعت</button></form>
+</div>
+<div class="ai-note hide" id="chatoff"></div>
+</section>
 
 <script type="application/json" id="pdata">__PROJECTS__</script>
+<script type="application/json" id="ddata">__DEVS__</script>
 <script>
 {
 /* ====== الإعدادات: غيّري هنا بس ====== */
@@ -372,7 +513,8 @@ const CONFIG = {
   WHATSAPP: "__WHATSAPP__",              // رقم الواتساب بالصيغة الدولية بدون + (مثال 2010xxxxxxxx)
   FACEBOOK: "__FACEBOOK__",
   INSTAGRAM: "__INSTAGRAM__",
-  LEADS_WEBHOOK: "__WEBHOOK__"           // رابط Google Apps Script اللي بيسجل العملاء في شيت (اختياري)
+  LEADS_WEBHOOK: "__WEBHOOK__",          // رابط Google Apps Script اللي بيسجل العملاء في شيت (اختياري)
+  AI_ENDPOINT: "__AIEP__"                // رابط Cloudflare Worker للذكاء الاصطناعي (اختياري)
 };
 /* ===================================== */
 
@@ -582,6 +724,7 @@ function renderCmp() {
   try { localStorage.setItem(CK, JSON.stringify([...cmp])); } catch (x) {}
   renderBar();
   const ps = [...cmp].map(id => P.find(p => p.id === id));
+  document.body.classList.toggle('has-cmp', ps.length > 0);
   $('#cmpai').classList.toggle('hide', ps.length < 2);
   $('#cmpclr').classList.toggle('hide', !ps.length);
   $('#cmpnote').classList.add('hide');
@@ -608,28 +751,161 @@ $('#cmpai').onclick = async () => {
   } catch (e) { n.textContent = 'حصلت مشكلة بسيطة. كلمنا واتساب ومستشار IMOO هيرد عليك فورًا.'; }
 };
 
-/* ---- الشات ---- */
-const SUGG = ['معايا 10 مليون، أشتري في التجمع ولا زايد؟', 'عايز محل تجاري بمقدم قليل', 'بدوّر على عيادة أو مكتب إداري في زايد', 'عايز شاليه في الساحل بمقدم قليل', 'إيه أحسن مشروع للاستثمار والإيجار؟', 'الفرق بين ميڤيدا وهايد بارك؟'];
+/* ---- الهيرو: صور مشاريع حقيقية بتتبدل ---- */
+const DEVS = JSON.parse(document.getElementById('ddata').textContent);
+const LOC = document.documentElement.lang === 'en' ? 'en-US' : 'ar-EG';
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const withImg = LIVE.filter(p => imgs(p).length);
+const fresh = [...withImg].sort((a, b) => String(b.launchDate || b.updatedAt || '').localeCompare(String(a.launchDate || a.updatedAt || '')));
+$('#nproj').textContent = LIVE.length.toLocaleString(LOC);
+$('#ndev').textContent = new Set(LIVE.map(p => p.developer)).size.toLocaleString(LOC);
+const pLink = p => 'p/' + encodeURIComponent(p.id) + '/index.html';
+{
+  const heroPs = fresh.slice(0, 6), bg = $('#herobg');
+  bg.innerHTML = heroPs.map((p, i) => `<img src="${esc(imgs(p)[0])}" alt="" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} class="${i ? '' : 'on'}" onerror="this.remove()">`).join('');
+  const now = i => { const p = heroPs[i]; if (!p) return; $('#heronow').href = pLink(p); $('#heronow').innerHTML = `<span>في الصورة</span> ${esc(p.brandName || p.name)} · ${esc(p.city)}`; };
+  now(0); let k = 0;
+  if (!RM && heroPs.length > 1) setInterval(() => {
+    const ims = [...bg.querySelectorAll('img')]; if (ims.length < 2 || document.hidden) return;
+    ims[k % ims.length].classList.remove('on'); k = (k + 1) % ims.length; ims[k].classList.add('on');
+    now(heroPs.findIndex(p => imgs(p)[0] === ims[k].getAttribute('src')));
+  }, 6000);
+}
+/* ---- مشاريع جديدة ---- */
+const miniCard = p => `<a class="mc" href="${pLink(p)}"><div class="mc-img"><img src="${esc(imgs(p)[0])}" alt="${esc(p.name)}" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.remove()"></div><div class="mc-b"><b>${esc(p.brandName || p.name)}</b><span>${esc(p.city)}${p.developer ? ' · ' + esc(p.developer) : ''}</span><span class="mc-p">${p.priceFrom ? 'يبدأ من ' + fmt(p.priceFrom) + ' مليون' : esc(priceL(p))}${p.downPct != null ? ' · مقدم ' + p.downPct + '%' : ''}</span></div></a>`;
+$('#rail').innerHTML = fresh.slice(0, 12).map(miniCard).join('');
+const railBy = d => $('#rail').scrollBy({ left: d * Math.min(640, $('#rail').clientWidth * .8), behavior: RM ? 'auto' : 'smooth' });
+$('#railp').onclick = () => railBy(1); $('#railn').onclick = () => railBy(-1);
+/* ---- المناطق ---- */
+{
+  const cs = cities.map(c => ({ c, ps: LIVE.filter(p => p.city === c) })).filter(x => x.ps.length).sort((a, b) => b.ps.length - a.ps.length).slice(0, 10);
+  $('#cgrid').innerHTML = cs.map(({ c, ps }, i) => { const im = ps.map(p => imgs(p)[0]).find(Boolean); return `<a class="ct${i < 2 ? ' big' : ''}" href="#all-projects" data-city="${esc(c)}">${im ? `<img src="${esc(im)}" alt="" loading="lazy" onerror="this.remove()">` : ''}<span><b>${esc(c)}</b><small>${ps.length.toLocaleString(LOC)} مشروع</small></span></a>`; }).join('');
+  $('#cgrid').addEventListener('click', e => { const a = e.target.closest('[data-city]'); if (!a) return; setTimeout(() => { const b = [...$$('#fbar button')].find(x => x.dataset.c === a.dataset.city || x.textContent.trim().startsWith(a.dataset.city)); if (b) b.click(); }, 60); });
+}
+/* ---- المطورين ---- */
+{
+  const ds = DEVS.filter(d => d.logo).slice(0, 40);
+  const row = ds.map(d => `<a class="dl" href="d/${esc(d.slug)}/index.html" title="${esc(d.name)}"><img src="${esc(d.logo)}" alt="${esc(d.name)}" loading="lazy" onerror="this.parentNode.remove()"></a>`).join('');
+  $('#mtrack').innerHTML = row + `<span aria-hidden="true" class="dup">${row}</span>`;
+}
+/* ---- الخطوات: الخط بيتملي مع السكرول ---- */
+if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { $('#steps').classList.add('go'); io.disconnect(); } }), { threshold: .4 }); io.observe($('#steps')); } else $('#steps').classList.add('go');
+
+/* ---- المساعد الذكي: بيرد من بيانات المشاريع ---- */
+const norm = t => String(t || '').toLowerCase().replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/٫/g, '.');
+const CITY_AL = [['حدائق اكتوبر', 'حدائق أكتوبر'], ['زايد الجديده', 'زايد الجديدة'], ['نيو زايد', 'زايد الجديدة'], ['التجمع', 'القاهرة الجديدة'], ['القاهره الجديده', 'القاهرة الجديدة'], ['تجمع', 'القاهرة الجديدة'], ['الشيخ زايد', 'الشيخ زايد'], ['زايد', 'الشيخ زايد'], ['اكتوبر', '6 أكتوبر'], ['العاصمه', 'العاصمة الإدارية'], ['الساحل', 'الساحل الشمالي'], ['السخنه', 'العين السخنة'], ['العبور', 'العبور الجديدة'], ['الشروق', 'الشروق / هليوبوليس الجديدة'], ['هليوبوليس', 'الشروق / هليوبوليس الجديدة'], ['مستقبل', 'مستقبل سيتي'], ['new cairo', 'القاهرة الجديدة'], ['zayed', 'الشيخ زايد'], ['october', '6 أكتوبر'], ['capital', 'العاصمة الإدارية'], ['north coast', 'الساحل الشمالي'], ['sokhna', 'العين السخنة']];
+const TYPE_AL = [['شاليه', 'شاليه'], ['فيلا', 'فيلا'], ['فيلات', 'فيلا'], ['تاون', 'تاون هاوس'], ['توين', 'توين هاوس'], ['دوبلكس', 'دوبلكس'], ['بنتهاوس', 'بنتهاوس'], ['استوديو', 'استوديو'], ['ستوديو', 'استوديو'], ['شقه فندقيه', 'شقة فندقية'], ['شقه', 'شقة'], ['شقق', 'شقة'], ['محل', 'تجاري'], ['تجاري', 'تجاري'], ['مكتب', 'إداري'], ['اداري', 'إداري'], ['عياده', 'طبي'], ['طبي', 'طبي'], ['apartment', 'شقة'], ['villa', 'فيلا'], ['chalet', 'شاليه'], ['shop', 'تجاري'], ['office', 'إداري'], ['clinic', 'طبي']];
+const NAMES = LIVE.map(p => ({ p, keys: [p.name, p.nameEn, p.brandName].filter(Boolean).map(norm).filter(k => k.length >= 3) }));
+const DEVN = [...new Set(LIVE.map(p => p.developer_ar || p.developer).filter(Boolean))].map(d => ({ d, keys: [norm(d), norm((LIVE.find(p => (p.developer_ar || p.developer) === d) || {}).developer)].filter(k => k && k.length >= 3) }));
+function parseQ(raw) {
+  const t = ' ' + norm(raw) + ' ', q = { raw };
+  let m = t.match(/(\d+(?:\.\d+)?)\s*(مليون|ملايين|مليون|m\b|million)/); if (m) q.budget = +m[1];
+  else if ((m = t.match(/(\d{3,4})\s*(الف|k\b)/))) q.budget = +m[1] / 1000;
+  else if ((m = t.match(/(?:ميزانيه|ميزانيتي|معايا|بحدود|في حدود)\s*(\d+(?:\.\d+)?)/))) q.budget = +m[1] > 200 ? +m[1] / 1e6 : +m[1];
+  if (/بدون مقدم|من غير مقدم|مقدم 0|0\s*%\s*مقدم|zero down/.test(t)) q.down = 0;
+  else if ((m = t.match(/مقدم\s*(\d+)\s*%|(\d+)\s*%\s*مقدم/))) q.down = +(m[1] || m[2]);
+  else if (/مقدم (قليل|صغير|بسيط)|اقل مقدم/.test(t)) q.down = 10;
+  if ((m = t.match(/(\d+)\s*(سنين|سنوات|سنه|سنة|years)/))) q.years = +m[1];
+  if (/استلام فوري|جاهز|استلام حالا|ready/.test(t)) q.ready = true;
+  q.cities = [...new Set(CITY_AL.filter(([k]) => t.includes(' ' + k) || t.includes(k + ' ')).map(([, v]) => v))];
+  if (q.cities.includes('حدائق أكتوبر')) q.cities = q.cities.filter(c => c !== '6 أكتوبر');
+  if (q.cities.includes('زايد الجديدة') && !/الشيخ زايد/.test(t)) q.cities = q.cities.filter(c => c !== 'الشيخ زايد');
+  q.types = [...new Set(TYPE_AL.filter(([k]) => t.includes(k)).map(([, v]) => v))];
+  if (q.types.includes('شقة فندقية')) q.types = q.types.filter(x => x !== 'شقة');
+  q.projects = NAMES.filter(x => x.keys.some(k => t.includes(k))).map(x => x.p).slice(0, 3);
+  q.dev = DEVN.find(x => x.keys.some(k => t.includes(k)));
+  q.sort = /ارخص|اقل سعر|cheap/.test(t) ? 'price' : /اقل مقدم/.test(t) ? 'down' : /اطول تقسيط|اطول مده/.test(t) ? 'years' : /استثمار|ايجار|عائد/.test(t) ? 'invest' : '';
+  q.count = /كام مشروع|عدد المشاريع|how many/.test(t);
+  q.hello = /^\s*(اهلا|السلام|هاي|hello|hi|مرحبا|صباح|مساء)/.test(t) && t.trim().split(/\s+/).length <= 4;
+  return q;
+}
+const TX = LOC === 'en-US' ? {
+  hello: 'Hi! Tell me your rough budget, area and unit type, and I will pull up the best-matching projects.',
+  units: 'Units:', more: 'Want to see all the photos and details?',
+  cmp: 'Quick comparison:', cmpEnd: 'Open each project page and tap "Add to compare" to see the full table.',
+  count: 'We have {n} projects available {w}. Tell me your budget and I will pick the best ones.',
+  ask: 'Tell me a bit more so I can match you well: roughly what budget? Which area? What unit type? Or ask about any project by name.',
+  none: 'I could not find a project {w} in the data shown right now. We have 20,000+ units, so leave your number or message us on WhatsApp and an IMOO advisor will find it for you.',
+  near: 'Nothing {w} exactly, but these are the closest to your budget:',
+  found: 'Found {n} projects {w}. The best {k}:',
+  in: 'in', from: 'by', budget: 'within {b} million', down: 'with up to {d}% down', yrs: 'and {y}+ years of installments', or: ' or ',
+  m: 'million', starts: 'from', dp: 'down', inst: 'installments', y: 'years', dl: 'handover', talk: 'Continue with an advisor', want: 'I would like a recommendation', interested: 'interested in', hi: 'Hello IMOO,'
+} : {
+  hello: 'أهلًا بيك! قولّي ميزانيتك تقريبًا، والمنطقة، ونوع الوحدة، وأنا أطلعلك أنسب المشاريع.',
+  units: 'الوحدات:', more: 'تحب تشوف الصور والتفاصيل كلها؟',
+  cmp: 'مقارنة سريعة:', cmpEnd: 'افتح صفحة كل مشروع واضغط "ضيف للمقارنة" عشان تشوف الجدول كامل.',
+  count: 'عندنا {n} مشروع متاح {w}. قولّي ميزانيتك وأنا أختارلك أنسبهم.',
+  ask: 'قولّي أكتر عشان أرشّحلك صح: الميزانية تقريبًا كام؟ والمنطقة؟ ونوع الوحدة؟ أو اسأل عن أي مشروع بالاسم.',
+  none: 'مالقيتش مشروع {w} في البيانات المعروضة دلوقتي. عندنا +20,000 وحدة، فسيبلنا رقمك أو كلمنا واتساب ومستشار IMOO يدورلك.',
+  near: 'مفيش مشروع {w} بالظبط، بس دول أقرب حاجة لميزانيتك:',
+  found: 'لقيت {n} مشروع {w}. دول أنسب {k}:',
+  in: 'في', from: 'من', budget: 'في حدود {b} مليون', down: 'بمقدم لحد {d}%', yrs: 'وتقسيط {y} سنين أو أكتر', or: ' أو ',
+  m: 'مليون', starts: 'يبدأ من', dp: 'مقدم', inst: 'تقسيط', y: 'سنين', dl: 'استلام', talk: 'كمّل مع مستشار', want: 'عايز ترشيح', interested: 'مهتم بـ', hi: 'أهلًا IMOO،'
+};
+const fill = (t, o) => t.replace(/\{(\w)\}/g, (_, k) => o[k] ?? '');
+const pc = p => p.cityAr || p.city, pt = p => p.typesAr || p.types, pd = p => p.developer_ar || p.developer;
+const factLine2 = p => [p.city, p.developer, areaL(p), p.priceFrom ? TX.starts + ' ' + fmt(p.priceFrom) + ' ' + TX.m : '', p.downPct != null ? TX.dp + ' ' + p.downPct + '%' : '', p.years ? TX.inst + ' ' + p.years + ' ' + TX.y : '', p.delivery ? TX.dl + ' ' + p.delivery : ''].filter(Boolean).join(' · ');
+function localAnswer(raw) {
+  const q = parseQ(raw);
+  if (q.hello) return { text: TX.hello };
+  if (q.projects.length === 1 && !q.cities.length && !q.budget) { const p = q.projects[0]; return { text: `${p.brandName || p.name}: ${factLine2(p)}.${p.types && p.types.length ? '\n' + TX.units + ' ' + p.types.join('، ') + '.' : ''}\n${TX.more}`, items: [p] }; }
+  if (q.projects.length >= 2) { const ps = q.projects.slice(0, 3); return { text: TX.cmp + '\n' + ps.map(p => `• ${p.brandName || p.name}: ${factLine2(p)}`).join('\n') + '\n' + TX.cmpEnd, items: ps }; }
+  let L = LIVE.filter(p => (!q.cities.length || q.cities.includes(pc(p))) && (!q.types.length || q.types.some(t => pt(p).includes(t))) && (!q.dev || pd(p) === q.dev.d) && (q.down == null || (p.downPct != null && p.downPct <= q.down)) && (!q.years || (p.years || 0) >= q.years) && (!q.ready || /فوري|جاهز|ready|2024|2025|2026/i.test(String(p.delivery || ''))));
+  const nAll = L.length;
+  const cityShow = q.cities.map(c => (LIVE.find(p => pc(p) === c) || {}).city || c), typeShow = q.types.map(t => { const p = LIVE.find(x => pt(x).includes(t)); return p ? p.types[pt(p).indexOf(t)] : t; });
+  const what = [typeShow.join(TX.or), cityShow.length ? TX.in + ' ' + cityShow.join(TX.or) : '', q.dev ? TX.from + ' ' + ((LIVE.find(p => pd(p) === q.dev.d) || {}).developer || q.dev.d) : '', q.budget ? fill(TX.budget, { b: fmt(q.budget) }) : '', q.down != null ? fill(TX.down, { d: q.down }) : '', q.years ? fill(TX.yrs, { y: q.years }) : ''].filter(Boolean).join(' ');
+  if (q.count && !q.budget) return { text: fill(TX.count, { n: nAll.toLocaleString(LOC), w: what }) };
+  let relaxed = false;
+  if (q.budget) { const inB = L.filter(p => total(p) && total(p) <= q.budget * 1.1); if (inB.length) L = inB; else { relaxed = true; L = L.filter(p => total(p)).sort((a, b) => total(a) - total(b)); } }
+  const key = { price: p => total(p) || 1e9, down: p => p.downPct ?? 99, years: p => -(p.years || 0), invest: p => -((p.purposes || []).length > 1 ? 1 : 0) }[q.sort];
+  if (key) L = [...L].sort((a, b) => key(a) - key(b));
+  else if (q.budget && !relaxed) L = [...L].sort((a, b) => Math.abs(q.budget - total(a)) - Math.abs(q.budget - total(b)));
+  else L = [...L].sort((a, b) => (imgs(b).length ? 1 : 0) - (imgs(a).length ? 1 : 0));
+  const top = L.slice(0, 3);
+  if (!what && !q.sort) return { text: TX.ask };
+  if (!top.length) return { text: fill(TX.none, { w: what }), wa: true };
+  return { text: relaxed ? fill(TX.near, { w: what }) : fill(TX.found, { n: nAll.toLocaleString(LOC), w: what, k: top.length.toLocaleString(LOC) }), items: top };
+}
+const SUGG = ['شقة في الشيخ زايد بـ 8 مليون', 'محل تجاري بمقدم قليل', 'عيادة في التجمع', 'شاليه في الساحل', 'أرخص فيلا في أكتوبر', 'استلام فوري في العاصمة'];
 $('#sugg').innerHTML = SUGG.map(s => `<button type="button">${esc(s)}</button>`).join('');
 $('#sugg').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { $('#ci').value = b.textContent; $('#cf').requestSubmit(); } });
 const hist = [];
 function addMsg(r, t) { const d = document.createElement('div'); d.className = 'm ' + r; d.textContent = t; $('#msgs').append(d); $('#msgs').scrollTop = 1e6; return d; }
+function addItems(ps, wa) {
+  const d = document.createElement('div'); d.className = 'm a cards';
+  d.innerHTML = (ps || []).map(p => `<a class="cc" href="${pLink(p)}">${imgs(p)[0] ? `<img src="${esc(imgs(p)[0])}" alt="" loading="lazy" onerror="this.remove()">` : ''}<span><b>${esc(p.brandName || p.name)}</b><small>${esc(p.city)}${p.priceFrom ? ' · ' + TX.starts + ' ' + fmt(p.priceFrom) + ' ' + TX.m : ''}${p.downPct != null ? ' · ' + TX.dp + ' ' + p.downPct + '%' : ''}</small></span></a>`).join('') + `<a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="${esc(waLink(TX.hi + ' ' + (ps && ps.length ? TX.interested + ' ' + ps.map(p => p.name).join(' / ') : TX.want) + '.'))}"><svg class="i"><use href="#wa"/></svg>${TX.talk}</a>`;
+  $('#msgs').append(d); $('#msgs').scrollTop = 1e6;
+}
+const openChat = o => { $('#chatw').hidden = !o; $('#chatopen').setAttribute('aria-expanded', o); document.body.classList.toggle('chat-on', o); if (o) setTimeout(() => $('#ci').focus(), 50); };
+$('#chatopen').onclick = () => openChat($('#chatw').hidden);
+$('#chatx').onclick = () => openChat(false);
+addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#chatw').hidden) openChat(false); });
+$('#cwsub').textContent = 'بيرد من بيانات ' + LIVE.length.toLocaleString(LOC) + ' مشروع';
 $('#cf').addEventListener('submit', async e => {
   e.preventDefault();
   const t = $('#ci').value.trim(); if (!t) return;
-  $('#ci').value = ''; addMsg('u', t);
-  const sample = await samplePromise;
-  if (!sample) { addMsg('a', 'سؤال مهم! خليني أوصّلك بمستشار من فريقنا على واتساب يرد عليك بالتفصيل.'); $('#chatoff').classList.remove('hide'); return; }
-  hist.push({ role: 'user', content: t });
-  const d = addMsg('a', '…');
-  const sys = `${ADVISOR_RULES}\nالمشاريع المتاحة عندنا:\n${LIVE.map(projectBrief).join('\n')}\nرد في 90 كلمة بالكتير. لو العميل باين إنه جاد، اقترح عليه يسيب رقمه في فورم "كلّموني" أو يكلمنا واتساب.`;
-  const msgs = [{ role: 'user', content: sys + '\n\nأول سؤال من العميل: ' + hist[0].content }, ...hist.slice(1)];
-  try {
-    const r = await sample(msgs.length > 1 ? msgs : msgs[0].content, { modelTier: 'quick', cache: false, onText: ({ text }) => { d.textContent = text; $('#msgs').scrollTop = 1e6; } });
-    hist.push({ role: 'assistant', content: r.text });
-  } catch (err) { hist.pop(); d.textContent = 'معلش حصلت مشكلة. جرّب تاني أو كلمنا واتساب.'; }
+  $('#ci').value = ''; addMsg('u', t); $('#sugg').classList.add('hide');
+  const loc = localAnswer(t);
+  const sample = await Promise.race([samplePromise, new Promise(r => setTimeout(() => r(null), 1500))]);
+  if (sample) {
+    hist.push({ role: 'user', content: t });
+    const d = addMsg('a', '…');
+    const ctx = (loc.items && loc.items.length ? loc.items : LIVE.slice(0, 0)).map(projectBrief).join('\n');
+    const sys = `${ADVISOR_RULES}\nالمشاريع المتاحة عندنا:\n${LIVE.map(projectBrief).join('\n')}\n${ctx ? 'أقرب نتائج لطلب العميل من قاعدة البيانات:\n' + ctx + '\n' : ''}رد في 70 كلمة بالكتير ومن البيانات دي بس. لو العميل جاد، اقترح يسيب رقمه أو يكلمنا واتساب.`;
+    const msgs = [{ role: 'user', content: sys + '\n\nأول سؤال من العميل: ' + hist[0].content }, ...hist.slice(1)];
+    try { const r = await sample(msgs.length > 1 ? msgs : msgs[0].content, { modelTier: 'quick', cache: false, onText: ({ text }) => { d.textContent = text; $('#msgs').scrollTop = 1e6; } }); hist.push({ role: 'assistant', content: r.text }); if (loc.items) addItems(loc.items); return; }
+    catch (err) { hist.pop(); d.remove(); }
+  }
+  if (CONFIG.AI_ENDPOINT.startsWith('https://')) {
+    const d = addMsg('a', '…');
+    try {
+      const r = await fetch(CONFIG.AI_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ question: t, history: hist.slice(-6), matches: (loc.items || []).map(projectBrief), fallback: loc.text }) });
+      const j = await r.json(); if (!j.text) throw 0; d.textContent = j.text; hist.push({ role: 'user', content: t }, { role: 'assistant', content: j.text }); if (loc.items) addItems(loc.items); return;
+    } catch (err) { d.remove(); }
+  }
+  addMsg('a', loc.text); if (loc.items || loc.wa) addItems(loc.items, loc.wa);
 });
-samplePromise.then(s => { if (!s) { $('#chatoff').classList.remove('hide'); } });
+
 
 /* ---- تسجيل العميل ---- */
 $('#lf').addEventListener('submit', async e => {
@@ -672,6 +948,7 @@ function route() {
   document.body.classList.toggle('pv', pv);
   if (pv && !was) window.scrollTo(0, 0);
   else if (!pv && location.hash.length > 1) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+  if (location.hash === '#ask') openChat(true);
   showLeads();
 }
 addEventListener('hashchange', route);
