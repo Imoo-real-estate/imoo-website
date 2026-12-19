@@ -242,7 +242,7 @@ details.more[open] summary::before{content:"−"}
 .steps li{position:relative;text-align:center;counter-increment:st}
 .steps .si{width:56px;height:56px;padding:15px;border-radius:50%;background:var(--navy);color:var(--champ);position:relative;z-index:1;box-shadow:0 0 0 8px var(--card)}
 .steps h3{font-size:19px;margin:16px 0 4px;color:light-dark(var(--navy),var(--champ))}
-.steps h3::before{content:counter(st,arabic-indic) ". ";color:var(--bronze)}
+.steps h3::before{content:counter(st) ". ";color:var(--bronze)}
 .steps p{margin:0;color:var(--mute);font-size:15px}
 @media(max-width:760px){.steps{grid-template-columns:1fr;gap:22px}.steps::before,.steps::after{display:none}.steps li{display:grid;grid-template-columns:56px 1fr;column-gap:16px;text-align:start;align-items:center}.steps .si{grid-row:span 2}.steps h3{margin:0}}
 /* featured rail */
@@ -318,6 +318,31 @@ body.chat-on .chatfab{display:none}
 
 @media(prefers-reduced-motion:reduce){.hero-bg img{transition:none;transform:none}.mtrack{animation:none;flex-wrap:wrap;justify-content:center;width:auto}.mtrack .dup{display:none}.steps::after{transition:none}.chatw{animation:none}html{scroll-behavior:auto}}
 @media(max-width:640px){#cityc{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}#cityc .chip{flex:none}}
+/* impeccable polish */
+:root{--wa:#127A40;--acc:light-dark(#7A5F3C,#D8C3A5);--s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px}
+.btn-wa:hover{background:#0F6636}
+.fab{box-shadow:0 6px 18px #0f23403d;animation:none}
+.panel .ph{font-size:20px;color:var(--champ);display:flex;align-items:center;gap:10px}
+.trust,.proof{font-variant-numeric:tabular-nums}
+.rail{padding:var(--s5) var(--s4) var(--s3);scroll-padding-inline:var(--s4);gap:var(--s5)}
+.mc{min-height:100%}.mc-b{padding:var(--s3) var(--s4) var(--s4)}
+.mc-b b{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.mc-b span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sec-h{margin-bottom:0}
+.ct:not(.big) b{font-size:clamp(16px,1.4vw,20px);line-height:1.3}
+.ct span{gap:var(--s1);padding:var(--s4) var(--s4) var(--s3)}
+.marq:focus-within .mtrack{animation-play-state:paused}
+.steps h3{line-height:1.35}
+.leadb .perks{margin-top:var(--s5)}
+@media(max-width:600px){
+ .sec-h{flex-wrap:wrap}.sec-h .arrows{display:none}
+ .proof{gap:var(--s2) var(--s5)}
+ .fab{width:52px;height:52px;bottom:16px;left:16px}
+ .chatfab{bottom:16px;right:16px;width:52px;min-height:52px}
+ footer{padding-bottom:88px}
+ .ct.big{grid-row:span 1}
+ .hero h1{font-size:clamp(30px,8.4vw,40px)}
+}
 </style>
 </head>
 <body>
@@ -350,7 +375,7 @@ __LANGSW__
 <a class="hero-now" id="heronow" href="#all-projects"></a>
 </div>
 <div class="panel" aria-live="polite">
-<h3><span class="dot"></span>المستشار الذكي</h3>
+<h2 class="ph"><span class="dot"></span>المستشار الذكي</h2>
 <form id="mf" class="fgrid">
 <div class="full"><label for="bud">ميزانيتك</label><div class="budget-out"><span id="budv">8</span> مليون جنيه</div><input id="bud" type="range" min="1" max="60" step="0.5" value="8"></div>
 <div class="full"><label>المنطقة</label><div class="chips" id="cityc"></div></div>
@@ -521,7 +546,7 @@ const CONFIG = {
 const P = JSON.parse(document.getElementById('pdata').textContent);
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fmt = n => (Math.round(n*10)/10).toLocaleString('ar-EG');
+const fmt = n => (Math.round(n*10)/10).toLocaleString('en-US');
 const total = p => p.priceFrom || (p.areaFrom && p.ppm ? p.areaFrom * p.ppm / 1e6 : null);
 const priceL = p => p.priceFrom ? fmt(p.priceFrom) + ' م' : p.ppm ? 'متر ' + fmt(p.ppm / 1000) + ' ألف' : 'عند التواصل';
 const downL = p => p.downAmount ? fmt(p.downAmount / 1000) + ' ألف' : p.downPct != null ? p.downPct + '%' : '';
@@ -753,7 +778,7 @@ $('#cmpai').onclick = async () => {
 
 /* ---- الهيرو: صور مشاريع حقيقية بتتبدل ---- */
 const DEVS = JSON.parse(document.getElementById('ddata').textContent);
-const LOC = document.documentElement.lang === 'en' ? 'en-US' : 'ar-EG';
+const LOC = 'en-US';
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const withImg = LIVE.filter(p => imgs(p).length);
 const fresh = [...withImg].sort((a, b) => String(b.launchDate || b.updatedAt || '').localeCompare(String(a.launchDate || a.updatedAt || '')));
