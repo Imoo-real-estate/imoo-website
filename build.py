@@ -98,7 +98,7 @@ def build_index(lang):
             t = re.sub(r'(?<![؀-ۿ])' + re.escape(k) + r'(?![؀-ۿ])', lambda m, v=UI[k]: v, t)
         left = set(x.strip() for x in re.findall(r'[؀-ۿ][؀-ۿ\s]*', t))
         if left: print('⚠️ كلام عربي ناقص ترجمته في i18n_ui_en.py:', left)
-        t = t.replace('<html lang="ar" dir="rtl">', '<html lang="en" dir="ltr">')
+        t = t.replace('<html lang="ar" dir="rtl" class="js">', '<html lang="en" dir="ltr" class="js">')
         t = t.replace("family=Tenor+Sans&family=Tajawal:wght@400;500;700;800", "family=Tenor+Sans&family=Montserrat:wght@400;500;600;700&family=Tajawal:wght@400;500;700")
         t = t.replace("'Tajawal'", "'Montserrat'").replace("font:16px/1.65 'Montserrat',sans-serif", "font:16px/1.65 'Montserrat','Tajawal',sans-serif")
         t = t.replace('"assets/', '"../assets/').replace('url(assets/', 'url(../assets/')
