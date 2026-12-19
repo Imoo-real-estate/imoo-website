@@ -940,7 +940,7 @@ $('#railp').onclick = () => railBy(1); $('#railn').onclick = () => railBy(-1);
 {
   const cnt = {}; LIVE.forEach(p => { if (p.developer) cnt[p.developer] = (cnt[p.developer] || 0) + 1; });
   const slug = n => (DEVS.find(d => d.name === n) || {}).slug;
-  $('#mtrack').innerHTML = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 32).map(([n]) => slug(n) ? `<a href="d/${esc(slug(n))}/index.html">${esc(n)}</a>` : `<span>${esc(n)}</span>`).join('');
+  $('#mtrack').innerHTML = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 32).map(([n]) => slug(n) ? `<a href="d/${esc(slug(n))}/index.html">${esc(n.replace(/\s*(للتطوير العقاري|للتطوير|العقارية|Developments?|Development)$/i, ''))}</a>` : `<span>${esc(n)}</span>`).join('');
 }
 /* ---- Photos الأقسام ---- */
 {
