@@ -246,6 +246,10 @@
 - [Upmount](https://imoo-real-estate.github.io/imoo-website/en/p/upmount-new-capital/): apartments in New Capital
 - [Maison Solare](https://imoo-real-estate.github.io/imoo-website/en/p/maison-solare-ras-el-hekma/): chalets & villas in North Coast
 - [Lake House](https://imoo-real-estate.github.io/imoo-website/en/p/lake-house-new-obour/): apartments in New Obour
+- [Talala](https://imoo-real-estate.github.io/imoo-website/en/p/talala-new-heliopolis/): apartments & villas in El Shorouk / New Heliopolis
+- [NASA Mall](https://imoo-real-estate.github.io/imoo-website/en/p/nasa-mall-hadayek-october/): shops, offices & clinics in Hadayek October
+- [Can Limon Kai Sokhna](https://imoo-real-estate.github.io/imoo-website/en/p/can-limon-kai-sokhna/): chalets & villas in Ain Sokhna
+- [T Pearl](https://imoo-real-estate.github.io/imoo-website/en/p/t-pearl-new-zayed/): apartments & villas in New Zayed
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -418,3 +422,4 @@
 - [Sam Developments](https://imoo-real-estate.github.io/imoo-website/en/d/sam-developments/)
 - [Empire State Developments](https://imoo-real-estate.github.io/imoo-website/en/d/empire-state-developments/)
 - [Brevan Developments](https://imoo-real-estate.github.io/imoo-website/en/d/brevan-developments/)
+- [TOREC Developments](https://imoo-real-estate.github.io/imoo-website/en/d/torec-developments/)

@@ -1,7 +1,5 @@
-jebal-resort sheet
-telal-sokhna sheet
-badya sheet
-mayan sheet
-sumou-boulevard-mostakbal-city sheet
-river-district-new-capital sheet
-maison-solare-ras-el-hekma sheet
+talala-new-heliopolis sheet
+belva-sheikh-zayed sheet
+moray-new-cairo sheet
+vynt-new-zayed sheet
+skyramp-sheikh-zayed sheet

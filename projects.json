@@ -4727,9 +4727,21 @@
       {
         "url": "https://www.bayut.eg/en/property/details-503796688.html",
         "date": "2026-07-16"
+      },
+      {
+        "url": "https://aqarmap.com.eg/en/listing/6725191-for-sale/",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://aqarmap.com.eg/en/listing/6725192-for-sale/",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-503796688.html",
+        "date": "2026-07-16"
       }
     ],
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-20",
     "posted": false,
     "sample": false,
     "district": "الشيخ زايد - شارع الشباب قصاد مستشفى زايد التخصصي",
@@ -4743,16 +4755,18 @@
     "unitTypes": [
       {
         "type": "طبي",
-        "areaFrom": 52
+        "areaFrom": 40,
+        "areaTo": 52
       },
       {
-        "type": "تجاري"
+        "type": "تجاري",
+        "areaFrom": 63
       },
       {
         "type": "إداري"
       }
     ],
-    "areaFrom": 52,
+    "areaFrom": 40,
     "amenities": [
       "جراجات مغطاة",
       "أمن ونظافة وصيانة",
@@ -5102,9 +5116,13 @@
       {
         "url": "https://aqarmap.com.eg/en/listing/4290964-projects-galleria-mall/",
         "date": "2026-09-15"
+      },
+      {
+        "url": "https://www.arabia-holding.com/en/communities/commercial/17-galleria-mall",
+        "date": "2026-12-20"
       }
     ],
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-20",
     "posted": false,
     "sample": false,
     "district": "التجمع الخامس - شارع التسعين الجنوبي",
@@ -5176,6 +5194,9 @@
       {
         "type": "طبي"
       }
+    ],
+    "images": [
+      "https://www.arabia-holding.com/storage/projects/banners/01JWE40Q3DKBP3RHH2Y8DJP48P.jpg"
     ]
   },
   {
@@ -5687,22 +5708,43 @@
       {
         "url": "https://aqarmap.com.eg/en/listing/2093835-projects-ELPATIO-ORO/",
         "date": "2026-12-07"
+      },
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/la-vita-development/el-patio-oro-phase-2",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.bayut.eg/en/cairo/villas-for-sale-in-new-cairo-5th-settlement-el-patio-oro-compound/",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.bayut.eg/en/cairo/penthouses-for-sale-in-new-cairo-5th-settlement-el-patio-oro-compound/",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.bayut.eg/en/cairo/apartments-for-sale-in-new-cairo-5th-settlement-el-patio-oro-compound/",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.nawy.com/compound/207-el-patio-oro",
+        "date": "2026-12-12"
       }
     ],
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-20",
     "posted": false,
     "sample": false,
     "downPct": 5,
     "years": 8,
     "district": "التجمع الخامس - الجولدن سكوير",
-    "beds": "2 - 4",
+    "beds": "2 - 5",
     "rooms": [
       2,
       3,
-      4
+      4,
+      5
     ],
     "areaFrom": 120,
-    "areaTo": 220,
+    "areaTo": 400,
     "unitTypes": [
       {
         "type": "شقة",
@@ -5712,8 +5754,32 @@
         "priceFrom": 14.5
       },
       {
+        "type": "دوبلكس",
+        "beds": "4",
+        "areaFrom": 255,
+        "areaTo": 255
+      },
+      {
         "type": "بنتهاوس",
+        "beds": "3 - 4",
+        "areaFrom": 164,
+        "areaTo": 266,
         "priceFrom": 20
+      },
+      {
+        "type": "توين هاوس",
+        "beds": "3 - 4",
+        "areaFrom": 295,
+        "areaTo": 311
+      },
+      {
+        "type": "فيلا",
+        "beds": "3 - 5",
+        "areaFrom": 190,
+        "areaTo": 400
+      },
+      {
+        "type": "تاون هاوس"
       }
     ],
     "features": [
@@ -5764,7 +5830,7 @@
       "24/7 security and surveillance"
     ],
     "district_en": "Fifth Settlement - Golden Square",
-    "beds_en": "2 - 4",
+    "beds_en": "2 - 5",
     "brandName": "El Patio Oro",
     "images": [
       "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e1140e8dd8715722548.jpg",
@@ -5778,7 +5844,8 @@
     ],
     "imageFit": [
       0
-    ]
+    ],
+    "delivery": 2027
   },
   {
     "id": "trio-gardens",
@@ -21770,7 +21837,7 @@
     ]
   },
   {
-    "updatedAt": "2026-12-14",
+    "updatedAt": "2026-12-20",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -21937,8 +22004,23 @@
       {
         "url": "https://www.nawy.com/compound/343-cairo-gate",
         "date": "2026-11-29"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/?p=742363",
+        "date": "2020-10-17"
+      },
+      {
+        "url": "https://almalnews.com/2099291/«إعمار-مصر»-تبدأ-تسليم-وحدات-«كايرو-جيت»/",
+        "date": "2026-02-16"
+      },
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/emaar-misr/elie-saab-signature-villas-in-cairo-gate-by-emaar",
+        "date": "2026-11-03"
       }
-    ]
+    ],
+    "launchDate": "2020-03",
+    "downPct": 5,
+    "delivery": 2026
   },
   {
     "updatedAt": "2026-12-16",
@@ -22209,7 +22291,7 @@
     "constructionStart": "2025"
   },
   {
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -22343,7 +22425,21 @@
       "green"
     ],
     "mapQuery": "Skyramp Upwyde Sheikh Zayed",
-    "images": [],
+    "images": [
+      "https://upwyde.com/wp-content/uploads/2024/06/skyconcept.png",
+      "https://upwyde.com/wp-content/uploads/2024/06/skyconcept2.png",
+      "https://upwyde.com/wp-content/uploads/2024/06/sky-com-2.jpg",
+      "https://upwyde.com/wp-content/uploads/2026/09/CommonHausPage12-scaled.png",
+      "https://upwyde.com/wp-content/uploads/2024/06/landscape.jpg",
+      "https://upwyde.com/wp-content/uploads/2024/06/lakes.jpg",
+      "https://upwyde.com/wp-content/uploads/2026/09/pool.png",
+      "https://upwyde.com/wp-content/uploads/2024/06/gymandspa.jpg",
+      "https://upwyde.com/wp-content/uploads/2024/06/kids.jpg",
+      "https://upwyde.com/wp-content/uploads/2024/06/sky-studio.jpg",
+      "https://upwyde.com/wp-content/uploads/2024/06/onebed.jpg",
+      "https://upwyde.com/wp-content/uploads/2024/06/2bedrooms.jpg",
+      "https://upwyde.com/wp-content/uploads/2024/06/3bedrooms.jpg"
+    ],
     "videos": [],
     "sources": [
       {
@@ -22369,12 +22465,16 @@
       {
         "url": "https://aqarmap.com.eg/en/listing/4526630-projects-mall-sky-ramp",
         "date": "2026-12-17"
+      },
+      {
+        "url": "https://upwyde.com/project/skyramp/",
+        "date": "2026-12-20"
       }
     ],
     "delivery": 2027
   },
   {
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-20",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -22486,7 +22586,21 @@
       "green"
     ],
     "mapQuery": "Belva Karnak Sheikh Zayed",
-    "images": [],
+    "images": [
+      "https://karnakrealestatedevelopments.com/wp-content/uploads/elementor/thumbs/bird-copy-scaled-rbcl08c614mzxy899sqw4pk8xunmedma4grb996r8g.webp",
+      "https://belva.karnakrealestatedevelopments.com/wp-content/uploads/2025/10/courtyard-bird-copy-1024x576.webp",
+      "https://karnakrealestatedevelopments.com/wp-content/uploads/2024/01/4-1024x588.webp",
+      "https://karnakrealestatedevelopments.com/wp-content/uploads/elementor/thumbs/Type-A-01-scaled-rbcl4stx94w6dplbl9ulr21wwa4uterb32xa8oeuzk.webp",
+      "https://belva.karnakrealestatedevelopments.com/wp-content/uploads/2025/10/Type-B-01.webp",
+      "https://belva.karnakrealestatedevelopments.com/wp-content/uploads/2025/10/Type-B-02.webp",
+      "https://belva.karnakrealestatedevelopments.com/wp-content/uploads/2025/10/Type-B-01-1.webp",
+      "https://karnakrealestatedevelopments.com/wp-content/uploads/elementor/thumbs/terrace-view-copy-1-scaled-rbcl3s67ulhzsx2kjc05jtaxq95jh7pry1hcivx7q8.webp",
+      "https://belva.karnakrealestatedevelopments.com/wp-content/uploads/2025/10/POOL-1024x576.webp",
+      "https://belva.karnakrealestatedevelopments.com/wp-content/uploads/2025/10/MALL-PAN-1024x576.webp",
+      "https://karnakrealestatedevelopments.com/wp-content/uploads/elementor/thumbs/court-night-copy-1-scaled-rbcl0dz764upvm02cv6njo50i5vtok8o58o84wye74.webp",
+      "https://belva.karnakrealestatedevelopments.com/wp-content/uploads/2025/10/GYM-1-1024x576.webp",
+      "https://belva.karnakrealestatedevelopments.com/wp-content/uploads/2024/09/belva-01.png"
+    ],
     "videos": [],
     "sources": [
       {
@@ -22512,8 +22626,21 @@
       {
         "url": "https://www.nawy.com/compound/1210-belva",
         "date": "2026-12-16"
+      },
+      {
+        "url": "https://karnakrealestatedevelopments.com/portfolio/belva/",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://insiteooh.com/article/9561-karnak-launches-belva-a-new-era-of-inspiration-begins-billboards-tell",
+        "date": "2024-03-07"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1210-belva",
+        "date": "2026-12-20"
       }
-    ]
+    ],
+    "launchDate": "2024-03"
   },
   {
     "soldOut": false,
@@ -28136,7 +28263,20 @@
       "lagoon"
     ],
     "mapQuery": "VYNT New Zayed",
-    "images": [],
+    "images": [
+      "https://dmdevelopments.net/_astro/sunset-facade.BTRYhxFH_Z1S9aFI.jpeg",
+      "https://dmdevelopments.net/_astro/lake-walk.HOaKvZGh_2l8nV7.jpeg",
+      "https://dmdevelopments.net/_astro/arch-tower.DRiFb1_t_23MYpU.jpeg",
+      "https://dmdevelopments.net/_astro/lake-promenade.D3VbR3yG_5eqY3.jpeg",
+      "https://dmdevelopments.net/_astro/garden-passage.BIBuABa3_Z19J3Ic.jpeg",
+      "https://dmdevelopments.net/_astro/water-rill.D6PZ2b4r_Z1qH6tz.jpeg",
+      "https://dmdevelopments.net/_astro/dusk-pergola.DyQTh0Cz_2guYfN.jpeg",
+      "https://dmdevelopments.net/_astro/terrace-view.DnUaCMVX_Z2kLWQC.jpeg",
+      "https://dmdevelopments.net/_astro/family-walk.7-HsVEBD_Z18xjeC.jpeg",
+      "https://dmdevelopments.net/_astro/cycling.DdNP3xpC_Rocx8.jpeg",
+      "https://dmdevelopments.net/_astro/promenade-life.Dn8RdpKj_1jr7nh.jpeg",
+      "https://dmdevelopments.net/_astro/hero-breeze.CsS5296A_1wsGeO.webp"
+    ],
     "videos": [],
     "sources": [
       {
@@ -28146,9 +28286,13 @@
       {
         "url": "https://www.bayut.eg/en/property/details-504444789.html",
         "date": "2026-11-18"
+      },
+      {
+        "url": "https://dmdevelopments.net/projects/vynt/",
+        "date": "2026-12-20"
       }
     ],
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-20",
     "posted": true,
     "postedAt": "2026-12-22",
     "sample": false,
@@ -28500,7 +28644,23 @@
       "green"
     ],
     "mapQuery": "Moray Fifth Settlement",
-    "images": [],
+    "images": [
+      "https://mainmarks.com/wp-content/uploads/2026/11/00_250911-Moray-master-plan-and-roof.png",
+      "https://mainmarks.com/wp-content/uploads/2026/10/m1.jpg",
+      "https://mainmarks.com/wp-content/uploads/2026/10/r.jpg",
+      "https://mainmarks.com/wp-content/uploads/2025/11/s2.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/s1.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/moray-x-arc-5-2.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/M1.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/M2.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/M3.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/M4.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/M5.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/m4-1.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/m5-1.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/m3-1.webp",
+      "https://mainmarks.com/wp-content/uploads/2025/11/c3.webp"
+    ],
     "videos": [],
     "sources": [
       {
@@ -28518,9 +28678,13 @@
       {
         "url": "https://invest-gate.me/?p=59557",
         "date": "2024-01-22"
+      },
+      {
+        "url": "https://mainmarks.com/moray-project/",
+        "date": "2026-12-20"
       }
     ],
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-20",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -31012,13 +31176,27 @@
       {
         "url": "https://www.nawy.com/compound/1218-the-big-business-district",
         "date": "2026-12-17"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/?p=840094",
+        "date": "2025-11-02"
+      },
+      {
+        "url": "https://arabfinance.com/ar/news/newdetails/PRE-Group-تطلق-The-Big-Business-District",
+        "date": "2025-10-30"
+      },
+      {
+        "url": "https://www.zawya.com/en/projects/construction/egypts-roya-development-unveils-the-big-business-district-in-new-cairo-qpianyu4",
+        "date": "2026-12-20"
       }
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-20",
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "launchDate": "2025-11",
+    "delivery": 2027
   },
   {
     "id": "mono-villa-october",
@@ -33427,6 +33605,592 @@
       }
     ],
     "updatedAt": "2026-12-19",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "talala-new-heliopolis",
+    "name": "تلالا",
+    "nameEn": "Talala",
+    "brandName": "Talala",
+    "developer": "مدينة مصر",
+    "city": "الشروق / هليوبوليس الجديدة",
+    "district": "هليوبوليس الجديدة - بين طريق مصر الإسماعيلية الصحراوي وطريق القاهرة السويس",
+    "district_en": "New Heliopolis - between the Cairo-Ismailia Desert Road and the Cairo-Suez Road",
+    "types": [
+      "شقة",
+      "دوبلكس",
+      "تاون هاوس",
+      "فيلا"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "areaFrom": 35,
+    "areaTo": 288,
+    "rooms": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "baths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "1 - 4",
+        "areaFrom": 35,
+        "areaTo": 170
+      },
+      {
+        "type": "دوبلكس",
+        "beds": "3",
+        "areaFrom": 167
+      },
+      {
+        "type": "تاون هاوس",
+        "beds": "3",
+        "areaFrom": 170,
+        "areaTo": 175
+      },
+      {
+        "type": "فيلا",
+        "beds": "3 - 5",
+        "areaFrom": 179,
+        "areaTo": 288
+      }
+    ],
+    "downPct": 4,
+    "years": 15,
+    "delivery": 2031,
+    "launchDate": "2025-08",
+    "soldOut": false,
+    "landArea": "491 فدان على قطعتين",
+    "landArea_en": "491 feddans across two plots",
+    "finishing": "متشطب بالكامل",
+    "finishing_en": "Fully finished",
+    "about": "تلالا أحدث مدن مدينة مصر في هليوبوليس الجديدة، على حوالي 491 فدان بين طريق مصر الإسماعيلية وطريق السويس وقريبة من الشروق. فكرتها قايمة على ممر أخضر طويل بيعدي في قلب المشروع، وحواليه شقق من 35 لـ 170 متر، ودوبلكسات Pano Homes، وتاون هاوس Den Houses، وفيلات مستقلة وS Villa لحد حوالي 288 متر، وكلها متسلّمة متشطبة بالكامل. المرحلة الأولى لوحدها فيها 4,174 وحدة، وفي المشروع كلوب هاوس ومنطقة تجارية ومكاتب وجامعة. السداد بمقدم يبدأ من 4% وتقسيط لحد 15 سنة.",
+    "about_en": "Talala is Madinet Masr's newest community in New Heliopolis, spanning about 491 feddans between the Cairo-Ismailia and Cairo-Suez roads, close to El Shorouk. It is planned around a long green spine running through its heart, lined with apartments from 35 to 170 m², Pano Homes duplexes, Den Houses townhouses, and standalone and S-Villa homes of up to about 288 m², all delivered fully finished. Phase one alone has 4,174 units, and the master plan includes a clubhouse, retail, offices and a university. Payment starts at 4% down with up to 15 years of installments.",
+    "highlights": [
+      "ممر أخضر طويل في قلب المشروع",
+      "شقق تبدأ من 35 متر متشطبة بالكامل",
+      "مقدم يبدأ من 4% وتقسيط لحد 15 سنة"
+    ],
+    "highlights_en": [
+      "A long green spine at the heart of the project",
+      "Fully finished apartments from 35 m²",
+      "From 4% down, up to 15 years"
+    ],
+    "nearby": [
+      "مدينة الشروق",
+      "طريق مصر الإسماعيلية الصحراوي",
+      "طريق القاهرة السويس",
+      "مدينة نصر"
+    ],
+    "nearby_en": [
+      "El Shorouk City",
+      "Cairo-Ismailia Desert Road",
+      "Cairo-Suez Road",
+      "Nasr City"
+    ],
+    "amenities": [
+      "كلوب هاوس",
+      "ممر أخضر للمشي والرياضة",
+      "سينما مكشوفة",
+      "منطقة لمشاهدة النجوم",
+      "مركز ويلنس",
+      "حضانة",
+      "مناطق ألعاب للأطفال",
+      "منطقة تجارية ومطاعم",
+      "مسارات جري ودراجات",
+      "منطقة شوي",
+      "جامعة",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Clubhouse",
+      "Green spine for walking and workouts",
+      "Outdoor cinema",
+      "Stargazing area",
+      "Wellness hub",
+      "Nursery",
+      "Kids' play areas",
+      "Retail and dining",
+      "Jogging and cycling tracks",
+      "BBQ area",
+      "University",
+      "24/7 security and CCTV"
+    ],
+    "features": [
+      "finished",
+      "club",
+      "green"
+    ],
+    "mapQuery": "Talala Madinet Masr New Heliopolis",
+    "projectLogo": "https://assets.live.beyond-creation.net/madinet-masr/media/library/white-logo%20%282%2914082025151830.png?w=1920&q=80&ext=webp",
+    "images": [
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/Banner-Desktop1408202514044205112025160511.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/image13082025111253.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/standalone13082025230653.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/svilla14082025011226.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/Back%20Facade%20Shot%20214082025002320.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/townhouse%20%281%2914082025004108.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/eco14082025005826.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/solo%20%281%2914082025004954.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/Ciela%20homes14082025122714.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/Solara14082025123530.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/Hub13082025111253.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/spine13082025131538.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/well13082025131437.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/Stargazing13082025131322.webp?w=1920&q=80&ext=webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/thumbnail_11_00115952%20%281%292109202513080813052026173207.webp?w=1920&q=80&ext=webp"
+    ],
+    "videos": [],
+    "sources": [
+      {
+        "url": "https://madinetmasr.com/en/projects/talala",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1588-talala/property/90529-apartment-for-sale-in-talala-with-3-bedrooms-in-new-heliopolis-by-madinet-masr",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1588-talala",
+        "date": "2026-12-17"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/?p=835573",
+        "date": "2025-08-06"
+      }
+    ],
+    "updatedAt": "2026-12-20",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "nasa-mall-hadayek-october",
+    "name": "ناسا مول",
+    "nameEn": "NASA Mall",
+    "brandName": "NASA Mall",
+    "developer": "كيان للتطوير العقاري",
+    "city": "حدائق أكتوبر",
+    "district": "حدائق أكتوبر - على طريق الواحات قدام جامعة MSA، البوابة التجارية لكمبوند أقمار",
+    "district_en": "Hadayek October - on Al Wahat Road opposite MSA University, the commercial gateway to Aqmar",
+    "types": [
+      "تجاري",
+      "إداري",
+      "طبي"
+    ],
+    "purposes": [
+      "استثمار"
+    ],
+    "tag": "commercial",
+    "ppm": 90000,
+    "areaFrom": 35,
+    "unitTypes": [
+      {
+        "type": "تجاري",
+        "areaFrom": 35
+      },
+      {
+        "type": "إداري",
+        "areaFrom": 40
+      },
+      {
+        "type": "طبي",
+        "areaFrom": 40
+      }
+    ],
+    "downPct": 2.5,
+    "years": 12,
+    "launchDate": "2026-08",
+    "soldOut": false,
+    "landArea": "10 فدان",
+    "landArea_en": "10 feddans",
+    "floors": "أرضي + 4 أدوار",
+    "floors_en": "Ground + 4 floors",
+    "finishing": "المكاتب والعيادات متشطبة بالكامل، والمحلات بتتسلّم بدون تشطيب",
+    "finishing_en": "Offices and clinics fully finished; shops delivered core and shell",
+    "about": "ناسا مول (New Aqmar Social Avenue) مشروع تجاري وإداري وطبي من كيان للتطوير العقاري بالشراكة مع إيلاف للتطوير، على 10 فدان بواجهة حوالي 400 متر على طريق الواحات قدام جامعة MSA، وهو البوابة التجارية لكمبوند أقمار. الأرضي والأول محلات ومطاعم وكافيهات بمساحات من 35 متر، والأدوار اللي فوق مكاتب وعيادات متشطبة بالكامل من 40 متر، ومعاهم منتج Sky Office للشركات ورواد الأعمال. المكاتب والعيادات بتبدأ من 90 ألف جنيه للمتر، والسداد بمقدم يبدأ من 2.5% وتقسيط لحد 12 سنة، والمشروع هيتدار بالكامل من شركة إدارة عالمية.",
+    "about_en": "NASA Mall (New Aqmar Social Avenue) is a retail, office and medical project by Kayan Developments in partnership with Elaf Developments, on 10 feddans with about 400 m of frontage on Al Wahat Road opposite MSA University, serving as the commercial gateway to Aqmar. The ground and first floors hold shops, restaurants and cafes from 35 m², while the upper floors offer fully finished offices and clinics from 40 m², plus a Sky Office product for companies and entrepreneurs. Offices and clinics start at EGP 90,000 per m², payment starts at 2.5% down with up to 12 years of installments, and the whole project will be run by a global management company.",
+    "highlights": [
+      "واجهة 400 متر على طريق الواحات قدام جامعة MSA",
+      "مكاتب وعيادات متشطبة تبدأ من 40 متر",
+      "مقدم يبدأ من 2.5% وتقسيط لحد 12 سنة"
+    ],
+    "highlights_en": [
+      "400 m frontage on Al Wahat Road opposite MSA University",
+      "Finished offices and clinics from 40 m²",
+      "From 2.5% down, up to 12 years"
+    ],
+    "nearby": [
+      "جامعة MSA",
+      "طريق الواحات",
+      "محور 26 يوليو",
+      "أو ويست",
+      "مول مصر"
+    ],
+    "nearby_en": [
+      "MSA University",
+      "Al Wahat Road",
+      "26th of July Axis",
+      "O West",
+      "Mall of Egypt"
+    ],
+    "amenities": [
+      "محلات ومطاعم وكافيهات",
+      "فود كورت",
+      "مكاتب Sky Office",
+      "مبنى طبي بإدارة متخصصة",
+      "قاعات اجتماعات وبيزنس سنتر",
+      "جراج",
+      "منطقة أطفال وحضانة",
+      "سلالم كهربائية وأسانسيرات",
+      "بنية رقمية بالشراكة مع WE",
+      "أمن وكاميرات وإنذار حريق"
+    ],
+    "amenities_en": [
+      "Shops, restaurants and cafes",
+      "Food court",
+      "Sky Office units",
+      "Medical building with specialist operator",
+      "Meeting rooms and business center",
+      "Parking garage",
+      "Kids' area and day care",
+      "Escalators and elevators",
+      "Digital infrastructure with WE",
+      "Security, CCTV and fire alarms"
+    ],
+    "features": [],
+    "mapQuery": "NASA Mall Al Wahat Road MSA University 6th of October",
+    "images": [],
+    "videos": [],
+    "sources": [
+      {
+        "url": "https://invest-gate.me/news/kayan-and-elaf-developments-alliance-launches-nasa-project-with-investments-of-egp-10-billion/",
+        "date": "2026-08-12"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2640-nasa-mall",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-504144284.html",
+        "date": "2026-09-23"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-504145940.html",
+        "date": "2026-10-25"
+      }
+    ],
+    "updatedAt": "2026-12-20",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "can-limon-kai-sokhna",
+    "name": "كان ليمون - كاي السخنة",
+    "nameEn": "Can Limon Kai Sokhna",
+    "brandName": "Can Limon",
+    "developer": "مصر إيطاليا",
+    "city": "العين السخنة",
+    "district": "العين السخنة - كاي السخنة، الكيلو 100 طريق الزعفرانة",
+    "district_en": "Ain Sokhna - Kai Sokhna, Km 100 Zaafarana Road",
+    "types": [
+      "شاليه",
+      "شقة فندقية",
+      "لوفت",
+      "استوديو",
+      "توين هاوس",
+      "فيلا"
+    ],
+    "purposes": [
+      "مصيف",
+      "استثمار"
+    ],
+    "tag": "coastal",
+    "priceFrom": 7.5,
+    "areaFrom": 123,
+    "areaTo": 296,
+    "rooms": [
+      1,
+      2,
+      4
+    ],
+    "baths": [
+      2,
+      5
+    ],
+    "unitTypes": [
+      {
+        "type": "شاليه",
+        "beds": "2"
+      },
+      {
+        "type": "لوفت",
+        "beds": "1",
+        "areaFrom": 123,
+        "priceFrom": 14
+      },
+      {
+        "type": "شقة فندقية",
+        "beds": "4",
+        "areaFrom": 296,
+        "priceFrom": 29
+      },
+      {
+        "type": "توين هاوس",
+        "beds": "4"
+      },
+      {
+        "type": "فيلا",
+        "beds": "4"
+      }
+    ],
+    "downPct": 5,
+    "years": 8,
+    "delivery": 2028,
+    "soldOut": false,
+    "units": 140,
+    "finishing": "متشطب بالكامل بخدمات فندقية",
+    "finishing_en": "Fully finished, hotel-serviced",
+    "about": "كان ليمون المرحلة التانية من كاي السخنة لمصر إيطاليا، وهي سيرفيسد ريزيدنس بتتدار بالكامل مع The Lemon Tree (TLT Concepts)، والماستر بلان من تصميم Alchemy Architecture. المرحلة فيها حوالي 140 وحدة، وحوالي 80% منها بإطلالة مباشرة على البحر، ما بين شاليهات ولوفتات وشقق فندقية وتوين هاوس وفيلات، وكلها متشطبة بالكامل. الأسعار بتبدأ من حوالي 7.5 مليون جنيه، والسداد بمقدم يبدأ من 5% وتقسيط لحد 8 سنين، والتسليم مستهدف 2028.",
+    "about_en": "Can Limon is the second phase of Misr Italia's Kai Sokhna, a fully serviced residence run with The Lemon Tree (TLT Concepts), with a master plan by Alchemy Architecture. It has around 140 units, about 80% with direct sea views, spanning chalets, lofts, serviced apartments, twin houses and villas, all fully finished. Prices start from about EGP 7.5 million, payment starts at 5% down with up to 8 years of installments, and handover is targeted for 2028.",
+    "highlights": [
+      "حوالي 80% من الوحدات بإطلالة مباشرة على البحر",
+      "خدمات فندقية كاملة بإدارة The Lemon Tree",
+      "مقدم يبدأ من 5% وتقسيط لحد 8 سنين"
+    ],
+    "highlights_en": [
+      "About 80% of units with direct sea views",
+      "Full hotel services run by The Lemon Tree",
+      "From 5% down, up to 8 years"
+    ],
+    "nearby": [
+      "طريق الجلالة",
+      "طريق الزعفرانة",
+      "طريق القاهرة السويس",
+      "العاصمة الإدارية"
+    ],
+    "nearby_en": [
+      "Galala Road",
+      "Zaafarana Road",
+      "Cairo-Suez Road",
+      "New Administrative Capital"
+    ],
+    "amenities": [
+      "فندق بوتيك 5 نجوم",
+      "مطعم على البحر",
+      "مركز ركوب أمواج",
+      "حمامات سباحة",
+      "كلوب هاوس",
+      "جيم",
+      "كونسيرج",
+      "هاوس كيبينج وكاترينج",
+      "لاندري",
+      "عربيات جولف للتنقل",
+      "ورش فخار ومعارض فنية",
+      "أبلكيشن لخدمات السكان"
+    ],
+    "amenities_en": [
+      "Five-star boutique hotel",
+      "Beach restaurant",
+      "Surf center",
+      "Swimming pools",
+      "Clubhouse",
+      "Gym",
+      "Concierge",
+      "Housekeeping and catering",
+      "Laundry",
+      "Club car mobility",
+      "Pottery workshops and galleries",
+      "Residents' services app"
+    ],
+    "features": [
+      "sea",
+      "finished",
+      "pool",
+      "club"
+    ],
+    "mapQuery": "Kai Sokhna Misr Italia Zaafarana Road",
+    "images": [],
+    "videos": [],
+    "sources": [
+      {
+        "url": "https://www.nawy.com/compound/1968-can-limon---kai-sokhna",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1968-can-limon---kai-sokhna/property/113290-penthouse-serviced-penthouse-4-bedrooms-for-sale-in-can-limon---kai-sokhna-by-misr-italia-properties",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1968-can-limon---kai-sokhna/property/113292-duplex-serviced-duplex-1-bedroom-for-sale-in-can-limon---kai-sokhna-by-misr-italia-properties",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.bayut.eg/en/suez/properties-for-sale-in-ain-sukhna-kai-2-can-limon-kai/",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://cairoscene.com/Home/AD-Can-Limon-Brings-Unique-Hospitality-to-MIP-s-Kai-Sokhna",
+        "date": "2026-12-20"
+      }
+    ],
+    "updatedAt": "2026-12-20",
+    "posted": false,
+    "postedAt": null,
+    "sample": false
+  },
+  {
+    "id": "t-pearl-new-zayed",
+    "name": "تي بيرل",
+    "nameEn": "T Pearl",
+    "brandName": "T-Pearl",
+    "developer": "توريك للتطوير العقاري",
+    "city": "زايد الجديدة",
+    "district": "زايد الجديدة - على بعد 100 متر من وصلة دهشور (بوابة 1)",
+    "district_en": "New Zayed - 100 m from the Dahshur Link Road (Gate 1)",
+    "types": [
+      "فيلا",
+      "توين هاوس",
+      "تاون هاوس",
+      "دوبلكس"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 16,
+    "areaFrom": 190,
+    "areaTo": 350,
+    "rooms": [
+      4
+    ],
+    "baths": [
+      4
+    ],
+    "unitTypes": [
+      {
+        "type": "دوبلكس",
+        "areaFrom": 190
+      },
+      {
+        "type": "تاون هاوس",
+        "beds": "4",
+        "areaFrom": 230,
+        "areaTo": 235
+      },
+      {
+        "type": "توين هاوس",
+        "areaFrom": 240
+      },
+      {
+        "type": "فيلا",
+        "areaFrom": 350
+      }
+    ],
+    "downPct": 10,
+    "years": 9,
+    "delivery": 2026,
+    "soldOut": false,
+    "units": 62,
+    "landArea": "11 فدان",
+    "landArea_en": "11 feddans",
+    "finishing": "نصف تشطيب",
+    "finishing_en": "Semi-finished",
+    "about": "تي بيرل كمبوند فيلات هادي من TOREC Developments (الذراع التطويري التابع لهيئة المجتمعات العمرانية) في زايد الجديدة، على 11 فدان وعلى بعد 100 متر من وصلة دهشور. المشروع فيه 62 وحدة بس موزعين على 21 مبنى، والمباني واخدة أقل من 15% من الأرض والباقي مساحات خضراء ومسطحات مائية. الوحدات دوبلكسات من 190 متر بجاردن أو روف، وتاون هاوس من 230 متر، وتوين هاوس من 240 متر، وفيلات مستقلة من 350 متر، بنص تشطيب. الأسعار بتبدأ من 16 مليون جنيه بمقدم 10% وتقسيط لحد 9 سنين، والإنشاءات وصلت حوالي 90% والتسليم قرّب.",
+    "about_en": "T-Pearl is a quiet villa compound by TOREC Developments, the development arm affiliated with the New Urban Communities Authority, in New Zayed on 11 feddans, 100 m from the Dahshur Link Road. It has only 62 units across 21 buildings, with buildings covering under 15% of the land and the rest given to greenery and water features. Units include duplexes from 190 m² with a garden or roof, townhouses from 230 m², twin houses from 240 m² and standalone villas from 350 m², all semi-finished. Prices start at EGP 16 million with 10% down and up to 9 years of installments; construction is about 90% complete and handover is close.",
+    "highlights": [
+      "62 وحدة بس على 11 فدان",
+      "إنشاءات حوالي 90% والتسليم قريب",
+      "مقدم 10% وتقسيط لحد 9 سنين"
+    ],
+    "highlights_en": [
+      "Only 62 units on 11 feddans",
+      "About 90% built, handover soon",
+      "10% down, up to 9 years"
+    ],
+    "nearby": [
+      "وصلة دهشور",
+      "مول العرب",
+      "محور 26 يوليو",
+      "القرية الذكية",
+      "مول مصر",
+      "مطار سفنكس"
+    ],
+    "nearby_en": [
+      "Dahshur Link Road",
+      "Mall of Arabia",
+      "26th of July Axis",
+      "Smart Village",
+      "Mall of Egypt",
+      "Sphinx International Airport"
+    ],
+    "amenities": [
+      "كلوب هاوس",
+      "حمامات سباحة",
+      "منطقة تجارية ومطاعم",
+      "مسطحات مائية",
+      "مسارات جري ودراجات",
+      "منطقة شوي",
+      "جراج",
+      "تريبل بلاي",
+      "إدارة مجتمع وصيانة",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Clubhouse",
+      "Swimming pools",
+      "Retail and dining strip",
+      "Water features",
+      "Jogging and cycling tracks",
+      "BBQ area",
+      "Parking",
+      "Triple play",
+      "Community and property management",
+      "24/7 security and CCTV"
+    ],
+    "features": [
+      "pool",
+      "club",
+      "green"
+    ],
+    "mapQuery": "T Pearl Torec New Zayed Dahshur Link",
+    "images": [],
+    "videos": [],
+    "sources": [
+      {
+        "url": "https://www.nawy.com/compound/1927-t-pearl",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://invest-gate.me/news/torec-developments-launches-new-units-in-t-pearl-sheikh-zayed-with-up-to-9-year-installments/",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-502111052.html",
+        "date": "2025-06-10"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-502010465.html",
+        "date": "2025-05-07"
+      }
+    ],
+    "updatedAt": "2026-12-20",
     "posted": false,
     "postedAt": null,
     "sample": false
