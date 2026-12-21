@@ -274,21 +274,21 @@
 - [Apartments for sale in 6th of October](https://imoo-real-estate.github.io/imoo-website/en/c/6-october-apartments/): 14 projects compared by price, size, payment plan and delivery
 - [Villas & townhouses for sale in 6th of October](https://imoo-real-estate.github.io/imoo-website/en/c/6-october-villas/): 7 projects compared by price, size, payment plan and delivery
 - [Shops for sale in 6th of October](https://imoo-real-estate.github.io/imoo-website/en/c/6-october-shops/): 9 projects compared by price, size, payment plan and delivery
-- [Compounds & projects in Hadayek October](https://imoo-real-estate.github.io/imoo-website/en/c/hadayek-october/): 23 projects compared by price, size, payment plan and delivery
-- [Apartments for sale in Hadayek October](https://imoo-real-estate.github.io/imoo-website/en/c/hadayek-october-apartments/): 20 projects compared by price, size, payment plan and delivery
 - [Compounds & projects in North Coast](https://imoo-real-estate.github.io/imoo-website/en/c/north-coast/): 22 projects compared by price, size, payment plan and delivery
 - [Villas & townhouses for sale in North Coast](https://imoo-real-estate.github.io/imoo-website/en/c/north-coast-villas/): 16 projects compared by price, size, payment plan and delivery
 - [Chalets for sale in North Coast](https://imoo-real-estate.github.io/imoo-website/en/c/north-coast-chalets/): 20 projects compared by price, size, payment plan and delivery
+- [Compounds & projects in Hadayek October](https://imoo-real-estate.github.io/imoo-website/en/c/hadayek-october/): 23 projects compared by price, size, payment plan and delivery
+- [Apartments for sale in Hadayek October](https://imoo-real-estate.github.io/imoo-website/en/c/hadayek-october-apartments/): 20 projects compared by price, size, payment plan and delivery
 - [Compounds & projects in New Obour](https://imoo-real-estate.github.io/imoo-website/en/c/new-obour/): 14 projects compared by price, size, payment plan and delivery
 - [Apartments for sale in New Obour](https://imoo-real-estate.github.io/imoo-website/en/c/new-obour-apartments/): 10 projects compared by price, size, payment plan and delivery
 - [Compounds & projects in Ain Sokhna](https://imoo-real-estate.github.io/imoo-website/en/c/ain-sokhna/): 13 projects compared by price, size, payment plan and delivery
 - [Villas & townhouses for sale in Ain Sokhna](https://imoo-real-estate.github.io/imoo-website/en/c/ain-sokhna-villas/): 10 projects compared by price, size, payment plan and delivery
 - [Chalets for sale in Ain Sokhna](https://imoo-real-estate.github.io/imoo-website/en/c/ain-sokhna-chalets/): 13 projects compared by price, size, payment plan and delivery
-- [Compounds & projects in El Shorouk & New Heliopolis](https://imoo-real-estate.github.io/imoo-website/en/c/shorouk-new-heliopolis/): 12 projects compared by price, size, payment plan and delivery
-- [Apartments for sale in El Shorouk & New Heliopolis](https://imoo-real-estate.github.io/imoo-website/en/c/shorouk-new-heliopolis-apartments/): 8 projects compared by price, size, payment plan and delivery
 - [Compounds & projects in Mostakbal City](https://imoo-real-estate.github.io/imoo-website/en/c/mostakbal-city/): 12 projects compared by price, size, payment plan and delivery
 - [Apartments for sale in Mostakbal City](https://imoo-real-estate.github.io/imoo-website/en/c/mostakbal-city-apartments/): 11 projects compared by price, size, payment plan and delivery
 - [Villas & townhouses for sale in Mostakbal City](https://imoo-real-estate.github.io/imoo-website/en/c/mostakbal-city-villas/): 9 projects compared by price, size, payment plan and delivery
+- [Compounds & projects in El Shorouk & New Heliopolis](https://imoo-real-estate.github.io/imoo-website/en/c/shorouk-new-heliopolis/): 12 projects compared by price, size, payment plan and delivery
+- [Apartments for sale in El Shorouk & New Heliopolis](https://imoo-real-estate.github.io/imoo-website/en/c/shorouk-new-heliopolis-apartments/): 8 projects compared by price, size, payment plan and delivery
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
