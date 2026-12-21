@@ -153,7 +153,7 @@
 {"company": "Modon Developments", "companyPage": "MODON Developments", "facebook": "https://www.facebook.com/modondevelopments", "area": "أكتوبر", "project": "The V Residence", "status": "pending"},
 {"company": "A Plus Developments", "companyPage": "A Plus Developments", "facebook": "https://www.facebook.com/aplusdevelopmentseg", "area": "حدائق أكتوبر / الشيخ زايد", "project": "Jiran Residence", "status": "pending"},
 {"company": "A Plus Developments", "companyPage": "A Plus Developments", "facebook": "https://www.facebook.com/aplusdevelopmentseg", "area": "حدائق أكتوبر / الشيخ زايد", "project": "Zahw", "status": "pending"},
-{"company": "Jawad Developments", "companyPage": "Jawad Developments", "facebook": "https://www.facebook.com/Jawad.Developments.EG", "area": "أكتوبر / حدائق أكتوبر", "project": "Hayah Residence", "status": "pending"},
+{"company": "Jawad Developments", "companyPage": "Jawad Developments", "facebook": "https://www.facebook.com/Jawad.Developments.EG", "area": "أكتوبر / حدائق أكتوبر", "project": "Hayah Residence", "status": "added", "id": "hayah-residence-6-october"},
 {"company": "Jora Developments", "companyPage": "Jora Development", "facebook": "https://www.facebook.com/jora.development.eg", "area": "أكتوبر", "project": "Ixora", "status": "pending"},
 {"company": "Orbit Developments", "companyPage": "Orbit Developments", "facebook": "https://www.facebook.com/OrbitDevelopments", "area": "أكتوبر", "project": "Mirai", "status": "pending"},
 {"company": "Zhour Developments", "companyPage": "Zhour Developments - زهور للتطوير العقاري", "facebook": "https://www.facebook.com/zhourdevelopments", "area": "أكتوبر", "project": "Fiori", "status": "pending"},

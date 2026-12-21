@@ -250,6 +250,11 @@
 - [NASA Mall](https://imoo-real-estate.github.io/imoo-website/en/p/nasa-mall-hadayek-october/): shops, offices & clinics in Hadayek October
 - [Can Limon Kai Sokhna](https://imoo-real-estate.github.io/imoo-website/en/p/can-limon-kai-sokhna/): chalets & villas in Ain Sokhna
 - [T Pearl](https://imoo-real-estate.github.io/imoo-website/en/p/t-pearl-new-zayed/): apartments & villas in New Zayed
+- [Owana](https://imoo-real-estate.github.io/imoo-website/en/p/owana-ras-el-hekma/): chalets & villas in North Coast
+- [Zone-X Mall](https://imoo-real-estate.github.io/imoo-website/en/p/zone-x-mall-new-cairo/): shops, offices & clinics in New Cairo
+- [Scenes](https://imoo-real-estate.github.io/imoo-website/en/p/scenes-mostakbal-city/): apartments & villas in Mostakbal City
+- [Mivida Gardens](https://imoo-real-estate.github.io/imoo-website/en/p/mivida-gardens-mostakbal-city/): apartments & villas in Mostakbal City
+- [Hayah Residence](https://imoo-real-estate.github.io/imoo-website/en/p/hayah-residence-6-october/): shops, offices & clinics in 6th of October
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.github.io/imoo-website/en/d/al-amaken-developments/)
@@ -423,3 +428,6 @@
 - [Empire State Developments](https://imoo-real-estate.github.io/imoo-website/en/d/empire-state-developments/)
 - [Brevan Developments](https://imoo-real-estate.github.io/imoo-website/en/d/brevan-developments/)
 - [TOREC Developments](https://imoo-real-estate.github.io/imoo-website/en/d/torec-developments/)
+- [El Diwan Developments](https://imoo-real-estate.github.io/imoo-website/en/d/el-diwan-developments/)
+- [RE Developments](https://imoo-real-estate.github.io/imoo-website/en/d/re-developments/)
+- [Jawad Developments](https://imoo-real-estate.github.io/imoo-website/en/d/jawad-developments/)
