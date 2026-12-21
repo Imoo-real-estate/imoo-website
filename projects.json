@@ -11056,9 +11056,13 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/hyde-park-developments/seashore",
         "date": "2026-10-25"
+      },
+      {
+        "url": "https://www.hydeparkdevelopments.com/projects/seashore",
+        "date": "2026-12-21"
       }
     ],
-    "updatedAt": "2026-12-11",
+    "updatedAt": "2026-12-21",
     "posted": false,
     "sample": false,
     "downPct": 5,
@@ -11176,7 +11180,8 @@
     "images": [
       "https://new-projects-media.propertyfinder.com/project/0ad87751-8a94-4eb6-ae88-bf4fcd245a39/gallery/image/ZZ0pJTcgGw0_P9k4xroeAGuUYxsROthx_fXEoJdRj_g=/big.webp",
       "https://new-projects-media.propertyfinder.com/project/0ad87751-8a94-4eb6-ae88-bf4fcd245a39/gallery/image/Etoj3D2Z2QC8ZUttAhwAR5Rwuwhk0UoXrsc7htb-Fko=/medium.webp",
-      "https://new-projects-media.propertyfinder.com/project/0ad87751-8a94-4eb6-ae88-bf4fcd245a39/master_plan/image/20kRDTgx2Od6fAOSRGjT1O4MX-VU4hINf2RnIENVouw=/original.webp"
+      "https://new-projects-media.propertyfinder.com/project/0ad87751-8a94-4eb6-ae88-bf4fcd245a39/master_plan/image/20kRDTgx2Od6fAOSRGjT1O4MX-VU4hINf2RnIENVouw=/original.webp",
+      "https://www.hydeparkdevelopments.com/img-proxy/assets.live.beyond-creation.net/hydepark/seashore_home_card_copy_d6b4476633.jpg?w=1920&q=60&ext=webp"
     ]
   },
   {
@@ -11902,12 +11907,7 @@
     "beds_en": "1 - 5",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/3bbb374c-8801-4dbe-90fa-0eb7d6d0efa7/master_plan/image/U5SJ4tRpqU0qeR0F5vNsSfzzOx3CPfy9JaswnyyIB60=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/3bbb374c-8801-4dbe-90fa-0eb7d6d0efa7/gallery/image/WzJGQLra8DSs-ilmRgr_A-7HipGeEC5eHUJT9HmqumI=/big.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/517/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/518/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/519/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/520/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/521/default.webp"
+      "https://new-projects-media.propertyfinder.com/project/3bbb374c-8801-4dbe-90fa-0eb7d6d0efa7/gallery/image/WzJGQLra8DSs-ilmRgr_A-7HipGeEC5eHUJT9HmqumI=/big.webp"
     ],
     "imageFit": [
       0
@@ -12591,13 +12591,11 @@
     "soldOut": false,
     "images": [
       "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2311/654b8792306d7742704972.jpeg",
-      "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2311/654b879084979378978571.png",
-      "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2311/654b8791654a1933293293.png",
-      "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2311/654b8791d097e945631084.png",
-      "https://hdp-development.com/assets/img/talda/imgi_88_a7ea351cf2474dcfb77fd60aed168a0c.jpg",
-      "https://hdp-development.com/assets/img/talda/imgi_16_default.jpg",
       "https://hdp-development.com/assets/img/talda/imgi_83_Talda-Compounds-Prices-and-Spaces.jpg",
-      "https://hdp-development.com/assets/img/talda/imgi_89_%D9%83%D9%85%D8%A8%D9%88%D9%86%D8%AF-%D8%AA%D8%A7%D9%84%D8%AF%D8%A7-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A.jpg"
+      "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2311/654b8791654a1933293293.png",
+      "https://hdp-development.com/assets/img/talda/imgi_89_%D9%83%D9%85%D8%A8%D9%88%D9%86%D8%AF-%D8%AA%D8%A7%D9%84%D8%AF%D8%A7-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A.jpg",
+      "https://hdp-development.com/assets/img/talda/imgi_88_a7ea351cf2474dcfb77fd60aed168a0c.jpg",
+      "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2311/654b8791d097e945631084.png"
     ],
     "imageFit": [
       0
@@ -15089,13 +15087,7 @@
     ],
     "mapQuery": "HOM Zaya Developments October Gardens",
     "launchDate": "2025-12",
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220605/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220648/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220631/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220704/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1944/gallery/Screenshot%202026-02-22%20220719/default.webp"
-    ],
+    "images": [],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/1944-hom",
@@ -20561,7 +20553,7 @@
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-21",
     "id": "grand-lane-new-cairo",
     "name": "جراند لين",
     "nameEn": "Grand Lane",
@@ -20671,7 +20663,8 @@
     "mapQuery": "Grand Lane HDP Sixth Settlement New Cairo",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/7748fb9e-194b-4bfc-b45f-aaeb0ad8c5a0/master_plan/image/4b_pgasAZhwNtud-sm0QVG92ajzVveutGTCcdwv_4tc=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/7748fb9e-194b-4bfc-b45f-aaeb0ad8c5a0/gallery/image/dRnjoeTl6Mh_PyQDwua9ez84PeoEICUEC5Bv9MetaYE=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/7748fb9e-194b-4bfc-b45f-aaeb0ad8c5a0/gallery/image/dRnjoeTl6Mh_PyQDwua9ez84PeoEICUEC5Bv9MetaYE=/big.webp",
+      "https://hdp-development.com/assets/img/greenline/WhatsApp%20Image%202026-01-08%20at%2012.17.56%20PM.jpeg"
     ],
     "videos": [],
     "sources": [
@@ -20702,6 +20695,10 @@
       {
         "url": "https://www.nawy.com/compound/1955-grande-lane",
         "date": "2026-12-15"
+      },
+      {
+        "url": "https://hdp-development.com/",
+        "date": "2026-12-21"
       }
     ],
     "constructionStart": "2026",
@@ -20814,9 +20811,7 @@
       "green"
     ],
     "mapQuery": "Lasirena North Coast El Dabaa Km 165",
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/2584/gallery-images/Mawj/default.webp"
-    ],
+    "images": [],
     "videos": [],
     "sources": [
       {
@@ -21649,14 +21644,7 @@
     "mapQuery": "Karmell SODIC New Zayed",
     "images": [
       "https://cms.sodic.com/uploads/Scene_2_02_amends_1_01_m3_1_37fddd876c.jpg",
-      "https://cms.sodic.com/uploads/Karmell_Masterplan_8a352b2f42.jpg",
-      "https://prod-images.nawy.com/processed/compound_image/image/5532/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/5533/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/5534/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/5535/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/5536/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/5537/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/402/gallery/Screenshot%202025-12-24%20202337/default.webp"
+      "https://cms.sodic.com/uploads/Karmell_Masterplan_8a352b2f42.jpg"
     ],
     "videos": [],
     "sources": [
@@ -22310,14 +22298,7 @@
     "mapQuery": "The 8 El Gabry New Zayed",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/57e47d42-458e-4ccf-adba-4cf765f107e6/master_plan/image/tQJq_4WgNCXAjS4O_jFpiV4umUk4rf4QIZB9rFphlgA=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/57e47d42-458e-4ccf-adba-4cf765f107e6/gallery/image/knNCmJBm2pPMMLfl65qCFNnu7cP4VVNp4ZeuDPjrFKY=/big.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/6364/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/6365/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/6366/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/6367/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/6368/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/6369/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/6373/default.webp"
+      "https://new-projects-media.propertyfinder.com/project/57e47d42-458e-4ccf-adba-4cf765f107e6/gallery/image/knNCmJBm2pPMMLfl65qCFNnu7cP4VVNp4ZeuDPjrFKY=/big.webp"
     ],
     "videos": [],
     "sources": [
@@ -23255,7 +23236,7 @@
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-21",
     "id": "westview-residence-new-zayed",
     "name": "ويست فيو ريزيدنس",
     "nameEn": "WestView Residence",
@@ -23360,7 +23341,8 @@
     "mapQuery": "WestView Residence HDP New Zayed",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/4bbc04c9-3b7e-476b-bb0e-7099db7cbefe/master_plan/image/vPxrm5NlrXcZh0u84-Iy7G-LPCxIOe-0wXTCWOmdHXY=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/4bbc04c9-3b7e-476b-bb0e-7099db7cbefe/gallery/image/Q8GN_AdQr8fPCW-pYfJzJwCiCivB7wdPgnjqb8tUBD8=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/4bbc04c9-3b7e-476b-bb0e-7099db7cbefe/gallery/image/Q8GN_AdQr8fPCW-pYfJzJwCiCivB7wdPgnjqb8tUBD8=/big.webp",
+      "https://hdp-development.com/assets/img/west/imgi_10_Westview-Residence-New-Zayed-By-HDP.jpg"
     ],
     "videos": [],
     "sources": [
@@ -23383,6 +23365,10 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/housing-and-development-company-for-real-estate/westview-residence",
         "date": "2026-11-12"
+      },
+      {
+        "url": "https://hdp-development.com/",
+        "date": "2026-12-21"
       }
     ],
     "delivery": 2028,
@@ -24553,15 +24539,7 @@
     "mapQuery": "VYE SODIC New Zayed",
     "images": [
       "https://cms.sodic.com/uploads/SODIC_New_Zayed_Masterplan_32c9ed5cc4.jpg",
-      "https://new-projects-media.propertyfinder.com/project/09af4397-ab54-4961-933c-f45b02f0b392/gallery/image/pgkEu62ywcZ7zproe0RCnv1jbZ0jn9vivrLD_BBYPkI=/big.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13140/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13141/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13142/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13143/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13144/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13145/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13146/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13147/default.webp"
+      "https://new-projects-media.propertyfinder.com/project/09af4397-ab54-4961-933c-f45b02f0b392/gallery/image/pgkEu62ywcZ7zproe0RCnv1jbZ0jn9vivrLD_BBYPkI=/big.webp"
     ],
     "videos": [],
     "sources": [
@@ -25971,14 +25949,7 @@
     "mapQuery": "Swan Lake West Hassan Allam 6 October",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/f8b6b513-0560-435b-aa39-ae13b2ae865e/master_plan/image/bfvnnoPzw6nRp9A1mgKIcO_GWP4UWVX1U9PeTemJut0=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/f8b6b513-0560-435b-aa39-ae13b2ae865e/gallery/image/wiyLh_YbDg-lK5G7rHNEo773vg8a9v6_6XhsZnJmC_s=/big.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8714/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8715/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8717/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8718/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8719/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8720/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/8733/default.webp"
+      "https://new-projects-media.propertyfinder.com/project/f8b6b513-0560-435b-aa39-ae13b2ae865e/gallery/image/wiyLh_YbDg-lK5G7rHNEo773vg8a9v6_6XhsZnJmC_s=/big.webp"
     ],
     "videos": [],
     "sources": [
@@ -26620,12 +26591,14 @@
       "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/master_plan/image/slnNfuG1U5z17bVAqxBaH90lDA2uJwARtOPj7GccVi0=/original.webp",
       "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/G819alDg5FuHeh5lpOC6ygD15nZzBCICsT3egWKpm4o=/big.webp",
       "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/N2p5lEFjMt2KqmbEFR-WQoOm03_dwkbZeOV--SmjcmI=/medium.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/12134/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/12135/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/12136/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/12137/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/12138/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/12139/default.webp"
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/STAND-ALONE_01.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-Front-scaled.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-scaled-1.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-scaled-2.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-scaled-3.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/APARTMENT-scaled-1.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/APARTMENT-scaled-2.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Lugar-Snips-I-018.jpg"
     ],
     "videos": [],
     "sources": [
@@ -26640,6 +26613,10 @@
       {
         "url": "https://www.nawy.com/compound/1041-lugar",
         "date": "2026-12-21"
+      },
+      {
+        "url": "https://gatesdevelopments.com/projects/gates-lugar/",
+        "date": "2026-12-21"
       }
     ],
     "updatedAt": "2026-12-21",
@@ -26649,7 +26626,8 @@
     "soldOut": false,
     "imageFit": [
       0
-    ]
+    ],
+    "projectLogo": "https://gatesdevelopments.com/wp-content/uploads/2024/06/Lugar-final-logo-3.webp"
   },
   {
     "id": "gates-prive-sheikh-zayed",
@@ -26788,22 +26766,38 @@
     "mapQuery": "Gates Prive Sheikh Zayed",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/54b74660-08da-4d85-a252-54184468a150/master_plan/image/UxYYgq7WPrZzDu8CKwPS9POFddLD5hL6vQJKVAwJTYc=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/54b74660-08da-4d85-a252-54184468a150/gallery/image/YKe6zPDJh7S4aqGfqyNk_0bc7rGHHtbDbgEp-Ydrp7E=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/54b74660-08da-4d85-a252-54184468a150/gallery/image/YKe6zPDJh7S4aqGfqyNk_0bc7rGHHtbDbgEp-Ydrp7E=/big.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-10.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-18.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-34.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-23.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-29.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-31.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-16.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-20.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-4.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-7.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-32.jpg"
     ],
     "videos": [],
     "sources": [
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/gates-developments/gates-prive",
         "date": "2026-10-13"
+      },
+      {
+        "url": "https://gatesdevelopments.com/projects/gates-prive/",
+        "date": "2026-12-21"
       }
     ],
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-21",
     "posted": false,
     "postedAt": null,
     "sample": false,
     "imageFit": [
       0
-    ]
+    ],
+    "projectLogo": "https://gatesdevelopments.com/wp-content/uploads/2024/06/Logo-final_3_.webp"
   },
   {
     "id": "ivy-new-zayed",
@@ -32897,15 +32891,7 @@
       "finished"
     ],
     "mapQuery": "Rosail City Mostakbal City",
-    "images": [
-      "https://prod-images.nawy.com/processed/compound_image/image/7186/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7187/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7188/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7189/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7190/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7191/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7199/default.webp"
-    ],
+    "images": [],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/962-rosail",
@@ -33063,15 +33049,7 @@
       "green"
     ],
     "mapQuery": "Baymount Sokhna Maven Developments",
-    "images": [
-      "https://prod-images.nawy.com/processed/compound_image/image/10021/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10022/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10023/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10024/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10025/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10026/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10033/default.webp"
-    ],
+    "images": [],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/355-baymount",
@@ -34416,11 +34394,7 @@
     ],
     "mapQuery": "Owana Ras El Hekma North Coast Km 205",
     "images": [
-      "https://media.newstart-eg.com/14694/Owana-Ras-El-Hekma-(1)-Q91xt.webp",
-      "https://media.newstart-eg.com/14695/Owana-Ras-El-Hekma-(3)-puk6z.webp",
-      "https://media.newstart-eg.com/14692/Owana-Ras-El-Hekma-(2)-zQdL6.webp",
-      "https://media.newstart-eg.com/14967/Owana-North-Coast-YZCeD.webp",
-      "https://propertypluseg.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-17-at-3.36.19-PM.jpeg"
+      "https://media.newstart-eg.com/14967/Owana-North-Coast-YZCeD.webp"
     ],
     "sources": [
       {
@@ -34544,12 +34518,8 @@
     "features": [],
     "mapQuery": "Zone X Mall Al Yasmeen New Cairo",
     "images": [
-      "https://viewsinvestments.com/wp-content/uploads/2026/02/676576.webp",
-      "https://viewsinvestments.com/wp-content/uploads/2026/02/676767.webp",
-      "https://viewsinvestments.com/wp-content/uploads/2026/02/546456.webp",
-      "https://viewsinvestments.com/wp-content/uploads/2026/02/5465.webp",
-      "https://viewsinvestments.com/wp-content/uploads/2026/02/54646.webp",
-      "https://viewsinvestments.com/wp-content/uploads/2026/02/65466.webp"
+      "https://realestate.eg/images/project/2025/01/zone-x-mall-new-cairo-68650e1594dd0.webp",
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDOs191aWss2u7b0MUTldbupy_raqWu6s7v-iBNicjy_hiI45YM2InALY4JVUyEdfCmz24HaiSftHj_mUEvdK8MfVAcrwQbs6n2iK6vpMaEdEMxp39jke9olLZMdNyoD8WIXHBctNysTqG43LAP4Gmo8dvIsnJrZiaj4FZr_w5lIYyvZd8dHYDBQpu0AQ/s1442/1000125495.jpg"
     ],
     "sources": [
       {
@@ -34686,13 +34656,7 @@
       "https://assets.live.beyond-creation.net/tatweer-misr/media/library/zone-banner-d17122025130905.webp",
       "https://assets.live.beyond-creation.net/tatweer-misr/media/library/townhouse%20%281%2927092026080205.webp?w=1680&q=75&ext=webp",
       "https://assets.live.beyond-creation.net/tatweer-misr/media/library/TVILLA27092026080640.webp?w=1680&q=75&ext=webp",
-      "https://assets.live.beyond-creation.net/tatweer-misr/media/library/standalone%20%282%2927092026081015.webp?w=1680&q=75&ext=webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10609/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10610/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10611/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10612/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10613/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10614/default.webp"
+      "https://assets.live.beyond-creation.net/tatweer-misr/media/library/standalone%20%282%2927092026081015.webp?w=1680&q=75&ext=webp"
     ],
     "sources": [
       {
@@ -34850,21 +34814,20 @@
     ],
     "mapQuery": "Mivida Gardens Emaar Misr Suez Road",
     "images": [
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Hero.jpg",
+      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Serene-Villas-1.jpg",
+      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Pearl-%E2%80%94-by-the-Beach-Hero.jpg",
+      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Crystal-%E2%80%94-by-the-Beach-1.jpg",
+      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Flair-Townhomes-Hero.jpg",
       "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Amenities.jpg",
       "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Crystal-%E2%80%94-by-the-Beach-Hero.jpg",
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Crystal-%E2%80%94-by-the-Beach-2.jpg",
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Pearl-%E2%80%94-by-the-Beach-Hero.jpg",
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Pearl-%E2%80%94-by-the-Beach-2.jpg",
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Alma-Townhomes-Hero.jpg",
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Flair-Townhomes-Hero.jpg",
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Serene-Villas-Hero.jpg",
       "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Bloom-Villas-Hero.jpg",
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Amber-Villas-Hero.jpg",
       "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Vista-Villas-Hero.jpg",
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Crystal-%E2%80%94-by-the-Beach-1.jpg",
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Alma-Townhomes-1.jpg",
-      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Serene-Villas-1.jpg"
+      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Amber-Villas-Hero.jpg",
+      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Pearl-%E2%80%94-by-the-Beach-2.jpg",
+      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Crystal-%E2%80%94-by-the-Beach-2.jpg",
+      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Serene-Villas-Hero.jpg",
+      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Alma-Townhomes-Hero.jpg",
+      "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Mivida-Gardens-Alma-Townhomes-1.jpg"
     ],
     "sources": [
       {

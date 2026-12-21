@@ -51,6 +51,30 @@ def to_en(p):
 
 PE = [to_en(p) for p in P]
 
+# ---------------- صفحات المناطق والأنواع (c/<slug>/) ----------------
+AREA_SLUG = {'الشيخ زايد': 'sheikh-zayed', 'زايد الجديدة': 'new-zayed', 'القاهرة الجديدة': 'new-cairo', 'العاصمة الإدارية': 'new-capital', 'حدائق أكتوبر': 'hadayek-october',
+             '6 أكتوبر': '6-october', 'الساحل الشمالي': 'north-coast', 'العبور الجديدة': 'new-obour', 'العين السخنة': 'ain-sokhna', 'الشروق / هليوبوليس الجديدة': 'shorouk-new-heliopolis', 'مستقبل سيتي': 'mostakbal-city'}
+TYPE_GROUPS = [('apartments', ('شقة', 'شقة بجاردن'), 'شقق', 'Apartments'), ('villas', ('فيلا', 'تاون هاوس', 'توين هاوس'), 'فيلات وتاون هاوس', 'Villas & townhouses'),
+               ('chalets', ('شاليه',), 'شاليهات', 'Chalets'), ('shops', ('تجاري',), 'محلات', 'Shops'), ('offices', ('إداري',), 'مكاتب إدارية', 'Offices'), ('clinics', ('طبي',), 'عيادات', 'Clinics')]
+MIN_COMBO = 6  # أقل عدد مشاريع معروف مساحاتها عشان نعمل صفحة "نوع + منطقة"، تحت كده الصفحة هتبقى فاضية
+ACTIVE = [p for p in P if not p.get('soldOut')]
+area_ar = lambda c: c.replace(' / ', ' و')
+area_en = lambda c: (tr(c) or c).replace(' / ', ' & ')
+def list_pages():
+    out = []
+    for c in sorted({p['city'] for p in P}, key=lambda c: -sum(p['city'] == c for p in P)):
+        if c not in AREA_SLUG: print('⚠️ منطقة مالهاش slug في AREA_SLUG:', c); continue
+        out.append(dict(slug=AREA_SLUG[c], city=c, g=None, ids=[p['id'] for p in ACTIVE if p['city'] == c]))
+        for g in TYPE_GROUPS:
+            ids = [p['id'] for p in ACTIVE if p['city'] == c and set(p['types']) & set(g[1])]
+            sized = [p for p in ACTIVE if p['id'] in ids and any(u.get('type') in g[1] and u.get('areaFrom') for u in p.get('unitTypes', []))]
+            if len(sized) >= MIN_COMBO: out.append(dict(slug=AREA_SLUG[c] + '-' + g[0], city=c, g=g, ids=ids))
+    return [x for x in out if x['ids']]
+LP = list_pages()
+def lp_label(x, lang):
+    if lang == 'ar': return '%s للبيع في %s' % (x['g'][2], area_ar(x['city'])) if x['g'] else 'مشاريع وكمبوندات %s' % area_ar(x['city'])
+    return '%s for sale in %s' % (x['g'][3], area_en(x['city'])) if x['g'] else 'Compounds & projects in %s' % area_en(x['city'])
+
 # ---------------- الصفحة الرئيسية ----------------
 def build_index(lang):
     t = rd('template.html')
@@ -81,6 +105,8 @@ def build_index(lang):
         knows = ['Apartments for sale', 'Villas for sale', 'Chalets for sale', 'Shops for sale', 'Offices for sale', 'Clinics for sale']
         listname = 'Real estate projects for sale on IMOO'
     faq_html = ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in faq)
+    area_links = (' · ').join('<a href="c/%s/index.html">%s</a>' % (x['slug'], e(area_ar(x['city']) if lang == 'ar' else area_en(x['city']))) for x in LP if not x['g'])
+    faq_html = faq_html.replace('</p></details>', '<br>%s</p></details>' % area_links, 1)
     ld = [{'@context': 'https://schema.org', '@type': 'RealEstateAgent', 'name': 'IMOO Real Estate', 'url': base,
            'logo': URL + 'assets/apple-touch-icon.png', 'image': URL + 'assets/og-image_1200x630.png',
            'telephone': '+' + C['WHATSAPP'], 'sameAs': [C['FACEBOOK'], C['INSTAGRAM']],
@@ -134,7 +160,7 @@ L = {
    f_del='موعد التسليم', f_loc='الموقع', f_plan='خطة السداد', f_units='عدد الوحدات', units='%s وحدة', f_floors='عدد الأدوار', f_land='مساحة المشروع', f_types='أنواع العقارات', f_beds='غرف النوم', f_price='السعر', f_own='نوع الملكية', f_fin='التشطيب',
    aboutDef='%s فيه %s في %s%s. %s', qWhere='فين مكان %s؟', aWhere='%s في %s.%s', qPlan='نظام السداد في %s إيه؟', aPlan='%s، حسب آخر نظام سداد متاح.', qBook='إزاي أحجز في %s؟', aBook='كلم مستشار IMOO على واتساب +%s أو سيب رقمك، والاستشارة مجانية ومن غير عمولة على العميل.',
    waMsg='أهلًا IMOO، عايز أعرف تفاصيل وأسعار %s (%s) في %s.', devAll='كل مشاريع %s على IMOO (%d)', devDef='مطور المشروع.',
-   h_basic='المعلومات الأساسية', h_units='أنواع الوحدات والمساحات المتاحة', th=('نوع الوحدة', 'الغرف', 'المساحة', 'السعر'), uPrice='من %s مليون', h_time='الجدول الزمني', t_start='بداية الإنشاءات', t_end='التسليم المتوقع',
+   near='مشاريع شبهه في %s', h_basic='المعلومات الأساسية', h_units='أنواع الوحدات والمساحات المتاحة', th=('نوع الوحدة', 'الغرف', 'المساحة', 'السعر'), uPrice='من %s مليون', h_time='الجدول الزمني', t_start='بداية الإنشاءات', t_end='التسليم المتوقع',
    h_about='عن المشروع', h_loc='الموقع والمعالم القريبة', h_hl='المزايا الرئيسية', h_am='المرافق والخدمات', h_map='الموقع على الخريطة', map='خريطة %s', mapOpen='افتح الموقع في خرايط جوجل', h_feat='مزايا', h_vid='فيديو %s', vid='شوف الفيديو %d',
    askWa='اسأل عن %s على واتساب', leave='سيبلنا رقمك ونكلمك', h_faq='أسئلة عن %s', upd='آخر تحديث للبيانات: %s. ', note='الأسعار وأنظمة السداد بتتغير، وبتتأكد مع المستشار حسب آخر قائمة من المطور.',
    foot='IMOO Real Estate — استشارات مجانية عشان تلاقي اللي بتدوّر عليه', dT='مشاريع %s للبيع بالتقسيط | IMOO', dD='كل مشاريع %s%s على IMOO: %s.', dWa='أهلًا IMOO، عايز أعرف عن مشاريع %s.', dH='مشاريع %s على IMOO (%d)', other='English', otherLang='en'),
@@ -150,7 +176,7 @@ L = {
    f_del='Delivery', f_loc='Location', f_plan='Payment plan', f_units='Units', units='%s units', f_floors='Floors', f_land='Project area', f_types='Property types', f_beds='Bedrooms', f_price='Price', f_own='Ownership', f_fin='Finishing',
    aboutDef='%s offers %s in %s%s. %s', qWhere='Where is %s?', aWhere='%s is in %s.%s', qPlan='What is the payment plan at %s?', aPlan='%s, based on the latest available plan.', qBook='How do I book at %s?', aBook='Message an IMOO advisor on WhatsApp +%s or leave your number. Advice is free with no commission for buyers.',
    waMsg='Hi IMOO, I would like details and prices for %s (%s) in %s.', devAll='All %s projects on IMOO (%d)', devDef='Project developer.',
-   h_basic='Key information', h_units='Unit types & sizes', th=('Unit type', 'Bedrooms', 'Size', 'Price'), uPrice='from EGP %sM', h_time='Timeline', t_start='Construction start', t_end='Expected delivery',
+   near='Similar projects in %s', h_basic='Key information', h_units='Unit types & sizes', th=('Unit type', 'Bedrooms', 'Size', 'Price'), uPrice='from EGP %sM', h_time='Timeline', t_start='Construction start', t_end='Expected delivery',
    h_about='About the project', h_loc='Location & nearby landmarks', h_hl='Key highlights', h_am='Facilities & services', h_map='Map', map='Map of %s', mapOpen='Open in Google Maps', h_feat='Features', h_vid='%s video', vid='Watch video %d',
    askWa='Ask about %s on WhatsApp', leave='Leave your number, we\'ll call', h_faq='%s FAQs', upd='Data last updated: %s. ', note='Prices and payment plans change and are confirmed against the developer\'s latest price list.',
    foot='IMOO Real Estate — free advice to find what you\'re looking for', dT='%s projects for sale in installments | IMOO', dD='All %s%s projects on IMOO: %s.', dWa='Hi IMOO, I would like to know about %s projects.', dH='%s projects on IMOO (%d)', other='عربي', otherLang='ar'),
@@ -234,6 +260,7 @@ def build_pages(lang):
         if dv['logo']: return '<span class="dlogo"><img src="%s" alt="%s" referrerpolicy="no-referrer" onerror="this.parentNode.textContent=\'%s\'"></span>' % (e(dv['logo']), e(l['logo'] % dv['name']), ini)
         return '<span class="dlogo">%s</span>' % ini
     src_by_id = {p['id']: p for p in P}
+    en_by_id = {p['id']: p for p in PL}
     bydev = {}
     for p in PL:
         dv = dev_info(src_by_id[p['id']].get('developer'), lang)
@@ -271,16 +298,19 @@ def build_pages(lang):
         qa = [(l['qWhere'] % name, l['aWhere'] % (name, city, (' ' + l['sep'].join(p['nearby']) + '.') if p.get('nearby') else ''))]
         if pl: qa.append((l['qPlan'] % name, l['aPlan'] % pl))
         qa.append((l['qBook'] % name, l['aBook'] % C['WHATSAPP']))
+        sp = src_by_id[p['id']]
+        aslug = AREA_SLUG.get(sp['city']); aname = area_ar(sp['city']) if lang == 'ar' else area_en(sp['city'])
         ld = [{'@context': 'https://schema.org', '@type': 'Place', 'name': name, 'description': desc, 'url': purl, 'inLanguage': lang,
                'address': {'@type': 'PostalAddress', 'addressLocality': city, 'addressCountry': 'EG'}, **({'image': imgs} if imgs else {})},
               {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
                   {'@type': 'ListItem', 'position': 1, 'name': l['home'], 'item': base},
                   {'@type': 'ListItem', 'position': 2, 'name': l['all'], 'item': base + '#all-projects'},
-                  {'@type': 'ListItem', 'position': 3, 'name': name, 'item': purl}]},
+                  *([{'@type': 'ListItem', 'position': 3, 'name': aname, 'item': base + 'c/%s/' % aslug}] if aslug else []),
+                  {'@type': 'ListItem', 'position': 4 if aslug else 3, 'name': name, 'item': purl}]},
               {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa]}]
         wa = waq(l['waMsg'] % (name, sub, city))
         h = [head(title, desc, purl, imgs[0] if imgs else URL + 'assets/og-image_1200x630.png', ld, wa, other)]
-        h.append('<nav class="bc"><a href="../../index.html">%s</a> › <a href="../../index.html#all-projects">%s</a> › %s</nav>' % (l['home'], l['all'], e(name)))
+        h.append('<nav class="bc"><a href="../../index.html">%s</a> › <a href="../../index.html#all-projects">%s</a> › %s%s</nav>' % (l['home'], l['all'], ('<a href="../../c/%s/index.html">%s</a> › ' % (aslug, e(aname))) if aslug else '', e(name)))
         h.append('<h1>%s <span style="font-weight:500;font-size:.6em;color:#6b7280">%s</span></h1><p class="sub">%s · %s</p>' % (e(name), e(sub), e(city), e(k)))
         if p.get('soldOut'): h.append('<p class="so-note"><span class="so">%s</span> %s</p>' % (e(l['soldOut']), e(l['soldNote'])))
         else:
@@ -310,6 +340,12 @@ def build_pages(lang):
         if vids: h.append('<section class="box"><h2>%s</h2><p style="margin:0">%s</p></section>' % (e(l['h_vid'] % name), ' · '.join('<a href="%s" rel="noopener">%s</a>' % (e(u), l['vid'] % (i + 1)) for i, u in enumerate(vids))))
         h.append('<div class="cta"><a class="wa" href="%s">%s</a><a class="wa p" href="../../index.html#contact">%s</a></div>' % (e(wa), e(l['askWa'] % name), e(l['leave'])))
         h.append('<section class="box"><h2>%s</h2>%s</section>' % (e(l['h_faq'] % name), ''.join('<h3 style="font-size:18px;margin:12px 0 4px">%s</h3><p style="margin:0">%s</p>' % (e(a), e(b)) for a, b in qa)))
+        # مشاريع شبهه في نفس المنطقة + لينكات صفحات المنطقة (لينكات داخلية)
+        def sim(o): return (-len(set(o['types']) & set(sp['types'])), o.get('tag') != sp.get('tag'), abs((o.get('priceFrom') or 0) - (sp.get('priceFrom') or 0)) if o.get('priceFrom') and sp.get('priceFrom') else 999, o['id'])
+        near = [en_by_id[o['id']] for o in sorted((o for o in ACTIVE if o['city'] == sp['city'] and o['id'] != sp['id'] and set(o['types']) & set(sp['types'])), key=sim)[:6]]
+        if near:
+            lks = ' · '.join('<a href="../../c/%s/index.html">%s</a>' % (x['slug'], e(lp_label(x, lang))) for x in LP if x['city'] == sp['city'] and (not x['g'] or set(x['g'][1]) & set(sp['types'])))
+            h.append('<section class="box"><h2>%s</h2><div class="plist">%s</div><p class="note">%s</p></section>' % (e(l['near'] % aname), ''.join('<a href="../%s/index.html"><b>%s</b><span>%s</span></a>' % (e(o['id']), e(o['name']), e(l['sep'].join(x for x in [l['sep'].join(o['types'][:3]), price_line(o)] if x))) for o in near), lks))
         h.append('<p class="note">%s%s</p>' % (e(l['upd'] % p['updatedAt']) if p.get('updatedAt') else '', e(l['note'])))
         h.append(CMPJS); h.append(foot)
         os.makedirs(os.path.join(root, 'p', p['id']), exist_ok=True)
@@ -335,16 +371,106 @@ def build_pages(lang):
         os.makedirs(os.path.join(root, 'd', slug), exist_ok=True)
         open(os.path.join(root, 'd', slug, 'index.html'), 'w', encoding='utf-8').write('\n'.join(h))
         pages.append((durl, today, dv['name'], dv['sub'], '', ''))
-    return pages, len(bydev)
+
+    # ---- صفحات المناطق والأنواع: أرقام محسوبة من بيانات المشاريع نفسها ----
+    os.makedirs(os.path.join(root, 'c'), exist_ok=True)
+    for x in os.listdir(os.path.join(root, 'c')):
+        if x not in {y['slug'] for y in LP}: shutil.rmtree(os.path.join(root, 'c', x))
+    ar = lang == 'ar'
+    m2 = 'م²' if ar else 'm²'
+    lpages = []
+    for x in LP:
+        g, label = x['g'], lp_label(x, lang)
+        aname = area_ar(x['city']) if ar else area_en(x['city'])
+        rows = []
+        for i in x['ids']:
+            sp, o = src_by_id[i], en_by_id[i]
+            us = [u for u in sp.get('unitTypes', []) if not g or u.get('type') in g[1]]
+            lo = [u['areaFrom'] for u in us if u.get('areaFrom')]
+            hi = lo + [u['areaTo'] for u in us if u.get('areaTo')]
+            if not g and sp.get('areaFrom'): lo.append(sp['areaFrom'])
+            if not g and sp.get('areaTo'): hi.append(sp['areaTo'])
+            pr = [u['priceFrom'] for u in us if u.get('priceFrom')]
+            if sp.get('priceFrom') and (not g or set(sp['types']) <= set(g[1])): pr.append(sp['priceFrom'])  # السعر العام مايتنسبش لنوع معين إلا لو المشروع كله من النوع ده
+            sm = sp.get('sample')
+            dv = dev_info(sp.get('developer'), lang)
+            rows.append(dict(o=o, dv=dv, lo=min(lo) if lo else None, hi=max(hi) if hi else None, pr=min(pr) if pr and not sm else None,
+                             down=None if sm or sp.get('downAmount') else sp.get('downPct'), yrs=None if sm else sp.get('years'), dl=None if sm else sp.get('delivery'), plan=plan(o)))
+        rows.sort(key=lambda r: (r['pr'] is None, r['pr'] or 0, r['o']['id']))
+        n = len(rows)
+        cheap = next((r for r in rows if r['pr']), None)
+        downs = [r for r in rows if isinstance(r['down'], (int, float))]; md = min(downs, key=lambda r: r['down']) if downs else None
+        yy = [r for r in rows if r['yrs']]; my = max(yy, key=lambda r: r['yrs']) if yy else None
+        los = [r['lo'] for r in rows if r['lo']]; his = [r['hi'] for r in rows if r['hi']]
+        yr = int(today[:4]); soon = [r for r in rows if r['dl'] and int(str(r['dl'])[:4]) <= yr + 1]
+        devs = list(dict.fromkeys(r['dv']['name'] for r in rows if r['dv']))
+        nm = lambda r: r['o']['name']
+        if ar:
+            cnt = '%d %s' % (n, 'مشاريع' if n <= 10 else 'مشروع')
+            dcnt = 'مطور واحد' if len(devs) == 1 else '%d %s' % (len(devs), 'مطورين' if len(devs) <= 10 else 'مطور')
+            title = ('%s بالتقسيط: أسعار ومساحات %s | IMOO' if g else '%s: أسعار وأنظمة سداد %s | IMOO') % (label, cnt)
+            sents = ['على IMOO دلوقتي %s فيها %s في %s من %s.' % (cnt, g[2], aname, dcnt) if g else 'على IMOO دلوقتي %s في %s من %s.' % (cnt, aname, dcnt)]
+            if los: sents.append('المساحات بتبدأ من %s متر وبتوصل لـ %s متر.' % (fmt(min(los)), fmt(max(his))))
+            if cheap: sents.append('أقل سعر بداية مسجل عندنا %s مليون جنيه في %s.' % (fmt(cheap['pr']), nm(cheap)))
+            if md: sents.append(('فيه مشاريع من غير مقدم زي %s' % nm(md)) if md['down'] == 0 else ('المقدم بيبدأ من %s%%' % fmt(md['down'])))
+            if my: sents[-1] = sents[-1].rstrip('.') + (' والتقسيط بيوصل لـ %s %s في %s.' % (fmt(my['yrs']), 'سنين' if my['yrs'] <= 10 else 'سنة', nm(my)))
+            elif md: sents[-1] += '.'
+            qa = []
+            if cheap: qa.append(('أرخص %s في %s بكام؟' % (g[2] if g else 'مشروع', aname), 'أقل سعر بداية مسجل عندنا %s مليون جنيه في %s%s، حسب آخر بيانات متاحة.' % (fmt(cheap['pr']), nm(cheap), (' بمساحات من %s متر' % fmt(cheap['lo'])) if cheap['lo'] else '')))
+            if md: qa.append(('أقل مقدم في %s كام؟' % aname, ('فيه أنظمة من غير مقدم في ' if md['down'] == 0 else 'المقدم بيبدأ من %s%% في ' % fmt(md['down'])) + '، '.join([nm(r) for r in downs if r['down'] == md['down']][:5]) + '.'))
+            if soon: qa.append(('فيه استلام فوري أو قريب في %s؟' % aname, 'أيوه، المشاريع دي تسليمها لحد %d: %s.' % (yr + 1, '، '.join('%s (%s)' % (nm(r), r['dl']) for r in soon[:6]))))
+            qa.append(('مين المطورين اللي عندهم %s في %s؟' % (g[2] if g else 'مشاريع', aname), '، '.join(devs[:12]) + ('، وغيرهم.' if len(devs) > 12 else '.')))
+            th = ('المشروع', 'السعر يبدأ من', 'المساحات', 'السداد', 'التسليم', 'المطور'); hT, hF, hO = 'مقارنة الأسعار والمساحات', 'أسئلة عن %s' % label, 'صفحات تانية تفيدك'
+            prf = '%s مليون'; wm = 'أهلًا IMOO، بدوّر على %s.' % label; ask = 'اسأل عن %s على واتساب' % label
+        else:
+            cnt = '%d project%s' % (n, '' if n == 1 else 's')
+            title = ('%s: prices & sizes, %s | IMOO' if g else '%s: prices & payment plans, %s | IMOO') % (label, cnt)
+            sents = ['IMOO currently lists %s in %s%s from %d developers.' % (cnt, aname, (' with ' + g[3].lower()) if g else '', len(devs))]
+            if los: sents.append('Sizes range from %s to %s m².' % (fmt(min(los)), fmt(max(his))))
+            if cheap: sents.append('The lowest starting price on record is EGP %s million at %s.' % (fmt(cheap['pr']), nm(cheap)))
+            if md: sents.append('Some plans need no down payment, such as %s.' % nm(md) if md['down'] == 0 else 'Down payments start from %s%%.' % fmt(md['down']))
+            if my: sents.append('Installments reach %s years at %s.' % (fmt(my['yrs']), nm(my)))
+            qa = []
+            if cheap: qa.append(('What is the lowest price for %s in %s?' % (g[3].lower() if g else 'a project', aname), 'The lowest starting price on record is EGP %s million at %s%s, based on the latest available data.' % (fmt(cheap['pr']), nm(cheap), (', with sizes from %s m²' % fmt(cheap['lo'])) if cheap['lo'] else '')))
+            if md: qa.append(('What is the lowest down payment in %s?' % aname, ('No down payment is required on some plans at ' if md['down'] == 0 else 'Down payments start from %s%% at ' % fmt(md['down'])) + ', '.join([nm(r) for r in downs if r['down'] == md['down']][:5]) + '.'))
+            if soon: qa.append(('Is anything ready or close to delivery in %s?' % aname, 'Yes. These projects are due by %d: %s.' % (yr + 1, ', '.join('%s (%s)' % (nm(r), r['dl']) for r in soon[:6]))))
+            qa.append(('Which developers have %s in %s?' % (g[3].lower() if g else 'projects', aname), ', '.join(devs[:12]) + (', and others.' if len(devs) > 12 else '.')))
+            th = ('Project', 'Price from', 'Sizes', 'Payment', 'Delivery', 'Developer'); hT, hF, hO = 'Compare prices and sizes', '%s: FAQs' % label, 'Related pages'
+            prf = 'EGP %sM'; wm = 'Hi IMOO, I am looking for: %s.' % label; ask = 'Ask on WhatsApp'
+        intro = ' '.join(sents)
+        url = base + 'c/%s/' % x['slug']; other = (URL + 'en/c/%s/' if ar else URL + 'c/%s/') % x['slug']
+        img = next((u for r in rows for u in r['o'].get('images', []) if u.startswith('https://')), URL + 'assets/og-image_1200x630.png')
+        crumbs = [(l['home'], base)] + ([(lp_label(dict(x, g=None), lang), base + 'c/%s/' % AREA_SLUG[x['city']])] if g else []) + [(label, url)]
+        ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': label, 'description': intro, 'url': url, 'inLanguage': lang, 'dateModified': max(r['o'].get('updatedAt') or '' for r in rows),
+               'about': {'@type': 'Place', 'name': aname, 'address': {'@type': 'PostalAddress', 'addressLocality': aname, 'addressCountry': 'EG'}},
+               'mainEntity': {'@type': 'ItemList', 'numberOfItems': n, 'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'name': nm(r), 'url': base + 'p/%s/' % r['o']['id']} for k, r in enumerate(rows)]}},
+              {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'name': a, 'item': b} for k, (a, b) in enumerate(crumbs)]},
+              {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': b}} for a, b in qa]}]
+        h = [head(title, intro, url, img, ld, waq(wm), other)]
+        h.append('<nav class="bc"><a href="../../index.html">%s</a> › %s%s</nav>' % (l['home'], ('<a href="../%s/index.html">%s</a> › ' % (AREA_SLUG[x['city']], e(crumbs[1][0]))) if g else '', e(label)))
+        h.append('<h1>%s</h1><p style="margin:10px 0 0">%s</p>' % (e(label), e(intro)))
+        size = lambda r: '—' if not r['lo'] else '%s%s %s' % (fmt(r['lo']), (' – %s' % fmt(r['hi'])) if r['hi'] and r['hi'] != r['lo'] else '', m2)
+        h.append('<section class="box"><h2>%s</h2><div style="overflow-x:auto"><table class="ut"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div><p class="note">%s</p></section>' % (e(hT), ''.join('<th>%s</th>' % t for t in th), ''.join(
+            '<tr><td><a href="../../p/%s/index.html" style="color:inherit">%s</a></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (e(r['o']['id']), e(nm(r)),
+            e(prf % fmt(r['pr'])) if r['pr'] else '—', e(size(r)), e(r['plan'] or '—'), e(str(r['dl'] or '—')), ('<a href="../../d/%s/index.html" style="color:inherit;font-weight:500">%s</a>' % (e(r['dv']['slug']), e(r['dv']['name']))) if r['dv'] else '—') for r in rows), e(l['note'])))
+        h.append('<section class="box"><h2>%s</h2>%s</section>' % (e(hF), ''.join('<h3 style="font-size:18px;margin:12px 0 4px">%s</h3><p style="margin:0">%s</p>' % (e(a), e(b)) for a, b in qa)))
+        rel = [y for y in LP if y is not x and (y['city'] == x['city'] or (y['g'] is g))]
+        h.append('<section class="box"><h2>%s</h2><p style="margin:0">%s</p></section>' % (e(hO), ' · '.join('<a href="../%s/index.html">%s</a>' % (y['slug'], e(lp_label(y, lang))) for y in rel)))
+        h.append('<div class="cta"><a class="wa" href="%s">%s</a><a class="wa p" href="../../index.html#contact">%s</a></div>' % (e(waq(wm)), e(ask), e(l['leave'])))
+        h.append(foot)
+        os.makedirs(os.path.join(root, 'c', x['slug']), exist_ok=True)
+        open(os.path.join(root, 'c', x['slug'], 'index.html'), 'w', encoding='utf-8').write('\n'.join(h))
+        lpages.append((url, max(r['o'].get('updatedAt') or '' for r in rows) or today, label, n))
+    return pages, len(bydev), lpages
 
 build_index('ar'); build_index('en')
-pages_ar, ndev = build_pages('ar')
-pages_en, _ = build_pages('en')
+pages_ar, ndev, lp_ar = build_pages('ar')
+pages_en, _, lp_en = build_pages('en')
 
 open(os.path.join(d, 'sitemap.xml'), 'w', encoding='utf-8').write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + ''.join('<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>\n' % (e(u), today) for u in (URL, URL + 'en/'))
-    + ''.join('<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>\n' % (e(u), m) for u, m, *_ in pages_ar + pages_en)
+    + ''.join('<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>\n' % (e(u), m) for u, m, *_ in lp_ar + lp_en + pages_ar + pages_en)
     + '</urlset>\n')
 bots = ['Googlebot', 'Bingbot', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended']
 open(os.path.join(d, 'robots.txt'), 'w', encoding='utf-8').write(''.join('User-agent: %s\nAllow: /\n\n' % b for b in bots) + 'User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n' % URL)
@@ -354,6 +480,7 @@ open(os.path.join(d, 'llms.txt'), 'w', encoding='utf-8').write(
     + ', '.join(cities_en) + '. 20,000+ units available. WhatsApp: +' + C['WHATSAPP'] + '. Site in Arabic (%s) and English (%sen/).\n\n' % (URL, URL)
     + '## Site\n- [Home & AI advisor](%sen/): an AI advisor that recommends the top 3 projects by budget, area, unit type and down payment.\n- [All projects](%sen/#all-projects)\n\n## Projects\n' % (URL, URL)
     + ''.join('- [%s](%s): %s in %s\n' % (n, u, k, c) for u, m, n, s, c, k in pages_en if c)
+    + '\n## Areas & property types\n' + ''.join('- [%s](%s): %d projects compared by price, size, payment plan and delivery\n' % (n, u, k) for u, m, n, k in lp_en)
     + '\n## Developers\n' + ''.join('- [%s](%s)\n' % (n, u) for u, m, n, s, c, k in pages_en if not c))
 if missing: print('⚠️ %d نص من بيانات المشاريع مالهوش ترجمة إنجليزي في i18n_en.json (هيتخفي في النسخة الإنجليزي)' % len(missing))
 print('built', len(P), 'projects (ar+en) +', ndev, 'developer pages')
