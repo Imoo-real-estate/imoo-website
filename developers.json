@@ -1361,5 +1361,29 @@
     "logo": "https://new-projects-media.propertyfinder.com/developer/bf6da059-003f-47b3-8531-4ac5eabc0fe6/logo/image/p0gj8uSR7aJwDqh9usAzb7fBfJP1GIUIRtUSOI5SCDU=/original.png",
     "about": "مطور شغال في غرب القاهرة برئاسة عادل عبد الجواد. من مشاريعه حياة ريزيدنس ومول حياة ووك على طريق الواحات في 6 أكتوبر.",
     "about_en": "A West Cairo developer chaired by Adel Abdel Jawad. Its projects include Hayah Residence and the Hayah Walk mall on Al Wahat Road in 6th of October."
+  },
+  "إيه أو جي للتطوير العقاري": {
+    "en": "AOG Developments",
+    "slug": "aog-developments",
+    "logo": "",
+    "website": "",
+    "about": "إيه أو جي للتطوير العقاري دخلت السوق المصري أول 2025 بفريق خبرته أكتر من 30 سنة، ويرأسها التنفيذي محمود عمر. أول مشاريعها لوجانو الجلالة في العين السخنة على 40 فدان، وبعدها لوجانو رأس سدر ورويالز رأس الحكمة في الساحل الشمالي.",
+    "about_en": "AOG Developments entered the Egyptian market in early 2025 with a team that has over 30 years of experience, led by CEO Mahmoud Omar. Its first project is Lugano El Galala in Ain Sokhna on 40 feddans, followed by Lugano Ras Sudr and Royals Ras El Hekma on the North Coast."
+  },
+  "ريد إن للتطوير العقاري": {
+    "en": "RED IN Developments",
+    "slug": "red-in-developments",
+    "logo": "",
+    "website": "",
+    "about": "ريد إن للتطوير العقاري شركة اتطلقت في 2025 باستثمارات مصرية سعودية ويرأسها محمد المنسي، وسلّمت مشاريع قبل كده في العبور وبتنفذ بلس مول وزون مول هناك. أول كمبوند ليها جويا ريزيدنس في المربع الذهبي بالعبور الجديدة.",
+    "about_en": "RED IN Developments launched in 2025 with Egyptian-Saudi investment and is chaired by Mohamed El-Mansy. It has delivered standalone projects in Obour and is building Plus Mall and Zone Mall there; its first compound is Joya Residence in the Golden Square of New Obour."
+  },
+  "ليفلز للتطوير العقاري": {
+    "en": "Levels Developments",
+    "slug": "levels-developments",
+    "logo": "",
+    "website": "",
+    "about": "ليفلز للتطوير العقاري مطور في غرب القاهرة، وأحدث مشاريعه كمبوند سولين على 13 فدان في المربع الذهبي بحدائق أكتوبر.",
+    "about_en": "Levels Developments is a West Cairo developer whose latest project is Solin, a 13-feddan compound in the Golden Square of Hadayek October."
   }
 }

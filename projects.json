@@ -4603,7 +4603,8 @@
     "developer": "ريل مارك للتطوير",
     "city": "الشيخ زايد",
     "types": [
-      "طبي"
+      "طبي",
+      "إداري"
     ],
     "purposes": [
       "استثمار"
@@ -4630,9 +4631,17 @@
       {
         "url": "https://www.bayut.eg/en/property/details-503543763.html",
         "date": "2026-11-24"
+      },
+      {
+        "url": "https://aqarmap.com.eg/en/listing/2778051-projects-west-mark",
+        "date": "2026-12-22"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-503752743.html",
+        "date": "2026-12-16"
       }
     ],
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "sample": false,
     "downPct": 25,
@@ -4660,7 +4669,9 @@
         "areaTo": 209
       },
       {
-        "type": "إداري"
+        "type": "إداري",
+        "areaFrom": 69,
+        "areaTo": 121
       },
       {
         "type": "طبي"
@@ -6080,14 +6091,20 @@
         "date": "2026-12-05"
       }
     ],
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "sample": false,
     "images": [
       "https://admin.mountainviewegypt.com/uploads/222_11zon_b8b0e0d2cd.webp",
       "https://admin.mountainviewegypt.com/uploads/Image00006_11zon_fa2c0eaca4.webp",
       "https://admin.mountainviewegypt.com/uploads/11_43_11zon_4bd4e6b4a0.webp",
-      "https://admin.mountainviewegypt.com/uploads/22_44_11zon_5543e18818.webp"
+      "https://admin.mountainviewegypt.com/uploads/22_44_11zon_5543e18818.webp",
+      "https://admin.mountainviewegypt.com/uploads/33_45_11zon_1cb64e63ae.webp",
+      "https://admin.mountainviewegypt.com/uploads/44_46_11zon_5eb497fb74.webp",
+      "https://admin.mountainviewegypt.com/uploads/55_47_11zon_dbcafecaea.webp",
+      "https://admin.mountainviewegypt.com/uploads/66_48_11zon_2ee3743789.webp",
+      "https://admin.mountainviewegypt.com/uploads/77_49_11zon_ed225362f1.webp",
+      "https://admin.mountainviewegypt.com/uploads/Image00007_11zon_9b7c79c42b.webp"
     ],
     "about": "آي سيتي القاهرة الجديدة على حوالي 500 فدان، فيه أكتر من 10 أنماط سكن (Signature وPark وMountain وClub) وكل حي ليه بواباته وخدماته، ومتوصلين بكورنيش طوله حوالي 15 كم.",
     "nearby": [
@@ -12119,9 +12136,13 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/pioneers-real-estate/jebal-el-sokhna",
         "date": "2026-11-12"
+      },
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/pioneers-real-estate/jebal-el-sokhna",
+        "date": "2026-12-22"
       }
     ],
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "sample": false,
     "downPct": 5,
@@ -12213,7 +12234,12 @@
       "Maintenance and cleaning"
     ],
     "delivery": 2027,
-    "priceFrom": 4.41
+    "priceFrom": 4.41,
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/dd56861f-b819-410b-be0c-f7a33bc19e87/master_plan/image/uzfSJChrrBRRZQEvTLpcH4POhHDDlPvIuLKVIXyYssI=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/dd56861f-b819-410b-be0c-f7a33bc19e87/gallery/image/XnSqGpnr4r8BemYuZYJMjPmDhzXi3xLZyjllSgH-yvo=/big.webp",
+      "https://new-projects-media.propertyfinder.com/project/dd56861f-b819-410b-be0c-f7a33bc19e87/gallery/image/DuvQ350tJfQ3j63IHPTpIXAjtCXZ3uPTPIVWw9Bpuc4=/medium.webp"
+    ]
   },
   {
     "id": "galala-city",
@@ -13523,9 +13549,13 @@
       {
         "url": "https://zawya.com/en/projects/projects-egypts-urbnlanes-developments-launches-levels-business-tower-obpbal5f",
         "date": "2026-12-02"
+      },
+      {
+        "url": "https://insiteooh.com/article/5979-urbnlanes-launches-its-first-project-in-egypt-levels-business-tower-in-nac-on-cairos-billboards",
+        "date": "2022-03-03"
       }
     ],
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -13559,7 +13589,8 @@
     "district_en": "New Capital - Downtown towers area (G35), first row on North Bin Zayed Axis",
     "landArea_en": "18,000 sqm total project area",
     "floors_en": "5 basements + 36 floors",
-    "finishing_en": "Fully finished"
+    "finishing_en": "Fully finished",
+    "launchDate": "2022-03"
   },
   {
     "id": "citalia-new-obour",
@@ -24100,16 +24131,25 @@
       {
         "url": "https://www.nawy.com/compound/1977-village-de-la-capitale",
         "date": "2026-11-18"
+      },
+      {
+        "url": "https://aboutmsr.com/بالم-هيلز-تزيح-الستار-عن-أسعار-وتصميما/",
+        "date": "2026-02-03"
+      },
+      {
+        "url": "https://www.nawy.com/ar/compound/1977-فيلاج-دو-لا-كابيتال",
+        "date": "2026-12-22"
       }
     ],
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "postedAt": null,
     "sample": false,
     "soldOut": false,
     "imageFit": [
       0
-    ]
+    ],
+    "launchDate": "2026-02"
   },
   {
     "id": "park-sight-new-capital",
@@ -24709,16 +24749,25 @@
       {
         "url": "https://tatweermisr.com/destinations/rivers/river-vue",
         "date": "2026-12-17"
+      },
+      {
+        "url": "https://invest-gate.me/news/tatweer-misr-launches-100-acre-rivers-project-in-new-zayed/",
+        "date": "2022-11-28"
+      },
+      {
+        "url": "https://www.zawya.com/en/projects/construction/egypts-tatweer-misr-launches-rivers-project-in-new-zayed-jkxam8is",
+        "date": "2022-11-28"
       }
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-22",
     "posted": true,
     "postedAt": "2026-12-28",
     "sample": false,
     "soldOut": false,
     "imageFit": [
       0
-    ]
+    ],
+    "launchDate": "2022-11"
   },
   {
     "id": "belle-vie-new-zayed",
@@ -24731,7 +24780,8 @@
     "district_en": "New Zayed - on the Dabaa Axis",
     "types": [
       "شقة",
-      "فيلا"
+      "فيلا",
+      "تاون هاوس"
     ],
     "purposes": [
       "سكن",
@@ -24794,6 +24844,10 @@
         "areaFrom": 401,
         "areaTo": 401,
         "priceFrom": 54
+      },
+      {
+        "type": "تاون هاوس",
+        "areaFrom": 183
       }
     ],
     "downPct": 5,
@@ -24883,13 +24937,26 @@
       {
         "url": "https://www.emaarmisr.com/our-communities/belle-vie/",
         "date": "2026-12-17"
+      },
+      {
+        "url": "https://www.emaarmisr.com/?p=600",
+        "date": "2021-03-26"
+      },
+      {
+        "url": "https://enterpriseam.com/egypt/2021/03/28/emaar-misr-to-establish-egp-37-8-bn-residential-project-in-sheikh-zayed/",
+        "date": "2021-03-28"
+      },
+      {
+        "url": "https://invest-gate.me/?p=80964",
+        "date": "2026-04-09"
       }
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "launchDate": "2021-03"
   },
   {
     "id": "bona-nova-new-zayed",
@@ -25073,7 +25140,7 @@
     ],
     "downPct": 5,
     "years": 12,
-    "delivery": 2027,
+    "delivery": 2026,
     "constructionStart": "2024",
     "landArea": "أكتر من 170 أكر",
     "landArea_en": "Over 170 acres",
@@ -25151,9 +25218,17 @@
       {
         "url": "https://shary.eg/en/developer-details/Naia-Developments",
         "date": "2026-12-15"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/?p=845655",
+        "date": "2026-03-01"
+      },
+      {
+        "url": "https://dailynewsegypt.com/2022/11/25/naia-developments-intends-to-invest-egp-30bn-in-egypts-property-market-over-3-years",
+        "date": "2022-11-25"
       }
     ],
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -25816,16 +25891,26 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/orascom-development/o-west-october",
         "date": "2026-11-15"
+      },
+      {
+        "url": "https://en.amwalalghad.com/?p=86708",
+        "date": "2019-03-03"
+      },
+      {
+        "url": "https://www.nawy.com/blog/1347-o-west-by-orascom-development-2",
+        "date": "2026-12-21"
       }
     ],
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "postedAt": null,
     "sample": false,
     "soldOut": false,
     "imageFit": [
       0
-    ]
+    ],
+    "launchDate": "2019-03",
+    "years": 9
   },
   {
     "id": "swan-lake-west-6-october",
@@ -26776,9 +26861,13 @@
       {
         "url": "https://gatesdevelopments.com/projects/gates-prive/",
         "date": "2026-12-21"
+      },
+      {
+        "url": "https://www.nawy.com/compound/879-gates-prive",
+        "date": "2026-12-22"
       }
     ],
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -26797,7 +26886,8 @@
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-4.jpg",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-7.jpg",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-32.jpg"
-    ]
+    ],
+    "years": 6
   },
   {
     "id": "ivy-new-zayed",
@@ -27827,16 +27917,25 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/al-marasem-real-estate-development-company/marville-new-zayed",
         "date": "2026-11-12"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/?p=805998",
+        "date": "2023-11-14"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/?p=845067",
+        "date": "2026-02-16"
       }
     ],
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "postedAt": null,
     "sample": false,
     "soldOut": false,
     "imageFit": [
       0
-    ]
+    ],
+    "launchDate": "2023-11"
   },
   {
     "id": "jazebeya-6-october",
@@ -30099,13 +30198,18 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/circle-communities/lumin-heights",
         "date": "2026-11-04"
+      },
+      {
+        "url": "https://egyprop.com/en/property/compound-lumin-heights-sheikh-zayed",
+        "date": "2026-02-10"
       }
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-22",
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "years": 5
   },
   {
     "id": "cloudside-sheikh-zayed",
@@ -34994,6 +35098,558 @@
     ],
     "videos": [],
     "updatedAt": "2026-12-21",
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false
+  },
+  {
+    "id": "xchange-haptown",
+    "name": "إكس تشينج هاب تاون",
+    "nameEn": "XChange Haptown",
+    "brandName": "XCHANGE",
+    "developer": "حسن علام",
+    "city": "مستقبل سيتي",
+    "district": "مستقبل سيتي - جوه كمبوند هاب تاون",
+    "district_en": "Mostakbal City - inside Haptown",
+    "types": [
+      "تجاري",
+      "إداري",
+      "طبي"
+    ],
+    "purposes": [
+      "استثمار"
+    ],
+    "tag": "commercial",
+    "areaFrom": 70,
+    "areaTo": 167,
+    "unitTypes": [
+      {
+        "type": "إداري",
+        "areaFrom": 70,
+        "areaTo": 167
+      }
+    ],
+    "downPct": 5,
+    "years": 9,
+    "launchDate": "2026-05",
+    "landArea": "30,000 متر",
+    "landArea_en": "30,000 m²",
+    "floors": "مباني من أرضي + 1 لحد أرضي + 4",
+    "floors_en": "Buildings from Ground + 1 to Ground + 4",
+    "finishing": "كور آند شيل (من غير تشطيب)",
+    "finishing_en": "Core & shell",
+    "about": "إكس تشينج أول وجهة تجارية من حسن علام العقارية، وهي قلب البيزنس والخدمات جوه هاب تاون في مستقبل سيتي. المشروع على 30 ألف متر ومساحته المبنية حوالي 35 ألف متر، والمباني واخدة 26% بس من الأرض، وارتفاعها من أرضي + دور لحد أرضي + 4. فيه مكاتب إدارية من 70 لـ 167 متر، ومحلات وعيادات، كلها بتتسلم كور آند شيل، ومتصمم حوالين 3 بلازات مفتوحة منها بلازا مرفوعة وبلازا تحت مستوى الأرض على طراز الساحات الإنجليزي. الموقع على بعد 5 دقايق من مدينتي والعاصمة الإدارية و10 دقايق من التجمع الخامس، والسداد بمقدم 5% وتقسيط لحد 9 سنين.",
+    "about_en": "XChange is Hassan Allam Properties' first commercial destination and the business and services heart of Haptown in Mostakbal City. It sits on 30,000 m² with about 35,000 m² of built-up area, the buildings cover only 26% of the land, and heights range from Ground + 1 to Ground + 4. It offers offices from 70 to 167 m² plus retail units and clinics, all delivered core & shell, arranged around three open plazas, including an elevated and a sunken piazza inspired by English courtyards. It is 5 minutes from Madinaty and the New Capital and 10 minutes from the Fifth Settlement, with 5% down and installments over up to 9 years.",
+    "highlights": [
+      "أول وجهة تجارية من حسن علام العقارية",
+      "مكاتب وعيادات ومحلات جوه هاب تاون",
+      "مقدم 5% وتقسيط لحد 9 سنين"
+    ],
+    "highlights_en": [
+      "Hassan Allam Properties' first commercial destination",
+      "Offices, clinics and retail inside Haptown",
+      "5% down, up to 9 years"
+    ],
+    "nearby": [
+      "مدينتي",
+      "العاصمة الإدارية",
+      "التجمع الخامس",
+      "مطار القاهرة الدولي"
+    ],
+    "nearby_en": [
+      "Madinaty",
+      "New Capital",
+      "Fifth Settlement",
+      "Cairo International Airport"
+    ],
+    "amenities": [
+      "3 بلازات مفتوحة (مرفوعة وتحت مستوى الأرض)",
+      "ممرات مشاة ولاندسكيب",
+      "مساحات مفتوحة للتجمعات",
+      "مطاعم وكافيهات",
+      "جراج مخصص",
+      "أمن 24 ساعة",
+      "نظافة وصيانة",
+      "مسار جري ودراجات 7.5 كم في هاب تاون",
+      "كلوب هاوس ونادي رياضي في هاب تاون"
+    ],
+    "amenities_en": [
+      "Three open plazas (elevated and sunken)",
+      "Landscaped pedestrian walkways",
+      "Open-air communal spaces",
+      "Restaurants and cafés",
+      "Dedicated parking",
+      "24/7 security",
+      "Cleaning and maintenance",
+      "7.5 km jogging and cycling trail in Haptown",
+      "Clubhouse and sports club in Haptown"
+    ],
+    "features": [],
+    "mapQuery": "XChange Haptown Mostakbal City Hassan Allam",
+    "images": [
+      "https://hap-medias.lon1.digitaloceanspaces.com/large_10_added_1572bf83e0.jpeg",
+      "https://lon1.digitaloceanspaces.com/hap-medias/large_04_a421154ac9.png",
+      "https://hap-medias.lon1.digitaloceanspaces.com/large_02_To_be_Updated_f9de1b8ae6.jpeg",
+      "https://lon1.digitaloceanspaces.com/hap-medias/large_09_4b8eb91f9e.png",
+      "https://hap-medias.lon1.digitaloceanspaces.com/large_12_added_ded259a6fc.jpeg"
+    ],
+    "sources": [
+      {
+        "url": "https://www.hap.com.eg/projects/xchange-mostakbal-city/",
+        "date": "2026-11-27"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2269-haptown-commercial",
+        "date": "2026-10-06"
+      },
+      {
+        "url": "https://www.egygatenews.com/2026/05/hassan-allam-properties-unveils-haptown.html",
+        "date": "2026-05-19"
+      },
+      {
+        "url": "https://realty-eg.net/haptown-commercial-destination/",
+        "date": "2026-05-19"
+      }
+    ],
+    "videos": [],
+    "updatedAt": "2026-12-22",
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false
+  },
+  {
+    "id": "royals-ras-el-hekma",
+    "name": "رويالز رأس الحكمة",
+    "nameEn": "Royals Ras El Hekma",
+    "brandName": "Royal's",
+    "developer": "إيه أو جي للتطوير العقاري",
+    "city": "الساحل الشمالي",
+    "district": "رأس الحكمة - الكيلو 205 طريق الساحل الشمالي",
+    "district_en": "Ras El Hekma - Km 205 North Coast Road",
+    "types": [
+      "شاليه",
+      "تاون هاوس",
+      "فيلا"
+    ],
+    "purposes": [
+      "مصيف",
+      "استثمار"
+    ],
+    "tag": "coastal",
+    "priceFrom": 4.2,
+    "areaFrom": 85,
+    "areaTo": 160,
+    "rooms": [
+      2,
+      3,
+      5
+    ],
+    "unitTypes": [
+      {
+        "type": "شاليه",
+        "beds": "2",
+        "areaFrom": 85,
+        "priceFrom": 4.2
+      },
+      {
+        "type": "شاليه",
+        "beds": "3",
+        "areaFrom": 95,
+        "priceFrom": 5
+      },
+      {
+        "type": "تاون هاوس",
+        "beds": "5",
+        "areaFrom": 160,
+        "priceFrom": 10
+      }
+    ],
+    "downPct": 5,
+    "years": 6,
+    "delivery": 2030,
+    "landArea": "140 فدان",
+    "landArea_en": "140 feddans",
+    "finishing": "متشطب بالكامل",
+    "finishing_en": "Fully finished",
+    "about": "رويالز مشروع ساحلي من AOG Developments في رأس الحكمة عند الكيلو 205 على الناحية البحري من طريق الساحل، على 140 فدان والمباني واخدة حوالي 20% بس والباقي لاجونات وحدايق وممشى. فيه شاليهات 2 و3 غرف من 85 و95 متر، وتاون هاوس 5 غرف من 160 متر على اللاجون، وكمان فيلات ووحدات فندقية، وكل الوحدات بتتسلم متشطبة. الأسعار بتبدأ من 4.2 مليون للشاليه، والسداد بمقدم 5% على 6 سنين أو 10% على 7 أو 15% على 8 سنين. إدارة وتشغيل الوحدات وتأجيرها هتبقى مع Mynt Hospitality، والتسليم بيبدأ في 2030.",
+    "about_en": "Royals is a coastal project by AOG Developments in Ras El Hekma at Km 205 on the sea side of the North Coast road, on 140 feddans with only about 20% built up and the rest lagoons, gardens and walkways. It offers 2- and 3-bedroom chalets from 85 and 95 m², 5-bedroom townhouses from 160 m² on the lagoon, plus villas and hospitality units, all delivered fully finished. Prices start from EGP 4.2 million for a chalet, with 5% down over 6 years, 10% over 7 or 15% over 8 years. Mynt Hospitality will manage, operate and rent out the units, and deliveries start in 2030.",
+    "highlights": [
+      "شاليهات متشطبة من 85 متر",
+      "لاجونات وشاطئ خاص في رأس الحكمة",
+      "مقدم يبدأ من 5%"
+    ],
+    "highlights_en": [
+      "Finished chalets from 85 m²",
+      "Lagoons and a private beach in Ras El Hekma",
+      "Down payment from 5%"
+    ],
+    "nearby": [
+      "أوجامي",
+      "ماونتن فيو رأس الحكمة",
+      "فوكا باي",
+      "مدينة العلمين الجديدة"
+    ],
+    "nearby_en": [
+      "Ogami",
+      "Mountain View Ras El Hekma",
+      "Fouka Bay",
+      "New Alamein City"
+    ],
+    "amenities": [
+      "لاجونات كريستال",
+      "شاطئ خاص",
+      "رياضات مائية",
+      "ستريب تجاري",
+      "حدايق ولاندسكيب",
+      "جيم وملاعب رياضية",
+      "منطقة ألعاب أطفال",
+      "إدارة فندقية وتأجير للوحدات",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Crystal lagoons",
+      "Private beach",
+      "Water sports",
+      "Commercial strip",
+      "Landscaped gardens",
+      "Gym and sports fields",
+      "Kids’ play area",
+      "Hotel-style management and rentals",
+      "24/7 security and CCTV"
+    ],
+    "features": [
+      "finished",
+      "lagoon",
+      "sea",
+      "green"
+    ],
+    "mapQuery": "Royals Ras El Hekma AOG Developments km 205 North Coast",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://egyprop.com/en/property/royals-ras-el-hekma/",
+        "date": "2026-07-07"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/2026/08/09/aog-developments-partners-with-mynt-hospitality-to-operate-royals-ras-el-hekma-units/",
+        "date": "2026-08-09"
+      },
+      {
+        "url": "https://invest-gate.me/?p=101962",
+        "date": "2026-08-09"
+      }
+    ],
+    "videos": [],
+    "updatedAt": "2026-12-22",
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false
+  },
+  {
+    "id": "joya-residence-new-obour",
+    "name": "جويا ريزيدنس",
+    "nameEn": "Joya Residence",
+    "brandName": "JOYA Residence",
+    "developer": "ريد إن للتطوير العقاري",
+    "city": "العبور الجديدة",
+    "district": "العبور الجديدة - المربع الذهبي على محور الخط العاشر",
+    "district_en": "New Obour - Golden Square on the Line 10 axis",
+    "types": [
+      "شقة",
+      "دوبلكس"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 1.825,
+    "priceTo": 3.99,
+    "areaFrom": 100,
+    "areaTo": 235,
+    "rooms": [
+      2,
+      3,
+      4
+    ],
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "2",
+        "areaFrom": 100,
+        "priceFrom": 1.825
+      },
+      {
+        "type": "شقة",
+        "beds": "3",
+        "areaFrom": 130,
+        "areaTo": 150,
+        "priceFrom": 2.6
+      },
+      {
+        "type": "شقة",
+        "beds": "4",
+        "areaFrom": 165,
+        "areaTo": 210,
+        "priceFrom": 3.6
+      },
+      {
+        "type": "دوبلكس",
+        "areaTo": 235
+      }
+    ],
+    "downPct": 5,
+    "years": 7,
+    "launchDate": "2025-08",
+    "landArea": "أكتر من 10 فدان",
+    "landArea_en": "Over 10 feddans",
+    "finishing": "نصف تشطيب",
+    "finishing_en": "Semi-finished",
+    "ownership": "تمليك حر",
+    "ownership_en": "Freehold",
+    "about": "جويا ريزيدنس أول كمبوند من ريد إن للتطوير العقاري، الشركة الجديدة باستثمارات مصرية سعودية، في المربع الذهبي بالعبور الجديدة على محور الخط العاشر وعلى دقيقة من جهاز المدينة. المشروع على أكتر من 10 فدان، وأكتر من 75% منه مساحات خضرا وبحيرات، والتصميم الهندسي مع المهندسين العرب (محرم - باخوم). الشقق نص تشطيب: غرفتين من 100 متر، و3 غرف من 130 لـ 150 متر، و4 غرف ودوبلكسات من 165 لحد 235 متر، والأسعار بتبدأ من حوالي 1.8 مليون جنيه، بمقدم يبدأ من 5% وتقسيط لحد 7 سنين.",
+    "about_en": "Joya Residence is the first compound by RED IN Developments, a new company backed by Egyptian-Saudi investment, in the Golden Square of New Obour on the Line 10 axis, a minute from the city authority. It covers over 10 feddans with more than 75% green space and lakes, and its engineering consultant is ACE – Moharram Bakhoum. Semi-finished apartments come as 2-bedroom units from 100 m², 3-bedroom units from 130 to 150 m², and 4-bedroom units and duplexes from 165 up to 235 m², with prices from about EGP 1.8 million, a down payment from 5% and installments over up to 7 years.",
+    "highlights": [
+      "أكتر من 75% مساحات خضرا وبحيرات",
+      "شقق من 100 متر بأسعار من 1.8 مليون",
+      "مقدم يبدأ من 5% وتقسيط لحد 7 سنين"
+    ],
+    "highlights_en": [
+      "Over 75% green space and lakes",
+      "Apartments from 100 m², from EGP 1.8M",
+      "Down payment from 5%, up to 7 years"
+    ],
+    "nearby": [
+      "جهاز مدينة العبور الجديدة",
+      "شارع التسعين",
+      "شارع السبعين",
+      "الطريق الدائري الأوسطي",
+      "طريق بلبيس الصحراوي",
+      "كارفور العبور",
+      "مطار القاهرة الدولي"
+    ],
+    "nearby_en": [
+      "New Obour City Authority",
+      "90th Street",
+      "70th Street",
+      "Middle Ring Road",
+      "Belbeis Desert Road",
+      "Carrefour Obour",
+      "Cairo International Airport"
+    ],
+    "amenities": [
+      "مساحات خضرا وبحيرات",
+      "حمامات سباحة",
+      "كلوب هاوس",
+      "جيم وسبا",
+      "مسارات جري",
+      "منطقة ألعاب أطفال",
+      "مول تجاري وسوبر ماركت",
+      "مسجد",
+      "جراج",
+      "بوابات إلكترونية",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Green spaces and lakes",
+      "Swimming pools",
+      "Clubhouse",
+      "Gym and spa",
+      "Jogging tracks",
+      "Kids’ play area",
+      "Shopping mall and supermarket",
+      "Mosque",
+      "Parking",
+      "Electronic gates",
+      "24/7 security and CCTV"
+    ],
+    "features": [
+      "pool",
+      "club",
+      "green"
+    ],
+    "mapQuery": "Joya Residence New Obour Golden Square RED IN",
+    "images": [
+      "https://images.bayut.eg/thumbnails/34296282-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296283-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296284-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296285-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296286-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296287-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296288-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296289-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296290-800x600.jpeg"
+    ],
+    "sources": [
+      {
+        "url": "https://egyprop.com/en/property/joya-residence-obour-compound/",
+        "date": "2026-09-28"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-502886619.html",
+        "date": "2025-11-30"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-502497516.html",
+        "date": "2025-08-31"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/?p=836645",
+        "date": "2025-08-31"
+      }
+    ],
+    "videos": [],
+    "updatedAt": "2026-12-22",
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false
+  },
+  {
+    "id": "solin-hadayek-october",
+    "name": "سولين",
+    "nameEn": "Solin",
+    "brandName": "SOLIN",
+    "developer": "ليفلز للتطوير العقاري",
+    "city": "حدائق أكتوبر",
+    "district": "حدائق أكتوبر - المربع الذهبي، شارع النوادي",
+    "district_en": "Hadayek October - Golden Square, Al Nawadi Street",
+    "types": [
+      "شقة"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 1.4,
+    "areaFrom": 64,
+    "areaTo": 131,
+    "rooms": [
+      1,
+      2,
+      3
+    ],
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "1",
+        "areaFrom": 64,
+        "priceFrom": 1.4
+      },
+      {
+        "type": "شقة",
+        "beds": "2",
+        "areaFrom": 104,
+        "areaTo": 109
+      },
+      {
+        "type": "شقة",
+        "beds": "3",
+        "areaFrom": 131
+      }
+    ],
+    "downPct": 5,
+    "years": 7,
+    "delivery": 2028,
+    "constructionStart": "2025-10",
+    "launchDate": "2025-08",
+    "landArea": "13 فدان",
+    "landArea_en": "13 feddans",
+    "floors": "أرضي + 5",
+    "floors_en": "Ground + 5",
+    "ownership": "تمليك حر",
+    "ownership_en": "Freehold",
+    "about": "سولين كمبوند من ليفلز للتطوير العقاري في المربع الذهبي بحدائق أكتوبر على شارع النوادي، على 13 فدان والمباني أقل من 25% من الأرض والباقي لاندسكيب وممشى. الشقق من غرفة بمساحة 64 متر بسعر يبدأ من 1.4 مليون جنيه، لغرفتين من 104 متر و3 غرف 131 متر، ومعاها كلوب هاوس وحمامات سباحة ومول صغير جوه الكمبوند. الموقع على دقيقتين من نادي الزمالك وطريق الواحات، و5 دقايق من مول مصر. السداد بمقدم 5% على 7 سنين، أو 10% على 8، أو 15% على 9، أو 20% على 10 سنين، والتنفيذ بدأ في أكتوبر 2025 والتسليم المتوقع في ديسمبر 2028.",
+    "about_en": "Solin is a compound by Levels Developments in the Golden Square of Hadayek October on Al Nawadi Street, on 13 feddans with less than 25% built up and the rest landscaping and walkways. Apartments range from 1-bedroom units of 64 m² starting at EGP 1.4 million to 2-bedroom units from 104 m² and 3-bedroom units of 131 m², with a clubhouse, pools and retail inside the compound. It is 2 minutes from Zamalek Club and Wahat Road and 5 minutes from Mall of Egypt. Payment is 5% down over 7 years, 10% over 8, 15% over 9 or 20% over 10 years; construction started in October 2025 with delivery expected in December 2028.",
+    "highlights": [
+      "أقل من 25% مباني والباقي لاندسكيب",
+      "شقق من 64 متر بأسعار من 1.4 مليون",
+      "مقدم 5% وتقسيط لحد 10 سنين"
+    ],
+    "highlights_en": [
+      "Under 25% built up, the rest landscaping",
+      "Apartments from 64 m², from EGP 1.4M",
+      "5% down, installments up to 10 years"
+    ],
+    "nearby": [
+      "نادي الزمالك",
+      "طريق الواحات",
+      "الطريق الدائري الأوسطي",
+      "طريق الفيوم",
+      "مول مصر",
+      "نادي الشرطة",
+      "المتحف المصري الكبير",
+      "جامعة MSA",
+      "جامعة مصر"
+    ],
+    "nearby_en": [
+      "Zamalek Club",
+      "Wahat Road",
+      "Middle Ring Road",
+      "Fayoum Road",
+      "Mall of Egypt",
+      "Police Club",
+      "Grand Egyptian Museum",
+      "MSA University",
+      "Misr University"
+    ],
+    "amenities": [
+      "لاندسكيب ومساحات خضرا واسعة",
+      "مسارات جري ودراجات",
+      "حمامات سباحة للكبار والأطفال",
+      "كلوب هاوس",
+      "جيم وويلنس سنتر",
+      "منطقة ألعاب أطفال",
+      "كافيهات ومطاعم ومحلات",
+      "أماكن شوي ومساحات للمناسبات",
+      "جراج تحت الأرض",
+      "بوابات ذكية",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Wide green landscapes",
+      "Jogging and cycling tracks",
+      "Adult and kids’ pools",
+      "Clubhouse",
+      "Gym and wellness center",
+      "Kids’ play area",
+      "Cafés, restaurants and retail",
+      "BBQ areas and event spaces",
+      "Underground parking",
+      "Smart access gates",
+      "24/7 security and CCTV"
+    ],
+    "features": [
+      "pool",
+      "club",
+      "green"
+    ],
+    "mapQuery": "Solin Levels Developments Hadayek October Al Nawadi Street",
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/0760c4c4-a8d8-4fcb-942e-f092a0d38ea1/master_plan/image/igHAWiH9SCVdydL_P60grnfefytXcZx7fld2WTYNYnI=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/0760c4c4-a8d8-4fcb-942e-f092a0d38ea1/gallery/image/05u25iJmqy35jGW872shyMLuC4Px8k_gTq2O3gK7uZQ=/big.webp",
+      "https://new-projects-media.propertyfinder.com/project/0760c4c4-a8d8-4fcb-942e-f092a0d38ea1/gallery/image/2MpRk8OW_JVbOa0pc_FIlh6c6-gQ8OsFELkzhO__ZcQ=/medium.webp"
+    ],
+    "sources": [
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/levels-developments/solin",
+        "date": "2026-10-07"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-502750795.html",
+        "date": "2026-01-02"
+      },
+      {
+        "url": "https://www.bayut.eg/en/property/details-502326081.html",
+        "date": "2025-08-07"
+      }
+    ],
+    "videos": [],
+    "updatedAt": "2026-12-22",
     "posted": false,
     "postedAt": null,
     "sample": false,

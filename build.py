@@ -361,7 +361,10 @@ def build_pages(lang):
         other = (URL + 'en/d/%s/' if lang == 'ar' else URL + 'd/%s/') % slug
         title = l['dT'] % dv['name']
         desc = l['dD'] % (dv['name'], (' (%s)' % dv['sub']) if dv['sub'] else '', l['sep'].join(p['name'] for p in ps))
-        ld = {'@context': 'https://schema.org', '@type': 'Organization', 'name': dv['name'], **({'alternateName': dv['sub']} if dv['sub'] else {}), **({'logo': dv['logo']} if dv['logo'] else {})}
+        ld = [{'@context': 'https://schema.org', '@type': 'Organization', 'name': dv['name'], **({'alternateName': dv['sub']} if dv['sub'] else {}), **({'logo': dv['logo']} if dv['logo'] else {}),
+               **({'description': dv['about']} if dv.get('about') else {})},
+              {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'numberOfItems': len(ps),
+               'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'name': p['name'], 'url': base + 'p/%s/' % p['id']} for k, p in enumerate(ps)]}]
         h = [head(title, desc, durl, URL + 'assets/og-image_1200x630.png', ld, waq(l['dWa'] % dv['name']), other)]
         h.append('<nav class="bc"><a href="../../index.html">%s</a> › <a href="../../index.html#all-projects">%s</a> › %s</nav>' % (l['home'], l['all'], e(dv['name'])))
         h.append('<section class="box dev" style="margin-top:14px">%s<div><h1 style="margin:0">%s</h1><p>%s</p></div></section>' % (logo_html(dv), e(dv['name']), e(dv['about'] or '')))
@@ -370,7 +373,7 @@ def build_pages(lang):
         h.append(foot)
         os.makedirs(os.path.join(root, 'd', slug), exist_ok=True)
         open(os.path.join(root, 'd', slug, 'index.html'), 'w', encoding='utf-8').write('\n'.join(h))
-        pages.append((durl, today, dv['name'], dv['sub'], '', ''))
+        pages.append((durl, max((p.get('updatedAt') or '') for p in ps) or today, dv['name'], dv['sub'], '', ''))  # lastmod حقيقي = آخر تحديث لمشاريع المطور
 
     # ---- صفحات المناطق والأنواع: أرقام محسوبة من بيانات المشاريع نفسها ----
     os.makedirs(os.path.join(root, 'c'), exist_ok=True)
@@ -467,10 +470,15 @@ build_index('ar'); build_index('en')
 pages_ar, ndev, lp_ar = build_pages('ar')
 pages_en, _, lp_en = build_pages('en')
 
+IMG_BY_ID = {p['id']: [u for u in (p.get('images') or []) if u.startswith('https://')][:5] for p in P}
+def sm_imgs(u):
+    # صور المشروع في الـ sitemap (Google Images): أول 5 صور رسمية لصفحة كل مشروع
+    m = re.search(r'/p/([^/]+)/$', u)
+    return ''.join('<image:image><image:loc>%s</image:loc></image:image>' % e(i) for i in IMG_BY_ID.get(m.group(1), [])) if m else ''
 open(os.path.join(d, 'sitemap.xml'), 'w', encoding='utf-8').write(
-    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
     + ''.join('<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>\n' % (e(u), today) for u in (URL, URL + 'en/'))
-    + ''.join('<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>\n' % (e(u), m) for u, m, *_ in lp_ar + lp_en + pages_ar + pages_en)
+    + ''.join('<url><loc>%s</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq><priority>0.8</priority>%s</url>\n' % (e(u), m, sm_imgs(u)) for u, m, *_ in lp_ar + lp_en + pages_ar + pages_en)
     + '</urlset>\n')
 bots = ['Googlebot', 'Bingbot', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended']
 open(os.path.join(d, 'robots.txt'), 'w', encoding='utf-8').write(''.join('User-agent: %s\nAllow: /\n\n' % b for b in bots) + 'User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n' % URL)
