@@ -6096,15 +6096,12 @@
     "sample": false,
     "images": [
       "https://admin.mountainviewegypt.com/uploads/222_11zon_b8b0e0d2cd.webp",
-      "https://admin.mountainviewegypt.com/uploads/Image00006_11zon_fa2c0eaca4.webp",
-      "https://admin.mountainviewegypt.com/uploads/11_43_11zon_4bd4e6b4a0.webp",
       "https://admin.mountainviewegypt.com/uploads/22_44_11zon_5543e18818.webp",
-      "https://admin.mountainviewegypt.com/uploads/33_45_11zon_1cb64e63ae.webp",
-      "https://admin.mountainviewegypt.com/uploads/44_46_11zon_5eb497fb74.webp",
-      "https://admin.mountainviewegypt.com/uploads/55_47_11zon_dbcafecaea.webp",
       "https://admin.mountainviewegypt.com/uploads/66_48_11zon_2ee3743789.webp",
-      "https://admin.mountainviewegypt.com/uploads/77_49_11zon_ed225362f1.webp",
-      "https://admin.mountainviewegypt.com/uploads/Image00007_11zon_9b7c79c42b.webp"
+      "https://admin.mountainviewegypt.com/uploads/33_45_11zon_1cb64e63ae.webp",
+      "https://admin.mountainviewegypt.com/uploads/11_43_11zon_4bd4e6b4a0.webp",
+      "https://admin.mountainviewegypt.com/uploads/44_46_11zon_5eb497fb74.webp",
+      "https://admin.mountainviewegypt.com/uploads/Image00006_11zon_fa2c0eaca4.webp"
     ],
     "about": "آي سيتي القاهرة الجديدة على حوالي 500 فدان، فيه أكتر من 10 أنماط سكن (Signature وPark وMountain وClub) وكل حي ليه بواباته وخدماته، ومتوصلين بكورنيش طوله حوالي 15 كم.",
     "nearby": [
@@ -12239,6 +12236,9 @@
       "https://new-projects-media.propertyfinder.com/project/dd56861f-b819-410b-be0c-f7a33bc19e87/master_plan/image/uzfSJChrrBRRZQEvTLpcH4POhHDDlPvIuLKVIXyYssI=/original.webp",
       "https://new-projects-media.propertyfinder.com/project/dd56861f-b819-410b-be0c-f7a33bc19e87/gallery/image/XnSqGpnr4r8BemYuZYJMjPmDhzXi3xLZyjllSgH-yvo=/big.webp",
       "https://new-projects-media.propertyfinder.com/project/dd56861f-b819-410b-be0c-f7a33bc19e87/gallery/image/DuvQ350tJfQ3j63IHPTpIXAjtCXZ3uPTPIVWw9Bpuc4=/medium.webp"
+    ],
+    "imageFit": [
+      0
     ]
   },
   {
@@ -35188,11 +35188,11 @@
     "features": [],
     "mapQuery": "XChange Haptown Mostakbal City Hassan Allam",
     "images": [
+      "https://hap-medias.lon1.digitaloceanspaces.com/large_12_added_ded259a6fc.jpeg",
       "https://hap-medias.lon1.digitaloceanspaces.com/large_10_added_1572bf83e0.jpeg",
-      "https://lon1.digitaloceanspaces.com/hap-medias/large_04_a421154ac9.png",
       "https://hap-medias.lon1.digitaloceanspaces.com/large_02_To_be_Updated_f9de1b8ae6.jpeg",
       "https://lon1.digitaloceanspaces.com/hap-medias/large_09_4b8eb91f9e.png",
-      "https://hap-medias.lon1.digitaloceanspaces.com/large_12_added_ded259a6fc.jpeg"
+      "https://lon1.digitaloceanspaces.com/hap-medias/large_04_a421154ac9.png"
     ],
     "sources": [
       {
@@ -35473,15 +35473,12 @@
     ],
     "mapQuery": "Joya Residence New Obour Golden Square RED IN",
     "images": [
-      "https://images.bayut.eg/thumbnails/34296282-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/34296283-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/34296284-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/34296285-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/34296286-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/34296287-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/34296288-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/34296289-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/34296290-800x600.jpeg"
+      "https://images.bayut.eg/thumbnails/34296285-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296284-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296286-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296282-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/34296283-800x600.jpeg"
     ],
     "sources": [
       {
@@ -35506,7 +35503,10 @@
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "imageFit": [
+      0
+    ]
   },
   {
     "id": "solin-hadayek-october",
@@ -35630,9 +35630,9 @@
     ],
     "mapQuery": "Solin Levels Developments Hadayek October Al Nawadi Street",
     "images": [
+      "https://new-projects-media.propertyfinder.com/project/0760c4c4-a8d8-4fcb-942e-f092a0d38ea1/gallery/image/2MpRk8OW_JVbOa0pc_FIlh6c6-gQ8OsFELkzhO__ZcQ=/medium.webp",
       "https://new-projects-media.propertyfinder.com/project/0760c4c4-a8d8-4fcb-942e-f092a0d38ea1/master_plan/image/igHAWiH9SCVdydL_P60grnfefytXcZx7fld2WTYNYnI=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/0760c4c4-a8d8-4fcb-942e-f092a0d38ea1/gallery/image/05u25iJmqy35jGW872shyMLuC4Px8k_gTq2O3gK7uZQ=/big.webp",
-      "https://new-projects-media.propertyfinder.com/project/0760c4c4-a8d8-4fcb-942e-f092a0d38ea1/gallery/image/2MpRk8OW_JVbOa0pc_FIlh6c6-gQ8OsFELkzhO__ZcQ=/medium.webp"
+      "https://new-projects-media.propertyfinder.com/project/0760c4c4-a8d8-4fcb-942e-f092a0d38ea1/gallery/image/05u25iJmqy35jGW872shyMLuC4Px8k_gTq2O3gK7uZQ=/big.webp"
     ],
     "sources": [
       {

@@ -274,12 +274,12 @@
 - [Compounds & projects in New Capital](https://imoo-real-estate.github.io/imoo-website/en/c/new-capital/): 27 projects compared by price, size, payment plan and delivery
 - [Apartments for sale in New Capital](https://imoo-real-estate.github.io/imoo-website/en/c/new-capital-apartments/): 13 projects compared by price, size, payment plan and delivery
 - [Shops for sale in New Capital](https://imoo-real-estate.github.io/imoo-website/en/c/new-capital-shops/): 12 projects compared by price, size, payment plan and delivery
-- [Compounds & projects in Hadayek October](https://imoo-real-estate.github.io/imoo-website/en/c/hadayek-october/): 24 projects compared by price, size, payment plan and delivery
-- [Apartments for sale in Hadayek October](https://imoo-real-estate.github.io/imoo-website/en/c/hadayek-october-apartments/): 21 projects compared by price, size, payment plan and delivery
 - [Compounds & projects in 6th of October](https://imoo-real-estate.github.io/imoo-website/en/c/6-october/): 23 projects compared by price, size, payment plan and delivery
 - [Apartments for sale in 6th of October](https://imoo-real-estate.github.io/imoo-website/en/c/6-october-apartments/): 14 projects compared by price, size, payment plan and delivery
 - [Villas & townhouses for sale in 6th of October](https://imoo-real-estate.github.io/imoo-website/en/c/6-october-villas/): 7 projects compared by price, size, payment plan and delivery
 - [Shops for sale in 6th of October](https://imoo-real-estate.github.io/imoo-website/en/c/6-october-shops/): 9 projects compared by price, size, payment plan and delivery
+- [Compounds & projects in Hadayek October](https://imoo-real-estate.github.io/imoo-website/en/c/hadayek-october/): 24 projects compared by price, size, payment plan and delivery
+- [Apartments for sale in Hadayek October](https://imoo-real-estate.github.io/imoo-website/en/c/hadayek-october-apartments/): 21 projects compared by price, size, payment plan and delivery
 - [Compounds & projects in North Coast](https://imoo-real-estate.github.io/imoo-website/en/c/north-coast/): 23 projects compared by price, size, payment plan and delivery
 - [Villas & townhouses for sale in North Coast](https://imoo-real-estate.github.io/imoo-website/en/c/north-coast-villas/): 17 projects compared by price, size, payment plan and delivery
 - [Chalets for sale in North Coast](https://imoo-real-estate.github.io/imoo-website/en/c/north-coast-chalets/): 21 projects compared by price, size, payment plan and delivery
