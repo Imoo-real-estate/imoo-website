@@ -15,6 +15,15 @@ S, ABOUT_EN, DEVABOUT_EN = I['strings'], I['about'], I['devAbout']
 URL = C['SITE_URL'] if C['SITE_URL'].endswith('/') else C['SITE_URL'] + '/'
 today = datetime.date.today().isoformat()
 e = html.escape
+
+# نسخة github.io القديمة بتحوّل الزائر للدومين الرسمي (اللينكات القديمة تفضل شغالة)
+GHREDIR = '' if 'github.io' in URL else "<script>if(location.hostname.endsWith('.github.io'))location.replace('%s'+location.pathname.replace(/^\\/imoo-website/,'').replace(/index\\.html$/,'')+location.search+location.hash)</script>" % URL.rstrip('/')
+
+def clean_links(h, lang):
+    """لينكات نضيفة من غير index.html. الرئيسية العربي على الدومين الرسمي هي site/index.html، وأداة المقارنة على /compare."""
+    if lang == 'ar':
+        h = h.replace('../../index.html#compare', '../../compare#compare').replace('../../index.html#all-projects', '../../#results')
+    return re.sub(r'(href="(?:\.\./)[^":]*?)index\.html(?=["#])', r'\1', h)
 AR_RE = re.compile(r'[؀-ۿ]')
 missing = set()
 
@@ -139,6 +148,7 @@ def build_index(lang):
     t = t.replace('__FAQ_HTML__', faq_html).replace('__SITE_URL__', e(base))
     t = t.replace('content="' + e(base) + 'assets/og-image', 'content="' + e(URL) + 'assets/og-image')
     for k in ['WHATSAPP', 'FACEBOOK', 'INSTAGRAM']: t = t.replace('__%s__' % k, C[k])
+    t = t.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + GHREDIR, 1)
     t = t.replace('__WEBHOOK__', C.get('LEADS_WEBHOOK', '')).replace('__AIEP__', C.get('AI_ENDPOINT', ''))
     DL = [{'name': (dv.get('en') if lang == 'en' and dv.get('en') else dn), 'slug': dv.get('slug', ''), 'logo': dv.get('logo', '')} for dn, dv in D.items() if isinstance(dv, dict) and dv.get('logo', '').startswith('https://') and dv.get('slug')]
     t = t.replace('__DEVS__', json.dumps(DL, ensure_ascii=False).replace('<', '\\u003c'))
@@ -225,7 +235,7 @@ def build_pages(lang):
     A = '../../' if lang == 'ar' else '../../../'
     css = CSS.replace('{A}', A)
     def head(title, desc, url, img, ld, wa, other_href):
-        return ('<!DOCTYPE html><html lang="%s" dir="%s"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' % (lang, l['dir'])
+        return ('<!DOCTYPE html><html lang="%s" dir="%s"><head><meta charset="utf-8">' % (lang, l['dir']) + GHREDIR + '<meta name="viewport" content="width=device-width,initial-scale=1">'
           + '<title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">' % (e(title), e(desc), e(url))
           + '<link rel="alternate" hreflang="%s" href="%s"><link rel="alternate" hreflang="%s" href="%s">' % (lang, e(url), l['otherLang'], e(other_href))
           + '<meta property="og:type" content="website"><meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s"><meta property="og:image" content="%s">' % (e(title), e(desc), e(url), e(img))
@@ -349,7 +359,7 @@ def build_pages(lang):
         h.append('<p class="note">%s%s</p>' % (e(l['upd'] % p['updatedAt']) if p.get('updatedAt') else '', e(l['note'])))
         h.append(CMPJS); h.append(foot)
         os.makedirs(os.path.join(root, 'p', p['id']), exist_ok=True)
-        open(os.path.join(root, 'p', p['id'], 'index.html'), 'w', encoding='utf-8').write('\n'.join(h))
+        open(os.path.join(root, 'p', p['id'], 'index.html'), 'w', encoding='utf-8').write(clean_links('\n'.join(h), lang))
         pages.append((purl, p.get('updatedAt') or today, name, sub, city, k))
     for x in os.listdir(os.path.join(root, 'p')):
         if x not in {p['id'] for p in PL}: shutil.rmtree(os.path.join(root, 'p', x))
@@ -372,7 +382,7 @@ def build_pages(lang):
             '<a href="../../p/%s/index.html"><b>%s</b><span>%s · %s</span></a>' % (e(p['id']), e(p['name'] + ' ' + p['nameEn']), e(p['city']), e(l['sep'].join(p['types']))) for p in ps)))
         h.append(foot)
         os.makedirs(os.path.join(root, 'd', slug), exist_ok=True)
-        open(os.path.join(root, 'd', slug, 'index.html'), 'w', encoding='utf-8').write('\n'.join(h))
+        open(os.path.join(root, 'd', slug, 'index.html'), 'w', encoding='utf-8').write(clean_links('\n'.join(h), lang))
         pages.append((durl, max((p.get('updatedAt') or '') for p in ps) or today, dv['name'], dv['sub'], '', ''))  # lastmod حقيقي = آخر تحديث لمشاريع المطور
 
     # ---- صفحات المناطق والأنواع: أرقام محسوبة من بيانات المشاريع نفسها ----
@@ -462,7 +472,7 @@ def build_pages(lang):
         h.append('<div class="cta"><a class="wa" href="%s">%s</a><a class="wa p" href="../../index.html#contact">%s</a></div>' % (e(waq(wm)), e(ask), e(l['leave'])))
         h.append(foot)
         os.makedirs(os.path.join(root, 'c', x['slug']), exist_ok=True)
-        open(os.path.join(root, 'c', x['slug'], 'index.html'), 'w', encoding='utf-8').write('\n'.join(h))
+        open(os.path.join(root, 'c', x['slug'], 'index.html'), 'w', encoding='utf-8').write(clean_links('\n'.join(h), lang))
         lpages.append((url, max(r['o'].get('updatedAt') or '' for r in rows) or today, label, n))
     return pages, len(bydev), lpages
 
@@ -488,7 +498,65 @@ open(os.path.join(d, 'llms.txt'), 'w', encoding='utf-8').write(
     + ', '.join(cities_en) + '. 20,000+ units available. WhatsApp: +' + C['WHATSAPP'] + '. Site in Arabic (%s) and English (%sen/).\n\n' % (URL, URL)
     + '## Site\n- [Home & AI advisor](%sen/): an AI advisor that recommends the top 3 projects by budget, area, unit type and down payment.\n- [All projects](%sen/#all-projects)\n\n## Projects\n' % (URL, URL)
     + ''.join('- [%s](%s): %s in %s\n' % (n, u, k, c) for u, m, n, s, c, k in pages_en if c)
+    + '\n## All projects in one table\n- [Projects as Markdown (Arabic)](%sprojects.md)\n' % URL
     + '\n## Areas & property types\n' + ''.join('- [%s](%s): %d projects compared by price, size, payment plan and delivery\n' % (n, u, k) for u, m, n, k in lp_en)
     + '\n## Developers\n' + ''.join('- [%s](%s)\n' % (n, u) for u, m, n, s, c, k in pages_en if not c))
 if missing: print('⚠️ %d نص من بيانات المشاريع مالهوش ترجمة إنجليزي في i18n_en.json (هيتخفي في النسخة الإنجليزي)' % len(missing))
 print('built', len(P), 'projects (ar+en) +', ndev, 'developer pages')
+
+# ---- الموقع الرسمي (site/): الصفحة الرئيسية وبياناتها. الـ Worker على كلاودفلير بيقراهم من الريبو ----
+def official_site():
+    MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر']
+    month = '%s %s' % (MONTHS[int(today[5:7]) - 1], today[:4])
+    DV = json.load(open(os.path.join(d, 'developers.json'), encoding='utf-8'))
+    def n1(x): return '{:,.1f}'.format(x + 1e-9).rstrip('0').rstrip('.')
+    def row(p):
+        dv = DV.get(p['developer']) or {}
+        im = [u for u in p.get('images') or [] if u.startswith('https://')]
+        pf = p.get('priceFrom')
+        price = pf or (p['ppm'] * p['areaFrom'] / 1e6 if p.get('ppm') and p.get('areaFrom') else None)
+        return {'id': p['id'], 'n': p.get('brandName') or p['name'], 'en': p['nameEn'], 'dev': p['developer'], 'devEn': dv.get('en', ''), 'logo': dv.get('logo') or None,
+                'city': p['city'], 'dist': p.get('district', ''), 't': p['types'], 'pur': p.get('purposes', []), 'price': round(price, 2) if price else None, 'from_': bool(pf),
+                'dp': p.get('downPct'), 'y': p.get('years'), 'dl': p.get('delivery'), 'a1': p.get('areaFrom'), 'a2': p.get('areaTo'), 'ld': p.get('launchDate') or None,
+                'img': im[1 if len(im) > 2 else 0] if im else None, 'fin': p.get('finishing', '')}
+    D = [row(p) for p in P if not p.get('soldOut')]
+    sd = os.path.join(d, 'site')
+    json.dump(D, open(os.path.join(sd, 'data.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    cities = {}
+    for p in D: cities.setdefault(p['city'], []).append(p)
+    tc = {}
+    for p in D:
+        for t in p['t']: tc[t] = tc.get(t, 0) + 1
+    ndv = len({p['dev'] for p in D})
+    low = lambda ps: min((p for p in ps if p['price']), key=lambda p: p['price'], default=None)
+    yrs = lambda y: '%s %s' % (y, 'سنة' if y > 10 else 'سنين')
+    f = os.path.join(sd, 'index.html')
+    h = open(f, encoding='utf-8').read()
+    def sub(rx, to, least=1):
+        nonlocal h
+        h, k = re.subn(rx, to, h)
+        if k < least: sys.exit('site/index.html: النمط مش موجود: ' + rx)
+    sub(r'\d+ مشروع من \d+ مطور', '%d مشروع من %d مطور' % (len(D), ndv))
+    sub(r'(data-count="projects">)\d+', r'\g<1>%d' % len(D)); sub(r'(data-count="devs">)\d+', r'\g<1>%d' % ndv)
+    sub(r'"dateModified":"[\d-]+"', '"dateModified":"%s"' % today)
+    sub(r'محدّثة (?:%s) \d{4}' % '|'.join(MONTHS), 'محدّثة ' + month)
+    sub(r'فيه \d+ مشروع بمقدم', 'فيه %d مشروع بمقدم' % sum(1 for p in D if p['dp'] and p['dp'] <= 5))
+    sub(r'<b>([^<]+)</b><small class="num">\d+ مشروع(?:، من [\d.,]+ مليون)?</small>', lambda m: '<b>%s</b><small class="num">%d مشروع%s</small>' % (m[1], len(cities[m[1]]), ('، من %s مليون' % n1(low(cities[m[1]])['price'])) if low(cities[m[1]]) else '') if m[1] in cities else m[0])
+    sub(r'([^<>]+)<small class="num">\d+ مشروع</small>', lambda m: '%s<small class="num">%d مشروع</small>' % (m[1], tc[m[1]]) if m[1] in tc else m[0])
+    a = low(D)
+    sub(r'أقل سعر بداية معلن على IMOO في [^<"]*?\.(?=["<])', lambda m: 'أقل سعر بداية معلن على IMOO في %s هو %s مليون جنيه في مشروع %s%s في %s.' % (month, n1(a['price']), e(a['n']), ' من ' + a['dev'] if a['dev'] else '', a['city']))
+    apt = []
+    for c in ('القاهرة الجديدة', 'الشيخ زايد', 'زايد الجديدة'):
+        x = low([p for p in cities.get(c, []) if 'شقة' in p['t']])
+        if x: apt.append('الشقق في %s بتبدأ من %s مليون جنيه في مشروع %s%s' % (c, n1(x['price']), e(x['n']), ' من ' + x['dev'] if x['dev'] else ''))
+    sub(r'الشقق في القاهرة الجديدة بتبدأ من [^<"]*?(?= الأسعار دي محدّثة)', lambda m: '، و'.join(apt) + '.')
+    open(f, 'w', encoding='utf-8').write(h)
+    md = ['# IMOO Real Estate: مشاريع المدن الجديدة\n\nUpdated %s. %d projects from %d developers. Prices are developer starting prices in EGP millions. Contact: +%s.\n' % (today, len(D), ndv, C['WHATSAPP'])]
+    for c, ps in sorted(cities.items(), key=lambda x: -len(x[1])):
+        md.append('\n## %s (%d مشروع)\n\n| المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |\n|---|---|---|---|---|---|---|---|' % (c, len(ps)))
+        for p in sorted(ps, key=lambda p: p['price'] or 1e9):
+            md.append('| %s | %s | %s | %s | %s | %s | %s | %sp/%s/ |' % (p['n'], p['dev'], '، '.join(p['t']), ('%s %s مليون' % ('يبدأ من' if p['from_'] else 'حوالي', n1(p['price']))) if p['price'] else 'السعر عند التواصل',
+                      '%s%%' % p['dp'] if p['dp'] is not None else '—', yrs(p['y']) if p['y'] else '—', p['dl'] or '—', URL, p['id']))
+    open(os.path.join(sd, 'projects.md'), 'w', encoding='utf-8').write('\n'.join(md) + '\n')
+    print('site/: %d مشروع من %d مطور على الموقع الرسمي' % (len(D), ndv))
+official_site()

@@ -34,4 +34,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://imoo-real-estate.github.io/imoo-website/sitemap.xml
+Sitemap: https://imoo-real-estate.com/sitemap.xml
