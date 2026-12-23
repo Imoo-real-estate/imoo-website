@@ -1385,5 +1385,29 @@
     "website": "",
     "about": "ليفلز للتطوير العقاري مطور في غرب القاهرة، وأحدث مشاريعه كمبوند سولين على 13 فدان في المربع الذهبي بحدائق أكتوبر.",
     "about_en": "Levels Developments is a West Cairo developer whose latest project is Solin, a 13-feddan compound in the Golden Square of Hadayek October."
+  },
+  "المطورون العرب القابضة": {
+    "en": "Arab Developers Holding",
+    "slug": "arab-developers-holding",
+    "logo": "",
+    "website": "",
+    "about": "مطور مصري من 2005 ومقيد في البورصة المصرية، وكان اسمه بورتو جروب قبل كده. شغال ببراندين: نيوم للمجتمعات السكنية زي نيوم أكتوبر ونيوم مستقبل سيتي، وسيا للمنتجعات الساحلية في الساحل والسخنة.",
+    "about_en": "An Egyptian developer founded in 2005 and listed on the EGX, formerly Porto Group. It works under two brands: Nyoum for residential communities such as Nyoum October and Nyoum Mostakbal City, and Sia for coastal resorts on the North Coast and in Ain Sokhna."
+  },
+  "كونفوي للتطوير العقاري": {
+    "en": "Convoy Developments",
+    "slug": "convoy-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور مصري مركّز على القرى الساحلية في العين السخنة، ومن مشاريعه بالم أزور في منطقة الجلالة.",
+    "about_en": "An Egyptian developer focused on coastal villages in Ain Sokhna, including Palm Azure in the Galala area."
+  },
+  "عقار مصر للتطوير": {
+    "en": "Aqar Misr Developments",
+    "slug": "aqar-misr-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور مصري شغال في المشاريع التجارية والإدارية والطبية في العاصمة الإدارية، ومن مشاريعه جوسكو مول في الحي الثامن R8.",
+    "about_en": "An Egyptian developer of commercial, administrative and medical projects in the New Administrative Capital, including Gusko Mall in R8."
   }
 }

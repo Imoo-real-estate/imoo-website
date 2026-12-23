@@ -170,7 +170,7 @@ L = {
    f_del='موعد التسليم', f_loc='الموقع', f_plan='خطة السداد', f_units='عدد الوحدات', units='%s وحدة', f_floors='عدد الأدوار', f_land='مساحة المشروع', f_types='أنواع العقارات', f_beds='غرف النوم', f_price='السعر', f_own='نوع الملكية', f_fin='التشطيب',
    aboutDef='%s فيه %s في %s%s. %s', qWhere='فين مكان %s؟', aWhere='%s في %s.%s', qPlan='نظام السداد في %s إيه؟', aPlan='%s، حسب آخر نظام سداد متاح.', qBook='إزاي أحجز في %s؟', aBook='كلم مستشار IMOO على واتساب +%s أو سيب رقمك، والاستشارة مجانية ومن غير عمولة على العميل.',
    waMsg='أهلًا IMOO، عايز أعرف تفاصيل وأسعار %s (%s) في %s.', devAll='كل مشاريع %s على IMOO (%d)', devDef='مطور المشروع.',
-   near='مشاريع شبهه في %s', h_basic='المعلومات الأساسية', h_units='أنواع الوحدات والمساحات المتاحة', th=('نوع الوحدة', 'الغرف', 'المساحة', 'السعر'), uPrice='من %s مليون', h_time='الجدول الزمني', t_start='بداية الإنشاءات', t_end='التسليم المتوقع',
+   near='مشاريع شبهه في %s', h_basic='المعلومات الأساسية', h_units='أنواع الوحدات والمساحات المتاحة', th=('نوع الوحدة', 'الغرف', 'المساحة', 'السعر'), uPrice='من %s مليون', h_time='الجدول الزمني', qUnits='إيه المساحات وأنواع الوحدات المتاحة في %s؟', aUnits='الوحدات المتاحة في %s: %s.', uBeds='غرف: %s', qDlv='امتى تسليم %s؟', aDlv='التسليم المتوقع في %s سنة %s%s.', dlvFin='، والوحدات بتتسلم %s', uSep='؛ ', t_start='بداية الإنشاءات', t_end='التسليم المتوقع',
    h_about='عن المشروع', h_loc='الموقع والمعالم القريبة', h_hl='المزايا الرئيسية', h_am='المرافق والخدمات', h_map='الموقع على الخريطة', map='خريطة %s', mapOpen='افتح الموقع في خرايط جوجل', h_feat='مزايا', h_vid='فيديو %s', vid='شوف الفيديو %d',
    askWa='اسأل عن %s على واتساب', leave='سيبلنا رقمك ونكلمك', h_faq='أسئلة عن %s', upd='آخر تحديث للبيانات: %s. ', note='الأسعار وأنظمة السداد بتتغير، وبتتأكد مع المستشار حسب آخر قائمة من المطور.',
    foot='IMOO Real Estate — استشارات مجانية عشان تلاقي اللي بتدوّر عليه', dT='مشاريع %s للبيع بالتقسيط | IMOO', dD='كل مشاريع %s%s على IMOO: %s.', dWa='أهلًا IMOO، عايز أعرف عن مشاريع %s.', dH='مشاريع %s على IMOO (%d)', other='English', otherLang='en'),
@@ -186,7 +186,7 @@ L = {
    f_del='Delivery', f_loc='Location', f_plan='Payment plan', f_units='Units', units='%s units', f_floors='Floors', f_land='Project area', f_types='Property types', f_beds='Bedrooms', f_price='Price', f_own='Ownership', f_fin='Finishing',
    aboutDef='%s offers %s in %s%s. %s', qWhere='Where is %s?', aWhere='%s is in %s.%s', qPlan='What is the payment plan at %s?', aPlan='%s, based on the latest available plan.', qBook='How do I book at %s?', aBook='Message an IMOO advisor on WhatsApp +%s or leave your number. Advice is free with no commission for buyers.',
    waMsg='Hi IMOO, I would like details and prices for %s (%s) in %s.', devAll='All %s projects on IMOO (%d)', devDef='Project developer.',
-   near='Similar projects in %s', h_basic='Key information', h_units='Unit types & sizes', th=('Unit type', 'Bedrooms', 'Size', 'Price'), uPrice='from EGP %sM', h_time='Timeline', t_start='Construction start', t_end='Expected delivery',
+   near='Similar projects in %s', h_basic='Key information', h_units='Unit types & sizes', th=('Unit type', 'Bedrooms', 'Size', 'Price'), uPrice='from EGP %sM', h_time='Timeline', t_start='Construction start', t_end='Expected delivery', qUnits='What unit types and sizes are available at %s?', aUnits='Units at %s: %s.', uBeds='%s bed', qDlv='When is delivery at %s?', aDlv='Expected delivery at %s is %s%s.', dlvFin=', finished as %s', uSep='; ',
    h_about='About the project', h_loc='Location & nearby landmarks', h_hl='Key highlights', h_am='Facilities & services', h_map='Map', map='Map of %s', mapOpen='Open in Google Maps', h_feat='Features', h_vid='%s video', vid='Watch video %d',
    askWa='Ask about %s on WhatsApp', leave='Leave your number, we\'ll call', h_faq='%s FAQs', upd='Data last updated: %s. ', note='Prices and payment plans change and are confirmed against the developer\'s latest price list.',
    foot='IMOO Real Estate — free advice to find what you\'re looking for', dT='%s projects for sale in installments | IMOO', dD='All %s%s projects on IMOO: %s.', dWa='Hi IMOO, I would like to know about %s projects.', dH='%s projects on IMOO (%d)', other='عربي', otherLang='ar'),
@@ -307,6 +307,14 @@ def build_pages(lang):
         mapq = p.get('mapQuery') or '%s %s Egypt' % (src_by_id[p['id']].get('nameEn') or name, tr(src_by_id[p['id']]['city']) or city)
         qa = [(l['qWhere'] % name, l['aWhere'] % (name, city, (' ' + l['sep'].join(p['nearby']) + '.') if p.get('nearby') else ''))]
         if pl: qa.append((l['qPlan'] % name, l['aPlan'] % pl))
+        _ul = []
+        for u in (p.get('unitTypes') or []):
+            if not u.get('areaFrom'): continue
+            _x = u.get('type', '') + ((' (' + l['uBeds'] % u['beds'] + ')') if u.get('beds') else '') + ' ' + ('%s%s m²' % (u['areaFrom'], (' – %s' % u['areaTo']) if u.get('areaTo') else '')).replace('m²', 'م²' if lang == 'ar' else 'm²')
+            if u.get('priceFrom') and not p.get('sample'): _x += ' ' + l['uPrice'] % fmt(u['priceFrom'])
+            _ul.append(_x)
+        if _ul: qa.append((l['qUnits'] % name, l['aUnits'] % (name, l['uSep'].join(_ul))))
+        if isinstance(p.get('delivery'), int) and p['delivery'] >= 2026 and not p.get('sample') and not p.get('soldOut'): qa.append((l['qDlv'] % name, l['aDlv'] % (name, p['delivery'], (l['dlvFin'] % p['finishing']) if p.get('finishing') else '')))
         qa.append((l['qBook'] % name, l['aBook'] % C['WHATSAPP']))
         sp = src_by_id[p['id']]
         aslug = AREA_SLUG.get(sp['city']); aname = area_ar(sp['city']) if lang == 'ar' else area_en(sp['city'])

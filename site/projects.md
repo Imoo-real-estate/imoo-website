@@ -1,6 +1,6 @@
 # IMOO Real Estate: مشاريع المدن الجديدة
 
-Updated 2026-12-22. 249 projects from 178 developers. Prices are developer starting prices in EGP millions. Contact: +201110507369.
+Updated 2026-12-23. 252 projects from 181 developers. Prices are developer starting prices in EGP millions. Contact: +201110507369.
 
 
 ## زايد الجديدة (36 مشروع)
@@ -117,10 +117,11 @@ Updated 2026-12-22. 249 projects from 178 developers. Prices are developer start
 | The Big Business District | بايونيرز للتطوير العقاري | إداري، طبي، تجاري | السعر عند التواصل | 5% | 8 سنين | 2027 | https://imoo-real-estate.com/p/the-big-business-district-new-cairo/ |
 | SOL Square | سام للتطوير العقاري | تجاري، طبي | السعر عند التواصل | 10% | 6 سنين | 2029 | https://imoo-real-estate.com/p/sol-square-new-cairo/ |
 
-## العاصمة الإدارية (27 مشروع)
+## العاصمة الإدارية (28 مشروع)
 
 | المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
 |---|---|---|---|---|---|---|---|
+| GUSKO | عقار مصر للتطوير | تجاري، طبي، إداري | حوالي 1.1 مليون | 7% | 8 سنين | 2026 | https://imoo-real-estate.com/p/gusko-mall-new-capital/ |
 | Gardens | مدن للتطوير العقاري | شقة، دوبلكس، تاون هاوس | يبدأ من 2 مليون | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/gardens-modon-new-capital/ |
 | Roses | جولدن هاوس للتطوير العقاري | شقة، دوبلكس، بنتهاوس | يبدأ من 2.4 مليون | 0% | 6 سنين | 2027 | https://imoo-real-estate.com/p/roses-new-capital/ |
 | Glitz Mall | رين للتطوير العقاري | تجاري | يبدأ من 3.1 مليون | 5% | 4.5 سنين | 2027 | https://imoo-real-estate.com/p/glita-mall/ |
@@ -254,12 +255,13 @@ Updated 2026-12-22. 249 projects from 178 developers. Prices are developer start
 | Step Mall | الأشراف للتطوير العقاري | تجاري، إداري، طبي | السعر عند التواصل | 20% | 5 سنين | — | https://imoo-real-estate.com/p/step-mall-obour/ |
 | Lake House | بريفان للتطوير العقاري | شقة، دوبلكس، استوديو | السعر عند التواصل | 15% | 6 سنين | 2027 | https://imoo-real-estate.com/p/lake-house-new-obour/ |
 
-## مستقبل سيتي (13 مشروع)
+## مستقبل سيتي (14 مشروع)
 
 | المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
 |---|---|---|---|---|---|---|---|
 | VALDA Village | فالدا للتطوير العقاري | شقة | يبدأ من 2.5 مليون | 10% | 10 سنين | 2029 | https://imoo-real-estate.com/p/valda-village/ |
 | Sarai | مدينة مصر | شقة، دوبلكس، تاون هاوس، فيلا | يبدأ من 3.7 مليون | 1.5% | 12 سنة | 2029 | https://imoo-real-estate.com/p/sarai/ |
+| Nyoum Mostakbal City | المطورون العرب القابضة | شقة، تاون هاوس، توين هاوس، فيلا، تجاري، إداري، طبي | يبدأ من 4 مليون | 5% | 12 سنة | 2028 | https://imoo-real-estate.com/p/nyoum-mostakbal-city/ |
 | Cityzen | القمزي للتطوير العقاري | شقة، شقة بجاردن، لوفت، بنتهاوس، تاون هاوس، توين هاوس، فيلا | يبدأ من 6.1 مليون | 5% | 9 سنين | 2029 | https://imoo-real-estate.com/p/cityzen-mostakbal-city/ |
 | Bloomfields | تطوير مصر | شقة، تاون هاوس، توين هاوس | يبدأ من 6.3 مليون | 10% | 7 سنين | 2027 | https://imoo-real-estate.com/p/bloomfields/ |
 | Talda | التعمير والإسكان العقارية | شقة، تاون هاوس | يبدأ من 6.6 مليون | 10% | 9 سنين | 2027 | https://imoo-real-estate.com/p/talda-mostakbal-city/ |
@@ -272,11 +274,12 @@ Updated 2026-12-22. 249 projects from 178 developers. Prices are developer start
 | Rosail City | خالد صبري للتطوير العقاري | شقة، دوبلكس، فيلا، توين هاوس، تاون هاوس | السعر عند التواصل | 5% | 10 سنين | 2028 | https://imoo-real-estate.com/p/rosail-city-mostakbal-city/ |
 | XCHANGE | حسن علام | تجاري، إداري، طبي | السعر عند التواصل | 5% | 9 سنين | — | https://imoo-real-estate.com/p/xchange-haptown/ |
 
-## العين السخنة (13 مشروع)
+## العين السخنة (14 مشروع)
 
 | المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
 |---|---|---|---|---|---|---|---|
 | Windora | لاسيرينا جروب | استوديو، شاليه | يبدأ من 2.6 مليون | 10% | 9 سنين | 2030 | https://imoo-real-estate.com/p/windora-ain-sokhna/ |
+| Palm Azure | كونفوي للتطوير العقاري | شاليه، توين هاوس، فيلا | يبدأ من 3.5 مليون | 5% | 6 سنين | 2029 | https://imoo-real-estate.com/p/palm-azure-ain-sokhna/ |
 | Solara | إم جي للتطوير العقاري | استوديو، شاليه | يبدأ من 3.6 مليون | 10% | 10 سنين | 2030 | https://imoo-real-estate.com/p/solara-ain-sokhna/ |
 | Jebal El Sokhna | بايونيرز للتطوير العقاري | شاليه، شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 4.4 مليون | 5% | 14 سنة | 2027 | https://imoo-real-estate.com/p/jebal-resort/ |
 | Baymount | مافن للتطوير العقاري | شاليه، شقة فندقية، توين هاوس، فيلا | يبدأ من 4.6 مليون | 5% | 9 سنين | — | https://imoo-real-estate.com/p/baymount-ain-sokhna/ |
