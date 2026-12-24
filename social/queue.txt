@@ -1,8 +1,5 @@
 the-butterfly-mostakbal-city sheet
-q-bay-north-coast sheet
 karmell-new-zayed sheet
 solana-new-zayed sheet
-badya sheet
 vye-new-zayed sheet
-zayed-yard sheet
-aeon-6-october sheet
+205-arkan-palm sheet

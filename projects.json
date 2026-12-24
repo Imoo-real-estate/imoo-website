@@ -2080,10 +2080,6 @@
       {
         "url": "https://invest-gate.me/?p=8097",
         "date": "2026-12-02"
-      },
-      {
-        "url": "https://www.nawy.com/compound/223-badya",
-        "date": "2026-12-24"
       }
     ],
     "updatedAt": "2026-12-24",
@@ -2111,13 +2107,7 @@
     "areaTo": 750,
     "images": [
       "https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/71863c1e-d651-4f32-a6ec-9c607384e79e/Badya_Stills14.png",
-      "https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/ac12de0a-8a58-45dd-88e6-82c90ab2135d/Thumb.jpg",
-      "https://prod-images.nawy.com/processed/compound_image/image/13629/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13631/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13632/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13633/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13634/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13635/default.webp"
+      "https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/ac12de0a-8a58-45dd-88e6-82c90ab2135d/Thumb.jpg"
     ],
     "launchDate": "2018-05",
     "brandName": "Badya",
@@ -4030,10 +4020,6 @@
       {
         "url": "https://www.nawy.com/compound/2757-zayed-yard",
         "date": "2026-12-09"
-      },
-      {
-        "url": "https://www.nawy.com/compound/2757-zayed-yard",
-        "date": "2026-12-24"
       }
     ],
     "updatedAt": "2026-12-24",
@@ -4120,15 +4106,7 @@
     "brandName": "Zayed Yard Mall",
     "downPct": 10,
     "years": 10,
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20184300/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20184237/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20183259/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20183239/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20184218/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20183221/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20184156/default.webp"
-    ]
+    "images": []
   },
   {
     "id": "steep-mall",
@@ -4499,9 +4477,13 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/lp/giza/sheikh-zayed-city-sheikh-zayed-compounds",
         "date": "2026-11-10"
+      },
+      {
+        "url": "https://arkanpalm.com/destination/205/",
+        "date": "2026-12-24"
       }
     ],
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-24",
     "posted": false,
     "sample": false,
     "downPct": 10,
@@ -4605,7 +4587,20 @@
     "finishing_en": "Shops fully finished; offices available fully finished or core and shell",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/3a05a70e-c605-483a-acb6-f915fab4bdaa/master_plan/image/2Fc1NlU2zyTyrtRFYhHBOtI_Hhe42ytin4a4LwPMZyM=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/3a05a70e-c605-483a-acb6-f915fab4bdaa/gallery/image/sTmkrX6NPhGnf4-_FkgQyEFZ6eYL2EJiS34h6H9URDY=/big.webp"
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Bird-1.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Outro-bird-1.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Bird-2.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Avenue-1.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Transition-Financial-district-to-towers.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-The-angle-to-quad-2.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Downtown-lake-view.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Quad-Landescape.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Canal-Walk-Reveal.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Financial-District.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Building-Reveal.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Downtown-Voco.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Safa-med-zone.jpg",
+      "https://arkanpalm.com/wp-content/uploads/2026/07/Arkan-Palm-205-JUL25-Canal-Retail-Reveal.jpg"
     ],
     "rooms": [
       1,
@@ -21719,14 +21714,16 @@
     ],
     "mapQuery": "Karmell SODIC New Zayed",
     "images": [
-      "https://cms.sodic.com/uploads/Scene_2_02_amends_1_01_m3_1_37fddd876c.jpg",
       "https://cms.sodic.com/uploads/Karmell_Masterplan_8a352b2f42.jpg",
-      "https://prod-images.nawy.com/processed/compound_image/image/5532/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/5533/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/5534/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/5535/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/5536/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/5537/default.webp"
+      "https://cms.sodic.com/uploads/Scene_2_02_amends_1_01_m3_1_37fddd876c.jpg",
+      "https://cms.sodic.com/uploads/Downtown_Karmell_7da5376a1f.png",
+      "https://cms.sodic.com/uploads/Oak_Grove_dd73808246.png",
+      "https://cms.sodic.com/uploads/The_walk_d36e228926.png",
+      "https://cms.sodic.com/uploads/The_drive_5315eb19e1.png",
+      "https://cms.sodic.com/uploads/Town_Center_1738835415.png",
+      "https://cms.sodic.com/uploads/Commercial_Downtown_District_a332142e3f.png",
+      "https://cms.sodic.com/uploads/Club_S_3_be7f3961e3.png",
+      "https://cms.sodic.com/uploads/Vibrant_Convenience_d6c8618c39.png"
     ],
     "videos": [],
     "sources": [
@@ -21775,7 +21772,7 @@
         "date": "2026-12-20"
       },
       {
-        "url": "https://www.nawy.com/compound/402-karmell-new-zayed",
+        "url": "https://www.sodic.com/our-developments/sodic-new-zayed/karmell",
         "date": "2026-12-24"
       }
     ],
@@ -21783,7 +21780,8 @@
       1
     ],
     "priceFrom": 8.49,
-    "launchDate": "2020-12"
+    "launchDate": "2020-12",
+    "projectLogo": "https://cms.sodic.com/uploads/Karmell_44f435f00e.png"
   },
   {
     "updatedAt": "2026-12-24",
@@ -21916,13 +21914,20 @@
     "mapQuery": "Solana ORA New Zayed",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/101c2f10-3bee-4921-a90f-f85b7276c733/master_plan/image/ysNXf96p-8iV6G73qNLDAVxt4ICBOJn7YFBAjI9cOik=/original.webp",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/solana-by-ora-web-2.jpg",
       "https://new-projects-media.propertyfinder.com/project/101c2f10-3bee-4921-a90f-f85b7276c733/gallery/image/N76xZK42z5rsI-i4hlGLEMrYA_Uqyc3E4F1sALJElMM=/big.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7508/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7509/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7510/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7511/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7512/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/7513/default.webp"
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/480_0201_villa1a_pool_fb_02_5k.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/480_0501_villa1b_pool_fb_02_5k.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/480_1201_twin_villa_tree_fb_02_5K.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/480_1302_twin_villa_pool_fb_02_5k.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/CAM08-TOWN-STREET-VIEW.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/CAM07-TOWN-GARDEN-VIEW.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/CAM09-TWIN-CLOSE-VIEW.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/CAM16-VILLA02-GARDEN-VIEW.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/CAM03--TYPE-B-GARDEN-VIEW.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/V01_NZ_TWIN-VILLA_LIVING-KITCHEN.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/V04_NZ_TOWN-HOUSE_LIVING-ROOM.jpg",
+      "https://d3lfybzdo3x59a.cloudfront.net/website-assets/V14_NZ_TWIN-HOUSE_DINNING-ROOM.jpg"
     ],
     "videos": [],
     "sources": [
@@ -21955,18 +21960,20 @@
         "date": "2025-11-04"
       },
       {
-        "url": "https://www.nawy.com/compound/877-solana",
-        "date": "2026-12-24"
-      },
-      {
         "url": "https://almalnews.com/2083097/",
         "date": "2025-11-04"
+      },
+      {
+        "url": "https://www.oradevelopers.com/properties/solana-by-ora",
+        "date": "2026-12-24"
       }
     ],
     "delivery": 2031,
     "imageFit": [
       0
-    ]
+    ],
+    "projectLogo": "https://d3lfybzdo3x59a.cloudfront.net/website-assets/Solana-logoFinal.png",
+    "units": 2170
   },
   {
     "updatedAt": "2026-12-20",
@@ -24663,14 +24670,16 @@
     ],
     "mapQuery": "VYE SODIC New Zayed",
     "images": [
-      "https://cms.sodic.com/uploads/SODIC_New_Zayed_Masterplan_32c9ed5cc4.jpg",
+      "https://cms.sodic.com/uploads/Vye_Masterplan_7168004844.jpg",
+      "https://cms.sodic.com/uploads/Nova_c04_1_1_1_cfea8b6aaf.jpg",
       "https://new-projects-media.propertyfinder.com/project/09af4397-ab54-4961-933c-f45b02f0b392/gallery/image/pgkEu62ywcZ7zproe0RCnv1jbZ0jn9vivrLD_BBYPkI=/big.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13140/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13141/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13142/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13143/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13144/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/13145/default.webp"
+      "https://cms.sodic.com/uploads/Eco_Freindly_living_b0586c6615.png",
+      "https://cms.sodic.com/uploads/The_walk_d36e228926.png",
+      "https://cms.sodic.com/uploads/The_drive_5315eb19e1.png",
+      "https://cms.sodic.com/uploads/Town_Center_1738835415.png",
+      "https://cms.sodic.com/uploads/Commercial_Downtown_District_a332142e3f.png",
+      "https://cms.sodic.com/uploads/Convienence_within_reach_bde4e47f11.png",
+      "https://cms.sodic.com/uploads/Club_S_3_be7f3961e3.png"
     ],
     "videos": [],
     "sources": [
@@ -24695,8 +24704,12 @@
         "date": "2026-12-21"
       },
       {
-        "url": "https://www.nawy.com/compound/336-vye-sodic",
+        "url": "https://www.sodic.com/our-developments/sodic-new-zayed/vye",
         "date": "2026-12-24"
+      },
+      {
+        "url": "https://www.sodic.com/news/sodic-delivers-vye-6-months-ahead-of-schedule",
+        "date": "2025-06-17"
       }
     ],
     "updatedAt": "2026-12-24",
@@ -24705,7 +24718,8 @@
     "sample": false,
     "soldOut": false,
     "launchDate": "2019-12",
-    "years": 8
+    "years": 8,
+    "projectLogo": "https://cms.sodic.com/uploads/VYE_a6ad29aefc.png"
   },
   {
     "id": "rivers-new-zayed",
@@ -27360,22 +27374,13 @@
     "mapQuery": "Aeon 6th of October",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/43eba3fd-b4b0-43f2-aa29-08b6d89473f4/master_plan/image/PLRADFc9EvHIhDEKDscjMpOGrd3Br3R-0NlnJWTFxXs=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/43eba3fd-b4b0-43f2-aa29-08b6d89473f4/gallery/image/xlPmwsHfrCkGZkAdozbGWWZ5taaP7Ucg5F91nicAyqw=/big.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/1812/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/1813/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/1814/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/1815/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/1816/default.webp"
+      "https://new-projects-media.propertyfinder.com/project/43eba3fd-b4b0-43f2-aa29-08b6d89473f4/gallery/image/xlPmwsHfrCkGZkAdozbGWWZ5taaP7Ucg5F91nicAyqw=/big.webp"
     ],
     "videos": [],
     "sources": [
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/marakez/aeon",
         "date": "2026-11-08"
-      },
-      {
-        "url": "https://www.nawy.com/compound/200-aeon-towers",
-        "date": "2026-12-24"
       }
     ],
     "updatedAt": "2026-12-24",
@@ -36392,18 +36397,11 @@
     "mapQuery": "The Butterfly Madinet Masr Mostakbal City",
     "projectLogo": "https://assets.live.beyond-creation.net/madinet-masr/media/library/white%20butterfly24092024164126.png",
     "images": [
-      "https://assets.live.beyond-creation.net/madinet-masr/media/library/website%20thumbnail3010202413071913052026161509.webp",
-      "https://assets.live.beyond-creation.net/madinet-masr/media/library/image%20%281%29%20%281%29%20%281%290310202412332613052026161622.webp",
-      "https://assets.live.beyond-creation.net/madinet-masr/media/library/varied%201%20desktop2409202414001313052026161711.webp",
-      "https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project%20%288%2921082024151314%20%284%29%20%282%293010202413194613052026161759.webp",
-      "https://assets.live.beyond-creation.net/madinet-masr/media/library/image%20%281%29%20%281%290310202412264913052026161850.webp",
-      "https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project%20%281%2906102024120257.jpg",
       "https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project%20%282%2906102024121617.jpg",
-      "https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project06102024122325.jpg",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/image%20%281%29%20%281%29%20%281%290310202412332613052026161622.webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project%20%281%2906102024120257.jpg",
       "https://assets.live.beyond-creation.net/madinet-masr/media/library/Pano-Front14042025155110.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/9487/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/9488/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/9489/default.webp"
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/image%20%281%29%20%281%290310202412264913052026161850.webp"
     ],
     "videos": [],
     "sources": [
@@ -36544,14 +36542,7 @@
       "lagoon"
     ],
     "mapQuery": "Q Bay New Alamein North Coast",
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20181419/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20175733/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20175715/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20181530/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20175835/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20165331/default.webp"
-    ],
+    "images": [],
     "videos": [],
     "sources": [
       {
