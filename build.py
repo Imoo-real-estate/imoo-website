@@ -318,8 +318,25 @@ def build_pages(lang):
         qa.append((l['qBook'] % name, l['aBook'] % C['WHATSAPP']))
         sp = src_by_id[p['id']]
         aslug = AREA_SLUG.get(sp['city']); aname = area_ar(sp['city']) if lang == 'ar' else area_en(sp['city'])
-        ld = [{'@context': 'https://schema.org', '@type': 'Place', 'name': name, 'description': desc, 'url': purl, 'inLanguage': lang,
-               'address': {'@type': 'PostalAddress', 'addressLocality': city, 'addressCountry': 'EG'}, **({'image': imgs} if imgs else {})},
+        # RealEstateListing كامل: نطاق السعر بالجنيه، حالة البيع، تاريخ الإطلاق والتحديث، المطور، و IMOO كوسيط
+        _lo = sp.get('priceFrom') if not sp.get('sample') else None
+        _hi = sp.get('priceTo') if not sp.get('sample') else None
+        _offer = {'@type': 'AggregateOffer', 'priceCurrency': 'EGP', 'url': purl,
+                  'availability': 'https://schema.org/' + ('SoldOut' if sp.get('soldOut') else 'InStock'),
+                  **({'lowPrice': int(round(_lo * 1e6))} if _lo else {}), **({'highPrice': int(round(_hi * 1e6))} if _hi and _lo and _hi >= _lo else {}),
+                  **({'offeredBy': {'@type': 'Organization', 'name': dv['name'], 'url': base + 'd/%s/' % dv['slug'], **({'logo': dv['logo']} if dv['logo'] else {})}} if dv else {})}
+        listing = {'@context': 'https://schema.org', '@type': 'RealEstateListing', '@id': purl + '#listing', 'name': title, 'description': desc, 'url': purl, 'inLanguage': lang,
+                   **({'datePosted': sp['launchDate'] + '-01'} if re.fullmatch(r'\d{4}-\d{2}', str(sp.get('launchDate') or '')) else {}),
+                   **({'dateModified': sp['updatedAt']} if sp.get('updatedAt') else {}), **({'image': imgs[:6]} if imgs else {}),
+                   'about': {'@id': purl + '#place'}, 'offers': _offer,
+                   'provider': {'@type': 'RealEstateAgent', 'name': 'IMOO Real Estate', 'url': URL, 'telephone': '+' + C['WHATSAPP']}}
+        ld = [{'@context': 'https://schema.org', '@type': 'Place', '@id': purl + '#place', 'name': name, 'description': desc, 'url': purl, 'inLanguage': lang,
+               **({'alternateName': sub} if sub and sub != name else {}),
+               'address': {'@type': 'PostalAddress', 'addressLocality': city, 'addressRegion': aname or city, 'addressCountry': 'EG', **({'streetAddress': p['district']} if p.get('district') else {})},
+               **({'containedInPlace': {'@type': 'City', 'name': aname, 'url': base + 'c/%s/' % aslug}} if aslug else {}),
+               **({'amenityFeature': [{'@type': 'LocationFeatureSpecification', 'name': a, 'value': True} for a in p['amenities'][:12]]} if p.get('amenities') else {}),
+               **({'image': imgs} if imgs else {})},
+              listing,
               {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
                   {'@type': 'ListItem', 'position': 1, 'name': l['home'], 'item': base},
                   {'@type': 'ListItem', 'position': 2, 'name': l['all'], 'item': base + '#all-projects'},

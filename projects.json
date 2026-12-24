@@ -2080,9 +2080,13 @@
       {
         "url": "https://invest-gate.me/?p=8097",
         "date": "2026-12-02"
+      },
+      {
+        "url": "https://www.nawy.com/compound/223-badya",
+        "date": "2026-12-24"
       }
     ],
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-24",
     "ownership": "تمليك حر",
     "finishing": "متشطب بالكامل",
     "units": 30000,
@@ -2107,7 +2111,13 @@
     "areaTo": 750,
     "images": [
       "https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/71863c1e-d651-4f32-a6ec-9c607384e79e/Badya_Stills14.png",
-      "https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/ac12de0a-8a58-45dd-88e6-82c90ab2135d/Thumb.jpg"
+      "https://assets-us-01.kc-usercontent.com:443/4ebdfa77-20fc-0050-ef4c-ef193bceaeb5/ac12de0a-8a58-45dd-88e6-82c90ab2135d/Thumb.jpg",
+      "https://prod-images.nawy.com/processed/compound_image/image/13629/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13631/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13632/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13633/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13634/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13635/default.webp"
     ],
     "launchDate": "2018-05",
     "brandName": "Badya",
@@ -4020,9 +4030,13 @@
       {
         "url": "https://www.nawy.com/compound/2757-zayed-yard",
         "date": "2026-12-09"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2757-zayed-yard",
+        "date": "2026-12-24"
       }
     ],
-    "updatedAt": "2026-12-10",
+    "updatedAt": "2026-12-24",
     "posted": false,
     "sample": false,
     "district": "الشيخ زايد - محور 26 يوليو، جنب رويال سيتي وقدام نيو جيزة",
@@ -4105,7 +4119,16 @@
     "floors_en": "Basement + Ground + 3",
     "brandName": "Zayed Yard Mall",
     "downPct": 10,
-    "years": 10
+    "years": 10,
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20184300/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20184237/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20183259/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20183239/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20184218/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20183221/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2757/gallery/Screenshot%202026-11-26%20184156/default.webp"
+    ]
   },
   {
     "id": "steep-mall",
@@ -21572,7 +21595,7 @@
     "sample": false
   },
   {
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-24",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -21697,7 +21720,13 @@
     "mapQuery": "Karmell SODIC New Zayed",
     "images": [
       "https://cms.sodic.com/uploads/Scene_2_02_amends_1_01_m3_1_37fddd876c.jpg",
-      "https://cms.sodic.com/uploads/Karmell_Masterplan_8a352b2f42.jpg"
+      "https://cms.sodic.com/uploads/Karmell_Masterplan_8a352b2f42.jpg",
+      "https://prod-images.nawy.com/processed/compound_image/image/5532/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/5533/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/5534/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/5535/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/5536/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/5537/default.webp"
     ],
     "videos": [],
     "sources": [
@@ -21744,6 +21773,10 @@
       {
         "url": "https://www.nawy.com/compound/402-karmell-new-zayed",
         "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.nawy.com/compound/402-karmell-new-zayed",
+        "date": "2026-12-24"
       }
     ],
     "imageFit": [
@@ -21753,7 +21786,7 @@
     "launchDate": "2020-12"
   },
   {
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-24",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -21883,7 +21916,13 @@
     "mapQuery": "Solana ORA New Zayed",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/101c2f10-3bee-4921-a90f-f85b7276c733/master_plan/image/ysNXf96p-8iV6G73qNLDAVxt4ICBOJn7YFBAjI9cOik=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/101c2f10-3bee-4921-a90f-f85b7276c733/gallery/image/N76xZK42z5rsI-i4hlGLEMrYA_Uqyc3E4F1sALJElMM=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/101c2f10-3bee-4921-a90f-f85b7276c733/gallery/image/N76xZK42z5rsI-i4hlGLEMrYA_Uqyc3E4F1sALJElMM=/big.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7508/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7509/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7510/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7511/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7512/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/7513/default.webp"
     ],
     "videos": [],
     "sources": [
@@ -21913,6 +21952,14 @@
       },
       {
         "url": "https://invest-gate.me/?p=77049",
+        "date": "2025-11-04"
+      },
+      {
+        "url": "https://www.nawy.com/compound/877-solana",
+        "date": "2026-12-24"
+      },
+      {
+        "url": "https://almalnews.com/2083097/",
         "date": "2025-11-04"
       }
     ],
@@ -24617,7 +24664,13 @@
     "mapQuery": "VYE SODIC New Zayed",
     "images": [
       "https://cms.sodic.com/uploads/SODIC_New_Zayed_Masterplan_32c9ed5cc4.jpg",
-      "https://new-projects-media.propertyfinder.com/project/09af4397-ab54-4961-933c-f45b02f0b392/gallery/image/pgkEu62ywcZ7zproe0RCnv1jbZ0jn9vivrLD_BBYPkI=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/09af4397-ab54-4961-933c-f45b02f0b392/gallery/image/pgkEu62ywcZ7zproe0RCnv1jbZ0jn9vivrLD_BBYPkI=/big.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13140/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13141/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13142/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13143/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13144/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/13145/default.webp"
     ],
     "videos": [],
     "sources": [
@@ -24640,9 +24693,13 @@
       {
         "url": "https://www.nawy.com/compound/336-vye-new-zayed",
         "date": "2026-12-21"
+      },
+      {
+        "url": "https://www.nawy.com/compound/336-vye-sodic",
+        "date": "2026-12-24"
       }
     ],
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-24",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -27303,16 +27360,25 @@
     "mapQuery": "Aeon 6th of October",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/43eba3fd-b4b0-43f2-aa29-08b6d89473f4/master_plan/image/PLRADFc9EvHIhDEKDscjMpOGrd3Br3R-0NlnJWTFxXs=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/43eba3fd-b4b0-43f2-aa29-08b6d89473f4/gallery/image/xlPmwsHfrCkGZkAdozbGWWZ5taaP7Ucg5F91nicAyqw=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/43eba3fd-b4b0-43f2-aa29-08b6d89473f4/gallery/image/xlPmwsHfrCkGZkAdozbGWWZ5taaP7Ucg5F91nicAyqw=/big.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/1812/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/1813/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/1814/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/1815/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/1816/default.webp"
     ],
     "videos": [],
     "sources": [
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/marakez/aeon",
         "date": "2026-11-08"
+      },
+      {
+        "url": "https://www.nawy.com/compound/200-aeon-towers",
+        "date": "2026-12-24"
       }
     ],
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-24",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -36198,6 +36264,589 @@
     ],
     "videos": [],
     "updatedAt": "2026-12-23",
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false
+  },
+  {
+    "id": "the-butterfly-mostakbal-city",
+    "name": "ذا باترفلاي",
+    "nameEn": "The Butterfly",
+    "brandName": "The Butterfly",
+    "developer": "مدينة مصر",
+    "city": "مستقبل سيتي",
+    "district": "مستقبل سيتي - على محور الأمل وبوليفار مستقبل سيتي، بين الكيلو 46 و51 طريق السويس",
+    "district_en": "Mostakbal City - on Al Amal Axis and Mostakbal City Boulevard, between km 46 and 51 of the Cairo-Suez Road",
+    "types": [
+      "فيلا",
+      "تاون هاوس",
+      "شقة",
+      "دوبلكس"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 6.36,
+    "areaFrom": 175,
+    "areaTo": 256,
+    "rooms": [
+      3,
+      4,
+      5
+    ],
+    "baths": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "unitTypes": [
+      {
+        "type": "فيلا",
+        "beds": "3 - 5",
+        "areaFrom": 175,
+        "areaTo": 240,
+        "priceFrom": 25.15
+      },
+      {
+        "type": "تاون هاوس",
+        "beds": "5",
+        "areaFrom": 245,
+        "areaTo": 256
+      },
+      {
+        "type": "دوبلكس",
+        "beds": "3",
+        "areaFrom": 179,
+        "areaTo": 179,
+        "priceFrom": 12.99
+      },
+      {
+        "type": "شقة",
+        "priceFrom": 6.36
+      }
+    ],
+    "downPct": 0,
+    "years": 12,
+    "launchDate": "2024-09",
+    "landArea": "187 فدان",
+    "landArea_en": "187 feddans",
+    "about": "ذا باترفلاي أول مشروع لمدينة مصر في مستقبل سيتي، على حوالي 187 فدان على محور الأمل وقريب من البوليفار الرئيسي، والتخطيط بتاعه مستوحى من شكل جناحات الفراشة. أغلبه فيلات: فيلات مستقلة من 175 لـ 240 متر، وS-Villa وهي فيلتين فوق بعض كل واحدة ليها جنينتها ومدخلها، وتاون هاوس من 245 لـ 256 متر بجنينة خاصة. وفي مرحلة Pano Homes فيه شقق ودوبلكسات في عمارات أرضي + 3 بإطلالات على اللاندسكيب، الدوبلكس 179 متر 3 غرف. الفيلات بتبدأ من حوالي 25 مليون جنيه، والدوبلكس من حوالي 13 مليون، والشقق من حوالي 6.4 مليون. المطور بيعرض خطة من غير مقدم على 12 سنة. وعلى واجهة محور الأمل فيه منطقة تجارية بطول حوالي 729 متر بمحلات ومطاعم.",
+    "about_en": "The Butterfly is Madinet Masr's first project in Mostakbal City, on about 187 feddans on Al Amal Axis near the main boulevard, with a master plan inspired by the shape of butterfly wings. It is mostly villas: standalone villas from 175 to 240 m², S-Villas (two stacked villas, each with its own garden and entrance), and townhouses from 245 to 256 m² with private gardens. The Pano Homes phase adds apartments and duplexes in G+3 buildings with landscape views, with 3-bedroom duplexes of 179 m². Villas start from around EGP 25 million, duplexes from around EGP 13 million and apartments from around EGP 6.4 million. The developer offers a zero-down-payment plan over 12 years. Along the Al Amal Axis frontage there is a commercial strip of about 729 m with shops and restaurants.",
+    "highlights": [
+      "أول مشروع لمدينة مصر في مستقبل سيتي",
+      "فيلات وتاون هاوس من 175 متر",
+      "من غير مقدم وتقسيط على 12 سنة"
+    ],
+    "highlights_en": [
+      "Madinet Masr's first project in Mostakbal City",
+      "Villas and townhouses from 175 m²",
+      "Zero down payment, installments over 12 years"
+    ],
+    "nearby": [
+      "محور الأمل",
+      "طريق القاهرة السويس",
+      "مدينتي",
+      "كمبوند سراي",
+      "العاصمة الإدارية (حوالي 15 دقيقة)",
+      "القاهرة الجديدة (حوالي 20 دقيقة)",
+      "مطار القاهرة (حوالي 30 دقيقة)"
+    ],
+    "nearby_en": [
+      "Al Amal Axis",
+      "Cairo-Suez Road",
+      "Madinaty",
+      "Sarai Compound",
+      "New Administrative Capital (about 15 min)",
+      "New Cairo (about 20 min)",
+      "Cairo International Airport (about 30 min)"
+    ],
+    "amenities": [
+      "حدائق عامة ومساحات خضرا",
+      "مسطحات مائية",
+      "هيلث كلوب",
+      "كوميونيتي سنتر بحمام سباحة",
+      "ممشى وتراك للجري والعجل",
+      "منطقة تجارية بمحلات ومطاعم",
+      "أنظمة إعادة تدوير المية",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Public parks and green spaces",
+      "Water features",
+      "Health club",
+      "Community center with a swimming pool",
+      "Walking, jogging and cycling tracks",
+      "Commercial strip with shops and restaurants",
+      "Water recycling systems",
+      "24/7 security and CCTV"
+    ],
+    "features": [
+      "pool",
+      "club",
+      "green"
+    ],
+    "mapQuery": "The Butterfly Madinet Masr Mostakbal City",
+    "projectLogo": "https://assets.live.beyond-creation.net/madinet-masr/media/library/white%20butterfly24092024164126.png",
+    "images": [
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/website%20thumbnail3010202413071913052026161509.webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/image%20%281%29%20%281%29%20%281%290310202412332613052026161622.webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/varied%201%20desktop2409202414001313052026161711.webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project%20%288%2921082024151314%20%284%29%20%282%293010202413194613052026161759.webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/image%20%281%29%20%281%290310202412264913052026161850.webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project%20%281%2906102024120257.jpg",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project%20%282%2906102024121617.jpg",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/New%20Project06102024122325.jpg",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/Pano-Front14042025155110.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/9487/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/9488/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/9489/default.webp"
+    ],
+    "videos": [],
+    "sources": [
+      {
+        "url": "https://madinetmasr.com/en/projects/the-butterfly",
+        "date": "2026-12-24"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1287-the-butterfly",
+        "date": "2026-12-20"
+      },
+      {
+        "url": "https://almalnews.com/1844112/",
+        "date": "2024-09-08"
+      }
+    ],
+    "updatedAt": "2026-12-24",
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false
+  },
+  {
+    "id": "q-bay-north-coast",
+    "name": "كيو باي",
+    "nameEn": "Q Bay",
+    "brandName": "Q Bay",
+    "developer": "كيو للتطوير العقاري",
+    "city": "الساحل الشمالي",
+    "district": "الساحل الشمالي - العلمين الجديدة، الكيلو 93 طريق إسكندرية مطروح جنب مارينا اليخوت",
+    "district_en": "North Coast - New Alamein, km 93 of the Alexandria-Marsa Matrouh Road, next to the Yacht Marina",
+    "types": [
+      "شاليه",
+      "تاون هاوس",
+      "توين هاوس",
+      "فيلا"
+    ],
+    "purposes": [
+      "مصيف",
+      "استثمار"
+    ],
+    "tag": "coastal",
+    "areaFrom": 75,
+    "areaTo": 450,
+    "rooms": [
+      1,
+      2,
+      3
+    ],
+    "unitTypes": [
+      {
+        "type": "شاليه",
+        "beds": "1 - 3",
+        "areaFrom": 75,
+        "areaTo": 145
+      },
+      {
+        "type": "تاون هاوس",
+        "areaFrom": 180,
+        "areaTo": 210
+      },
+      {
+        "type": "توين هاوس",
+        "areaFrom": 210,
+        "areaTo": 210
+      },
+      {
+        "type": "فيلا",
+        "areaFrom": 280,
+        "areaTo": 450
+      }
+    ],
+    "downPct": 10,
+    "years": 8,
+    "delivery": 2029,
+    "launchDate": "2026-02",
+    "landArea": "حوالي 42 فدان",
+    "landArea_en": "About 42 feddans",
+    "finishing": "متشطب بالكامل",
+    "finishing_en": "Fully finished",
+    "about": "كيو باي مشروع ساحلي جديد من كيو للتطوير العقاري في العلمين الجديدة عند الكيلو 93، جنب مارينا اليخوت، على حوالي 42 فدان بواجهة على البحر حوالي 250 متر. المباني واخدة حوالي 20% بس من الأرض، والباقي لاندسكيب حوالي 70 ألف متر ومسطحات مية وحمامات سباحة منها إنفينيتي بول 800 متر. فيه شاليهات من أوضة لـ 3 أوض بمساحات من 75 لـ 145 متر، الأرضي بجنينة والأدوار اللي فوق بإطلالة على البحر والمارينا، وتاون هاوس وتوين هاوس من 180 لـ 210 متر، وفيلات مستقلة من 280 لـ 450 متر، وكله متشطب بالكامل. وجوه المشروع فندق حوالي 186 وحدة وكلوب هاوس ومنطقة تجارية. السداد بمقدم 10% وتقسيط على 8 سنين، والتسليم المتوقع 2029.",
+    "about_en": "Q Bay is a new coastal project by Q Developments in New Alamein at km 93, next to the Yacht Marina, on about 42 feddans with roughly 250 m of beachfront. Buildings cover only about 20% of the land; the rest is around 70,000 m² of landscaping plus water features and pools, including an 800 m² infinity pool. It offers 1- to 3-bedroom chalets from 75 to 145 m² (ground floors with gardens, upper floors with sea and marina views), townhouses and twin houses from 180 to 210 m², and standalone villas from 280 to 450 m², all fully finished. The project also includes a hotel of about 186 units, a clubhouse and a commercial area. Payment is 10% down with installments over 8 years, and delivery is expected in 2029.",
+    "highlights": [
+      "جنب مارينا اليخوت في العلمين الجديدة",
+      "شاليهات من 75 متر متشطبة بالكامل",
+      "مقدم 10% وتقسيط على 8 سنين"
+    ],
+    "highlights_en": [
+      "Next to the Yacht Marina in New Alamein",
+      "Fully finished chalets from 75 m²",
+      "10% down, installments over 8 years"
+    ],
+    "nearby": [
+      "مارينا اليخوت بالعلمين",
+      "مدينة العلمين الجديدة",
+      "رأس الحكمة (حوالي ساعة)",
+      "مطار برج العرب (حوالي ساعة)",
+      "الطريق الساحلي الدولي"
+    ],
+    "nearby_en": [
+      "New Alamein Yacht Marina",
+      "New Alamein City",
+      "Ras El Hekma (about 1 hour)",
+      "Borg El Arab Airport (about 1 hour)",
+      "International Coastal Road"
+    ],
+    "amenities": [
+      "شاطئ خاص",
+      "إنفينيتي بول 800 متر وحمامات سباحة",
+      "لاجونز ومسطحات مائية",
+      "كلوب هاوس",
+      "فندق داخل المشروع",
+      "منطقة تجارية ومطاعم وكافيهات",
+      "جيم وملاعب",
+      "منطقة ألعاب أطفال",
+      "تراك للجري والعجل",
+      "مسجد",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Private beach",
+      "800 m² infinity pool and swimming pools",
+      "Lagoons and water features",
+      "Clubhouse",
+      "On-site hotel",
+      "Commercial area, restaurants and cafés",
+      "Gym and sports courts",
+      "Kids’ play area",
+      "Jogging and cycling tracks",
+      "Mosque",
+      "24/7 security and CCTV"
+    ],
+    "features": [
+      "sea",
+      "pool",
+      "club",
+      "finished",
+      "lagoon"
+    ],
+    "mapQuery": "Q Bay New Alamein North Coast",
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20181419/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20175733/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20175715/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20181530/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20175835/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2013/gallery/Screenshot%202026-05-12%20165331/default.webp"
+    ],
+    "videos": [],
+    "sources": [
+      {
+        "url": "https://gprproperty.com/en/project/q-bay-north-coast-village/",
+        "date": "2026-12-10"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2013-q-bay",
+        "date": "2026-12-24"
+      },
+      {
+        "url": "https://bloom-gate.com/?p=137065",
+        "date": "2026-02-24"
+      }
+    ],
+    "updatedAt": "2026-12-24",
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false
+  },
+  {
+    "id": "aljar-el-shorouk",
+    "name": "الجار",
+    "nameEn": "Aljar",
+    "brandName": "ALJAR",
+    "developer": "الجار للتطوير العقاري",
+    "city": "الشروق / هليوبوليس الجديدة",
+    "district": "الشروق - طريق السويس قدام بوابة 4 مدينتي",
+    "district_en": "El Shorouk - Cairo-Suez Road, opposite Madinaty Gate 4",
+    "types": [
+      "شقة"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 5.1,
+    "priceTo": 14.14,
+    "areaFrom": 65,
+    "areaTo": 188,
+    "rooms": [
+      1,
+      2,
+      3
+    ],
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "1",
+        "areaFrom": 65,
+        "areaTo": 128,
+        "priceFrom": 5.18
+      },
+      {
+        "type": "شقة",
+        "beds": "2",
+        "areaFrom": 72,
+        "areaTo": 171,
+        "priceFrom": 5.1
+      },
+      {
+        "type": "شقة",
+        "beds": "3",
+        "areaFrom": 151,
+        "areaTo": 188,
+        "priceFrom": 10.29
+      }
+    ],
+    "downPct": 10,
+    "years": 7,
+    "delivery": 2028,
+    "landArea": "70 إيكر (حوالي 25 إيكر خدمات)",
+    "landArea_en": "70 acres (about 25 acres of services)",
+    "about": "الجار كمبوند سكني في الشروق على طريق السويس قدام بوابة 4 مدينتي، على مساحة 70 إيكر، والمباني واخدة حوالي 27% بس والباقي مساحات خضرا وخدمات. التصميم بطابع إنجليزي بأحياء ليها أسامي زي Windermere و York، والشقق من أوضة لـ 3 أوض بمساحات من 65 لـ 188 متر، وأسعارها بتبدأ من حوالي 5.1 مليون جنيه. وفيه مرحلة شقق فندقية بإدارة فندقية. السداد بمقدم 10% و10% عند الاستلام والباقي على 7 سنين من غير فوايد، والتسليم المتوقع 2028. المكان بيخليك دقيقتين من مدينتي و5 دقايق من أوبن إير مول ومحور جمال عبد الناصر.",
+    "about_en": "Aljar is a residential compound in El Shorouk on the Cairo-Suez Road opposite Madinaty Gate 4, on 70 acres, with buildings covering only about 27% and the rest given to green space and services. The design follows an English style with districts named Windermere and York. Apartments range from one to three bedrooms and 65 to 188 m², with prices starting from around EGP 5.1 million, plus a hotel-managed serviced-apartment phase. Payment is 10% down, 10% on delivery and the balance over 7 years interest-free, with delivery expected in 2028. The location puts you two minutes from Madinaty and five minutes from Open Air Mall and the Gamal Abdel Nasser Axis.",
+    "highlights": [
+      "قدام بوابة 4 مدينتي على طريق السويس",
+      "شقق من 65 متر تبدأ من حوالي 5.1 مليون",
+      "مقدم 10% وتقسيط على 7 سنين"
+    ],
+    "highlights_en": [
+      "Opposite Madinaty Gate 4 on the Suez Road",
+      "Apartments from 65 m², from about EGP 5.1M",
+      "10% down, installments over 7 years"
+    ],
+    "nearby": [
+      "مدينتي (دقيقتين)",
+      "أوبن إير مول (5 دقايق)",
+      "محور جمال عبد الناصر",
+      "الطريق الدائري",
+      "مستقبل سيتي",
+      "العاصمة الإدارية",
+      "كايرو فستيفال سيتي مول",
+      "مطار القاهرة (حوالي 25 دقيقة)"
+    ],
+    "nearby_en": [
+      "Madinaty (2 min)",
+      "Open Air Mall (5 min)",
+      "Gamal Abdel Nasser Axis",
+      "Ring Road",
+      "Mostakbal City",
+      "New Administrative Capital",
+      "Cairo Festival City Mall",
+      "Cairo International Airport (about 25 min)"
+    ],
+    "amenities": [
+      "حمامات سباحة للكبار والأطفال",
+      "كلوب هاوس وجيم",
+      "ملاعب كورة وتنس وباسكت",
+      "مناطق ألعاب أطفال",
+      "مطاعم وكافيهات",
+      "حدائق ولاندسكيب",
+      "جراجات",
+      "بوابات وأمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Adult and kids’ swimming pools",
+      "Clubhouse and gym",
+      "Football, tennis and basketball courts",
+      "Kids’ play areas",
+      "Restaurants and cafés",
+      "Gardens and landscaping",
+      "Parking",
+      "Gated entry, security and 24/7 CCTV"
+    ],
+    "features": [
+      "pool",
+      "club",
+      "green"
+    ],
+    "mapQuery": "Aljar Compound El Shorouk",
+    "images": [],
+    "videos": [],
+    "sources": [
+      {
+        "url": "https://gprproperty.com/en/project/aljar-el-shorouk/",
+        "date": "2026-12-05"
+      },
+      {
+        "url": "https://www.propertyfinder.eg/en/plp/buy/apartment-for-sale-cairo-shorouk-city-el-shorouk-compounds-aljar-97442983.html",
+        "date": "2026-12-24"
+      }
+    ],
+    "updatedAt": "2026-12-24",
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false
+  },
+  {
+    "id": "orb-towers-sheikh-zayed",
+    "name": "أبراج أورب",
+    "nameEn": "ORB Towers",
+    "brandName": "ORB",
+    "developer": "نيشنز أوف سكاي",
+    "city": "الشيخ زايد",
+    "district": "الشيخ زايد - محور جمال عبد الناصر جنب مول العرب وأبراج إيون",
+    "district_en": "Sheikh Zayed - Gamal Abdel Nasser Axis, next to Mall of Arabia and AEON Towers",
+    "types": [
+      "شقة",
+      "شقة فندقية"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 8.5,
+    "ppm": 80000,
+    "areaFrom": 100,
+    "areaTo": 210,
+    "rooms": [
+      1,
+      2,
+      3
+    ],
+    "baths": [
+      2,
+      3
+    ],
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "1",
+        "areaFrom": 100,
+        "areaTo": 100,
+        "priceFrom": 8.5
+      },
+      {
+        "type": "شقة",
+        "beds": "2",
+        "areaFrom": 160,
+        "areaTo": 160,
+        "priceFrom": 13.8
+      },
+      {
+        "type": "شقة",
+        "beds": "3",
+        "areaFrom": 210,
+        "areaTo": 210,
+        "priceFrom": 19
+      }
+    ],
+    "units": 500,
+    "downPct": 5,
+    "years": 8,
+    "delivery": 2028,
+    "launchDate": "2026-10",
+    "landArea": "حوالي 15 فدان (80% مساحات مفتوحة)",
+    "landArea_en": "About 15 feddans (80% open space)",
+    "floors": "برجين لحد 26 دور + 7 مباني",
+    "floors_en": "Two towers up to 26 floors + 7 mid-rise buildings",
+    "finishing": "متشطب بالكامل",
+    "finishing_en": "Fully finished",
+    "about": "أورب مشروع متعدد الاستخدامات من نيشنز أوف سكاي على محور جمال عبد الناصر في الشيخ زايد، جنب مول العرب وأبراج إيون، على حوالي 15 فدان منهم حوالي 80% مساحات مفتوحة. فيه برجين ارتفاع كل واحد لحد 26 دور وحوالي 110 متر: واحد فيه فندق خمس نجوم وشقق بإدارة فندقية، والتاني شقق سكنية بخدمات فندقية ومعاها محلات ومكاتب، وجنبهم 7 مباني متوسطة الارتفاع فيها شقق متشطبة بالكامل منها جاردن. إجمالي الوحدات أكتر من 500 وحدة. الشقق من أوضة 100 متر بتبدأ من حوالي 8.5 مليون جنيه، لـ 3 أوض 210 متر حوالي 19 مليون. السداد بمقدم 5% وتقسيط ربع سنوي على 8 سنين، والتسليم المتوقع آخر 2028.",
+    "about_en": "ORB is a mixed-use project by Nations of Sky on the Gamal Abdel Nasser Axis in Sheikh Zayed, next to Mall of Arabia and AEON Towers, on about 15 feddans with around 80% open space. It has two towers, each up to 26 floors and about 110 m tall: one with a five-star hotel and hotel-branded residences, the other with serviced residential units plus retail and offices, alongside seven mid-rise buildings of fully finished apartments, including garden units. In total there are more than 500 units. Apartments range from a 100 m² one-bedroom starting around EGP 8.5 million to a 210 m² three-bedroom at around EGP 19 million. Payment is 5% down with quarterly installments over 8 years, and delivery is expected in late 2028.",
+    "highlights": [
+      "على محور جمال عبد الناصر جنب مول العرب",
+      "شقق متشطبة من 100 متر وخدمات فندقية",
+      "مقدم 5% وتقسيط على 8 سنين"
+    ],
+    "highlights_en": [
+      "On Gamal Abdel Nasser Axis next to Mall of Arabia",
+      "Fully finished apartments from 100 m² with hotel services",
+      "5% down, installments over 8 years"
+    ],
+    "nearby": [
+      "مول العرب",
+      "أبراج إيون",
+      "مول مصر",
+      "محور 26 يوليو",
+      "الطريق الدائري الأوسطي",
+      "مستشفى دار الفؤاد",
+      "جامعة مصر للعلوم والتكنولوجيا",
+      "مطار سفنكس"
+    ],
+    "nearby_en": [
+      "Mall of Arabia",
+      "AEON Towers",
+      "Mall of Egypt",
+      "26th of July Axis",
+      "Middle Ring Road",
+      "Dar Al Fouad Hospital",
+      "Misr University for Science and Technology",
+      "Sphinx International Airport"
+    ],
+    "amenities": [
+      "حمام سباحة معلق في الأبراج",
+      "جيم وهيلث كلوب وسبا",
+      "فندق خمس نجوم",
+      "خدمات فندقية وكونسيرج 24 ساعة",
+      "منطقة أطفال وحضانة",
+      "كافيهات على الروف",
+      "جراج تحت الأرض لحد 3 أدوار",
+      "بيزنس سنتر وقاعات اجتماعات",
+      "مولدات احتياطي وأنظمة إطفاء حريق",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Suspended swimming pool in the towers",
+      "Gym, health club and spa",
+      "Five-star hotel",
+      "Hotel services and 24/7 concierge",
+      "Kids’ area and day care",
+      "Rooftop cafés",
+      "Underground parking up to 3 levels",
+      "Business center and meeting rooms",
+      "Backup generators and fire suppression",
+      "24/7 security and CCTV"
+    ],
+    "features": [
+      "finished",
+      "pool",
+      "green"
+    ],
+    "mapQuery": "ORB Towers Gamal Abdel Nasser Axis Sheikh Zayed",
+    "images": [],
+    "videos": [],
+    "sources": [
+      {
+        "url": "https://www.egypttelegraph.com/article/290130/",
+        "date": "2026-10-25"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2791-orb-towers",
+        "date": "2026-12-03"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2791-orb-towers/property/136962-apartment-typical-apartment-1-bedroom-for-sale-in-orb-towers-in-el-sheikh-zayed-by-nations-of-sky",
+        "date": "2026-10-29"
+      }
+    ],
+    "updatedAt": "2026-12-24",
     "posted": false,
     "postedAt": null,
     "sample": false,

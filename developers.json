@@ -1409,5 +1409,13 @@
     "website": "",
     "about": "مطور مصري شغال في المشاريع التجارية والإدارية والطبية في العاصمة الإدارية، ومن مشاريعه جوسكو مول في الحي الثامن R8.",
     "about_en": "An Egyptian developer of commercial, administrative and medical projects in the New Administrative Capital, including Gusko Mall in R8."
+  },
+  "الجار للتطوير العقاري": {
+    "en": "Aljar Developments",
+    "slug": "aljar-developments",
+    "logo": "",
+    "website": "",
+    "about": "مطور عقاري مصري بدأ سنة 2005 باسم فالوري للتطوير، وأشهر مشاريعه كمبوند الجار في الشروق قدام بوابة 4 مدينتي بتصميم إنجليزي على 70 إيكر.",
+    "about_en": "An Egyptian developer that started in 2005 as Valore Developments; its best-known project is the English-style Aljar compound in El Shorouk, opposite Madinaty Gate 4, on 70 acres."
   }
 }
