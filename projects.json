@@ -14708,19 +14708,14 @@
     "launchDate": "2026-08",
     "mapQuery": "YOUD Ras El Hekma Al Ahly Sabbour North Coast",
     "images": [
-      "https://alahlysabbour.com/uploads/1125/01K4HSYYKNHZTVYHA5DXH9C5MW.png",
       "https://alahlysabbour.com/uploads/1130/01K4SD7Q8W8GV1ZSDFSJ5EKB6Y.jpg",
-      "https://alahlysabbour.com/uploads/1126/01K4SBCCXJYGKNMW26WTB89QHP.jpg",
-      "https://alahlysabbour.com/uploads/1127/01K4SBEQGVN251HZGAP039RE33.jpg",
-      "https://alahlysabbour.com/uploads/1128/01K4SCVNTRCSS3525GZJTZR3QW.jpg",
-      "https://alahlysabbour.com/uploads/1129/01K4SCXH8RG96EQSGV02J538VR.jpg",
       "https://alahlysabbour.com/uploads/1131/01K4SD9FQ3THK04ZN9CV54178J.jpg",
       "https://alahlysabbour.com/uploads/1132/01K4SDCR4VK1BQKEP5HR5MCQ5D.jpg",
       "https://alahlysabbour.com/uploads/1122/01K2CJJCNVMMXF2FSRC7Z9SZ3W.jpeg",
-      "https://alahlysabbour.com/uploads/1134/01K4SEQM05AY7ZJRCT089YPVSQ.png",
-      "https://alahlysabbour.com/uploads/1135/01K4SERS29WB96YBN0C0KDDMWC.png",
-      "https://alahlysabbour.com/uploads/1133/01K4SE5C0E0ZKFJYJ6PBRBVPGP.png",
-      "https://alahlysabbour.com/uploads/1136/01K4SFCPQ2SJ6KK834DDS02XCP.png"
+      "https://alahlysabbour.com/uploads/1126/01K4SBCCXJYGKNMW26WTB89QHP.jpg",
+      "https://alahlysabbour.com/uploads/1128/01K4SCVNTRCSS3525GZJTZR3QW.jpg",
+      "https://alahlysabbour.com/uploads/1127/01K4SBEQGVN251HZGAP039RE33.jpg",
+      "https://alahlysabbour.com/uploads/1129/01K4SCXH8RG96EQSGV02J538VR.jpg"
     ],
     "sources": [
       {
@@ -14749,7 +14744,8 @@
       }
     ],
     "delivery": 2030,
-    "priceFrom": 11.6
+    "priceFrom": 11.6,
+    "projectLogo": "https://alahlysabbour.com/uploads/1125/01K4HSYYKNHZTVYHA5DXH9C5MW.png"
   },
   {
     "updatedAt": "2026-12-11",
@@ -22581,8 +22577,6 @@
     ],
     "mapQuery": "Skyramp Upwyde Sheikh Zayed",
     "images": [
-      "https://upwyde.com/wp-content/uploads/2024/06/skyconcept.png",
-      "https://upwyde.com/wp-content/uploads/2024/06/skyconcept2.png",
       "https://upwyde.com/wp-content/uploads/2024/06/sky-com-2.jpg"
     ],
     "videos": [],
@@ -26786,15 +26780,10 @@
     "images": [
       "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/master_plan/image/slnNfuG1U5z17bVAqxBaH90lDA2uJwARtOPj7GccVi0=/original.webp",
       "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/G819alDg5FuHeh5lpOC6ygD15nZzBCICsT3egWKpm4o=/big.webp",
-      "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/N2p5lEFjMt2KqmbEFR-WQoOm03_dwkbZeOV--SmjcmI=/medium.webp",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-scaled-1.webp",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-scaled-2.webp",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-Front-scaled.jpg",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/STAND-ALONE_01.jpg",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Lugar-Snips-I-018.jpg",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-scaled-3.webp",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/APARTMENT-scaled-1.webp",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/APARTMENT-scaled-2.webp"
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Lugar-Snips-I-018.jpg"
     ],
     "videos": [],
     "sources": [
@@ -26972,18 +26961,18 @@
     "mapQuery": "Gates Prive Sheikh Zayed",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/54b74660-08da-4d85-a252-54184468a150/master_plan/image/UxYYgq7WPrZzDu8CKwPS9POFddLD5hL6vQJKVAwJTYc=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/54b74660-08da-4d85-a252-54184468a150/gallery/image/YKe6zPDJh7S4aqGfqyNk_0bc7rGHHtbDbgEp-Ydrp7E=/big.webp",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-10.jpg",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-18.jpg",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-34.jpg",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-23.jpg",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-29.jpg",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-31.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-10.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-29.jpg",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-16.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-32.jpg",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-20.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-34.jpg",
+      "https://new-projects-media.propertyfinder.com/project/54b74660-08da-4d85-a252-54184468a150/gallery/image/YKe6zPDJh7S4aqGfqyNk_0bc7rGHHtbDbgEp-Ydrp7E=/big.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-23.jpg",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-4.jpg",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-7.jpg",
-      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-32.jpg"
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-7.jpg"
     ],
     "videos": [],
     "sources": [
@@ -37018,6 +37007,9 @@
         "url": "https://www.dailynewsegypt.com/2025/11/30/imarrae-launches-kin-its-first-residential-project-in-egypt-with-egp-16bn-investment/",
         "date": "2025-11-30"
       }
+    ],
+    "imageFit": [
+      0
     ]
   },
   {
@@ -37133,9 +37125,7 @@
       "Concierge and hotel services"
     ],
     "mapQuery": "ZED East ORA New Cairo",
-    "images": [
-      "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af5ad90c8ed60eaddd002a5/Levora%20Tower%20Luxury%20Residences.png"
-    ],
+    "images": [],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/2879-levora-tower",
@@ -37288,17 +37278,16 @@
     "mapQuery": "Ramla Marakez Ras El Hekma North Coast",
     "images": [
       "https://backend.marakez.net/media/project/masterplans/06c2e9ff-a0d8-4adb-acbb-0cd5a460ec8c.jpg",
-      "https://backend.marakez.net/media/project/images/bbadeb0f-7911-4fb1-b1c1-b685784acfc4.jpg",
-      "https://backend.marakez.net/media/project/images/ae587663-e122-44ce-9998-3a630740d000.jpg",
-      "https://backend.marakez.net/media/project/images/2b750156-0dad-45e4-9497-3a1c2322a7e7.jpg",
-      "https://backend.marakez.net/media/project/images/d013ec95-2b3e-4866-b6c2-6e440ff3ed93.jpg",
-      "https://backend.marakez.net/media/project/images/8b357f50-59f0-43c0-ba77-eb35f3270548.jpg",
-      "https://backend.marakez.net/media/project/images/0ff2d2a3-e65e-4a11-96be-23a4aa964e80.jpg",
-      "https://backend.marakez.net/media/project/images/505b13f5-b0f4-475b-a5b6-6d997ed088d1.jpg",
-      "https://backend.marakez.net/media/project/images/1aecdfd6-9fc8-4f2a-bac6-50d6091df4af.jpg",
-      "https://backend.marakez.net/media/project/images/9b14f8f9-e881-468a-af42-66fb5be581c0.jpg",
       "https://backend.marakez.net/media/project/neighborhoods/b5767fa0-0d3c-4d6d-8ac7-eed26b5beb5e.jpg",
-      "https://backend.marakez.net/media/project/neighborhoods/fbd6e5d8-52e9-4d89-afff-502a5cc292fc.jpg"
+      "https://backend.marakez.net/media/project/neighborhoods/fbd6e5d8-52e9-4d89-afff-502a5cc292fc.jpg",
+      "https://backend.marakez.net/media/project/images/505b13f5-b0f4-475b-a5b6-6d997ed088d1.jpg",
+      "https://backend.marakez.net/media/project/images/bbadeb0f-7911-4fb1-b1c1-b685784acfc4.jpg",
+      "https://backend.marakez.net/media/project/images/0ff2d2a3-e65e-4a11-96be-23a4aa964e80.jpg",
+      "https://backend.marakez.net/media/project/images/ae587663-e122-44ce-9998-3a630740d000.jpg",
+      "https://backend.marakez.net/media/project/images/8b357f50-59f0-43c0-ba77-eb35f3270548.jpg",
+      "https://backend.marakez.net/media/project/images/d013ec95-2b3e-4866-b6c2-6e440ff3ed93.jpg",
+      "https://backend.marakez.net/media/project/images/1aecdfd6-9fc8-4f2a-bac6-50d6091df4af.jpg",
+      "https://backend.marakez.net/media/project/images/2b750156-0dad-45e4-9497-3a1c2322a7e7.jpg"
     ],
     "imageFit": [
       0
