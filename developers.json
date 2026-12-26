@@ -1047,7 +1047,7 @@
     "en": "MARAKEZ",
     "slug": "marakez",
     "logo": "https://new-projects-media.propertyfinder.com/developer/133cf6c4-8d53-4735-b967-d890f5cd1395/logo/image/nuPrissBc2nBYXNXUkranoG4poMFlxBUfN5zXaL0ALs=/original.webp",
-    "website": "",
+    "website": "https://marakez.net/",
     "about": "مطور مشاريع متعددة الاستخدامات في مصر. من مشاريعه إيون في 6 أكتوبر قدام مول العرب، ورملة على الساحل الشمالي.",
     "about_en": "A developer of mixed-use projects in Egypt. Its projects include Aeon in 6th of October, facing Mall of Arabia, and Ramla on the North Coast."
   },
@@ -1417,5 +1417,13 @@
     "website": "",
     "about": "مطور عقاري مصري بدأ سنة 2005 باسم فالوري للتطوير، وأشهر مشاريعه كمبوند الجار في الشروق قدام بوابة 4 مدينتي بتصميم إنجليزي على 70 إيكر.",
     "about_en": "An Egyptian developer that started in 2005 as Valore Developments; its best-known project is the English-style Aljar compound in El Shorouk, opposite Madinaty Gate 4, on 70 acres."
+  },
+  "Imarrae": {
+    "en": "Imarrae",
+    "slug": "imarrae",
+    "logo": "",
+    "website": "",
+    "about": "Imarrae مطور عقاري دخل السوق المصري في 2025 باستثمارات معلنة أكتر من 100 مليار جنيه، وأول مشروع سكني ليه في مصر كمبوند كين في القرنفل بالقاهرة الجديدة.",
+    "about_en": "Imarrae is a real estate developer that entered the Egyptian market in 2025 with announced investments of over EGP 100 billion. Its first residential project in Egypt is KIN in Al Qoronfel, New Cairo."
   }
 }

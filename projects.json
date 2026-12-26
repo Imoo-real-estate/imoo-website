@@ -14599,7 +14599,7 @@
     ]
   },
   {
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-26",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -14708,9 +14708,19 @@
     "launchDate": "2026-08",
     "mapQuery": "YOUD Ras El Hekma Al Ahly Sabbour North Coast",
     "images": [
+      "https://alahlysabbour.com/uploads/1125/01K4HSYYKNHZTVYHA5DXH9C5MW.png",
       "https://alahlysabbour.com/uploads/1130/01K4SD7Q8W8GV1ZSDFSJ5EKB6Y.jpg",
+      "https://alahlysabbour.com/uploads/1126/01K4SBCCXJYGKNMW26WTB89QHP.jpg",
+      "https://alahlysabbour.com/uploads/1127/01K4SBEQGVN251HZGAP039RE33.jpg",
+      "https://alahlysabbour.com/uploads/1128/01K4SCVNTRCSS3525GZJTZR3QW.jpg",
+      "https://alahlysabbour.com/uploads/1129/01K4SCXH8RG96EQSGV02J538VR.jpg",
       "https://alahlysabbour.com/uploads/1131/01K4SD9FQ3THK04ZN9CV54178J.jpg",
-      "https://alahlysabbour.com/uploads/1122/01K2CJJCNVMMXF2FSRC7Z9SZ3W.jpeg"
+      "https://alahlysabbour.com/uploads/1132/01K4SDCR4VK1BQKEP5HR5MCQ5D.jpg",
+      "https://alahlysabbour.com/uploads/1122/01K2CJJCNVMMXF2FSRC7Z9SZ3W.jpeg",
+      "https://alahlysabbour.com/uploads/1134/01K4SEQM05AY7ZJRCT089YPVSQ.png",
+      "https://alahlysabbour.com/uploads/1135/01K4SERS29WB96YBN0C0KDDMWC.png",
+      "https://alahlysabbour.com/uploads/1133/01K4SE5C0E0ZKFJYJ6PBRBVPGP.png",
+      "https://alahlysabbour.com/uploads/1136/01K4SFCPQ2SJ6KK834DDS02XCP.png"
     ],
     "sources": [
       {
@@ -14732,6 +14742,10 @@
       {
         "url": "https://www.nawy.com/compound/2180-youd-el-bahr",
         "date": "2026-12-06"
+      },
+      {
+        "url": "https://alahlysabbour.com/en/project/youd",
+        "date": "2026-12-26"
       }
     ],
     "delivery": 2030,
@@ -22432,7 +22446,7 @@
     "landArea_en": "80 feddans"
   },
   {
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-26",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -22567,6 +22581,8 @@
     ],
     "mapQuery": "Skyramp Upwyde Sheikh Zayed",
     "images": [
+      "https://upwyde.com/wp-content/uploads/2024/06/skyconcept.png",
+      "https://upwyde.com/wp-content/uploads/2024/06/skyconcept2.png",
       "https://upwyde.com/wp-content/uploads/2024/06/sky-com-2.jpg"
     ],
     "videos": [],
@@ -22604,7 +22620,8 @@
         "date": "2026-06-24"
       }
     ],
-    "delivery": 2027
+    "delivery": 2027,
+    "projectLogo": "https://upwyde.com/wp-content/uploads/2024/06/skyramp-logo.png"
   },
   {
     "updatedAt": "2026-12-20",
@@ -26769,7 +26786,15 @@
     "images": [
       "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/master_plan/image/slnNfuG1U5z17bVAqxBaH90lDA2uJwARtOPj7GccVi0=/original.webp",
       "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/G819alDg5FuHeh5lpOC6ygD15nZzBCICsT3egWKpm4o=/big.webp",
-      "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/N2p5lEFjMt2KqmbEFR-WQoOm03_dwkbZeOV--SmjcmI=/medium.webp"
+      "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/N2p5lEFjMt2KqmbEFR-WQoOm03_dwkbZeOV--SmjcmI=/medium.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-scaled-1.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-scaled-2.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-Front-scaled.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/STAND-ALONE_01.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Lugar-Snips-I-018.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-scaled-3.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/APARTMENT-scaled-1.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/APARTMENT-scaled-2.webp"
     ],
     "videos": [],
     "sources": [
@@ -26790,7 +26815,7 @@
         "date": "2026-12-21"
       }
     ],
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-26",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -26807,7 +26832,8 @@
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/APARTMENT-scaled-1.webp",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/APARTMENT-scaled-2.webp",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/Lugar-Snips-I-018.jpg"
-    ]
+    ],
+    "projectLogo": "https://gatesdevelopments.com/wp-content/uploads/2024/06/Lugar-final-logo-3.webp"
   },
   {
     "id": "gates-prive-sheikh-zayed",
@@ -26946,7 +26972,18 @@
     "mapQuery": "Gates Prive Sheikh Zayed",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/54b74660-08da-4d85-a252-54184468a150/master_plan/image/UxYYgq7WPrZzDu8CKwPS9POFddLD5hL6vQJKVAwJTYc=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/54b74660-08da-4d85-a252-54184468a150/gallery/image/YKe6zPDJh7S4aqGfqyNk_0bc7rGHHtbDbgEp-Ydrp7E=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/54b74660-08da-4d85-a252-54184468a150/gallery/image/YKe6zPDJh7S4aqGfqyNk_0bc7rGHHtbDbgEp-Ydrp7E=/big.webp",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-10.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-18.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-34.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-23.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-29.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-31.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-16.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-20.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-4.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-7.jpg",
+      "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-32.jpg"
     ],
     "videos": [],
     "sources": [
@@ -26963,7 +27000,7 @@
         "date": "2026-12-22"
       }
     ],
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-26",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -26983,7 +27020,8 @@
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-7.jpg",
       "https://gatesdevelopments.com/wp-content/uploads/2024/06/GatesPrive-32.jpg"
     ],
-    "years": 6
+    "years": 6,
+    "projectLogo": "https://gatesdevelopments.com/wp-content/uploads/2024/06/Logo-final_3_.webp"
   },
   {
     "id": "ivy-new-zayed",
@@ -36527,7 +36565,11 @@
       "lagoon"
     ],
     "mapQuery": "Q Bay New Alamein North Coast",
-    "images": [],
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/d6a9f4c4-2c0d-4f81-aed6-4e70e796b67f/master_plan/image/fflzZZITMsCJBP3O6pNTtFxLjBYQas3EhhEy6LVqhxg=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/d6a9f4c4-2c0d-4f81-aed6-4e70e796b67f/gallery/image/GFy_edGqgYHhGvtPvUOW-_GoGJMjn8bFFYpxuEIpXuk=/big.webp",
+      "https://new-projects-media.propertyfinder.com/project/d6a9f4c4-2c0d-4f81-aed6-4e70e796b67f/gallery/image/NrXpzdZItM1zFL-NKiFFIjqSoWxoup3kZsSQm1v-06g=/big.webp"
+    ],
     "videos": [],
     "sources": [
       {
@@ -36541,13 +36583,20 @@
       {
         "url": "https://bloom-gate.com/?p=137065",
         "date": "2026-02-24"
+      },
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/q-developments/q-bay",
+        "date": "2026-12-26"
       }
     ],
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-26",
     "posted": false,
     "postedAt": null,
     "sample": false,
-    "soldOut": false
+    "soldOut": false,
+    "imageFit": [
+      0
+    ]
   },
   {
     "id": "aljar-el-shorouk",
@@ -36827,5 +36876,446 @@
     "postedAt": null,
     "sample": false,
     "soldOut": false
+  },
+  {
+    "videos": [],
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false,
+    "updatedAt": "2026-12-26",
+    "id": "kin-new-cairo",
+    "name": "كين",
+    "nameEn": "KIN",
+    "brandName": "KIN",
+    "developer": "Imarrae",
+    "city": "القاهرة الجديدة",
+    "district": "القاهرة الجديدة - منطقة القرنفل، دقيقتين من الرحاب",
+    "district_en": "New Cairo - Al Qoronfel district, 2 minutes from Al Rehab",
+    "types": [
+      "شقة",
+      "تاون هاوس"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 6.98,
+    "areaFrom": 80,
+    "areaTo": 266,
+    "rooms": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "landArea": "23 فدان",
+    "landArea_en": "23 feddans",
+    "units": 434,
+    "finishing": "كور آند شل",
+    "finishing_en": "Core & shell",
+    "ownership": "تمليك حر",
+    "ownership_en": "Freehold",
+    "beds": "1 - 4",
+    "constructionStart": "2026",
+    "downPct": 5,
+    "years": 10,
+    "delivery": 2030,
+    "launchDate": "2025-11",
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "1 - 3",
+        "areaFrom": 80,
+        "areaTo": 160
+      },
+      {
+        "type": "تاون هاوس",
+        "beds": "3 - 4",
+        "areaFrom": 209,
+        "areaTo": 266,
+        "priceFrom": 10
+      }
+    ],
+    "features": [
+      "pool",
+      "club",
+      "green"
+    ],
+    "about": "كين أول مشروع سكني لشركة Imarrae في مصر، على حوالي 23 فدان في منطقة القرنفل بالقاهرة الجديدة جنب الرحاب. حوالي 77% من الأرض لاندسكيب وحدائق، و80% من الوحدات تاون هاوس على ميني باركات والباقي شقق في عمارات على محور أخضر في نص المشروع، والإجمالي حوالي 434 وحدة. الشقق من 80 لـ 160 متر من غرفة لـ 3 غرف، والتاون هاوس من 209 لـ 266 متر 3 و4 غرف. الوحدات بتتسلم كور آند شل، ونظام السداد مقدم 5% وتقسيط لحد 10 سنين. الإنشاءات بدأت في أغسطس 2026، والمرحلة الأولى متوقع تتسلم سنة 2030.",
+    "about_en": "KIN is Imarrae's first residential project in Egypt, on about 23 feddans in New Cairo's Al Qoronfel district next to Al Rehab. Around 77% of the land is landscape and gardens. About 80% of the units are townhouses along mini-parks, and the rest are apartments in buildings along a green central spine, for about 434 units in total. Apartments range from 80 to 160 m² with 1 to 3 bedrooms, and townhouses from 209 to 266 m² with 3 or 4 bedrooms. Units are delivered core & shell, with a 5% down payment and installments over up to 10 years. Construction started in August 2026, and the first phase is expected to be delivered in 2030.",
+    "highlights": [
+      "80% من الوحدات تاون هاوس",
+      "77% من المساحة حدائق ولاندسكيب",
+      "مقدم 5% وتقسيط لحد 10 سنين"
+    ],
+    "highlights_en": [
+      "80% of the units are townhouses",
+      "77% of the land is gardens and landscape",
+      "5% down payment, up to 10 years"
+    ],
+    "nearby": [
+      "الرحاب (دقيقتين)",
+      "الجامعة الأمريكية (حوالي 10 دقايق)",
+      "كايرو فستيفال سيتي (حوالي 15 دقيقة)",
+      "العاصمة الإدارية (حوالي 20 دقيقة)",
+      "مطار القاهرة (حوالي 20 دقيقة)"
+    ],
+    "nearby_en": [
+      "Al Rehab (2 min)",
+      "The American University in Cairo (about 10 min)",
+      "Cairo Festival City (about 15 min)",
+      "New Administrative Capital (about 20 min)",
+      "Cairo International Airport (about 20 min)"
+    ],
+    "amenities": [
+      "بارك مركزي",
+      "كلوب هاوس",
+      "حمام سباحة",
+      "بحيرة صناعية",
+      "مسرح مكشوف وسينما في الهوا",
+      "ممشى وتراك للجري والعجل",
+      "شارع تجاري",
+      "مركز صحي ووِلنس",
+      "مساحات عمل مشتركة",
+      "جراج تحت الأرض",
+      "أمن و4 بوابات ذكية"
+    ],
+    "amenities_en": [
+      "Central park",
+      "Clubhouse",
+      "Swimming pool",
+      "Artificial lake",
+      "Amphitheatre and outdoor cinema",
+      "Jogging and cycling tracks",
+      "Retail street",
+      "Health and wellness centre",
+      "Co-working spaces",
+      "Underground parking",
+      "Security with 4 smart gates"
+    ],
+    "mapQuery": "KIN Imarrae Al Qoronfel New Cairo",
+    "images": [
+      "https://new-projects-media.propertyfinder.com/project/42d094e6-bfa5-4d3b-a6bd-dc0a1725291e/master_plan/image/tqk4Fm8OEG-JweUhV9bbSgWYyvPdMVjCiGVBXgEhM1Y=/original.webp",
+      "https://new-projects-media.propertyfinder.com/project/42d094e6-bfa5-4d3b-a6bd-dc0a1725291e/gallery/image/m5Tv0geU5WsPO1CdW1beOBHitHZ-h9l0LILGq8vryho=/big.webp",
+      "https://new-projects-media.propertyfinder.com/project/42d094e6-bfa5-4d3b-a6bd-dc0a1725291e/gallery/image/WFy_iZSZ0crT53ZaKwHHo7NGvZtsVM4wiIeHzytc5IM=/big.webp"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nawy.com/compound/1886-kin",
+        "date": "2026-12-25"
+      },
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/imarrae-developments/kin",
+        "date": "2026-11-08"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/2026/08/09/imarrae-begins-construction-of-egp-22bn-kin-residential-project-in-new-cairo/",
+        "date": "2026-08-09"
+      },
+      {
+        "url": "https://www.dailynewsegypt.com/2025/11/30/imarrae-launches-kin-its-first-residential-project-in-egypt-with-egp-16bn-investment/",
+        "date": "2025-11-30"
+      }
+    ]
+  },
+  {
+    "videos": [],
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false,
+    "updatedAt": "2026-12-26",
+    "id": "levora-tower-new-cairo",
+    "name": "ليفورا تاور",
+    "nameEn": "Levora Tower",
+    "brandName": "Levora Tower",
+    "developer": "أورا للتطوير",
+    "city": "القاهرة الجديدة",
+    "district": "التجمع السادس - جوه كمبوند زد إيست، آخر شارع التسعين الجنوبي",
+    "district_en": "6th Settlement - inside ZED East, at the end of South 90th Street",
+    "types": [
+      "شقة"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 13.5,
+    "areaFrom": 57,
+    "areaTo": 146,
+    "rooms": [
+      1,
+      2,
+      3
+    ],
+    "floors": "أرضي + 30",
+    "floors_en": "G+30",
+    "finishing": "متشطب بالكامل بالتكييفات والمطبخ",
+    "finishing_en": "Fully finished with central AC and kitchen",
+    "beds": "1 - 3",
+    "downPct": 5,
+    "years": 10,
+    "unitTypes": [
+      {
+        "type": "شقة فندقية",
+        "beds": "1",
+        "areaFrom": 57,
+        "areaTo": 72
+      },
+      {
+        "type": "شقة فندقية",
+        "beds": "2",
+        "areaFrom": 94,
+        "areaTo": 97
+      },
+      {
+        "type": "شقة فندقية",
+        "beds": "3",
+        "areaFrom": 146,
+        "areaTo": 146
+      }
+    ],
+    "features": [
+      "finished",
+      "pool",
+      "club",
+      "green"
+    ],
+    "about": "ليفورا تاور برج سكني فندقي جديد من أورا جوه كمبوند زد إيست في التجمع السادس، أرضي + 30 دور، وفوقه بوديوم بلاندسكيب أكتر من 600 متر بيطل على نادي زد الرياضي وأفق العاصمة الإدارية. الوحدات شقق فندقية متشطبة بالكامل بالتكييف المركزي والمطبخ: غرفة من 57 لـ 72 متر، وغرفتين من 94 لـ 97 متر بتراس، و3 غرف 146 متر بأوضة مربية وتراس. البرج بيتدار بخدمات فندقية (كونسيرج، هاوس كيبينج، صيانة، وإدارة إيجار)، والأسعار بتبدأ من حوالي 13.5 مليون جنيه بمقدم 5% وتقسيط على 10 سنين.",
+    "about_en": "Levora Tower is a new serviced residential tower by ORA inside ZED East in the 6th Settlement, rising G+30 above a landscaped podium of over 600 m overlooking ZED Sports Club and the New Capital skyline. Units are fully finished serviced apartments with central AC and fitted kitchens: 1-bedroom from 57 to 72 m², 2-bedroom from 94 to 97 m² with a terrace, and 3-bedroom of 146 m² with a maid's room and terrace. The tower is run with hotel services (concierge, housekeeping, maintenance and rental management). Prices start from about EGP 13.5 million with a 5% down payment over 10 years.",
+    "highlights": [
+      "شقق فندقية متشطبة بالكامل",
+      "برج 30 دور جوه زد إيست",
+      "مقدم 5% على 10 سنين"
+    ],
+    "highlights_en": [
+      "Fully finished serviced apartments",
+      "30-storey tower inside ZED East",
+      "5% down payment over 10 years"
+    ],
+    "nearby": [
+      "نادي زد الرياضي",
+      "الجامعة الأمريكية (5 دقايق)",
+      "العاصمة الإدارية (20 دقيقة)",
+      "شارع التسعين (20 دقيقة)",
+      "مطار القاهرة (35 دقيقة)"
+    ],
+    "nearby_en": [
+      "ZED Sports Club",
+      "The American University in Cairo (5 min)",
+      "New Administrative Capital (20 min)",
+      "90th Street (20 min)",
+      "Cairo International Airport (35 min)"
+    ],
+    "amenities": [
+      "حمام سباحة على البوديوم",
+      "جيم وفيتنس سنتر",
+      "مساحات عمل وقاعات اجتماعات",
+      "مطاعم",
+      "سوبر ماركت وصيدلية",
+      "فاليه باركنج",
+      "يوجا ووِلنس",
+      "لاندري",
+      "كونسيرج وخدمات فندقية"
+    ],
+    "amenities_en": [
+      "Podium swimming pool",
+      "Gym and fitness centre",
+      "Co-working spaces and meeting rooms",
+      "Fine dining",
+      "Grocery store and pharmacy",
+      "Valet parking",
+      "Yoga and wellness classes",
+      "Laundry",
+      "Concierge and hotel services"
+    ],
+    "mapQuery": "ZED East ORA New Cairo",
+    "images": [
+      "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af5ad90c8ed60eaddd002a5/Levora%20Tower%20Luxury%20Residences.png"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nawy.com/compound/2879-levora-tower",
+        "date": "2026-12-25"
+      },
+      {
+        "url": "https://www.nawy.com/ar/compound/2879-%D9%84%D9%8A%D9%81%D9%88%D8%B1%D8%A7-%D8%AA%D8%A7%D9%88%D8%B1/%D8%B4%D9%82%D8%A9",
+        "date": "2026-12-26"
+      },
+      {
+        "url": "https://www.nawy.com/new-launches",
+        "date": "2026-12-26"
+      }
+    ]
+  },
+  {
+    "videos": [],
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false,
+    "updatedAt": "2026-12-26",
+    "id": "ramla-ras-el-hekma",
+    "name": "رملة",
+    "nameEn": "Ramla",
+    "brandName": "Ramla",
+    "projectLogo": "https://marakez.net/img/ramla.svg",
+    "developer": "مراكز",
+    "city": "الساحل الشمالي",
+    "district": "رأس الحكمة - الكيلو 215 طريق الساحل الشمالي الدولي",
+    "district_en": "Ras El Hekma - km 215 of the International Coastal Road",
+    "types": [
+      "شاليه",
+      "دوبلكس",
+      "تاون هاوس",
+      "فيلا"
+    ],
+    "purposes": [
+      "مصيف",
+      "استثمار"
+    ],
+    "tag": "coastal",
+    "priceFrom": 22.72,
+    "areaFrom": 128,
+    "areaTo": 420,
+    "rooms": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "beds": "2 - 6",
+    "ownership": "تمليك حر",
+    "ownership_en": "Freehold",
+    "constructionStart": "2025",
+    "downPct": 5,
+    "years": 8,
+    "delivery": 2026,
+    "unitTypes": [
+      {
+        "type": "شاليه",
+        "beds": "2 - 4",
+        "areaFrom": 128,
+        "areaTo": 207
+      },
+      {
+        "type": "دوبلكس",
+        "beds": "3 - 4",
+        "areaFrom": 169,
+        "areaTo": 193,
+        "priceFrom": 25
+      },
+      {
+        "type": "تاون هاوس",
+        "beds": "3 - 4",
+        "areaFrom": 152,
+        "areaTo": 273,
+        "priceFrom": 38
+      },
+      {
+        "type": "فيلا",
+        "beds": "3 - 6",
+        "areaFrom": 155,
+        "areaTo": 420,
+        "priceFrom": 43
+      }
+    ],
+    "features": [
+      "sea",
+      "lagoon",
+      "pool",
+      "club",
+      "green"
+    ],
+    "about": "رملة مشروع مراكز في رأس الحكمة على الكيلو 215، على شاطئ رملي طوله حوالي 1.4 كيلو، ومتقسم لأحياء زي The Town بممرات مشاة وكورتيارد، وThe Grove بفيلات بطابع ريفي ومزرعة للكوميونيتي. فيه لاجونز حوالي 20 فدان، وفندق 5 نجوم، وبيتش كلوب لعزة فهمي، ونيتشر لودج من أدرار أملال، وسبورتس كامبس كامل. الوحدات شاليهات ودوبلكسات وتاون هاوس وفيلات من 128 لـ 420 متر، والأسعار بتبدأ من حوالي 22.7 مليون جنيه، وفيه أنظمة سداد بمقدم يبدأ من 5% وتقسيط لحد 8 سنين.",
+    "about_en": "Ramla is MARAKEZ's resort in Ras El Hekma at km 215, on a sandy beach about 1.4 km long. It is split into neighbourhoods such as The Town, with pedestrian paths and private courtyards, and The Grove, with ranch-style villas and a community farm. It has about 20 feddans of lagoons, a 5-star hotel, an Azza Fahmy beach clubhouse, an Adrère Amellal nature lodge and a full sports campus. Units are chalets, duplexes, townhouses and villas from 128 to 420 m², with prices starting from around EGP 22.7 million and payment plans from 5% down with installments over up to 8 years.",
+    "highlights": [
+      "شاطئ رملي 1.4 كيلو في رأس الحكمة",
+      "لاجونز وفندق 5 نجوم",
+      "مقدم يبدأ من 5% وتقسيط لحد 8 سنين"
+    ],
+    "highlights_en": [
+      "1.4 km sandy beach in Ras El Hekma",
+      "Lagoons and a 5-star hotel",
+      "From 5% down, up to 8 years"
+    ],
+    "nearby": [
+      "قرية سيزار (10 دقايق)",
+      "الماظة باي (20 دقيقة)",
+      "هاسيندا ريد (35 دقيقة)",
+      "مطار العلمين",
+      "العلمين الجديدة"
+    ],
+    "nearby_en": [
+      "Caesar (10 min)",
+      "Almaza Bay (20 min)",
+      "Hacienda Red (35 min)",
+      "El Alamein Airport",
+      "New Alamein"
+    ],
+    "amenities": [
+      "شاطئ رملي خاص",
+      "لاجونز",
+      "فندق 5 نجوم",
+      "بيتش كلوب",
+      "حمام سباحة نصف أوليمبي وحمام أطفال",
+      "سبورتس كامبس (كورة، بادل، باسكت، يوجا)",
+      "مزرعة للكوميونيتي",
+      "فيليدج ستريت بمطاعم وكافيهات",
+      "مسرح مكشوف",
+      "سوبر ماركت",
+      "أمن وكاميرات 24 ساعة",
+      "شواحن عربيات كهربا"
+    ],
+    "amenities_en": [
+      "Private sandy beach",
+      "Lagoons",
+      "5-star hotel",
+      "Beach club",
+      "Semi-Olympic pool and kids pool",
+      "Sports campus (football, padel, basketball, yoga)",
+      "Community farm",
+      "Village Street with restaurants and cafés",
+      "Amphitheatre",
+      "Supermarket",
+      "24/7 security and CCTV",
+      "EV charging"
+    ],
+    "mapQuery": "Ramla Marakez Ras El Hekma North Coast",
+    "images": [
+      "https://backend.marakez.net/media/project/masterplans/06c2e9ff-a0d8-4adb-acbb-0cd5a460ec8c.jpg",
+      "https://backend.marakez.net/media/project/images/bbadeb0f-7911-4fb1-b1c1-b685784acfc4.jpg",
+      "https://backend.marakez.net/media/project/images/ae587663-e122-44ce-9998-3a630740d000.jpg",
+      "https://backend.marakez.net/media/project/images/2b750156-0dad-45e4-9497-3a1c2322a7e7.jpg",
+      "https://backend.marakez.net/media/project/images/d013ec95-2b3e-4866-b6c2-6e440ff3ed93.jpg",
+      "https://backend.marakez.net/media/project/images/8b357f50-59f0-43c0-ba77-eb35f3270548.jpg",
+      "https://backend.marakez.net/media/project/images/0ff2d2a3-e65e-4a11-96be-23a4aa964e80.jpg",
+      "https://backend.marakez.net/media/project/images/505b13f5-b0f4-475b-a5b6-6d997ed088d1.jpg",
+      "https://backend.marakez.net/media/project/images/1aecdfd6-9fc8-4f2a-bac6-50d6091df4af.jpg",
+      "https://backend.marakez.net/media/project/images/9b14f8f9-e881-468a-af42-66fb5be581c0.jpg",
+      "https://backend.marakez.net/media/project/neighborhoods/b5767fa0-0d3c-4d6d-8ac7-eed26b5beb5e.jpg",
+      "https://backend.marakez.net/media/project/neighborhoods/fbd6e5d8-52e9-4d89-afff-502a5cc292fc.jpg"
+    ],
+    "imageFit": [
+      0
+    ],
+    "sources": [
+      {
+        "url": "https://marakez.net/projects/ramla",
+        "date": "2026-12-26"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1192-ramla",
+        "date": "2026-12-26"
+      },
+      {
+        "url": "https://www.propertyfinder.eg/en/new-projects/marakez/ramla",
+        "date": "2026-11-14"
+      }
+    ]
   }
 ]

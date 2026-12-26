@@ -237,8 +237,12 @@ def build_pages(lang):
     def head(title, desc, url, img, ld, wa, other_href):
         return ('<!DOCTYPE html><html lang="%s" dir="%s"><head><meta charset="utf-8">' % (lang, l['dir']) + GHREDIR + '<meta name="viewport" content="width=device-width,initial-scale=1">'
           + '<title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">' % (e(title), e(desc), e(url))
-          + '<link rel="alternate" hreflang="%s" href="%s"><link rel="alternate" hreflang="%s" href="%s">' % (lang, e(url), l['otherLang'], e(other_href))
-          + '<meta property="og:type" content="website"><meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s"><meta property="og:image" content="%s">' % (e(title), e(desc), e(url), e(img))
+          + '<link rel="alternate" hreflang="%s" href="%s"><link rel="alternate" hreflang="%s" href="%s"><link rel="alternate" hreflang="x-default" href="%s">' % (lang, e(url), l['otherLang'], e(other_href), e(url if lang == 'ar' else other_href))
+          + '<meta property="og:type" content="website"><meta property="og:site_name" content="IMOO Real Estate"><meta property="og:locale" content="%s"><meta property="og:locale:alternate" content="%s">' % (('ar_EG', 'en_US') if lang == 'ar' else ('en_US', 'ar_EG'))
+          + '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s"><meta property="og:image" content="%s"><meta property="og:image:alt" content="%s">' % (e(title), e(desc), e(url), e(img), e(title))
+          + '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="%s"><meta name="twitter:description" content="%s"><meta name="twitter:image" content="%s">' % (e(title), e(desc), e(img))
+          + '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">'
+          + '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
           + '<link rel="icon" href="%sassets/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0F2340">' % A
           + '<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">'
           + '<script type="application/ld+json">%s</script><style>%s body{font-family:%s,Tajawal,sans-serif}</style></head><body>' % (json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c'), css, l['font'])

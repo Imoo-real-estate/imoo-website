@@ -1,6 +1,6 @@
 # IMOO Real Estate: مشاريع المدن الجديدة
 
-Updated 2026-12-24. 256 projects from 182 developers. Prices are developer starting prices in EGP millions. Contact: +201110507369.
+Updated 2026-12-26. 259 projects from 184 developers. Prices are developer starting prices in EGP millions. Contact: +201110507369.
 
 
 ## الشيخ زايد (36 مشروع)
@@ -85,7 +85,7 @@ Updated 2026-12-24. 256 projects from 182 developers. Prices are developer start
 | VYNT | دي إم للتطوير العقاري | شقة، شقة فندقية، تجاري، إداري، طبي | السعر عند التواصل | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/vynt-new-zayed/ |
 | White | بليدج للتطوير العقاري | شقة | السعر عند التواصل | 10% | — | 2028 | https://imoo-real-estate.com/p/white-sheikh-zayed/ |
 
-## القاهرة الجديدة (28 مشروع)
+## القاهرة الجديدة (30 مشروع)
 
 | المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
 |---|---|---|---|---|---|---|---|
@@ -102,8 +102,10 @@ Updated 2026-12-24. 256 projects from 182 developers. Prices are developer start
 | E Square | إيجي تاورز للتطوير العقاري | تجاري، إداري، طبي | يبدأ من 5.8 مليون | 2.5% | 9 سنين | 2029 | https://imoo-real-estate.com/p/e-square/ |
 | Palm Hills New Cairo | بالم هيلز | شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 6.5 مليون | 20% | 8 سنين | 2027 | https://imoo-real-estate.com/p/palm-hills-new-cairo/ |
 | Hyde Park | هايد بارك للتطوير العقاري | شقة، دوبلكس، بنتهاوس، تاون هاوس، توين هاوس، فيلا، إداري، تجاري | يبدأ من 6.9 مليون | 5% | 10 سنين | — | https://imoo-real-estate.com/p/hyde-park/ |
+| KIN | Imarrae | شقة، تاون هاوس | يبدأ من 7 مليون | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/kin-new-cairo/ |
 | Telal East | رؤية للتطوير | شقة، تاون هاوس، فيلا | يبدأ من 7.3 مليون | 10% | 8 سنين | 2029 | https://imoo-real-estate.com/p/telal-east/ |
 | Mountain View iCity | ماونتن فيو | شقة، ستوديو، دوبلكس، بنتهاوس، تاون هاوس، توين هاوس، فيلا | يبدأ من 12.4 مليون | 5% | 8 سنين | 2028 | https://imoo-real-estate.com/p/mountain-view-icity/ |
+| Levora Tower | أورا للتطوير | شقة | يبدأ من 13.5 مليون | 5% | 10 سنين | — | https://imoo-real-estate.com/p/levora-tower-new-cairo/ |
 | Mivida | إعمار مصر | شقة، تاون هاوس، توين هاوس، فيلا، إداري، طبي، تجاري | يبدأ من 14 مليون | 10% | 8 سنين | 2029 | https://imoo-real-estate.com/p/mivida/ |
 | Vallis | سكاي أبوظبي للتطوير | شقة، دوبلكس، بنتهاوس، تاون هاوس، فيلا | يبدأ من 14.2 مليون | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/vallis-new-cairo/ |
 | El Patio Oro | لافيستا | شقة، دوبلكس، بنتهاوس، تاون هاوس، توين هاوس، فيلا | يبدأ من 14.5 مليون | 5% | 8 سنين | 2027 | https://imoo-real-estate.com/p/el-patio-oro/ |
@@ -151,6 +153,36 @@ Updated 2026-12-24. 256 projects from 182 developers. Prices are developer start
 | T19 | تي ديفلوبمنتس | إداري، تجاري | السعر عند التواصل | 10% | 10 سنين | — | https://imoo-real-estate.com/p/t19-new-capital/ |
 | Upmount | إمباير ستيت للتطوير العقاري | لوفت، شقة | السعر عند التواصل | — | — | 2030 | https://imoo-real-estate.com/p/upmount-new-capital/ |
 
+## الساحل الشمالي (25 مشروع)
+
+| المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
+|---|---|---|---|---|---|---|---|
+| Rowaa | ألكيمي للتطوير العقاري | استوديو، شاليه، بنتهاوس | يبدأ من 1.8 مليون | 5% | 8 سنين | 2029 | https://imoo-real-estate.com/p/rowaa-north-coast/ |
+| North Code | كود للتطوير العقاري | شاليه، استوديو، دوبلكس، فيلا | يبدأ من 1.9 مليون | 10% | 8 سنين | 2028 | https://imoo-real-estate.com/p/north-code/ |
+| Owana | الديوان للتطوير العقاري | شاليه، استوديو، بنتهاوس، فيلا | يبدأ من 2.3 مليون | 10% | 10 سنين | 2029 | https://imoo-real-estate.com/p/owana-ras-el-hekma/ |
+| MOUJ | بليدج للتطوير العقاري | شاليه، فيلا | يبدأ من 3.2 مليون | 10% | — | 2028 | https://imoo-real-estate.com/p/mouj-north-coast/ |
+| Cecilia Lagoons | ابن سينا للفنادق والقرى السياحية | شاليه، استوديو، شقة، بنتهاوس، توين هاوس، فيلا | يبدأ من 3.6 مليون | 15% | 8 سنين | 2028 | https://imoo-real-estate.com/p/cecilia-lagoons/ |
+| Royal's | إيه أو جي للتطوير العقاري | شاليه، تاون هاوس، فيلا | يبدأ من 4.2 مليون | 5% | 6 سنين | 2030 | https://imoo-real-estate.com/p/royals-ras-el-hekma/ |
+| Seashore | هايد بارك للتطوير العقاري | شاليه، تاون هاوس، توين هاوس، فيلا | يبدأ من 6.3 مليون | 5% | 8 سنين | 2027 | https://imoo-real-estate.com/p/seashore/ |
+| Safia | إل كازار للتطوير | شاليه، شقة، استوديو، دوبلكس، تاون هاوس، توين هاوس، فيلا | يبدأ من 6.9 مليون | 2.5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/safia-ras-el-hekma/ |
+| Mawj Lasirena | لاسيرينا جروب | شاليه | يبدأ من 8.2 مليون | 5% | 10 سنين | 2031 | https://imoo-real-estate.com/p/mawj-lasirena-north-coast/ |
+| Monterra Bay | مونتيرا للتطوير العقاري | شاليه | يبدأ من 8.4 مليون | — | 9 سنين | 2029 | https://imoo-real-estate.com/p/monterra-bay-north-coast/ |
+| dayz | ميركون للتطوير العقاري | شاليه، استوديو | يبدأ من 10 مليون | 10% | 3 سنين | 2027 | https://imoo-real-estate.com/p/dayz-north-coast/ |
+| Azha North | مدار | شاليه، تاون هاوس، فيلا | يبدأ من 11.3 مليون | 5% | 9 سنين | 2029 | https://imoo-real-estate.com/p/azha-north-coast/ |
+| YOUD El Bahr | الأهلي صبور | شاليه | يبدأ من 11.6 مليون | 5% | 8 سنين | 2030 | https://imoo-real-estate.com/p/youd-el-bahr/ |
+| PERLA | نيشنز أوف سكاي | شاليه، فيلا، تاون هاوس | يبدأ من 12.9 مليون | 5% | 8 سنين | 2030 | https://imoo-real-estate.com/p/perla-north-coast/ |
+| The Med | بيبول آند بليسز | شاليه، فيلا، تاون هاوس، توين هاوس، بنتهاوس، استوديو | يبدأ من 13.2 مليون | 5% | 10 سنين | — | https://imoo-real-estate.com/p/the-med/ |
+| Mar Bay | المراسم | شقة، بنتهاوس، تاون هاوس، فيلا | يبدأ من 14 مليون | 5% | 8 سنين | 2030 | https://imoo-real-estate.com/p/mar-bay-ras-el-hekma/ |
+| Hacienda Heneish | بالم هيلز | شاليه، تاون هاوس، فيلا | يبدأ من 17.8 مليون | 5% | 7.5 سنين | 2029 | https://imoo-real-estate.com/p/hacienda-heneish/ |
+| Marassi | إعمار مصر | شاليه، شقة، دوبلكس، بنتهاوس، تاون هاوس، توين هاوس، فيلا | يبدأ من 18 مليون | 10% | 8 سنين | 2028 | https://imoo-real-estate.com/p/marassi/ |
+| HORYA | ريبورتاج إيجيبت | شاليه، تاون هاوس، فيلا | يبدأ من 18 مليون | 10% | — | 2030 | https://imoo-real-estate.com/p/horya-north-coast/ |
+| Ramla | مراكز | شاليه، دوبلكس، تاون هاوس، فيلا | يبدأ من 22.7 مليون | 5% | 8 سنين | 2026 | https://imoo-real-estate.com/p/ramla-ras-el-hekma/ |
+| Silversands | أورا للتطوير | شاليه، شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 34.5 مليون | 5% | 6 سنين | 2028 | https://imoo-real-estate.com/p/silver-sands/ |
+| SADAF | نيو بلان للتطوير | استوديو، شاليه، توين هاوس | السعر عند التواصل | 5% | 10 سنين | 2029 | https://imoo-real-estate.com/p/sadaf-north-coast/ |
+| Hacienda Ras El Hekma | بالم هيلز | شاليه، شقة، دوبلكس، تاون هاوس، توين هاوس، فيلا، شقة فندقية | السعر عند التواصل | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/hacienda-ras-el-hekma/ |
+| Maison Solare | مصر إيطاليا | شقة فندقية | السعر عند التواصل | 5% | 9 سنين | — | https://imoo-real-estate.com/p/maison-solare-ras-el-hekma/ |
+| Q Bay | كيو للتطوير العقاري | شاليه، تاون هاوس، توين هاوس، فيلا | السعر عند التواصل | 10% | 8 سنين | 2029 | https://imoo-real-estate.com/p/q-bay-north-coast/ |
+
 ## حدائق أكتوبر (24 مشروع)
 
 | المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
@@ -179,35 +211,6 @@ Updated 2026-12-24. 256 projects from 182 developers. Prices are developer start
 | Calma | النصر للإسكان والتعمير | شقة، دوبلكس، بنتهاوس | السعر عند التواصل | 10% | — | 2026 | https://imoo-real-estate.com/p/calma-hadayek-october/ |
 | Barah Residence | إتش آي جي للتطوير العقاري | شقة، شقة فندقية | السعر عند التواصل | 0% | 10 سنين | 2029 | https://imoo-real-estate.com/p/barah-residence-hadayek-october/ |
 | Greek Town | نيو دريم للتطوير العقاري | شقة | السعر عند التواصل | 0% | 10 سنين | — | https://imoo-real-estate.com/p/greek-town-hadayek-october/ |
-
-## الساحل الشمالي (24 مشروع)
-
-| المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
-|---|---|---|---|---|---|---|---|
-| Rowaa | ألكيمي للتطوير العقاري | استوديو، شاليه، بنتهاوس | يبدأ من 1.8 مليون | 5% | 8 سنين | 2029 | https://imoo-real-estate.com/p/rowaa-north-coast/ |
-| North Code | كود للتطوير العقاري | شاليه، استوديو، دوبلكس، فيلا | يبدأ من 1.9 مليون | 10% | 8 سنين | 2028 | https://imoo-real-estate.com/p/north-code/ |
-| Owana | الديوان للتطوير العقاري | شاليه، استوديو، بنتهاوس، فيلا | يبدأ من 2.3 مليون | 10% | 10 سنين | 2029 | https://imoo-real-estate.com/p/owana-ras-el-hekma/ |
-| MOUJ | بليدج للتطوير العقاري | شاليه، فيلا | يبدأ من 3.2 مليون | 10% | — | 2028 | https://imoo-real-estate.com/p/mouj-north-coast/ |
-| Cecilia Lagoons | ابن سينا للفنادق والقرى السياحية | شاليه، استوديو، شقة، بنتهاوس، توين هاوس، فيلا | يبدأ من 3.6 مليون | 15% | 8 سنين | 2028 | https://imoo-real-estate.com/p/cecilia-lagoons/ |
-| Royal's | إيه أو جي للتطوير العقاري | شاليه، تاون هاوس، فيلا | يبدأ من 4.2 مليون | 5% | 6 سنين | 2030 | https://imoo-real-estate.com/p/royals-ras-el-hekma/ |
-| Seashore | هايد بارك للتطوير العقاري | شاليه، تاون هاوس، توين هاوس، فيلا | يبدأ من 6.3 مليون | 5% | 8 سنين | 2027 | https://imoo-real-estate.com/p/seashore/ |
-| Safia | إل كازار للتطوير | شاليه، شقة، استوديو، دوبلكس، تاون هاوس، توين هاوس، فيلا | يبدأ من 6.9 مليون | 2.5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/safia-ras-el-hekma/ |
-| Mawj Lasirena | لاسيرينا جروب | شاليه | يبدأ من 8.2 مليون | 5% | 10 سنين | 2031 | https://imoo-real-estate.com/p/mawj-lasirena-north-coast/ |
-| Monterra Bay | مونتيرا للتطوير العقاري | شاليه | يبدأ من 8.4 مليون | — | 9 سنين | 2029 | https://imoo-real-estate.com/p/monterra-bay-north-coast/ |
-| dayz | ميركون للتطوير العقاري | شاليه، استوديو | يبدأ من 10 مليون | 10% | 3 سنين | 2027 | https://imoo-real-estate.com/p/dayz-north-coast/ |
-| Azha North | مدار | شاليه، تاون هاوس، فيلا | يبدأ من 11.3 مليون | 5% | 9 سنين | 2029 | https://imoo-real-estate.com/p/azha-north-coast/ |
-| YOUD El Bahr | الأهلي صبور | شاليه | يبدأ من 11.6 مليون | 5% | 8 سنين | 2030 | https://imoo-real-estate.com/p/youd-el-bahr/ |
-| PERLA | نيشنز أوف سكاي | شاليه، فيلا، تاون هاوس | يبدأ من 12.9 مليون | 5% | 8 سنين | 2030 | https://imoo-real-estate.com/p/perla-north-coast/ |
-| The Med | بيبول آند بليسز | شاليه، فيلا، تاون هاوس، توين هاوس، بنتهاوس، استوديو | يبدأ من 13.2 مليون | 5% | 10 سنين | — | https://imoo-real-estate.com/p/the-med/ |
-| Mar Bay | المراسم | شقة، بنتهاوس، تاون هاوس، فيلا | يبدأ من 14 مليون | 5% | 8 سنين | 2030 | https://imoo-real-estate.com/p/mar-bay-ras-el-hekma/ |
-| Hacienda Heneish | بالم هيلز | شاليه، تاون هاوس، فيلا | يبدأ من 17.8 مليون | 5% | 7.5 سنين | 2029 | https://imoo-real-estate.com/p/hacienda-heneish/ |
-| Marassi | إعمار مصر | شاليه، شقة، دوبلكس، بنتهاوس، تاون هاوس، توين هاوس، فيلا | يبدأ من 18 مليون | 10% | 8 سنين | 2028 | https://imoo-real-estate.com/p/marassi/ |
-| HORYA | ريبورتاج إيجيبت | شاليه، تاون هاوس، فيلا | يبدأ من 18 مليون | 10% | — | 2030 | https://imoo-real-estate.com/p/horya-north-coast/ |
-| Silversands | أورا للتطوير | شاليه، شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 34.5 مليون | 5% | 6 سنين | 2028 | https://imoo-real-estate.com/p/silver-sands/ |
-| SADAF | نيو بلان للتطوير | استوديو، شاليه، توين هاوس | السعر عند التواصل | 5% | 10 سنين | 2029 | https://imoo-real-estate.com/p/sadaf-north-coast/ |
-| Hacienda Ras El Hekma | بالم هيلز | شاليه، شقة، دوبلكس، تاون هاوس، توين هاوس، فيلا، شقة فندقية | السعر عند التواصل | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/hacienda-ras-el-hekma/ |
-| Maison Solare | مصر إيطاليا | شقة فندقية | السعر عند التواصل | 5% | 9 سنين | — | https://imoo-real-estate.com/p/maison-solare-ras-el-hekma/ |
-| Q Bay | كيو للتطوير العقاري | شاليه، تاون هاوس، توين هاوس، فيلا | السعر عند التواصل | 10% | 8 سنين | 2029 | https://imoo-real-estate.com/p/q-bay-north-coast/ |
 
 ## 6 أكتوبر (23 مشروع)
 
