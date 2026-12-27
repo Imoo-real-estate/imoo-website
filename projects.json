@@ -1217,10 +1217,10 @@
     "soldOut": false,
     "images": [
       "https://new-projects-media.propertyfinder.com/project/3e01b5df-51d3-4b38-9161-76393674044c/master_plan/image/djkcYehaPpmDkjnQa9X-lmzc1zEqX0vEu76WwvK1SkU=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/3e01b5df-51d3-4b38-9161-76393674044c/gallery/image/FwlYyyyQSnDoZSgVykPgDLIOdzPlfNTHhhFAVTrYWFQ=/big.webp",
-      "https://images.bayut.eg/thumbnails/23590228-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/23590229-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/23590230-800x600.jpeg"
+      "https://images.bayut.eg/thumbnails/23590228-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/23590230-800x600.jpeg",
+      "https://new-projects-media.propertyfinder.com/project/3e01b5df-51d3-4b38-9161-76393674044c/gallery/image/FwlYyyyQSnDoZSgVykPgDLIOdzPlfNTHhhFAVTrYWFQ=/big.webp"
     ],
     "district_en": "Fifth Settlement - New Cairo",
     "landArea_en": "500 acres (about 480 feddans)",
@@ -21732,15 +21732,11 @@
     "mapQuery": "Karmell SODIC New Zayed",
     "images": [
       "https://cms.sodic.com/uploads/Karmell_Masterplan_8a352b2f42.jpg",
-      "https://cms.sodic.com/uploads/Scene_2_02_amends_1_01_m3_1_37fddd876c.jpg",
-      "https://images.bayut.eg/thumbnails/55305178-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55305179-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55305180-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55305181-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55305182-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55305183-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55305184-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55305185-800x600.jpeg"
+      "https://images.bayut.eg/thumbnails/55305185-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305180-800x600.jpeg"
     ],
     "videos": [],
     "sources": [
@@ -26158,20 +26154,20 @@
     "mapQuery": "Swan Lake West Hassan Allam 6 October",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/f8b6b513-0560-435b-aa39-ae13b2ae865e/master_plan/image/bfvnnoPzw6nRp9A1mgKIcO_GWP4UWVX1U9PeTemJut0=/original.webp",
+      "https://images.bayut.eg/thumbnails/55310953-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310951-800x600.jpeg",
       "https://new-projects-media.propertyfinder.com/project/f8b6b513-0560-435b-aa39-ae13b2ae865e/gallery/image/wiyLh_YbDg-lK5G7rHNEo773vg8a9v6_6XhsZnJmC_s=/big.webp",
-      "https://images.bayut.eg/thumbnails/55310937-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55310938-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55310939-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55310940-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55310941-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55310943-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55310945-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55310946-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55310948-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310940-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310941-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310943-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310938-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55310949-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55310951-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55310952-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55310953-800x600.jpeg"
+      "https://images.bayut.eg/thumbnails/55310937-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310952-800x600.jpeg"
     ],
     "videos": [],
     "sources": [
@@ -37472,12 +37468,12 @@
     "mapQuery": "PX Palm Hills 6th of October",
     "images": [
       "https://images.bayut.eg/thumbnails/55309178-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309177-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55309166-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55309169-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55309172-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55309174-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55309176-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55309177-800x600.jpeg"
+      "https://images.bayut.eg/thumbnails/55309172-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309174-800x600.jpeg"
     ],
     "imageFit": [
       0
@@ -37625,12 +37621,12 @@
     "mapQuery": "KOR Arabia Holding Financial District New Capital",
     "images": [
       "https://images.bayut.eg/thumbnails/55308500-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55308482-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55308485-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55308487-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55308489-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308482-800x600.jpeg",
       "https://images.bayut.eg/thumbnails/55308493-800x600.jpeg",
-      "https://images.bayut.eg/thumbnails/55308497-800x600.jpeg"
+      "https://images.bayut.eg/thumbnails/55308487-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308497-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308489-800x600.jpeg"
     ],
     "imageFit": [
       0
