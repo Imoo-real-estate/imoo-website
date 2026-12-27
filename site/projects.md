@@ -1,6 +1,6 @@
 # IMOO Real Estate: مشاريع المدن الجديدة
 
-Updated 2026-12-26. 259 projects from 184 developers. Prices are developer starting prices in EGP millions. Contact: +201110507369.
+Updated 2026-12-27. 262 projects from 185 developers. Prices are developer starting prices in EGP millions. Contact: +201110507369.
 
 
 ## الشيخ زايد (36 مشروع)
@@ -120,7 +120,7 @@ Updated 2026-12-26. 259 projects from 184 developers. Prices are developer start
 | The Big Business District | بايونيرز للتطوير العقاري | إداري، طبي، تجاري | السعر عند التواصل | 5% | 8 سنين | 2027 | https://imoo-real-estate.com/p/the-big-business-district-new-cairo/ |
 | SOL Square | سام للتطوير العقاري | تجاري، طبي | السعر عند التواصل | 10% | 6 سنين | 2029 | https://imoo-real-estate.com/p/sol-square-new-cairo/ |
 
-## العاصمة الإدارية (28 مشروع)
+## العاصمة الإدارية (29 مشروع)
 
 | المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
 |---|---|---|---|---|---|---|---|
@@ -135,6 +135,7 @@ Updated 2026-12-26. 259 projects from 184 developers. Prices are developer start
 | Park Sight | إل كازار للتطوير | شقة، تاون هاوس، فيلا | يبدأ من 4.2 مليون | 2.5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/park-sight-new-capital/ |
 | IL BOSCO | مصر إيطاليا | شقة، دوبلكس، تاون هاوس، توين هاوس، فيلا | يبدأ من 5 مليون | 10% | 7 سنين | 2025 | https://imoo-real-estate.com/p/il-bosco-new-capital/ |
 | Village de la Capitale | بالم هيلز | شقة، تاون هاوس، فيلا | يبدأ من 5.5 مليون | 2% | 12 سنة | 2031 | https://imoo-real-estate.com/p/village-de-la-capitale-new-capital/ |
+| KOR | أرابيا هولدنج | إداري، طبي، تجاري، شقة فندقية | يبدأ من 6 مليون | 1% | 8 سنين | 2029 | https://imoo-real-estate.com/p/kor-new-capital/ |
 | Capital Heights 2 | صفوة للتنمية العمرانية | شقة، دوبلكس | يبدأ من 6.1 مليون | 0% | 10 سنين | 2028 | https://imoo-real-estate.com/p/2-capital-heights/ |
 | OAKS Egypt | مارجنز للتطوير العقاري | استوديو، شقة فندقية | يبدأ من 9.4 مليون | 5% | 6 سنين | — | https://imoo-real-estate.com/p/oaks-egypt-new-capital/ |
 | River District | نايل للتطوير العقاري | شقة، بنتهاوس، فيلا | يبدأ من 9.6 مليون | 5% | 6 سنين | 2029 | https://imoo-real-estate.com/p/river-district-new-capital/ |
@@ -212,7 +213,7 @@ Updated 2026-12-26. 259 projects from 184 developers. Prices are developer start
 | Barah Residence | إتش آي جي للتطوير العقاري | شقة، شقة فندقية | السعر عند التواصل | 0% | 10 سنين | 2029 | https://imoo-real-estate.com/p/barah-residence-hadayek-october/ |
 | Greek Town | نيو دريم للتطوير العقاري | شقة | السعر عند التواصل | 0% | 10 سنين | — | https://imoo-real-estate.com/p/greek-town-hadayek-october/ |
 
-## 6 أكتوبر (23 مشروع)
+## 6 أكتوبر (24 مشروع)
 
 | المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
 |---|---|---|---|---|---|---|---|
@@ -228,6 +229,7 @@ Updated 2026-12-26. 259 projects from 184 developers. Prices are developer start
 | Hyde Park Signature | هايد بارك للتطوير العقاري | شقة، تاون هاوس، فيلا | يبدأ من 6.7 مليون | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/hyde-park-signature/ |
 | Badya | بالم هيلز | شقة، بنتهاوس، تاون هاوس، توين هاوس، فيلا | يبدأ من 7.1 مليون | 1.5% | 11.5 سنة | 2029 | https://imoo-real-estate.com/p/badya/ |
 | Pyramids City 5 | بيراميدز للتطوير العقاري | شقة | يبدأ من 8.1 مليون | 5% | — | 2028 | https://imoo-real-estate.com/p/pyramids-city-5-6-october/ |
+| PX | بالم هيلز | شقة، دوبلكس، بنتهاوس، تاون هاوس، توين هاوس، فيلا | يبدأ من 16 مليون | 5% | 10 سنين | — | https://imoo-real-estate.com/p/px-palm-hills-6-october/ |
 | Swan Lake West | حسن علام | تاون هاوس، توين هاوس، فيلا | يبدأ من 16 مليون | 5% | 10 سنين | 2028 | https://imoo-real-estate.com/p/swan-lake-west-6-october/ |
 | O West | أوراسكوم للتنمية | شقة، تاون هاوس، فيلا | يبدأ من 20 مليون | 5% | 9 سنين | 2027 | https://imoo-real-estate.com/p/o-west-6-october/ |
 | Kite Complex | سنترادا للتطوير العقاري | تجاري، إداري، طبي | يبدأ من 24.2 مليون | 9% | 8 سنين | 2030 | https://imoo-real-estate.com/p/kite-complex-6-october/ |
@@ -280,6 +282,25 @@ Updated 2026-12-26. 259 projects from 184 developers. Prices are developer start
 | Step Mall | الأشراف للتطوير العقاري | تجاري، إداري، طبي | السعر عند التواصل | 20% | 5 سنين | — | https://imoo-real-estate.com/p/step-mall-obour/ |
 | Lake House | بريفان للتطوير العقاري | شقة، دوبلكس، استوديو | السعر عند التواصل | 15% | 6 سنين | 2027 | https://imoo-real-estate.com/p/lake-house-new-obour/ |
 
+## الشروق / هليوبوليس الجديدة (14 مشروع)
+
+| المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
+|---|---|---|---|---|---|---|---|
+| PALENCIA Plaza | كي للتطوير العقاري | تجاري، إداري، طبي | يبدأ من 2.1 مليون | 10% | 7 سنين | 2028 | https://imoo-real-estate.com/p/palencia-plaza-shorouk/ |
+| Attracta | إيجيبشن ديفيلوبرز | تجاري، إداري، طبي | يبدأ من 2.1 مليون | 5% | 9 سنين | 2028 | https://imoo-real-estate.com/p/attracta-mall-shorouk/ |
+| Town Center 2 | ڤي آر إي للتطوير العقاري | تجاري، إداري، طبي | يبدأ من 2.5 مليون | 10% | 7.5 سنين | 2029 | https://imoo-real-estate.com/p/town-center-2-shorouk/ |
+| LIVYN | نخيل للتطوير | شقة | يبدأ من 3.6 مليون | 5% | 10 سنين | 2029 | https://imoo-real-estate.com/p/livyn-shorouk/ |
+| Rock Green | روك للتطوير العقاري | شقة، فيلا | يبدأ من 3.7 مليون | 15% | 8 سنين | 2029 | https://imoo-real-estate.com/p/rock-green/ |
+| ALJAR | الجار للتطوير العقاري | شقة | يبدأ من 5.1 مليون | 10% | 7 سنين | 2028 | https://imoo-real-estate.com/p/aljar-el-shorouk/ |
+| JADINAH | مصر الجديدة للإسكان والتعمير | شقة، دوبلكس، بنتهاوس، تجاري، إداري، طبي | يبدأ من 5.5 مليون | 5% | 10 سنين | 2029 | https://imoo-real-estate.com/p/jadinah-new-heliopolis/ |
+| Al Burouj | إمكان | شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 5.8 مليون | 5% | 10 سنين | 2029 | https://imoo-real-estate.com/p/al-burouj/ |
+| Maadi View | إجيك للتطوير العقاري | شقة، دوبلكس | يبدأ من 7.1 مليون | 10% | 8 سنين | 2026 | https://imoo-real-estate.com/p/maadi-view/ |
+| Mayan | إس تي إم للتطوير العقاري | شقة | يبدأ من 7.1 مليون | 10% | 10 سنين | 2027 | https://imoo-real-estate.com/p/mayan/ |
+| SODIC East | سوديك | شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 11.2 مليون | 0% | 10 سنين | 2027 | https://imoo-real-estate.com/p/sodic-east/ |
+| POINT HUB | تي آي جي للتطوير العقاري | تجاري، طبي، إداري | السعر عند التواصل | 5% | 4 سنين | — | https://imoo-real-estate.com/p/point-hub-mall-shorouk/ |
+| Talala | مدينة مصر | شقة، دوبلكس، تاون هاوس، فيلا | السعر عند التواصل | 4% | 15 سنة | 2031 | https://imoo-real-estate.com/p/talala-new-heliopolis/ |
+| ELAIA | أجاد للتطوير العقاري | شقة، تاون هاوس، فيلا | السعر عند التواصل | — | 10 سنين | — | https://imoo-real-estate.com/p/elaia-new-heliopolis/ |
+
 ## العين السخنة (14 مشروع)
 
 | المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
@@ -298,21 +319,3 @@ Updated 2026-12-26. 259 projects from 184 developers. Prices are developer start
 | La Vista Gardens | لافيستا | شاليه، توين هاوس، فيلا، تاون هاوس | السعر عند التواصل | 5% | 8 سنين | 2026 | https://imoo-real-estate.com/p/la-vista-gardens/ |
 | Galala City |  | شقة، شاليه، فيلا، استوديو | السعر عند التواصل | 5% | 6 سنين | — | https://imoo-real-estate.com/p/galala-city/ |
 | Ayalora | ألارينوفا | شاليه، شقة فندقية، تاون هاوس، توين هاوس، فيلا | السعر عند التواصل | 10% | 7 سنين | 2028 | https://imoo-real-estate.com/p/steigenberger-ayalora-ain-sokhna/ |
-
-## الشروق / هليوبوليس الجديدة (13 مشروع)
-
-| المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
-|---|---|---|---|---|---|---|---|
-| PALENCIA Plaza | كي للتطوير العقاري | تجاري، إداري، طبي | يبدأ من 2.1 مليون | 10% | 7 سنين | 2028 | https://imoo-real-estate.com/p/palencia-plaza-shorouk/ |
-| Attracta | إيجيبشن ديفيلوبرز | تجاري، إداري، طبي | يبدأ من 2.1 مليون | 5% | 9 سنين | 2028 | https://imoo-real-estate.com/p/attracta-mall-shorouk/ |
-| Town Center 2 | ڤي آر إي للتطوير العقاري | تجاري، إداري، طبي | يبدأ من 2.5 مليون | 10% | 7.5 سنين | 2029 | https://imoo-real-estate.com/p/town-center-2-shorouk/ |
-| LIVYN | نخيل للتطوير | شقة | يبدأ من 3.6 مليون | 5% | 10 سنين | 2029 | https://imoo-real-estate.com/p/livyn-shorouk/ |
-| Rock Green | روك للتطوير العقاري | شقة، فيلا | يبدأ من 3.7 مليون | 15% | 8 سنين | 2029 | https://imoo-real-estate.com/p/rock-green/ |
-| ALJAR | الجار للتطوير العقاري | شقة | يبدأ من 5.1 مليون | 10% | 7 سنين | 2028 | https://imoo-real-estate.com/p/aljar-el-shorouk/ |
-| JADINAH | مصر الجديدة للإسكان والتعمير | شقة، دوبلكس، بنتهاوس، تجاري، إداري، طبي | يبدأ من 5.5 مليون | 5% | 10 سنين | 2029 | https://imoo-real-estate.com/p/jadinah-new-heliopolis/ |
-| Al Burouj | إمكان | شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 5.8 مليون | 5% | 10 سنين | 2029 | https://imoo-real-estate.com/p/al-burouj/ |
-| Maadi View | إجيك للتطوير العقاري | شقة، دوبلكس | يبدأ من 7.1 مليون | 10% | 8 سنين | 2026 | https://imoo-real-estate.com/p/maadi-view/ |
-| Mayan | إس تي إم للتطوير العقاري | شقة | يبدأ من 7.1 مليون | 10% | 10 سنين | 2027 | https://imoo-real-estate.com/p/mayan/ |
-| SODIC East | سوديك | شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 11.2 مليون | 0% | 10 سنين | 2027 | https://imoo-real-estate.com/p/sodic-east/ |
-| POINT HUB | تي آي جي للتطوير العقاري | تجاري، طبي، إداري | السعر عند التواصل | 5% | 4 سنين | — | https://imoo-real-estate.com/p/point-hub-mall-shorouk/ |
-| Talala | مدينة مصر | شقة، دوبلكس، تاون هاوس، فيلا | السعر عند التواصل | 4% | 15 سنة | 2031 | https://imoo-real-estate.com/p/talala-new-heliopolis/ |

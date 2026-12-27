@@ -1,8 +1,5 @@
-kin-new-cairo sheet
-ramla-ras-el-hekma sheet
-youd-el-bahr sheet
-gates-prive-sheikh-zayed sheet
-lugar-new-zayed sheet
-skyramp-sheikh-zayed sheet
-q-bay-north-coast sheet
-levora-tower-new-cairo sheet
+px-palm-hills-6-october sheet
+kor-new-capital sheet
+swan-lake-west-6-october sheet
+karmell-new-zayed sheet
+palm-hills-new-cairo sheet

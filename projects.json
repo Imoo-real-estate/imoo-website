@@ -1205,15 +1205,22 @@
       {
         "url": "https://www.nawy.com/compound/148-palm-hills-new-cairo",
         "date": "2026-12-02"
+      },
+      {
+        "url": "https://www.bayut.eg/en/cairo/properties-for-sale-in-new-cairo-5th-settlement-palm-hills-new-cairo-compound/",
+        "date": "2026-12-27"
       }
     ],
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-27",
     "launchDate": "2016-11",
     "brandName": "Palm Hills New Cairo",
     "soldOut": false,
     "images": [
       "https://new-projects-media.propertyfinder.com/project/3e01b5df-51d3-4b38-9161-76393674044c/master_plan/image/djkcYehaPpmDkjnQa9X-lmzc1zEqX0vEu76WwvK1SkU=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/3e01b5df-51d3-4b38-9161-76393674044c/gallery/image/FwlYyyyQSnDoZSgVykPgDLIOdzPlfNTHhhFAVTrYWFQ=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/3e01b5df-51d3-4b38-9161-76393674044c/gallery/image/FwlYyyyQSnDoZSgVykPgDLIOdzPlfNTHhhFAVTrYWFQ=/big.webp",
+      "https://images.bayut.eg/thumbnails/23590228-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/23590229-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/23590230-800x600.jpeg"
     ],
     "district_en": "Fifth Settlement - New Cairo",
     "landArea_en": "500 acres (about 480 feddans)",
@@ -21600,7 +21607,7 @@
     "sample": false
   },
   {
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-27",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -21725,7 +21732,15 @@
     "mapQuery": "Karmell SODIC New Zayed",
     "images": [
       "https://cms.sodic.com/uploads/Karmell_Masterplan_8a352b2f42.jpg",
-      "https://cms.sodic.com/uploads/Scene_2_02_amends_1_01_m3_1_37fddd876c.jpg"
+      "https://cms.sodic.com/uploads/Scene_2_02_amends_1_01_m3_1_37fddd876c.jpg",
+      "https://images.bayut.eg/thumbnails/55305178-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305179-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305180-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305181-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305182-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305183-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305184-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305185-800x600.jpeg"
     ],
     "videos": [],
     "sources": [
@@ -21776,6 +21791,10 @@
       {
         "url": "https://www.sodic.com/our-developments/sodic-new-zayed/karmell",
         "date": "2026-12-24"
+      },
+      {
+        "url": "https://www.bayut.eg/en/giza/properties-for-sale-in-sheikh-zayed-karmell/",
+        "date": "2026-12-27"
       }
     ],
     "imageFit": [
@@ -26139,7 +26158,20 @@
     "mapQuery": "Swan Lake West Hassan Allam 6 October",
     "images": [
       "https://new-projects-media.propertyfinder.com/project/f8b6b513-0560-435b-aa39-ae13b2ae865e/master_plan/image/bfvnnoPzw6nRp9A1mgKIcO_GWP4UWVX1U9PeTemJut0=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/f8b6b513-0560-435b-aa39-ae13b2ae865e/gallery/image/wiyLh_YbDg-lK5G7rHNEo773vg8a9v6_6XhsZnJmC_s=/big.webp"
+      "https://new-projects-media.propertyfinder.com/project/f8b6b513-0560-435b-aa39-ae13b2ae865e/gallery/image/wiyLh_YbDg-lK5G7rHNEo773vg8a9v6_6XhsZnJmC_s=/big.webp",
+      "https://images.bayut.eg/thumbnails/55310937-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310938-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310939-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310940-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310941-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310943-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310945-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310946-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310948-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310949-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310951-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310952-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310953-800x600.jpeg"
     ],
     "videos": [],
     "sources": [
@@ -26150,9 +26182,13 @@
       {
         "url": "https://www.nawy.com/compound/386-swan-lake-west",
         "date": "2026-12-17"
+      },
+      {
+        "url": "https://www.bayut.eg/en/giza/villas-for-sale-in-sheikh-zayed-swan-lake-west/",
+        "date": "2026-12-27"
       }
     ],
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-27",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -37304,6 +37340,441 @@
       {
         "url": "https://www.propertyfinder.eg/en/new-projects/marakez/ramla",
         "date": "2026-11-14"
+      }
+    ]
+  },
+  {
+    "videos": [],
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false,
+    "updatedAt": "2026-12-27",
+    "id": "px-palm-hills-6-october",
+    "name": "بي إكس",
+    "nameEn": "PX",
+    "brandName": "PX",
+    "developer": "بالم هيلز",
+    "city": "6 أكتوبر",
+    "district": "6 أكتوبر - على أعلى تبة في المنطقة، قريب من طريق الواحات ووصلة دهشور",
+    "district_en": "6th of October - on the highest hill in the area, near Wahat Road and the Dahshur Link",
+    "types": [
+      "شقة",
+      "دوبلكس",
+      "بنتهاوس",
+      "تاون هاوس",
+      "توين هاوس",
+      "فيلا"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 15.96,
+    "areaFrom": 78,
+    "areaTo": 300,
+    "rooms": [
+      1,
+      2,
+      3
+    ],
+    "landArea": "370 فدان",
+    "landArea_en": "370 feddans",
+    "units": 6000,
+    "ownership": "تمليك حر",
+    "ownership_en": "Freehold",
+    "downPct": 5,
+    "years": 10,
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "beds": "1 - 3",
+        "areaFrom": 78,
+        "areaTo": 172,
+        "priceFrom": 15.96
+      },
+      {
+        "type": "بنتهاوس",
+        "areaFrom": 258,
+        "areaTo": 258
+      },
+      {
+        "type": "تاون هاوس",
+        "areaFrom": 230,
+        "areaTo": 230,
+        "priceFrom": 29.54
+      },
+      {
+        "type": "فيلا",
+        "areaFrom": 250,
+        "areaTo": 300
+      }
+    ],
+    "features": [
+      "club",
+      "green"
+    ],
+    "about": "PX مشروع بالم هيلز الكبير في 6 أكتوبر، على حوالي 370 فدان فوق أعلى تبة في المنطقة (حوالي 140 متر فوق سطح البحر)، وفيه حوالي 6000 وحدة. الماستر بلان معمول بإيد Chapman Taylor، والمشروع متقسم لمناطق: Horizon Villas و Garden Residence و Uphill Residence و Linear Park Towns و Club Residence. حوالي 80% من الوحدات شقق من 78 لـ 172 متر، وفيه بنتهاوس 258 متر وتاون هاوس 230 متر وفيلات من 250 لـ 300 متر. الشقق تبدأ من حوالي 16 مليون جنيه والتاون هاوس من حوالي 29.5 مليون، بمقدم 5% وتقسيط لحد 10 سنين.",
+    "about_en": "PX is Palm Hills' large project in 6th of October, on about 370 feddans on the highest hill in the area (around 140 m above sea level), with about 6,000 units. The master plan is by Chapman Taylor, and the project is divided into zones: Horizon Villas, Garden Residence, Uphill Residence, Linear Park Towns and Club Residence. About 80% of the units are apartments from 78 to 172 m², alongside 258 m² penthouses, 230 m² townhouses and villas from 250 to 300 m². Apartments start from about EGP 16 million and townhouses from about EGP 29.5 million, with a 5% down payment and installments over up to 10 years.",
+    "highlights": [
+      "على أعلى تبة في أكتوبر",
+      "ماستر بلان Chapman Taylor",
+      "مقدم 5% وتقسيط لحد 10 سنين"
+    ],
+    "highlights_en": [
+      "On the highest hill in October",
+      "Master plan by Chapman Taylor",
+      "5% down payment, up to 10 years"
+    ],
+    "nearby": [
+      "طريق الواحات",
+      "وصلة دهشور",
+      "محور 26 يوليو",
+      "مول مصر",
+      "جهينة سكوير",
+      "جامعة النيل",
+      "أهرامات الجيزة"
+    ],
+    "nearby_en": [
+      "Wahat Road",
+      "Dahshur Link",
+      "26th of July Corridor",
+      "Mall of Egypt",
+      "Juhayna Square",
+      "Nile University",
+      "The Giza Pyramids"
+    ],
+    "amenities": [
+      "كلوب هاوس",
+      "شريط تجاري",
+      "جيم",
+      "تراك للجري والعجل",
+      "مسطحات مية",
+      "مساحات خضرا واسعة",
+      "مركز خدمات",
+      "فندق",
+      "جراجات",
+      "أمن 24 ساعة"
+    ],
+    "amenities_en": [
+      "Clubhouse",
+      "Commercial strip",
+      "Gym",
+      "Jogging and cycling tracks",
+      "Water features",
+      "Wide green spaces",
+      "Community center",
+      "Hotel",
+      "Parking",
+      "24/7 security"
+    ],
+    "mapQuery": "PX Palm Hills 6th of October",
+    "images": [
+      "https://images.bayut.eg/thumbnails/55309178-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309166-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309169-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309172-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309174-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309176-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309177-800x600.jpeg"
+    ],
+    "imageFit": [
+      0
+    ],
+    "sources": [
+      {
+        "url": "https://www.bayut.eg/en/giza/apartments-for-sale-in-6th-of-october-px-palm-hills/",
+        "date": "2026-12-27"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1154-px",
+        "date": "2026-12-27"
+      },
+      {
+        "url": "https://nawy.com/new-launches/102-px-by-palm-hills-developments",
+        "date": "2026-12-27"
+      }
+    ]
+  },
+  {
+    "videos": [],
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false,
+    "updatedAt": "2026-12-27",
+    "id": "kor-new-capital",
+    "name": "كور",
+    "nameEn": "KOR",
+    "brandName": "KOR",
+    "developer": "أرابيا هولدنج",
+    "city": "العاصمة الإدارية",
+    "district": "العاصمة الإدارية - الحي المالي، قدام البنك المركزي",
+    "district_en": "New Capital - Financial District, facing the Central Bank of Egypt",
+    "types": [
+      "إداري",
+      "طبي",
+      "تجاري",
+      "شقة فندقية"
+    ],
+    "purposes": [
+      "استثمار"
+    ],
+    "tag": "commercial",
+    "priceFrom": 6,
+    "areaFrom": 40,
+    "areaTo": 431,
+    "rooms": [
+      1
+    ],
+    "landArea": "26 فدان",
+    "landArea_en": "26 feddans",
+    "units": 3500,
+    "floors": "أرضي + 20",
+    "floors_en": "Ground + 20",
+    "downPct": 1,
+    "years": 8,
+    "delivery": 2029,
+    "launchDate": "2025-11",
+    "unitTypes": [
+      {
+        "type": "مكتب",
+        "areaFrom": 45,
+        "areaTo": 45,
+        "priceFrom": 6
+      },
+      {
+        "type": "عيادة",
+        "areaFrom": 50,
+        "areaTo": 50,
+        "priceFrom": 7.2
+      },
+      {
+        "type": "محل",
+        "areaFrom": 40,
+        "areaTo": 431,
+        "priceFrom": 7.2
+      },
+      {
+        "type": "شقة فندقية",
+        "beds": "1",
+        "areaFrom": 55,
+        "areaTo": 55,
+        "priceFrom": 6.6
+      }
+    ],
+    "features": [
+      "pool",
+      "club"
+    ],
+    "about": "كور مجمع أبراج متعددة الاستخدامات من أرابيا هولدنج في الحي المالي بالعاصمة الإدارية، قدام البنك المركزي مباشرة. المشروع على حوالي 26 فدان بنسبة بناء 21.5% بس، وفيه 7 أبراج: اتنين سكني فندقي، و4 للمكاتب والعيادات والمحلات، وبرج فندقي، وكل برج أرضي + 20 دور، والإجمالي حوالي 3500 وحدة وبلازا مركزية 15 ألف متر. المكاتب تبدأ من 45 متر بحوالي 6 مليون جنيه، والعيادات من 50 متر، والمحلات من 40 لـ 431 متر، والشقق الفندقية غرفة واحدة 55 متر. نظام السداد مقدم 1% وتقسيط على 8 سنين، والمرحلة الأولى متوقع تتسلم سنة 2029.",
+    "about_en": "KOR is a mixed-use tower complex by Arabia Holding in the New Capital's Financial District, directly facing the Central Bank of Egypt. It sits on about 26 feddans with a building footprint of only 21.5%, and has 7 towers: two serviced-residential, four for offices, clinics and retail, and one hotel tower, each ground + 20 floors, for about 3,500 units around a 15,000 m² central plaza. Offices start from 45 m² at about EGP 6 million, clinics from 50 m², shops from 40 to 431 m², and one-bedroom serviced apartments are 55 m². The payment plan is a 1% down payment with installments over 8 years, and the first phase is expected to be delivered in 2029.",
+    "highlights": [
+      "قدام البنك المركزي في الحي المالي",
+      "7 أبراج أرضي + 20",
+      "مقدم 1% وتقسيط 8 سنين"
+    ],
+    "highlights_en": [
+      "Facing the Central Bank in the Financial District",
+      "7 towers, ground + 20",
+      "1% down payment over 8 years"
+    ],
+    "nearby": [
+      "البنك المركزي المصري",
+      "مدينة الفنون والثقافة",
+      "محطة المونوريل/القطار الكهربائي الخفيف",
+      "الدائري الإقليمي (8 دقايق)",
+      "طريق العين السخنة (حوالي 19 دقيقة)",
+      "مطار العاصمة الدولي (حوالي 20 دقيقة)"
+    ],
+    "nearby_en": [
+      "Central Bank of Egypt",
+      "City of Arts and Culture",
+      "LRT station",
+      "Regional Ring Road (8 min)",
+      "Ain Sokhna Road (about 19 min)",
+      "Capital International Airport (about 20 min)"
+    ],
+    "amenities": [
+      "بلازا مركزية 15 ألف متر",
+      "حمامات سباحة مكشوفة",
+      "كلوب هاوس على الروف",
+      "بيزنس هب ومساحات عمل مشتركة",
+      "شريط تجاري ومطاعم",
+      "جيم",
+      "كونسيرج",
+      "جراج دورين تحت الأرض (3265 مكان)",
+      "شواحن عربيات كهربا",
+      "6 أسانسيرات في كل برج",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "15,000 m² central plaza",
+      "Outdoor pools",
+      "Rooftop clubhouse",
+      "Business hub and co-working spaces",
+      "Retail strip and restaurants",
+      "Gym",
+      "Concierge",
+      "Two-level underground parking (3,265 spaces)",
+      "EV charging",
+      "6 elevators per tower",
+      "24/7 security and CCTV"
+    ],
+    "mapQuery": "KOR Arabia Holding Financial District New Capital",
+    "images": [
+      "https://images.bayut.eg/thumbnails/55308500-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308482-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308485-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308487-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308489-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308493-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308497-800x600.jpeg"
+    ],
+    "imageFit": [
+      0
+    ],
+    "sources": [
+      {
+        "url": "https://www.bayut.eg/en/cairo/properties-for-sale-in-new-capital-city-kor/",
+        "date": "2026-12-27"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1901-kor",
+        "date": "2026-12-16"
+      },
+      {
+        "url": "https://enterpriseam.com/egypt/2025/11/26/arabia-developments-launches-egp-30-bn-tower-complex-in-new-capital-2/",
+        "date": "2025-11-26"
+      },
+      {
+        "url": "https://invest-gate.me/?p=77585",
+        "date": "2025-11-26"
+      }
+    ]
+  },
+  {
+    "videos": [],
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false,
+    "updatedAt": "2026-12-27",
+    "id": "elaia-new-heliopolis",
+    "name": "إيلايا",
+    "nameEn": "Elaia",
+    "brandName": "ELAIA",
+    "developer": "أجاد للتطوير العقاري",
+    "city": "الشروق / هليوبوليس الجديدة",
+    "district": "هليوبوليس الجديدة - طريق السويس، جنب سوديك إيست والشروق",
+    "district_en": "New Heliopolis - Suez Road, next to SODIC East and El Shorouk",
+    "types": [
+      "شقة",
+      "تاون هاوس",
+      "فيلا"
+    ],
+    "purposes": [
+      "سكن",
+      "استثمار"
+    ],
+    "tag": "residential",
+    "areaFrom": 72,
+    "areaTo": 260,
+    "landArea": "85 فدان",
+    "landArea_en": "85 feddans",
+    "years": 10,
+    "launchDate": "2025-08",
+    "ownership": "تمليك حر",
+    "ownership_en": "Freehold",
+    "unitTypes": [
+      {
+        "type": "شقة",
+        "areaFrom": 72,
+        "areaTo": 170
+      },
+      {
+        "type": "تاون هاوس",
+        "areaFrom": 152,
+        "areaTo": 160
+      },
+      {
+        "type": "فيلا",
+        "areaFrom": 190,
+        "areaTo": 260
+      }
+    ],
+    "features": [
+      "pool",
+      "club",
+      "green"
+    ],
+    "about": "إيلايا أول مشروع سكني لشركة أجاد (شراكة مصرية سعودية) في مصر، بالشراكة مع شركة مصر الجديدة للإسكان والتعمير، على حوالي 85 فدان في هليوبوليس الجديدة على طريق السويس. نسبة البناء حوالي 16% بس والباقي مساحات خضرا وخدمات. فيه شقق من 72 لـ 170 متر، وتاون هاوس من 152 لـ 160 متر، وفيلات مستقلة من 190 لـ 260 متر. المشروع متقسم لزونات كل واحدة ليها بوابتها وكلوب هاوس خاص بكل مرحلة، وفيه ممشى تجاري طوله 1300 متر. أنظمة السداد لحد 10 سنين، والإشراف الهندسي لمكتب ACE محرم باخوم.",
+    "about_en": "Elaia is the first residential project in Egypt by AJAD Developments (an Egyptian-Saudi company), developed with Heliopolis Company for Housing and Development on about 85 feddans in New Heliopolis on Suez Road. Only about 16% of the land is built, and the rest is green and service space. It offers apartments from 72 to 170 m², townhouses from 152 to 160 m² and standalone villas from 190 to 260 m². The project is divided into gated zones, each phase with its own clubhouse, and has a 1,300 m commercial promenade. Payment plans run up to 10 years, and ACE Moharram.Bakhoum supervises the engineering.",
+    "highlights": [
+      "84% مساحات خضرا وخدمات",
+      "ممشى تجاري 1300 متر",
+      "تقسيط لحد 10 سنين"
+    ],
+    "highlights_en": [
+      "84% green and service space",
+      "1,300 m commercial promenade",
+      "Installments up to 10 years"
+    ],
+    "nearby": [
+      "طريق السويس",
+      "الشروق",
+      "مدينتي",
+      "سوديك إيست",
+      "مطار القاهرة",
+      "العاصمة الإدارية",
+      "الدائري الإقليمي"
+    ],
+    "nearby_en": [
+      "Suez Road",
+      "El Shorouk",
+      "Madinaty",
+      "SODIC East",
+      "Cairo International Airport",
+      "New Capital",
+      "Regional Ring Road"
+    ],
+    "amenities": [
+      "كلوب هاوس لكل مرحلة",
+      "حمامات سباحة",
+      "بحيرات صناعية",
+      "ممشى تجاري 1300 متر",
+      "جيم مفتوح",
+      "مسارات للمشي والعجل",
+      "شواحن عربيات كهربا",
+      "دخول ذكي وتحكم في البيت من الموبايل",
+      "زونات ببوابات مستقلة"
+    ],
+    "amenities_en": [
+      "Clubhouse for each phase",
+      "Swimming pools",
+      "Artificial lakes",
+      "1,300 m commercial promenade",
+      "Outdoor gyms",
+      "Walking and cycling paths",
+      "EV charging",
+      "Smart access and app-based home control",
+      "Gated zones with separate entrances"
+    ],
+    "mapQuery": "Elaia AJAD New Heliopolis Suez Road",
+    "images": [],
+    "sources": [
+      {
+        "url": "https://invest-gate.me/?p=102582",
+        "date": "2026-08-31"
+      },
+      {
+        "url": "https://invest-gate.me/?p=74361",
+        "date": "2025-08-07"
+      },
+      {
+        "url": "https://invest-gate.me/?p=75774",
+        "date": "2025-09-01"
       }
     ]
   }

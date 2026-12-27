@@ -67,8 +67,8 @@ TYPE_GROUPS = [('apartments', ('شقة', 'شقة بجاردن'), 'شقق', 'Apar
                ('chalets', ('شاليه',), 'شاليهات', 'Chalets'), ('shops', ('تجاري',), 'محلات', 'Shops'), ('offices', ('إداري',), 'مكاتب إدارية', 'Offices'), ('clinics', ('طبي',), 'عيادات', 'Clinics')]
 MIN_COMBO = 6  # أقل عدد مشاريع معروف مساحاتها عشان نعمل صفحة "نوع + منطقة"، تحت كده الصفحة هتبقى فاضية
 ACTIVE = [p for p in P if not p.get('soldOut')]
-area_ar = lambda c: c.replace(' / ', ' و')
-area_en = lambda c: (tr(c) or c).replace(' / ', ' & ')
+area_ar = lambda c: c.replace(' / ', ' و') if c else 'مصر'
+area_en = lambda c: (tr(c) or c).replace(' / ', ' & ') if c else 'Egypt'
 def list_pages():
     out = []
     for c in sorted({p['city'] for p in P}, key=lambda c: -sum(p['city'] == c for p in P)):
@@ -78,6 +78,10 @@ def list_pages():
             ids = [p['id'] for p in ACTIVE if p['city'] == c and set(p['types']) & set(g[1])]
             sized = [p for p in ACTIVE if p['id'] in ids and any(u.get('type') in g[1] and u.get('areaFrom') for u in p.get('unitTypes', []))]
             if len(sized) >= MIN_COMBO: out.append(dict(slug=AREA_SLUG[c] + '-' + g[0], city=c, g=g, ids=ids))
+    # صفحات النوع على مستوى مصر كلها (c/clinics/ ...): بتجمع كل مشاريع النوع في كل المناطق، للبحث العام زي "عيادات للبيع بالتقسيط"
+    for g in TYPE_GROUPS:
+        ids = [p['id'] for p in ACTIVE if set(p['types']) & set(g[1])]
+        if len(ids) >= MIN_COMBO: out.append(dict(slug=g[0], city=None, g=g, ids=ids))
     return [x for x in out if x['ids']]
 LP = list_pages()
 def lp_label(x, lang):
@@ -115,6 +119,7 @@ def build_index(lang):
         listname = 'Real estate projects for sale on IMOO'
     faq_html = ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in faq)
     area_links = (' · ').join('<a href="c/%s/index.html">%s</a>' % (x['slug'], e(area_ar(x['city']) if lang == 'ar' else area_en(x['city']))) for x in LP if not x['g'])
+    area_links += '<br>' + (' · ').join('<a href="c/%s/index.html">%s</a>' % (x['slug'], e(lp_label(x, lang))) for x in LP if not x['city'])
     faq_html = faq_html.replace('</p></details>', '<br>%s</p></details>' % area_links, 1)
     ld = [{'@context': 'https://schema.org', '@type': 'RealEstateAgent', 'name': 'IMOO Real Estate', 'url': base,
            'logo': URL + 'assets/apple-touch-icon.png', 'image': URL + 'assets/og-image_1200x630.png',
@@ -383,7 +388,7 @@ def build_pages(lang):
         def sim(o): return (-len(set(o['types']) & set(sp['types'])), o.get('tag') != sp.get('tag'), abs((o.get('priceFrom') or 0) - (sp.get('priceFrom') or 0)) if o.get('priceFrom') and sp.get('priceFrom') else 999, o['id'])
         near = [en_by_id[o['id']] for o in sorted((o for o in ACTIVE if o['city'] == sp['city'] and o['id'] != sp['id'] and set(o['types']) & set(sp['types'])), key=sim)[:6]]
         if near:
-            lks = ' · '.join('<a href="../../c/%s/index.html">%s</a>' % (x['slug'], e(lp_label(x, lang))) for x in LP if x['city'] == sp['city'] and (not x['g'] or set(x['g'][1]) & set(sp['types'])))
+            lks = ' · '.join('<a href="../../c/%s/index.html">%s</a>' % (x['slug'], e(lp_label(x, lang))) for x in LP if x['city'] in (sp['city'], None) and (not x['g'] or set(x['g'][1]) & set(sp['types'])))
             h.append('<section class="box"><h2>%s</h2><div class="plist">%s</div><p class="note">%s</p></section>' % (e(l['near'] % aname), ''.join('<a href="../%s/index.html"><b>%s</b><span>%s</span></a>' % (e(o['id']), e(o['name']), e(l['sep'].join(x for x in [l['sep'].join(o['types'][:3]), price_line(o)] if x))) for o in near), lks))
         h.append('<p class="note">%s%s</p>' % (e(l['upd'] % p['updatedAt']) if p.get('updatedAt') else '', e(l['note'])))
         h.append(CMPJS); h.append(foot)
@@ -447,6 +452,7 @@ def build_pages(lang):
         yr = int(today[:4]); soon = [r for r in rows if r['dl'] and int(str(r['dl'])[:4]) <= yr + 1]
         devs = list(dict.fromkeys(r['dv']['name'] for r in rows if r['dv']))
         nm = lambda r: r['o']['name']
+        nmc = (lambda r: '%s — %s' % (r['o']['name'], r['o']['city'])) if not x['city'] else nm
         if ar:
             cnt = '%d %s' % (n, 'مشاريع' if n <= 10 else 'مشروع')
             dcnt = 'مطور واحد' if len(devs) == 1 else '%d %s' % (len(devs), 'مطورين' if len(devs) <= 10 else 'مطور')
@@ -482,18 +488,18 @@ def build_pages(lang):
         intro = ' '.join(sents)
         url = base + 'c/%s/' % x['slug']; other = (URL + 'en/c/%s/' if ar else URL + 'c/%s/') % x['slug']
         img = next((u for r in rows for u in r['o'].get('images', []) if u.startswith('https://')), URL + 'assets/og-image_1200x630.png')
-        crumbs = [(l['home'], base)] + ([(lp_label(dict(x, g=None), lang), base + 'c/%s/' % AREA_SLUG[x['city']])] if g else []) + [(label, url)]
+        crumbs = [(l['home'], base)] + ([(lp_label(dict(x, g=None), lang), base + 'c/%s/' % AREA_SLUG[x['city']])] if g and x['city'] else []) + [(label, url)]
         ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': label, 'description': intro, 'url': url, 'inLanguage': lang, 'dateModified': max(r['o'].get('updatedAt') or '' for r in rows),
                'about': {'@type': 'Place', 'name': aname, 'address': {'@type': 'PostalAddress', 'addressLocality': aname, 'addressCountry': 'EG'}},
                'mainEntity': {'@type': 'ItemList', 'numberOfItems': n, 'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'name': nm(r), 'url': base + 'p/%s/' % r['o']['id']} for k, r in enumerate(rows)]}},
               {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'name': a, 'item': b} for k, (a, b) in enumerate(crumbs)]},
               {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': b}} for a, b in qa]}]
         h = [head(title, intro, url, img, ld, waq(wm), other)]
-        h.append('<nav class="bc"><a href="../../index.html">%s</a> › %s%s</nav>' % (l['home'], ('<a href="../%s/index.html">%s</a> › ' % (AREA_SLUG[x['city']], e(crumbs[1][0]))) if g else '', e(label)))
+        h.append('<nav class="bc"><a href="../../index.html">%s</a> › %s%s</nav>' % (l['home'], ('<a href="../%s/index.html">%s</a> › ' % (AREA_SLUG[x['city']], e(crumbs[1][0]))) if g and x['city'] else '', e(label)))
         h.append('<h1>%s</h1><p style="margin:10px 0 0">%s</p>' % (e(label), e(intro)))
         size = lambda r: '—' if not r['lo'] else '%s%s %s' % (fmt(r['lo']), (' – %s' % fmt(r['hi'])) if r['hi'] and r['hi'] != r['lo'] else '', m2)
         h.append('<section class="box"><h2>%s</h2><div style="overflow-x:auto"><table class="ut"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div><p class="note">%s</p></section>' % (e(hT), ''.join('<th>%s</th>' % t for t in th), ''.join(
-            '<tr><td><a href="../../p/%s/index.html" style="color:inherit">%s</a></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (e(r['o']['id']), e(nm(r)),
+            '<tr><td><a href="../../p/%s/index.html" style="color:inherit">%s</a></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (e(r['o']['id']), e(nmc(r)),
             e(prf % fmt(r['pr'])) if r['pr'] else '—', e(size(r)), e(r['plan'] or '—'), e(str(r['dl'] or '—')), ('<a href="../../d/%s/index.html" style="color:inherit;font-weight:500">%s</a>' % (e(r['dv']['slug']), e(r['dv']['name']))) if r['dv'] else '—') for r in rows), e(l['note'])))
         h.append('<section class="box"><h2>%s</h2>%s</section>' % (e(hF), ''.join('<h3 style="font-size:18px;margin:12px 0 4px">%s</h3><p style="margin:0">%s</p>' % (e(a), e(b)) for a, b in qa)))
         rel = [y for y in LP if y is not x and (y['city'] == x['city'] or (y['g'] is g))]
@@ -530,7 +536,7 @@ open(os.path.join(d, 'llms.txt'), 'w', encoding='utf-8').write(
     + '\n## All projects in one table\n- [Projects as Markdown (Arabic)](%sprojects.md)\n' % URL
     + '\n## Areas & property types\n' + ''.join('- [%s](%s): %d projects compared by price, size, payment plan and delivery\n' % (n, u, k) for u, m, n, k in lp_en)
     + '\n## Developers\n' + ''.join('- [%s](%s)\n' % (n, u) for u, m, n, s, c, k in pages_en if not c))
-if missing: print('⚠️ %d نص من بيانات المشاريع مالهوش ترجمة إنجليزي في i18n_en.json (هيتخفي في النسخة الإنجليزي)' % len(missing))
+if missing: print('⚠️ %d نص من بيانات المشاريع مالهوش ترجمة إنجليزي في i18n_en.json (هيتخفي في النسخة الإنجليزي)' % len(missing), sorted(missing))
 print('built', len(P), 'projects (ar+en) +', ndev, 'developer pages')
 
 # ---- الموقع الرسمي (site/): الصفحة الرئيسية وبياناتها. الـ Worker على كلاودفلير بيقراهم من الريبو ----
