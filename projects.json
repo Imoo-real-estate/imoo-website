@@ -26005,8 +26005,21 @@
     ],
     "mapQuery": "O West Orascom 6 October",
     "images": [
-      "https://new-projects-media.propertyfinder.com/project/e431a499-7287-488d-9185-6652969ce114/master_plan/image/mqezwLTuv6_RNbQEnl5EU-sUU2Horpk2f6hLiRcuz3s=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/e431a499-7287-488d-9185-6652969ce114/gallery/image/ngL1jWOXn0Lqyh6PtH8fP1UvlCJIaSAqE1OQZLz41B4=/big.webp"
+      "https://images.bayut.eg/thumbnails/55305137-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305118-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305119-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305120-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305121-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305122-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305123-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305124-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305125-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305126-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305127-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305128-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305129-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305130-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55305131-800x600.jpeg"
     ],
     "videos": [],
     "sources": [
@@ -26021,9 +26034,13 @@
       {
         "url": "https://www.nawy.com/blog/1347-o-west-by-orascom-development-2",
         "date": "2026-12-21"
+      },
+      {
+        "url": "https://www.bayut.eg/en/giza/properties-for-sale-in-6th-of-october-o-west/",
+        "date": "2026-12-28"
       }
     ],
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -27805,6 +27822,14 @@
     ],
     "mapQuery": "Kite Residence 6th of October",
     "images": [
+      "https://images.bayut.eg/thumbnails/55309737-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309708-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309714-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309718-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309723-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309729-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309730-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55309733-800x600.jpeg",
       "https://new-projects-media.propertyfinder.com/project/9a5aa5ee-6065-4c6e-aa82-1a0afbcee9f3/master_plan/image/JFPKKhmE2Ke0rF7Q0J4H_gckq6YyGiS36i9QwksPh6w=/original.webp",
       "https://new-projects-media.propertyfinder.com/project/9a5aa5ee-6065-4c6e-aa82-1a0afbcee9f3/gallery/image/-FNOFFnjfnVVdGrT5JxTH-3nfS3kF1Zi0v-M3YtOmOc=/big.webp"
     ],
@@ -27817,9 +27842,13 @@
       {
         "url": "https://www.nawy.com/compound/1330-kite",
         "date": "2026-12-16"
+      },
+      {
+        "url": "https://www.bayut.eg/en/giza/properties-for-sale-in-6th-of-october-kite-residence/",
+        "date": "2026-12-28"
       }
     ],
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -33150,7 +33179,22 @@
       "finished"
     ],
     "mapQuery": "Rosail City Mostakbal City",
-    "images": [],
+    "images": [
+      "https://images.bayut.eg/thumbnails/55313404-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313346-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313349-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313358-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313362-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313367-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313375-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313377-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313381-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313383-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313387-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313389-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313390-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55313392-800x600.jpeg"
+    ],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/962-rosail",
@@ -33183,12 +33227,19 @@
       {
         "url": "https://www.elwatannews.com/news/details/6544226",
         "date": "2023-04-30"
+      },
+      {
+        "url": "https://www.bayut.eg/en/cairo/apartments-for-sale-in-mostakbal-city-rosail-city/",
+        "date": "2026-12-28"
       }
     ],
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
-    "sample": false
+    "sample": false,
+    "imageFit": [
+      0
+    ]
   },
   {
     "id": "baymount-ain-sokhna",
@@ -33309,14 +33360,20 @@
     ],
     "mapQuery": "Baymount Sokhna Maven Developments",
     "images": [
-      "https://prod-images.nawy.com/processed/compound/cover_image/355/high.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10021/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10022/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10023/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10024/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10025/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10026/default.webp",
-      "https://prod-images.nawy.com/processed/compound_image/image/10033/default.webp"
+      "https://images.bayut.eg/thumbnails/55310918-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310881-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310882-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310885-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310887-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310888-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310891-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310895-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310896-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310897-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310901-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310907-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310910-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55310914-800x600.jpeg"
     ],
     "sources": [
       {
@@ -33340,7 +33397,7 @@
         "date": "2020-02-03"
       },
       {
-        "url": "https://www.nawy.com/compound/355-baymount-sokhna",
+        "url": "https://www.bayut.eg/en/suez/chalets-for-sale-in-ain-sukhna-baymount/",
         "date": "2026-12-28"
       }
     ],
@@ -33351,7 +33408,10 @@
     "landArea": "76 فدان",
     "landArea_en": "76 feddans",
     "units": 1756,
-    "launchDate": "2020-02"
+    "launchDate": "2020-02",
+    "imageFit": [
+      0
+    ]
   },
   {
     "id": "point-hub-mall-shorouk",
@@ -33828,16 +33888,7 @@
       "club"
     ],
     "mapQuery": "Solare Ras El Hekma North Coast",
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193158/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193457/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193257/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193345/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193239/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193023/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20192959/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20192853/default.webp"
-    ],
+    "images": [],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/2116-maison-solare",
@@ -33846,10 +33897,6 @@
       {
         "url": "https://intlbm.com/2026/05/18/misr-italia-launches-maison-solare-boutique-hotel-serviced-residences/",
         "date": "2026-05-18"
-      },
-      {
-        "url": "https://www.nawy.com/compound/2116-maison-solare",
-        "date": "2026-12-28"
       }
     ],
     "updatedAt": "2026-12-28",
@@ -34235,16 +34282,7 @@
     ],
     "features": [],
     "mapQuery": "NASA Mall Al Wahat Road MSA University 6th of October",
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194347/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194532/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194500/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194625/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194548/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194604/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194515/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194937/default.webp"
-    ],
+    "images": [],
     "videos": [],
     "sources": [
       {
@@ -34262,10 +34300,6 @@
       {
         "url": "https://www.bayut.eg/en/property/details-504145940.html",
         "date": "2026-10-25"
-      },
-      {
-        "url": "https://www.nawy.com/compound/2640-nasa-mall",
-        "date": "2026-12-28"
       }
     ],
     "updatedAt": "2026-12-28",
@@ -34400,14 +34434,18 @@
     ],
     "mapQuery": "Kai Sokhna Misr Italia Zaafarana Road",
     "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203348/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203416/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203450/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203504/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203522/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203556/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203631/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203705/default.webp"
+      "https://images.bayut.eg/thumbnails/55308764-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308748-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308750-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308751-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308753-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308754-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308756-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308758-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308759-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308761-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308762-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308763-800x600.jpeg"
     ],
     "videos": [],
     "sources": [
@@ -34432,14 +34470,17 @@
         "date": "2026-12-20"
       },
       {
-        "url": "https://www.nawy.com/compound/1968-can-limon---kai-sokhna",
+        "url": "https://www.bayut.eg/en/suez/properties-for-sale-in-ain-sukhna-kai-2-can-limon-kai/",
         "date": "2026-12-28"
       }
     ],
     "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
-    "sample": false
+    "sample": false,
+    "imageFit": [
+      0
+    ]
   },
   {
     "id": "t-pearl-new-zayed",
@@ -34558,12 +34599,13 @@
     ],
     "mapQuery": "T Pearl Torec New Zayed Dahshur Link",
     "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/Screenshot%202026-02-01%20231827/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/Screenshot%202026-02-01%20231851/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/Screenshot%202026-02-01%20231747/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/T.%20Pearl%20-%20duplex%20shot/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/Screenshot%202026-02-01%20231807/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/Screenshot%202026-02-01%20231657/default.webp"
+      "https://images.bayut.eg/thumbnails/55308627-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308619-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308621-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308622-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308623-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308625-800x600.jpeg",
+      "https://images.bayut.eg/thumbnails/55308626-800x600.jpeg"
     ],
     "videos": [],
     "sources": [
@@ -34584,14 +34626,17 @@
         "date": "2025-05-07"
       },
       {
-        "url": "https://www.nawy.com/compound/1927-t-pearl",
+        "url": "https://www.bayut.eg/en/giza/properties-for-sale-in-sheikh-zayed-t-pearl/",
         "date": "2026-12-28"
       }
     ],
     "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
-    "sample": false
+    "sample": false,
+    "imageFit": [
+      0
+    ]
   },
   {
     "id": "owana-ras-el-hekma",
@@ -36939,15 +36984,7 @@
       "green"
     ],
     "mapQuery": "ORB Towers Gamal Abdel Nasser Axis Sheikh Zayed",
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20143021/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20143335/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20144440/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20142821/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20144621/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20142706/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20142912/default.webp"
-    ],
+    "images": [],
     "videos": [],
     "sources": [
       {
@@ -36961,10 +36998,6 @@
       {
         "url": "https://www.nawy.com/compound/2791-orb-towers/property/136962-apartment-typical-apartment-1-bedroom-for-sale-in-orb-towers-in-el-sheikh-zayed-by-nations-of-sky",
         "date": "2026-10-29"
-      },
-      {
-        "url": "https://www.nawy.com/compound/2791-orb-towers",
-        "date": "2026-12-28"
       }
     ],
     "updatedAt": "2026-12-28",
@@ -38096,13 +38129,7 @@
     ],
     "mapQuery": "D2N Sarai Madinet Masr",
     "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183716/high.webp",
-      "https://assets.live.beyond-creation.net/madinet-masr/media/library/CAM-D2N%20B.jpg%20%281%2930042026174336.jpg?w=1920&q=75&ext=webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183735/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183226/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183828/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183751/default.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183814/default.webp"
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/CAM-D2N%20B.jpg%20%281%2930042026174336.jpg?w=1920&q=75&ext=webp"
     ],
     "sources": [
       {
