@@ -33308,7 +33308,16 @@
       "green"
     ],
     "mapQuery": "Baymount Sokhna Maven Developments",
-    "images": [],
+    "images": [
+      "https://prod-images.nawy.com/processed/compound/cover_image/355/high.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10021/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10022/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10023/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10024/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10025/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10026/default.webp",
+      "https://prod-images.nawy.com/processed/compound_image/image/10033/default.webp"
+    ],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/355-baymount",
@@ -33329,9 +33338,13 @@
       {
         "url": "https://www.dailynewsegypt.com/?p=721094",
         "date": "2020-02-03"
+      },
+      {
+        "url": "https://www.nawy.com/compound/355-baymount-sokhna",
+        "date": "2026-12-28"
       }
     ],
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -33815,7 +33828,16 @@
       "club"
     ],
     "mapQuery": "Solare Ras El Hekma North Coast",
-    "images": [],
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193158/high.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193457/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193257/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193345/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193239/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20193023/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20192959/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2116/gallery/Screenshot%202026-06-10%20192853/default.webp"
+    ],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/2116-maison-solare",
@@ -33824,9 +33846,13 @@
       {
         "url": "https://intlbm.com/2026/05/18/misr-italia-launches-maison-solare-boutique-hotel-serviced-residences/",
         "date": "2026-05-18"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2116-maison-solare",
+        "date": "2026-12-28"
       }
     ],
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
     "sample": false
@@ -34209,7 +34235,16 @@
     ],
     "features": [],
     "mapQuery": "NASA Mall Al Wahat Road MSA University 6th of October",
-    "images": [],
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194347/high.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194532/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194500/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194625/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194548/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194604/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194515/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2640/gallery/Screenshot%202026-10-28%20194937/default.webp"
+    ],
     "videos": [],
     "sources": [
       {
@@ -34227,9 +34262,13 @@
       {
         "url": "https://www.bayut.eg/en/property/details-504145940.html",
         "date": "2026-10-25"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2640-nasa-mall",
+        "date": "2026-12-28"
       }
     ],
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
     "sample": false
@@ -34360,7 +34399,16 @@
       "club"
     ],
     "mapQuery": "Kai Sokhna Misr Italia Zaafarana Road",
-    "images": [],
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203348/high.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203416/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203450/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203504/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203522/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203556/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203631/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1968/gallery/Screenshot%202026-02-17%20203705/default.webp"
+    ],
     "videos": [],
     "sources": [
       {
@@ -34382,9 +34430,13 @@
       {
         "url": "https://cairoscene.com/Home/AD-Can-Limon-Brings-Unique-Hospitality-to-MIP-s-Kai-Sokhna",
         "date": "2026-12-20"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1968-can-limon---kai-sokhna",
+        "date": "2026-12-28"
       }
     ],
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
     "sample": false
@@ -34505,7 +34557,14 @@
       "green"
     ],
     "mapQuery": "T Pearl Torec New Zayed Dahshur Link",
-    "images": [],
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/Screenshot%202026-02-01%20231827/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/Screenshot%202026-02-01%20231851/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/Screenshot%202026-02-01%20231747/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/T.%20Pearl%20-%20duplex%20shot/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/Screenshot%202026-02-01%20231807/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/1927/gallery/Screenshot%202026-02-01%20231657/default.webp"
+    ],
     "videos": [],
     "sources": [
       {
@@ -34523,9 +34582,13 @@
       {
         "url": "https://www.bayut.eg/en/property/details-502010465.html",
         "date": "2025-05-07"
+      },
+      {
+        "url": "https://www.nawy.com/compound/1927-t-pearl",
+        "date": "2026-12-28"
       }
     ],
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
     "sample": false
@@ -36876,7 +36939,15 @@
       "green"
     ],
     "mapQuery": "ORB Towers Gamal Abdel Nasser Axis Sheikh Zayed",
-    "images": [],
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20143021/high.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20143335/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20144440/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20142821/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20144621/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20142706/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2791/gallery/Screenshot%202026-12-08%20142912/default.webp"
+    ],
     "videos": [],
     "sources": [
       {
@@ -36890,9 +36961,13 @@
       {
         "url": "https://www.nawy.com/compound/2791-orb-towers/property/136962-apartment-typical-apartment-1-bedroom-for-sale-in-orb-towers-in-el-sheikh-zayed-by-nations-of-sky",
         "date": "2026-10-29"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2791-orb-towers",
+        "date": "2026-12-28"
       }
     ],
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-28",
     "posted": false,
     "postedAt": null,
     "sample": false,
@@ -37157,7 +37232,9 @@
       "Concierge and hotel services"
     ],
     "mapQuery": "ZED East ORA New Cairo",
-    "images": [],
+    "images": [
+      "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6af5ad90c8ed60eaddd002a5/Levora%20Tower%20Luxury%20Residences.png"
+    ],
     "sources": [
       {
         "url": "https://www.nawy.com/compound/2879-levora-tower",
@@ -37771,6 +37848,393 @@
       {
         "url": "https://invest-gate.me/?p=75774",
         "date": "2025-09-01"
+      }
+    ]
+  },
+  {
+    "videos": [],
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false,
+    "updatedAt": "2026-12-28",
+    "id": "mada-ain-sokhna",
+    "name": "مدى",
+    "nameEn": "Mada",
+    "brandName": "Mada",
+    "developer": "وادي دجلة للتطوير العقاري",
+    "city": "العين السخنة",
+    "district": "العين السخنة - على شط البحر الأحمر مباشرة، والجبل وراه",
+    "district_en": "Ain Sokhna - directly on the Red Sea shore, with the mountains behind it",
+    "types": [
+      "شاليه"
+    ],
+    "purposes": [
+      "مصيف",
+      "استثمار"
+    ],
+    "tag": "coastal",
+    "priceFrom": 9.6,
+    "areaFrom": 80,
+    "rooms": [
+      2,
+      3
+    ],
+    "landArea": "7 فدان",
+    "landArea_en": "7 feddans",
+    "floors": "أرضي + 6",
+    "floors_en": "Ground + 6",
+    "downPct": 5,
+    "years": 8,
+    "delivery": 2028,
+    "unitTypes": [
+      {
+        "type": "شاليه",
+        "beds": "2",
+        "areaFrom": 80,
+        "priceFrom": 9.6
+      },
+      {
+        "type": "شاليه",
+        "beds": "3",
+        "areaFrom": 135,
+        "priceFrom": 14
+      }
+    ],
+    "features": [
+      "sea",
+      "pool",
+      "green",
+      "lagoon"
+    ],
+    "about": "مدى أحدث مشروع لوادي دجلة في العين السخنة، قرية صغيرة على حوالي 7 فدان على البحر مباشرة بواجهة بحرية حوالي 250 متر، والجبل وراها. المشروع كله شاليهات 2 و 3 غرف في مباني أرضي + 6 قريبة من البحر بحوالي 100 متر وبإطلالات مباشرة عليه، وحوالي 87% من الأرض لاندسكيب ولاجونات ومساحات مفتوحة. الشاليه الـ 2 غرف يبدأ من 80 متر وحوالي 9.6 مليون جنيه، والـ 3 غرف من 135 متر وحوالي 14 مليون، بمقدم 5% وتقسيط على 8 سنين، والتسليم المتوقع 2028.",
+    "about_en": "Mada is Wadi Degla's newest project in Ain Sokhna: a small resort on about 7 feddans directly on the sea, with roughly 250 m of beachfront and the mountains behind it. It is all 2- and 3-bedroom chalets in ground + 6 buildings about 100 m from the water with direct sea views, and about 87% of the land is landscaping, lagoons and open space. 2-bedroom chalets start from 80 m² at about EGP 9.6 million and 3-bedroom chalets from 135 m² at about EGP 14 million, with a 5% down payment over 8 years and expected delivery in 2028.",
+    "highlights": [
+      "على البحر مباشرة",
+      "87% لاندسكيب ولاجونات",
+      "مقدم 5% وتقسيط 8 سنين"
+    ],
+    "highlights_en": [
+      "Directly on the sea",
+      "87% landscaping and lagoons",
+      "5% down payment over 8 years"
+    ],
+    "nearby": [
+      "ميناء العين السخنة",
+      "طريق القطامية - العين السخنة",
+      "طريق الجلالة",
+      "طريق الزعفرانة",
+      "مورانو وادي دجلة"
+    ],
+    "nearby_en": [
+      "Ain Sokhna Port",
+      "Katameya - Ain Sokhna Road",
+      "Galala Road",
+      "Zafarana Road",
+      "Murano Wadi Degla"
+    ],
+    "amenities": [
+      "حمام سباحة استوائي على البحر",
+      "لاجونات",
+      "كافيه على البحر",
+      "شور لاونج",
+      "حديقة للعائلة وملاعب أطفال",
+      "جاردن رياضي لليوجا والبيلاتس",
+      "ملاعب بيتش فولي",
+      "تراك للمشي والجري",
+      "جراجات",
+      "أمن وكاميرات 24 ساعة"
+    ],
+    "amenities_en": [
+      "Beachfront tropical pool",
+      "Lagoons",
+      "Coastal café",
+      "Shore lounge",
+      "Family garden and kids' play area",
+      "Active garden for yoga and Pilates",
+      "Beach volleyball",
+      "Walking and jogging tracks",
+      "Parking",
+      "24/7 security and CCTV"
+    ],
+    "mapQuery": "Mada Wadi Degla Ain Sokhna",
+    "images": [
+      "https://wadidegladevelopments.com/wp-content/uploads/2026/11/Firefly_Gemini-Flash_Transform-the-provided-master-plan-into-a-high-end-photorealistic-aerial-architectur-221933-scaled.png",
+      "https://wadidegladevelopments.com/wp-content/uploads/2026/11/1000239556.png",
+      "https://wadidegladevelopments.com/wp-content/uploads/2026/11/1000239546.png",
+      "https://wadidegladevelopments.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-10.32.41-AM-1.jpeg",
+      "https://wadidegladevelopments.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-10.32.41-AM-2.jpeg",
+      "https://wadidegladevelopments.com/wp-content/uploads/2026/11/1000239554.png",
+      "https://wadidegladevelopments.com/wp-content/uploads/2026/11/1000239548.png"
+    ],
+    "imageFit": [
+      0
+    ],
+    "sources": [
+      {
+        "url": "https://wadidegladevelopments.com/projects/mada/",
+        "date": "2026-12-28"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2931-mada",
+        "date": "2026-12-25"
+      },
+      {
+        "url": "https://www.property-eg.com/ain-sokhna/mada/",
+        "date": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "videos": [],
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false,
+    "updatedAt": "2026-12-28",
+    "id": "d2n-sarai-mostakbal-city",
+    "name": "داي تو نايت",
+    "nameEn": "Day 2 Night (D2N)",
+    "brandName": "D2N",
+    "developer": "مدينة مصر",
+    "city": "مستقبل سيتي",
+    "district": "سراي - Sarai Business District على محور الأمل، جنب مدينتي",
+    "district_en": "Sarai - Sarai Business District on Al Amal Axis, next to Madinaty",
+    "types": [
+      "تجاري",
+      "إداري",
+      "طبي"
+    ],
+    "purposes": [
+      "استثمار"
+    ],
+    "tag": "commercial",
+    "areaFrom": 42,
+    "areaTo": 300,
+    "landArea": "21,720 م²",
+    "landArea_en": "21,720 m²",
+    "downPct": 10,
+    "years": 16,
+    "launchDate": "2026-04",
+    "unitTypes": [
+      {
+        "type": "تجاري",
+        "areaFrom": 44,
+        "areaTo": 300
+      },
+      {
+        "type": "إداري",
+        "areaFrom": 46,
+        "areaTo": 252
+      },
+      {
+        "type": "طبي",
+        "areaFrom": 42,
+        "areaTo": 217
+      }
+    ],
+    "features": [
+      "green"
+    ],
+    "about": "D2N (داي تو نايت) أول مجمع تجاري متكامل جوه سراي من مدينة مصر، على حوالي 21,720 متر في Sarai Business District بواجهة مباشرة على محور الأمل. المشروع بيجمع محلات ومطاعم وكافيهات على بوديوم تجاري، ومكاتب إدارية، وهاب طبي فيه عيادات وصيدلية ومعامل وأشعة، وحواليهم ساحات مفتوحة ولاندسكيب ومسطحات مية. المحلات من 44 لـ 300 متر، والمكاتب من 46 لـ 252 متر، والعيادات من 42 لـ 217 متر، ونظام السداد بمقدم 10% وتقسيط لحد 16 سنة.",
+    "about_en": "D2N (Day 2 Night) is Madinet Masr's first fully integrated commercial complex inside Sarai, on about 21,720 m² in the Sarai Business District with direct frontage on Al Amal Axis. It brings together shops, restaurants and cafés on a retail podium, administrative offices and a medical hub with clinics, a pharmacy, labs and radiology, surrounded by open courtyards, landscaping and water features. Shops range from 44 to 300 m², offices from 46 to 252 m² and clinics from 42 to 217 m², with a 10% down payment and installments over up to 16 years.",
+    "highlights": [
+      "أول مجمع تجاري متكامل في سراي",
+      "محلات ومكاتب وعيادات",
+      "مقدم 10% وتقسيط لحد 16 سنة"
+    ],
+    "highlights_en": [
+      "Sarai's first integrated commercial complex",
+      "Shops, offices and clinics",
+      "10% down payment, up to 16 years"
+    ],
+    "nearby": [
+      "محور الأمل",
+      "طريق القاهرة - السويس",
+      "مدينتي",
+      "مستقبل سيتي",
+      "العاصمة الإدارية",
+      "الجامعة الأمريكية بالتجمع",
+      "الطريق الدائري الإقليمي"
+    ],
+    "nearby_en": [
+      "Al Amal Axis",
+      "Cairo - Suez Road",
+      "Madinaty",
+      "Mostakbal City",
+      "New Administrative Capital",
+      "AUC New Cairo",
+      "Regional Ring Road"
+    ],
+    "amenities": [
+      "محلات لبراندات",
+      "مطاعم وكافيهات",
+      "عيادات وصيدلية",
+      "معامل وأشعة",
+      "جيم",
+      "سوبر ماركت",
+      "بنوك",
+      "مساحات عمل مشتركة",
+      "قاعات اجتماعات",
+      "ساحات للفعاليات",
+      "لاندسكيب ومسطحات مية",
+      "أمن وكاميرات"
+    ],
+    "amenities_en": [
+      "Branded retail",
+      "Restaurants and cafés",
+      "Clinics and pharmacy",
+      "Labs and radiology",
+      "Gym",
+      "Supermarket",
+      "Banks",
+      "Co-working spaces",
+      "Meeting rooms",
+      "Event courtyards",
+      "Landscaping and water features",
+      "Security and CCTV"
+    ],
+    "mapQuery": "D2N Sarai Madinet Masr",
+    "images": [
+      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183716/high.webp",
+      "https://assets.live.beyond-creation.net/madinet-masr/media/library/CAM-D2N%20B.jpg%20%281%2930042026174336.jpg?w=1920&q=75&ext=webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183735/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183226/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183828/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183751/default.webp",
+      "https://prod-images.nawy.com/processed/inventory/compounds/2028/gallery/Screenshot%202026-08-19%20183814/default.webp"
+    ],
+    "sources": [
+      {
+        "url": "https://invest-gate.me/news/madinet-masr-launches-day-2-night-d2n-its-first-fully-integrated-commercial-complex-within-sarai/",
+        "date": "2026-04-07"
+      },
+      {
+        "url": "https://madinetmasr.com/en/news/d2n-launch",
+        "date": "2026-04-07"
+      },
+      {
+        "url": "https://www.nawy.com/compound/2028-d2n---sarai",
+        "date": "2026-12-28"
+      }
+    ]
+  },
+  {
+    "videos": [],
+    "posted": false,
+    "postedAt": null,
+    "sample": false,
+    "soldOut": false,
+    "updatedAt": "2026-12-28",
+    "id": "everyday-stay-new-cairo",
+    "name": "إيفري داي ستاي",
+    "nameEn": "Everyday Stay",
+    "brandName": "Everyday Stay",
+    "developer": "الأهلي صبور",
+    "city": "القاهرة الجديدة",
+    "district": "القاهرة الجديدة - حي الياسمين، جوه مرحلة Everyday في كمبوند The Mornings",
+    "district_en": "New Cairo - El Yasmin District, inside the Everyday phase of The Mornings compound",
+    "types": [
+      "شقة فندقية",
+      "استوديو"
+    ],
+    "purposes": [
+      "استثمار"
+    ],
+    "tag": "residential",
+    "priceFrom": 5.9,
+    "areaFrom": 46,
+    "rooms": [
+      1
+    ],
+    "downPct": 5,
+    "years": 9,
+    "unitTypes": [
+      {
+        "type": "استوديو",
+        "areaFrom": 46
+      },
+      {
+        "type": "شقة فندقية",
+        "beds": "1",
+        "areaFrom": 62
+      }
+    ],
+    "features": [
+      "finished"
+    ],
+    "about": "Everyday Stay مشروع شقق فندقية صغير من الأهلي صبور في القاهرة الجديدة، في الدور الخامس من المبنى الإداري جوه مرحلة Everyday في كمبوند The Mornings بحي الياسمين، وإدارته الفندقية مع BirdNest. الوحدات استوديوهات من 46 متر وشقق غرفة نوم من 62 متر، كلها بمطبخ صغير وتراس خاص، والفكرة إنك تشتري وحدة والإدارة الفندقية تأجرها وتديرها لك. الأسعار تبدأ من حوالي 5.9 مليون جنيه، وفيه أنظمة سداد: مقدم 5% على 8 أو 9 سنين، أو 10% على 10 سنين.",
+    "about_en": "Everyday Stay is a boutique serviced-residence project by Al Ahly Sabbour in New Cairo, on the fifth floor of the administrative building in the Everyday phase of The Mornings compound in El Yasmin District, with hotel management by BirdNest. Units are studios from 46 m² and one-bedroom apartments from 62 m², each with a kitchenette and private terrace, and the idea is that you own the unit while the operator rents and manages it for you. Prices start from about EGP 5.9 million, with plans of 5% down over 8 or 9 years, or 10% down over 10 years.",
+    "highlights": [
+      "إدارة فندقية من BirdNest",
+      "استوديوهات من 46 متر",
+      "مقدم 5% وتقسيط لحد 9 سنين"
+    ],
+    "highlights_en": [
+      "Hotel management by BirdNest",
+      "Studios from 46 m²",
+      "5% down payment, up to 9 years"
+    ],
+    "nearby": [
+      "شارع التسعين",
+      "محور السادات",
+      "محور جمال عبد الناصر",
+      "الطريق الدائري",
+      "دوسيت ثاني ليك فيو",
+      "مدينة الرحاب",
+      "كايرو فستيفال سيتي",
+      "الجامعة الأمريكية",
+      "مطار القاهرة"
+    ],
+    "nearby_en": [
+      "90th Street",
+      "El Sadat Axis",
+      "Gamal Abdel Nasser Axis",
+      "Ring Road",
+      "Dusit Thani LakeView",
+      "Al Rehab City",
+      "Cairo Festival City",
+      "American University in Cairo",
+      "Cairo Airport"
+    ],
+    "amenities": [
+      "ريسبشن 24 ساعة",
+      "هاوس كيبينج",
+      "لاندري",
+      "كونسيرج",
+      "روم سيرفس",
+      "بيكري وكافيه في اللوبي",
+      "مساحات خارجية",
+      "مساحات عمل مشتركة",
+      "عيادات",
+      "محلات ومطاعم",
+      "أمن"
+    ],
+    "amenities_en": [
+      "24/7 front desk",
+      "Housekeeping",
+      "Laundry",
+      "Concierge",
+      "Room service",
+      "Lobby bakery and café",
+      "Outdoor areas",
+      "Co-working spaces",
+      "Clinics",
+      "Retail and dining",
+      "Security"
+    ],
+    "mapQuery": "The Mornings Al Ahly Sabbour New Cairo",
+    "images": [
+      "https://s3.eu-central-1.amazonaws.com/prod.images.cooingestate.com/launches/cover_images/6b151e48ab3cbca4b9e4d4da/Everyday%20Stay%20Corporate%20Brand%20Layout.png"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nawy.com/compound/2930-everyday-stay",
+        "date": "2026-12-28"
+      },
+      {
+        "url": "https://www.nawy.com/new-launches",
+        "date": "2026-12-27"
       }
     ]
   }

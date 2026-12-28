@@ -272,6 +272,9 @@
 - [PX](https://imoo-real-estate.com/en/p/px-palm-hills-6-october/): apartments & villas in 6th of October
 - [KOR](https://imoo-real-estate.com/en/p/kor-new-capital/): shops, offices & clinics in New Capital
 - [Elaia](https://imoo-real-estate.com/en/p/elaia-new-heliopolis/): apartments & villas in El Shorouk / New Heliopolis
+- [Mada](https://imoo-real-estate.com/en/p/mada-ain-sokhna/): chalets & villas in Ain Sokhna
+- [Day 2 Night (D2N)](https://imoo-real-estate.com/en/p/d2n-sarai-mostakbal-city/): shops, offices & clinics in Mostakbal City
+- [Everyday Stay](https://imoo-real-estate.com/en/p/everyday-stay-new-cairo/): apartments in New Cairo
 
 ## All projects in one table
 - [Projects as Markdown (Arabic)](https://imoo-real-estate.com/projects.md)
@@ -283,7 +286,7 @@
 - [Compounds & projects in New Zayed](https://imoo-real-estate.com/en/c/new-zayed/): 36 projects compared by price, size, payment plan and delivery
 - [Apartments for sale in New Zayed](https://imoo-real-estate.com/en/c/new-zayed-apartments/): 18 projects compared by price, size, payment plan and delivery
 - [Villas & townhouses for sale in New Zayed](https://imoo-real-estate.com/en/c/new-zayed-villas/): 29 projects compared by price, size, payment plan and delivery
-- [Compounds & projects in New Cairo](https://imoo-real-estate.com/en/c/new-cairo/): 30 projects compared by price, size, payment plan and delivery
+- [Compounds & projects in New Cairo](https://imoo-real-estate.com/en/c/new-cairo/): 31 projects compared by price, size, payment plan and delivery
 - [Apartments for sale in New Cairo](https://imoo-real-estate.com/en/c/new-cairo-apartments/): 17 projects compared by price, size, payment plan and delivery
 - [Villas & townhouses for sale in New Cairo](https://imoo-real-estate.com/en/c/new-cairo-villas/): 12 projects compared by price, size, payment plan and delivery
 - [Shops for sale in New Cairo](https://imoo-real-estate.com/en/c/new-cairo-shops/): 12 projects compared by price, size, payment plan and delivery
@@ -300,22 +303,22 @@
 - [Shops for sale in 6th of October](https://imoo-real-estate.com/en/c/6-october-shops/): 9 projects compared by price, size, payment plan and delivery
 - [Compounds & projects in Hadayek October](https://imoo-real-estate.com/en/c/hadayek-october/): 24 projects compared by price, size, payment plan and delivery
 - [Apartments for sale in Hadayek October](https://imoo-real-estate.com/en/c/hadayek-october-apartments/): 21 projects compared by price, size, payment plan and delivery
-- [Compounds & projects in New Obour](https://imoo-real-estate.com/en/c/new-obour/): 15 projects compared by price, size, payment plan and delivery
-- [Apartments for sale in New Obour](https://imoo-real-estate.com/en/c/new-obour-apartments/): 11 projects compared by price, size, payment plan and delivery
-- [Compounds & projects in Mostakbal City](https://imoo-real-estate.com/en/c/mostakbal-city/): 15 projects compared by price, size, payment plan and delivery
+- [Compounds & projects in Mostakbal City](https://imoo-real-estate.com/en/c/mostakbal-city/): 16 projects compared by price, size, payment plan and delivery
 - [Apartments for sale in Mostakbal City](https://imoo-real-estate.com/en/c/mostakbal-city-apartments/): 13 projects compared by price, size, payment plan and delivery
 - [Villas & townhouses for sale in Mostakbal City](https://imoo-real-estate.com/en/c/mostakbal-city-villas/): 11 projects compared by price, size, payment plan and delivery
+- [Compounds & projects in Ain Sokhna](https://imoo-real-estate.com/en/c/ain-sokhna/): 15 projects compared by price, size, payment plan and delivery
+- [Villas & townhouses for sale in Ain Sokhna](https://imoo-real-estate.com/en/c/ain-sokhna-villas/): 11 projects compared by price, size, payment plan and delivery
+- [Chalets for sale in Ain Sokhna](https://imoo-real-estate.com/en/c/ain-sokhna-chalets/): 15 projects compared by price, size, payment plan and delivery
+- [Compounds & projects in New Obour](https://imoo-real-estate.com/en/c/new-obour/): 15 projects compared by price, size, payment plan and delivery
+- [Apartments for sale in New Obour](https://imoo-real-estate.com/en/c/new-obour-apartments/): 11 projects compared by price, size, payment plan and delivery
 - [Compounds & projects in El Shorouk & New Heliopolis](https://imoo-real-estate.com/en/c/shorouk-new-heliopolis/): 14 projects compared by price, size, payment plan and delivery
 - [Apartments for sale in El Shorouk & New Heliopolis](https://imoo-real-estate.com/en/c/shorouk-new-heliopolis-apartments/): 10 projects compared by price, size, payment plan and delivery
-- [Compounds & projects in Ain Sokhna](https://imoo-real-estate.com/en/c/ain-sokhna/): 14 projects compared by price, size, payment plan and delivery
-- [Villas & townhouses for sale in Ain Sokhna](https://imoo-real-estate.com/en/c/ain-sokhna-villas/): 11 projects compared by price, size, payment plan and delivery
-- [Chalets for sale in Ain Sokhna](https://imoo-real-estate.com/en/c/ain-sokhna-chalets/): 14 projects compared by price, size, payment plan and delivery
 - [Apartments for sale in Egypt](https://imoo-real-estate.com/en/c/apartments/): 155 projects compared by price, size, payment plan and delivery
 - [Villas & townhouses for sale in Egypt](https://imoo-real-estate.com/en/c/villas/): 113 projects compared by price, size, payment plan and delivery
-- [Chalets for sale in Egypt](https://imoo-real-estate.com/en/c/chalets/): 37 projects compared by price, size, payment plan and delivery
-- [Shops for sale in Egypt](https://imoo-real-estate.com/en/c/shops/): 59 projects compared by price, size, payment plan and delivery
-- [Offices for sale in Egypt](https://imoo-real-estate.com/en/c/offices/): 55 projects compared by price, size, payment plan and delivery
-- [Clinics for sale in Egypt](https://imoo-real-estate.com/en/c/clinics/): 52 projects compared by price, size, payment plan and delivery
+- [Chalets for sale in Egypt](https://imoo-real-estate.com/en/c/chalets/): 38 projects compared by price, size, payment plan and delivery
+- [Shops for sale in Egypt](https://imoo-real-estate.com/en/c/shops/): 60 projects compared by price, size, payment plan and delivery
+- [Offices for sale in Egypt](https://imoo-real-estate.com/en/c/offices/): 56 projects compared by price, size, payment plan and delivery
+- [Clinics for sale in Egypt](https://imoo-real-estate.com/en/c/clinics/): 53 projects compared by price, size, payment plan and delivery
 
 ## Developers
 - [Al Amaken Developments](https://imoo-real-estate.com/en/d/al-amaken-developments/)

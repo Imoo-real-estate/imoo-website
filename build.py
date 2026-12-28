@@ -409,11 +409,48 @@ def build_pages(lang):
                **({'description': dv['about']} if dv.get('about') else {})},
               {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'numberOfItems': len(ps),
                'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'name': p['name'], 'url': base + 'p/%s/' % p['id']} for k, p in enumerate(ps)]}]
+        # السيو: Organization فيه url و sameAs (موقع المطور)، BreadcrumbList، وأسئلة شائعة حقيقية محسوبة من بيانات مشاريعه (أماكنها، أقل سعر، أقل مقدم وأطول تقسيط، التسليم القريب)
+        ar = lang == 'ar'
+        sps = [src_by_id[p['id']] for p in ps]
+        act = [q for q in sps if not q.get('soldOut')]
+        dweb = (D.get(sps[0].get('developer'), {}) or {}).get('website', '')
+        ld[0].update({'@id': durl + '#org', 'url': durl, **({'sameAs': [dweb]} if dweb.startswith('https://') else {})})
+        crumbs = [(l['home'], base), (l['all'], base + '#all-projects'), (dv['name'], durl)]
+        ld.append({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'name': a, 'item': b} for k, (a, b) in enumerate(crumbs)]})
+        cities = list(dict.fromkeys(q['city'] for q in sps))
+        cname = lambda c: area_ar(c) if ar else area_en(c)
+        nmq = lambda q: en_by_id[q['id']]['name']
+        dqa = []
+        if ar:
+            dqa.append(('مشاريع %s فين؟' % dv['name'], 'عند %s على IMOO %d %s في: %s.' % (dv['name'], len(ps), 'مشروع' if len(ps) > 10 or len(ps) == 1 else 'مشاريع', '، '.join('%s (%s)' % (cname(c), '، '.join(nmq(q) for q in sps if q['city'] == c)) for c in cities))))
+        else:
+            dqa.append(('Where are %s projects?' % dv['name'], '%s has %d project%s on IMOO in: %s.' % (dv['name'], len(ps), '' if len(ps) == 1 else 's', '; '.join('%s (%s)' % (cname(c), ', '.join(nmq(q) for q in sps if q['city'] == c)) for c in cities))))
+        prs = [q for q in act if q.get('priceFrom') and not q.get('sample')]
+        if prs:
+            q = min(prs, key=lambda q: q['priceFrom'])
+            dqa.append(('أسعار مشاريع %s بتبدأ من كام؟' % dv['name'], 'أقل سعر بداية مسجل عندنا لمشاريع %s حوالي %s مليون جنيه في %s، حسب آخر بيانات متاحة.' % (dv['name'], fmt(q['priceFrom']), nmq(q))) if ar else
+                       ('What are %s starting prices?' % dv['name'], 'The lowest starting price we have for %s is about EGP %s million in %s, based on the latest available data.' % (dv['name'], fmt(q['priceFrom']), nmq(q))))
+        dn = [q for q in act if isinstance(q.get('downPct'), (int, float)) and not q.get('sample')]
+        yy = [q for q in act if q.get('years') and not q.get('sample')]
+        if dn or yy:
+            parts = []
+            if dn: q = min(dn, key=lambda q: q['downPct']); parts.append(('مقدم يبدأ من %s%% في %s' % (fmt(q['downPct']), nmq(q))) if ar else ('down payments from %s%% in %s' % (fmt(q['downPct']), nmq(q))))
+            if yy: q = max(yy, key=lambda q: q['years']); parts.append(('تقسيط لحد %s %s في %s' % (fmt(q['years']), 'سنين' if q['years'] <= 10 else 'سنة', nmq(q))) if ar else ('installments over up to %s years in %s' % (fmt(q['years']), nmq(q))))
+            dqa.append(('أنظمة السداد في مشاريع %s؟' % dv['name'], 'فيه ' + ' و'.join(parts) + '. أنظمة السداد بتتغير، وبتتأكد مع المستشار حسب آخر قائمة من المطور.') if ar else
+                       ('What payment plans does %s offer?' % dv['name'], 'There are ' + ' and '.join(parts) + '. Plans change and are confirmed against the developer\'s latest price list.'))
+        yr = int(today[:4]); soon = [q for q in act if q.get('delivery') and not q.get('sample') and int(str(q['delivery'])[:4]) <= yr + 1]
+        if soon:
+            dqa.append(('فيه مشاريع لـ %s تسليمها قريب؟' % dv['name'], 'أيوه: %s.' % '، '.join('%s (%s)' % (nmq(q), q['delivery']) for q in soon[:6])) if ar else
+                       ('Does %s have projects delivering soon?' % dv['name'], 'Yes: %s.' % ', '.join('%s (%s)' % (nmq(q), q['delivery']) for q in soon[:6])))
+        ld.append({'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': b}} for a, b in dqa]})
+        alinks = [(c, AREA_SLUG[c]) for c in cities if AREA_SLUG.get(c) in {y['slug'] for y in LP}]
         h = [head(title, desc, durl, URL + 'assets/og-image_1200x630.png', ld, waq(l['dWa'] % dv['name']), other)]
         h.append('<nav class="bc"><a href="../../index.html">%s</a> › <a href="../../index.html#all-projects">%s</a> › %s</nav>' % (l['home'], l['all'], e(dv['name'])))
         h.append('<section class="box dev" style="margin-top:14px">%s<div><h1 style="margin:0">%s</h1><p>%s</p></div></section>' % (logo_html(dv), e(dv['name']), e(dv['about'] or '')))
         h.append('<h2 style="margin-top:24px">%s</h2><div class="plist">%s</div>' % (e(l['dH'] % (dv['name'], len(ps))), ''.join(
             '<a href="../../p/%s/index.html"><b>%s</b><span>%s · %s</span></a>' % (e(p['id']), e(p['name'] + ' ' + p['nameEn']), e(p['city']), e(l['sep'].join(p['types']))) for p in ps)))
+        if alinks: h.append('<p class="note">%s %s</p>' % ('مشاريع تانية في نفس المناطق:' if ar else 'More projects in the same areas:', ' · '.join('<a href="../../c/%s/index.html">%s</a>' % (sl, e(lp_label(dict(city=c, g=None), lang))) for c, sl in alinks)))
+        h.append('<section class="box"><h2>%s</h2>%s</section>' % (e(l['h_faq'] % dv['name']), ''.join('<h3 style="font-size:18px;margin:12px 0 4px">%s</h3><p style="margin:0">%s</p>' % (e(a), e(b)) for a, b in dqa)))
         h.append(foot)
         os.makedirs(os.path.join(root, 'd', slug), exist_ok=True)
         open(os.path.join(root, 'd', slug, 'index.html'), 'w', encoding='utf-8').write(clean_links('\n'.join(h), lang))

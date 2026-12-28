@@ -1,6 +1,6 @@
 # IMOO Real Estate: مشاريع المدن الجديدة
 
-Updated 2026-12-27. 262 projects from 185 developers. Prices are developer starting prices in EGP millions. Contact: +201110507369.
+Updated 2026-12-28. 265 projects from 185 developers. Prices are developer starting prices in EGP millions. Contact: +201110507369.
 
 
 ## الشيخ زايد (36 مشروع)
@@ -85,7 +85,7 @@ Updated 2026-12-27. 262 projects from 185 developers. Prices are developer start
 | VYNT | دي إم للتطوير العقاري | شقة، شقة فندقية، تجاري، إداري، طبي | السعر عند التواصل | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/vynt-new-zayed/ |
 | White | بليدج للتطوير العقاري | شقة | السعر عند التواصل | 10% | — | 2028 | https://imoo-real-estate.com/p/white-sheikh-zayed/ |
 
-## القاهرة الجديدة (30 مشروع)
+## القاهرة الجديدة (31 مشروع)
 
 | المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
 |---|---|---|---|---|---|---|---|
@@ -100,6 +100,7 @@ Updated 2026-12-27. 262 projects from 185 developers. Prices are developer start
 | Moray | ماين ماركس للتطوير العقاري | استوديو، شقة | يبدأ من 5.3 مليون | 0% | 6 سنين | 2028 | https://imoo-real-estate.com/p/moray-new-cairo/ |
 | ZONE-X | آر إي للتطوير العقاري | تجاري، إداري، طبي | يبدأ من 5.5 مليون | 5% | 8 سنين | 2029 | https://imoo-real-estate.com/p/zone-x-mall-new-cairo/ |
 | E Square | إيجي تاورز للتطوير العقاري | تجاري، إداري، طبي | يبدأ من 5.8 مليون | 2.5% | 9 سنين | 2029 | https://imoo-real-estate.com/p/e-square/ |
+| Everyday Stay | الأهلي صبور | شقة فندقية، استوديو | يبدأ من 5.9 مليون | 5% | 9 سنين | — | https://imoo-real-estate.com/p/everyday-stay-new-cairo/ |
 | Palm Hills New Cairo | بالم هيلز | شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 6.5 مليون | 20% | 8 سنين | 2027 | https://imoo-real-estate.com/p/palm-hills-new-cairo/ |
 | Hyde Park | هايد بارك للتطوير العقاري | شقة، دوبلكس، بنتهاوس، تاون هاوس، توين هاوس، فيلا، إداري، تجاري | يبدأ من 6.9 مليون | 5% | 10 سنين | — | https://imoo-real-estate.com/p/hyde-park/ |
 | KIN | Imarrae | شقة، تاون هاوس | يبدأ من 7 مليون | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/kin-new-cairo/ |
@@ -242,7 +243,7 @@ Updated 2026-12-27. 262 projects from 185 developers. Prices are developer start
 | Pyramids Hills | أورا للتطوير | شقة، تاون هاوس | السعر عند التواصل | 10% | 8 سنين | 2024 | https://imoo-real-estate.com/p/pyramids-hills-6-october/ |
 | HAYAH Residence | جواد للتطوير العقاري | شقة، شقة فندقية، تجاري | السعر عند التواصل | 10% | 8 سنين | 2029 | https://imoo-real-estate.com/p/hayah-residence-6-october/ |
 
-## مستقبل سيتي (15 مشروع)
+## مستقبل سيتي (16 مشروع)
 
 | المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
 |---|---|---|---|---|---|---|---|
@@ -261,6 +262,27 @@ Updated 2026-12-27. 262 projects from 185 developers. Prices are developer start
 | Sumou Boulevard | باراجون أدير | شقة، استوديو، بنتهاوس، شقة فندقية، إداري، تجاري | السعر عند التواصل | 5% | 10 سنين | 2028 | https://imoo-real-estate.com/p/sumou-boulevard-mostakbal-city/ |
 | Rosail City | خالد صبري للتطوير العقاري | شقة، دوبلكس، فيلا، توين هاوس، تاون هاوس | السعر عند التواصل | 5% | 10 سنين | 2028 | https://imoo-real-estate.com/p/rosail-city-mostakbal-city/ |
 | XCHANGE | حسن علام | تجاري، إداري، طبي | السعر عند التواصل | 5% | 9 سنين | — | https://imoo-real-estate.com/p/xchange-haptown/ |
+| D2N | مدينة مصر | تجاري، إداري، طبي | السعر عند التواصل | 10% | 16 سنة | — | https://imoo-real-estate.com/p/d2n-sarai-mostakbal-city/ |
+
+## العين السخنة (15 مشروع)
+
+| المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
+|---|---|---|---|---|---|---|---|
+| Windora | لاسيرينا جروب | استوديو، شاليه | يبدأ من 2.6 مليون | 10% | 9 سنين | 2030 | https://imoo-real-estate.com/p/windora-ain-sokhna/ |
+| Palm Azure | كونفوي للتطوير العقاري | شاليه، توين هاوس، فيلا | يبدأ من 3.5 مليون | 5% | 6 سنين | 2029 | https://imoo-real-estate.com/p/palm-azure-ain-sokhna/ |
+| Solara | إم جي للتطوير العقاري | استوديو، شاليه | يبدأ من 3.6 مليون | 10% | 10 سنين | 2030 | https://imoo-real-estate.com/p/solara-ain-sokhna/ |
+| Jebal El Sokhna | بايونيرز للتطوير العقاري | شاليه، شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 4.4 مليون | 5% | 14 سنة | 2027 | https://imoo-real-estate.com/p/jebal-resort/ |
+| Baymount | مافن للتطوير العقاري | شاليه، شقة فندقية، توين هاوس، فيلا | يبدأ من 4.6 مليون | 5% | 9 سنين | — | https://imoo-real-estate.com/p/baymount-ain-sokhna/ |
+| Ojo | وادي دجلة للتطوير العقاري | شاليه، تاون هاوس، فيلا | يبدأ من 5.7 مليون | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/ojo-murano-ain-sokhna/ |
+| Telal Sokhna | رؤية للتطوير | شاليه، توين هاوس، تاون هاوس، فيلا | يبدأ من 6.3 مليون | 5% | 12 سنة | 2030 | https://imoo-real-estate.com/p/telal-sokhna/ |
+| Can Limon | مصر إيطاليا | شاليه، شقة فندقية، لوفت، استوديو، توين هاوس، فيلا | يبدأ من 7.5 مليون | 5% | 8 سنين | 2028 | https://imoo-real-estate.com/p/can-limon-kai-sokhna/ |
+| IL Monte Galala | تطوير مصر | شاليه، شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 7.7 مليون | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/il-monte-galala/ |
+| Selina Carnelia | أجنا للتطوير العقاري | استوديو، شاليه | يبدأ من 8.5 مليون | 5% | 8 سنين | 2030 | https://imoo-real-estate.com/p/selina-carnelia-ain-sokhna/ |
+| Mada | وادي دجلة للتطوير العقاري | شاليه | يبدأ من 9.6 مليون | 5% | 8 سنين | 2028 | https://imoo-real-estate.com/p/mada-ain-sokhna/ |
+| Azha | مدار | شاليه، شقة، بنتهاوس، تاون هاوس، توين هاوس، فيلا | السعر عند التواصل | 5% | 8 سنين | 2027 | https://imoo-real-estate.com/p/azha/ |
+| La Vista Gardens | لافيستا | شاليه، توين هاوس، فيلا، تاون هاوس | السعر عند التواصل | 5% | 8 سنين | 2026 | https://imoo-real-estate.com/p/la-vista-gardens/ |
+| Galala City |  | شقة، شاليه، فيلا، استوديو | السعر عند التواصل | 5% | 6 سنين | — | https://imoo-real-estate.com/p/galala-city/ |
+| Ayalora | ألارينوفا | شاليه، شقة فندقية، تاون هاوس، توين هاوس، فيلا | السعر عند التواصل | 10% | 7 سنين | 2028 | https://imoo-real-estate.com/p/steigenberger-ayalora-ain-sokhna/ |
 
 ## العبور الجديدة (15 مشروع)
 
@@ -300,22 +322,3 @@ Updated 2026-12-27. 262 projects from 185 developers. Prices are developer start
 | POINT HUB | تي آي جي للتطوير العقاري | تجاري، طبي، إداري | السعر عند التواصل | 5% | 4 سنين | — | https://imoo-real-estate.com/p/point-hub-mall-shorouk/ |
 | Talala | مدينة مصر | شقة، دوبلكس، تاون هاوس، فيلا | السعر عند التواصل | 4% | 15 سنة | 2031 | https://imoo-real-estate.com/p/talala-new-heliopolis/ |
 | ELAIA | أجاد للتطوير العقاري | شقة، تاون هاوس، فيلا | السعر عند التواصل | — | 10 سنين | — | https://imoo-real-estate.com/p/elaia-new-heliopolis/ |
-
-## العين السخنة (14 مشروع)
-
-| المشروع | المطور | الوحدات | السعر | المقدم | التقسيط | التسليم | الصفحة |
-|---|---|---|---|---|---|---|---|
-| Windora | لاسيرينا جروب | استوديو، شاليه | يبدأ من 2.6 مليون | 10% | 9 سنين | 2030 | https://imoo-real-estate.com/p/windora-ain-sokhna/ |
-| Palm Azure | كونفوي للتطوير العقاري | شاليه، توين هاوس، فيلا | يبدأ من 3.5 مليون | 5% | 6 سنين | 2029 | https://imoo-real-estate.com/p/palm-azure-ain-sokhna/ |
-| Solara | إم جي للتطوير العقاري | استوديو، شاليه | يبدأ من 3.6 مليون | 10% | 10 سنين | 2030 | https://imoo-real-estate.com/p/solara-ain-sokhna/ |
-| Jebal El Sokhna | بايونيرز للتطوير العقاري | شاليه، شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 4.4 مليون | 5% | 14 سنة | 2027 | https://imoo-real-estate.com/p/jebal-resort/ |
-| Baymount | مافن للتطوير العقاري | شاليه، شقة فندقية، توين هاوس، فيلا | يبدأ من 4.6 مليون | 5% | 9 سنين | — | https://imoo-real-estate.com/p/baymount-ain-sokhna/ |
-| Ojo | وادي دجلة للتطوير العقاري | شاليه، تاون هاوس، فيلا | يبدأ من 5.7 مليون | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/ojo-murano-ain-sokhna/ |
-| Telal Sokhna | رؤية للتطوير | شاليه، توين هاوس، تاون هاوس، فيلا | يبدأ من 6.3 مليون | 5% | 12 سنة | 2030 | https://imoo-real-estate.com/p/telal-sokhna/ |
-| Can Limon | مصر إيطاليا | شاليه، شقة فندقية، لوفت، استوديو، توين هاوس، فيلا | يبدأ من 7.5 مليون | 5% | 8 سنين | 2028 | https://imoo-real-estate.com/p/can-limon-kai-sokhna/ |
-| IL Monte Galala | تطوير مصر | شاليه، شقة، تاون هاوس، توين هاوس، فيلا | يبدأ من 7.7 مليون | 5% | 10 سنين | 2030 | https://imoo-real-estate.com/p/il-monte-galala/ |
-| Selina Carnelia | أجنا للتطوير العقاري | استوديو، شاليه | يبدأ من 8.5 مليون | 5% | 8 سنين | 2030 | https://imoo-real-estate.com/p/selina-carnelia-ain-sokhna/ |
-| Azha | مدار | شاليه، شقة، بنتهاوس، تاون هاوس، توين هاوس، فيلا | السعر عند التواصل | 5% | 8 سنين | 2027 | https://imoo-real-estate.com/p/azha/ |
-| La Vista Gardens | لافيستا | شاليه، توين هاوس، فيلا، تاون هاوس | السعر عند التواصل | 5% | 8 سنين | 2026 | https://imoo-real-estate.com/p/la-vista-gardens/ |
-| Galala City |  | شقة، شاليه، فيلا، استوديو | السعر عند التواصل | 5% | 6 سنين | — | https://imoo-real-estate.com/p/galala-city/ |
-| Ayalora | ألارينوفا | شاليه، شقة فندقية، تاون هاوس، توين هاوس، فيلا | السعر عند التواصل | 10% | 7 سنين | 2028 | https://imoo-real-estate.com/p/steigenberger-ayalora-ain-sokhna/ |
