@@ -57,7 +57,7 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;direction:rtl;
 .sn small{font-size:70px;margin-right:4px}.su{font-weight:800;font-size:36px;color:#B8925E}
 .nmw{position:absolute;bottom:250px;left:0;right:0;text-align:center}
 .tag{display:inline-block;background:#D8C3A5;color:#0F2340;font-weight:800;font-size:34px;padding:6px 30px;border-radius:999px;margin-bottom:16px}
-.nm{padding:0 90px;color:#fff;text-shadow:0 4px 20px #000c;line-height:1.05}.nm.lat{font-family:M;font-weight:700;font-size:96px;letter-spacing:5px;text-transform:uppercase;direction:ltr}.nm.ar{font-weight:800;font-size:100px}
+.nm{text-wrap:balance;padding:0 90px;color:#fff;text-shadow:0 4px 20px #000c;line-height:1.05}.nm.lat{font-family:M;font-weight:700;font-size:96px;letter-spacing:5px;text-transform:uppercase;direction:ltr}.nm.ar{font-weight:800;font-size:100px}
 .cta{font-weight:800;font-size:40px;color:#F3E9DC;margin-top:16px}
 </style></head><body><div class="ph"></div><div class="fd"></div><div class="bt"></div>
 <div class="hdr"><img src="data:image/svg+xml;base64,%s"><span class="ph1"><svg viewBox="0 0 24 24">%s</svg>%s</span></div>
@@ -70,7 +70,7 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;direction:rtl;
 dt = fetch(o['images'][o.get('pick', 0)])
 if not dt: sys.exit(0)
 tmp = os.path.join(d, '_story.html'); os.makedirs(os.path.join(d, 'posts'), exist_ok=True)
-open(tmp, 'w', encoding='utf-8').write(doc.replace('@@IMG@@', 'data:image/jpeg;base64,' + base64.b64encode(dt).decode()))
+open(tmp, 'w', encoding='utf-8').write(doc.replace('@@IMG@@', 'data:image/jpeg;base64,' + base64.b64encode(dt).decode()).replace('center/cover', 'center bottom/auto %d%%' % o['zoom'] if o.get('zoom') else 'center/cover'))
 from playwright.sync_api import sync_playwright
 with sync_playwright() as pw:
     b = pw.chromium.launch(); pg = b.new_page(viewport={'width': W, 'height': H})

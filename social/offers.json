@@ -1163,7 +1163,7 @@
    "https://images.bayut.eg/thumbnails/35233649-800x600.jpeg",
    "https://images.bayut.eg/thumbnails/35233647-800x600.jpeg"
   ],
-  "pick": 1,
+  "pick": 3,
   "batch": "feb-story",
   "price": 1990000
  },
@@ -1185,7 +1185,8 @@
   ],
   "pick": 1,
   "batch": "feb-story",
-  "price": 5150000
+  "price": 5150000,
+  "zoom": 130
  },
  {
   "id": "feb-talala-new-heliopolis",
@@ -1366,7 +1367,7 @@
    "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2025/07/Etapa_03-scaled.jpg",
    "https://cityedgedevelopments.com/cityedgedevelopmentswordpress/wp-content/uploads/2025/07/Etapa_05-scaled.jpg"
   ],
-  "pick": 3,
+  "pick": 4,
   "batch": "feb-story",
   "price": 34400000
  },
@@ -1426,7 +1427,8 @@
    "مساحات تبدأ من",
    "71",
    "متر مربع"
-  ]
+  ],
+  "zoom": 130
  },
  {
   "id": "feb-rafts-new-zayed",
@@ -1443,7 +1445,7 @@
    "https://new-projects-media.propertyfinder.com/project/9e764c6d-efec-4d51-b206-37eee940a0e1/gallery/image/L_U7O-QjQQpmRHoNohR5w1jW0mnEj5isZr1l6CJcKYk=/big.webp",
    "https://new-projects-media.propertyfinder.com/project/9e764c6d-efec-4d51-b206-37eee940a0e1/gallery/image/0Ocoazf5cfP_BzKqFdiOnACsjL1HhfZ_JzX80NxrnzY=/big.webp"
   ],
-  "pick": 4,
+  "pick": 2,
   "batch": "feb-story",
   "price": 4500000
  },
