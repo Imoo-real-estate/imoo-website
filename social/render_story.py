@@ -66,7 +66,7 @@ body{width:1080px;height:1920px;overflow:hidden;position:relative;direction:rtl;
 <div class="stats">%s</div>
 <div class="nmw"><div class="nm %s">%s</div><div class="cta">تواصل معنا الآن لمعرفة التفاصيل</div></div>
 </body></html>''' % (font('tajawal-arabic-800-normal.woff2'), font('tajawal-arabic-500-normal.woff2'), font('montserrat-latin-700-normal.woff2'),
-    logo, wa, e(phone), e(o['city']), hero, stats, 'lat' if latin else 'ar', e(name))
+    logo, wa, e(phone), e(o['city']), hero, stats, ('lat" style="font-size:78px;letter-spacing:3px' if len(name)>12 else 'lat') if latin else 'ar', e(name))
 dt = fetch(o['images'][o.get('pick', 0)])
 if not dt: sys.exit(0)
 tmp = os.path.join(d, '_story.html'); os.makedirs(os.path.join(d, 'posts'), exist_ok=True)
