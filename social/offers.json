@@ -1,334 +1,928 @@
 [
-  {
-    "id": "vie-halo",
-    "date": "2026-11-05",
-    "name": "VIE HALO",
-    "city": "القاهرة الجديدة - زمرة إيست",
-    "dp": 10,
-    "years": 8,
-    "kind": "تجاري وإداري وطبي",
-    "images": [
-      "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20122043/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123622/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123639/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123711/high.webp",
-      "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123835/high.webp"
-    ],
-    "skip": "no usable render found yet"
-  },
-  {
-    "id": "q-hills",
-    "date": "2026-11-08",
-    "name": "Q Hills",
-    "city": "زايد الجديدة",
-    "dp": 10,
-    "years": 10,
-    "kind": "سكني",
-    "site": "q-hills",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/ibW2TbPxjc_cLCf-DVeuaCQI8WyrpCfqxB_nYISNeq0=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/XPonI_U6nCHB-huniEXfN0gdDnpW8Bv6imkRfLTgEBc=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/lhvIDg4mjJ5ceM3bbxHmxplNGk2mHW2OUmkciUUgIn8=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/iFYOySjzvrEDDdFSAff5Dn9h_-pIgcC-UYSppZ-qTkA=/original.webp"
-    ],
-    "pick": 0,
-    "price": 4290000
-  },
-  {
-    "id": "gardens-modon",
-    "date": "2026-11-08",
-    "name": "Gardens",
-    "city": "العاصمة الإدارية - R8",
-    "dp": 5,
-    "years": 10,
-    "kind": "سكني",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/FBNJeaAgJs9ots124ugJz9SWLDvV6ha0eJqUanykl9c=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/eCQWAjU4mmuHCS5HfFdPtYUA_VUggficiHL9K9Ma6eE=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/UHVxv1ZDXSn1t1sS2tBPOZUAJatt60EEF5HpZdaQZNk=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/oxBObtbnmW-pGeJWK1RTANbaPYROaI1FMzb6fNgQVTQ=/original.webp"
-    ],
-    "pick": 0,
-    "site": "gardens-modon-new-capital",
-    "price": 2010000
-  },
-  {
-    "id": "asl-new-cairo",
-    "date": "2026-11-18",
-    "name": "Asl",
-    "city": "التجمع السادس",
-    "dp": 10,
-    "years": 10,
-    "kind": "سكني",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/jnIZh1oz7iojVtN72j1q4s5PkYDv5emLtMLvtVh0KDY=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/vrvAI_GVG0OE6eeDwOwpEV2plvtNCpoWFJ4QqD2jvE4=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/mObeZVOjcmGz4aO806o4xwAoma6JrT8zMSHcnUacebQ=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/FCopADn-sz-3UX5RcYAswiB8C5EwP_biTH3zIqazBfg=/original.webp"
-    ],
-    "pick": 0,
-    "site": "asl-new-cairo",
-    "price": 2400000
-  },
-  {
-    "id": "gridline",
-    "date": "2026-11-18",
-    "name": "Gridline",
-    "city": "العاصمة الإدارية - الحي المالي",
-    "dp": 10,
-    "years": 10,
-    "kind": "إداري وتجاري",
-    "site": "gridline-new-capital",
-    "images": [
-      "https://eltaameer.com/wp-content/uploads/2026/11/a6b9af44-5aa2-40ad-ba00-223cf4ce9f6b.jpeg",
-      "https://eltaameer.com/wp-content/uploads/2026/11/6c64b513-9e1d-4c76-92e5-54527a3703fc.jpeg",
-      "https://eltaameer.com/wp-content/uploads/2026/11/2515d61e-a10a-41a6-9683-07af066d3a22.jpeg"
-    ],
-    "skip": "no usable render found yet"
-  },
-  {
-    "id": "vynt",
-    "date": "2026-11-23",
-    "name": "VYNT",
-    "city": "زايد الجديدة",
-    "dp": 5,
-    "years": 10,
-    "kind": "سكني",
-    "site": "vynt-new-zayed",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/ogOs6pDszv8yYcBLgDmV1S-7bAmSAZX56M2nBAdGgD0=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/_kbK_IICLrYd2l5JHJ0sirt--uU0Ww2k3LYAtQvlZpM=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/Bp8kASzaogLFZ9N_wHWJTH3XwQdmReuqikkqJJlsJxs=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/GfgyFf5nS8U29h6h2sD94-T4nlQpj--ewMSf7HLzA5I=/original.webp"
-    ],
-    "pick": 1,
-    "areaFrom": 120
-  },
-  {
-    "id": "waterway-west",
-    "date": "2026-11-28",
-    "name": "Waterway West",
-    "city": "الشيخ زايد",
-    "dp": 5,
-    "years": 9,
-    "kind": "سكني",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/ZahE_38eL9bsgD9SnL2oh25eXMn9cvQfU2uxwpFSIcU=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/epaqO3deXtfmpFJojZrGjH_pacUFmgAvWFY66RLDqcE=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/6GufXBOJ5t5TdVTuqi1P2B-JIj0rx8q7QKxvuAyoEpY=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/JBON5WYxl9PcNDyvdNBh6ResfBK-3cDqkJEsfSgPOgE=/original.webp"
-    ],
-    "pick": 0,
-    "site": "waterway-west-sheikh-zayed",
-    "price": 10000000
-  },
-  {
-    "id": "windora",
-    "date": "2026-12-03",
-    "name": "Windora",
-    "city": "العين السخنة",
-    "dp": 5,
-    "years": 9,
-    "kind": "فندقي",
-    "site": "windora-ain-sokhna",
-    "logo": "https://lasirenagroup.com/storage/project_logo/zC0bw21DtxKBHhR0cSRXwz8aFp4IZtN8h7Y5qaDh.jpeg",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/630dd280-4a90-4857-9271-401b5a340e30/gallery/image/tNKDuNDSkfdCldCcFk_c10hcB6WwSSz822FV4xSiXDM=/original.webp",
-      "https://lasirenagroup.com/storage/projects/42/6aeaf765de30e_Windora%20Ain%20Sokhna.png"
-    ],
-    "skip": "no usable render found yet"
-  },
-  {
-    "id": "sol-square",
-    "date": "2026-12-08",
-    "name": "SOL Square",
-    "city": "التجمع الخامس - محور 79",
-    "dp": 10,
-    "years": 6,
-    "kind": "تجاري وطبي",
-    "images": [
-      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0StyHl83gTxSbp49hYsN6tLrN7qbn8uv1WXe1_Vwib3HHi_izKrPXYZ-J7ssdBy0rdpUrhPLZdPyiY6DhyphenhyphenZyrJglPpKOpeURDwwxfKvsWH255SjLqpvVlhj5xWiRdj0GYYe61kpPqsGyP14n9TAbs6rgLoVLc6dMC4F9Duc_bFbe9rAfUmDiDn_3RA20/s1500/1000120422.jpg"
-    ],
-    "skip": "no usable render found yet"
-  },
-  {
-    "id": "taif",
-    "date": "2026-12-15",
-    "name": "TAIF",
-    "city": "الشيخ زايد",
-    "dp": 10,
-    "years": 10,
-    "kind": "سكني",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/5-N_fvKqSlhxpBMAgEigqHlR9TQjP5uVspt8yNj1_g0=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/sv3rUEf7NJpMK-_nlddKNi3wce0q7b9FBcP-PzVZ2JI=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/xuhm6IDw5tA3j7ySV3Ifioh-lzgPNBHtLNVe54lA8ME=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/6VUZ-Dr27Hr1mryy9IboyaBEMmFvzWN8BRPfNiS94Es=/original.webp"
-    ],
-    "pick": 0,
-    "site": "taif-sheikh-zayed",
-    "price": 3900000
-  },
-  {
-    "id": "haus-residence",
-    "date": "2026-11-04",
-    "name": "Haus Residence",
-    "city": "الشيخ زايد",
-    "dp": 10,
-    "years": 10,
-    "kind": "فيلات وتاون هاوس",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/2ZMSorp_eBou4m4BSjSTOKbFvjfc5HXzz7jMkcPDRvY=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/F_EUXFe3RIBJTsYFAdfKb4-Wefl9HGOhfexW9i7PFDo=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/HoDK-6rmBL-k54n2UzneQz1O9Qf1P-ElLNct33_DUeQ=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/4Wygf6Uji8XYUBuP49d6J0F3KQLJGCXfY_QGcFgcpZc=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/uESMXyobhJBTLDzJftx-OiZxt7hFrSW5J973f4pLNns=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/azlmH2zoZCsqUqJsVuPtrsXBErfsmMZKDQ42PJrSJ1M=/original.webp"
-    ],
-    "pick": 0,
-    "batch": "west-dec",
-    "scheduled": "2026-12-25 15:00",
-    "price": 9200000
-  },
-  {
-    "id": "la-quilla",
-    "date": "2026-11-10",
-    "name": "La Quilla",
-    "city": "6 أكتوبر",
-    "dp": 5,
-    "years": 10,
-    "kind": "شقق",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/oLpw_y8k9NaeySi8nwvfUWNCLhKlHfWJFrPekUU9spk=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/oOfkVySdTF3jAXK2sRQ8-b3ynTSKVcu2J3v_8dTiNck=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/eEPPQbfapxLX5gvdzIyBvGBAQeaQvKYggjUt-MQBo54=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/AJ6thDZlCwGrn7CVnMqricytFgKG07vDf17Pc3TK1ZI=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/8f80JNBD_RHQIX5aF6PC0FKXxBja4UbSvixM2OCUtT0=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/M7cTX6zVXxqu05BvJSjBgXVQQnFgZpDJHV9-P1J8gyo=/original.webp"
-    ],
-    "pick": 0,
-    "batch": "west-dec",
-    "scheduled": "2026-12-26 15:00",
-    "price": 2970000
-  },
-  {
-    "id": "girona-4",
-    "date": "2026-11-10",
-    "name": "Girona 4",
-    "city": "زايد الجديدة",
-    "dp": 10,
-    "years": 10,
-    "kind": "فيلات وتاون هاوس",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/b58e34b4-f3c5-4730-ad23-271c620e393f/gallery/image/z3YDmAu_dLklnzOLILRGuVcvQLaRvBKEWRmLmhtm8ZM=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/b58e34b4-f3c5-4730-ad23-271c620e393f/gallery/image/rc5CqfRtPLLLB9qYaaIrTI-8BmyH0TR75SkEPX2y3PA=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/b58e34b4-f3c5-4730-ad23-271c620e393f/gallery/image/JnqgXZuOfxngTF3S2B10y2eTmEyLktujrvHHziIpe5w=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/b58e34b4-f3c5-4730-ad23-271c620e393f/gallery/image/spA6lCs7P_JdHPZyDWK7FPvPjJYIr4r9qWe2gPMpsCg=/original.webp"
-    ],
-    "pick": 1,
-    "batch": "west-dec",
-    "scheduled": "2026-12-27 15:00",
-    "price": 7950000
-  },
-  {
-    "id": "moon-hills-6",
-    "date": "2026-11-12",
-    "name": "Moon Hills 6",
-    "city": "6 أكتوبر",
-    "dp": 5,
-    "years": 10,
-    "kind": "فيلات وتاون هاوس",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/lgiOEIJ0wZY_U844meGIgnx2jIHUKu_DfiL4dh0XfzY=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/VW7CyPGR5gPvBpU_M7ujc2L5MR1lZffGrMFo5FJx5xU=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/WIQyqGe0oeXa9YNRH-VcPuJ_FMA5BRqnKualF9UTiKo=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/q-Xa4Fw6zKGD9TqG7K8awh2BFlqm6ZYoy3XYCIZsbhk=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/bsCWKkPygICs19RSKmtVct-7LNuyyzg3a7rg7cou42A=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/9uyznxd3Xp-48iYeb-cM5FfgVxMP-Kv8muwO3RbZJXo=/original.webp"
-    ],
-    "pick": 4,
-    "batch": "west-dec",
-    "scheduled": "2026-12-28 15:00",
-    "price": 10300000
-  },
-  {
-    "id": "kenan",
-    "date": "2026-11-23",
-    "name": "Kenan",
-    "city": "زايد الجديدة",
-    "dp": 5,
-    "years": 10,
-    "kind": "شقق وفيلات",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/PzvQNqRmb8LymwbPuvnsBuIqShktF0kjDMYjlcNuk4o=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/xkUZeGkZKGzgGMCSByAn-2pKT1hZZCGXRU2pZS1yOsY=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/5KKbHtnPVJsq20HM8YeqTxjvw-xdjCNGFk6Y4M2yoT0=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/rKQ0nEeRshnvaOyPExLb-BLIw7uDWzf9w0qzAngQUaY=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/Lzk_qWY1ysiaQlBW9fjF9-eG6tFkLuimDhNoaFtcGFU=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/3MHt5ho1nMmWl4dkooDEc_ZYzjKIYYDmxTYDXtoaZ2w=/original.webp"
-    ],
-    "pick": 0,
-    "batch": "west-dec",
-    "scheduled": "2026-12-29 15:00",
-    "price": 3580000
-  },
-  {
-    "id": "u-rexor",
-    "date": "2026-11-23",
-    "name": "U Rexor",
-    "city": "الشيخ زايد",
-    "dp": 0,
-    "years": 10,
-    "kind": "شقق ودوبلكس",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/FmH6pZpfT21Jt4mSZfI52QBMUEdWVL8701CqFadOUXY=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/BLCeoQpLHBY0dCgN2dad2ND_I2jMpFmZkHNX6tTeB8I=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/kdrD2pnuZ7dcEzeb6U_H4NSWz_wD3ySW04w3fjoUPAs=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/4UnouLyREqSB26JoTmGaV75iGnQ9nStLaLe80EqV-9o=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/u8ulmpJZQmNFvYOlUk5DOGkHfnoMuhAgw0rewHpxNd4=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/8Fqc86rmJ7Ew-PTIKJVpC4Ckz9wUm0wWWYOCtS8lbnk=/original.webp"
-    ],
-    "pick": 1,
-    "batch": "west-dec",
-    "scheduled": "2026-12-30 15:00",
-    "price": 4890000
-  },
-  {
-    "id": "safw-residence",
-    "date": "2026-11-30",
-    "name": "Safw Residence",
-    "city": "الشيخ زايد - الثورة الخضراء",
-    "dp": 0,
-    "years": 10,
-    "kind": "شقق",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/93f3c9f6-2894-4ed1-8089-412de2046de8/gallery/image/AMQMcVRL3FnPsRd0h5A_K6H7AamR48Fx5WbYUufaYBw=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/93f3c9f6-2894-4ed1-8089-412de2046de8/gallery/image/DC5Oipfik5gmckR8fAlbitDPp0t97SDs3uAQMWY8YaI=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/93f3c9f6-2894-4ed1-8089-412de2046de8/gallery/image/JlosbfB_zr0v2mZqJr9La9BD50LU1OeWoQ2hZ0nljEU=/original.webp"
-    ],
-    "pick": 0,
-    "batch": "west-dec",
-    "scheduled": "2026-12-31 15:00",
-    "price": 4500000
-  },
-  {
-    "id": "t-lake-west",
-    "date": "2026-12-01",
-    "name": "T.Lake West",
-    "city": "زايد الجديدة",
-    "dp": 10,
-    "years": 9,
-    "kind": "فيلات وتاون هاوس",
-    "images": [
-      "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/idXZMIIOe-qoOHD4alpk70pYpETdv5cTvduhDhO_sss=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/Zxy1BODAVvObvIkT3QeHCXuG_MBYU2vOQ4wRrM9Hqr8=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/dBHHbiCbCMuq81iwb2Y_BM4G8U4BuT8nyLXc0F7c2VA=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/hUQ4wgh1kFw55BdkwueGDSyqxAAzjler4iqWEAEDEOk=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/TbwuznLiK6PAlD-aGllaUz4kZONe2lmogrb5cTZFrug=/original.webp",
-      "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/ieKpQcR8rVO41-Jfs_4VSYsIet8o0WJwDQkdMGZqc8I=/original.webp"
-    ],
-    "pick": 2,
-    "batch": "west-dec",
-    "price": 16000000
-  }
+ {
+  "id": "vie-halo",
+  "date": "2026-11-05",
+  "name": "VIE HALO",
+  "city": "القاهرة الجديدة - زمرة إيست",
+  "dp": 10,
+  "years": 8,
+  "kind": "تجاري وإداري وطبي",
+  "images": [
+   "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20122043/high.webp",
+   "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123622/high.webp",
+   "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123639/high.webp",
+   "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123711/high.webp",
+   "https://prod-images.nawy.com/processed/inventory/compounds/2267/gallery/Screenshot%202026-10-19%20123835/high.webp"
+  ],
+  "skip": "no usable render found yet"
+ },
+ {
+  "id": "q-hills",
+  "date": "2026-11-08",
+  "name": "Q Hills",
+  "city": "زايد الجديدة",
+  "dp": 10,
+  "years": 10,
+  "kind": "سكني",
+  "site": "q-hills",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/ibW2TbPxjc_cLCf-DVeuaCQI8WyrpCfqxB_nYISNeq0=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/XPonI_U6nCHB-huniEXfN0gdDnpW8Bv6imkRfLTgEBc=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/lhvIDg4mjJ5ceM3bbxHmxplNGk2mHW2OUmkciUUgIn8=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/a420331b-a476-438d-b57e-b2c9ee11a33f/gallery/image/iFYOySjzvrEDDdFSAff5Dn9h_-pIgcC-UYSppZ-qTkA=/original.webp"
+  ],
+  "pick": 0,
+  "price": 4290000
+ },
+ {
+  "id": "gardens-modon",
+  "date": "2026-11-08",
+  "name": "Gardens",
+  "city": "العاصمة الإدارية - R8",
+  "dp": 5,
+  "years": 10,
+  "kind": "سكني",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/FBNJeaAgJs9ots124ugJz9SWLDvV6ha0eJqUanykl9c=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/eCQWAjU4mmuHCS5HfFdPtYUA_VUggficiHL9K9Ma6eE=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/UHVxv1ZDXSn1t1sS2tBPOZUAJatt60EEF5HpZdaQZNk=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/242b767f-162f-49cf-8881-4b13006e4900/gallery/image/oxBObtbnmW-pGeJWK1RTANbaPYROaI1FMzb6fNgQVTQ=/original.webp"
+  ],
+  "pick": 0,
+  "site": "gardens-modon-new-capital",
+  "price": 2010000
+ },
+ {
+  "id": "asl-new-cairo",
+  "date": "2026-11-18",
+  "name": "Asl",
+  "city": "التجمع السادس",
+  "dp": 10,
+  "years": 10,
+  "kind": "سكني",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/jnIZh1oz7iojVtN72j1q4s5PkYDv5emLtMLvtVh0KDY=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/vrvAI_GVG0OE6eeDwOwpEV2plvtNCpoWFJ4QqD2jvE4=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/mObeZVOjcmGz4aO806o4xwAoma6JrT8zMSHcnUacebQ=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ffd9e5a6-2855-4c09-807d-caa579beefb4/gallery/image/FCopADn-sz-3UX5RcYAswiB8C5EwP_biTH3zIqazBfg=/original.webp"
+  ],
+  "pick": 0,
+  "site": "asl-new-cairo",
+  "price": 2400000
+ },
+ {
+  "id": "gridline",
+  "date": "2026-11-18",
+  "name": "Gridline",
+  "city": "العاصمة الإدارية - الحي المالي",
+  "dp": 10,
+  "years": 10,
+  "kind": "إداري وتجاري",
+  "site": "gridline-new-capital",
+  "images": [
+   "https://eltaameer.com/wp-content/uploads/2026/11/a6b9af44-5aa2-40ad-ba00-223cf4ce9f6b.jpeg",
+   "https://eltaameer.com/wp-content/uploads/2026/11/6c64b513-9e1d-4c76-92e5-54527a3703fc.jpeg",
+   "https://eltaameer.com/wp-content/uploads/2026/11/2515d61e-a10a-41a6-9683-07af066d3a22.jpeg"
+  ],
+  "skip": "no usable render found yet"
+ },
+ {
+  "id": "vynt",
+  "date": "2026-11-23",
+  "name": "VYNT",
+  "city": "زايد الجديدة",
+  "dp": 5,
+  "years": 10,
+  "kind": "سكني",
+  "site": "vynt-new-zayed",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/ogOs6pDszv8yYcBLgDmV1S-7bAmSAZX56M2nBAdGgD0=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/_kbK_IICLrYd2l5JHJ0sirt--uU0Ww2k3LYAtQvlZpM=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/Bp8kASzaogLFZ9N_wHWJTH3XwQdmReuqikkqJJlsJxs=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/55ef6aef-cdf6-4b7d-971f-9ab23202ebcb/gallery/image/GfgyFf5nS8U29h6h2sD94-T4nlQpj--ewMSf7HLzA5I=/original.webp"
+  ],
+  "pick": 1,
+  "areaFrom": 120
+ },
+ {
+  "id": "waterway-west",
+  "date": "2026-11-28",
+  "name": "Waterway West",
+  "city": "الشيخ زايد",
+  "dp": 5,
+  "years": 9,
+  "kind": "سكني",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/ZahE_38eL9bsgD9SnL2oh25eXMn9cvQfU2uxwpFSIcU=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/epaqO3deXtfmpFJojZrGjH_pacUFmgAvWFY66RLDqcE=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/6GufXBOJ5t5TdVTuqi1P2B-JIj0rx8q7QKxvuAyoEpY=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ddd40370-1de1-4f19-a90b-d8bb3f27a257/gallery/image/JBON5WYxl9PcNDyvdNBh6ResfBK-3cDqkJEsfSgPOgE=/original.webp"
+  ],
+  "pick": 0,
+  "site": "waterway-west-sheikh-zayed",
+  "price": 10000000
+ },
+ {
+  "id": "windora",
+  "date": "2026-12-03",
+  "name": "Windora",
+  "city": "العين السخنة",
+  "dp": 5,
+  "years": 9,
+  "kind": "فندقي",
+  "site": "windora-ain-sokhna",
+  "logo": "https://lasirenagroup.com/storage/project_logo/zC0bw21DtxKBHhR0cSRXwz8aFp4IZtN8h7Y5qaDh.jpeg",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/630dd280-4a90-4857-9271-401b5a340e30/gallery/image/tNKDuNDSkfdCldCcFk_c10hcB6WwSSz822FV4xSiXDM=/original.webp",
+   "https://lasirenagroup.com/storage/projects/42/6aeaf765de30e_Windora%20Ain%20Sokhna.png"
+  ],
+  "skip": "no usable render found yet"
+ },
+ {
+  "id": "sol-square",
+  "date": "2026-12-08",
+  "name": "SOL Square",
+  "city": "التجمع الخامس - محور 79",
+  "dp": 10,
+  "years": 6,
+  "kind": "تجاري وطبي",
+  "images": [
+   "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0StyHl83gTxSbp49hYsN6tLrN7qbn8uv1WXe1_Vwib3HHi_izKrPXYZ-J7ssdBy0rdpUrhPLZdPyiY6DhyphenhyphenZyrJglPpKOpeURDwwxfKvsWH255SjLqpvVlhj5xWiRdj0GYYe61kpPqsGyP14n9TAbs6rgLoVLc6dMC4F9Duc_bFbe9rAfUmDiDn_3RA20/s1500/1000120422.jpg"
+  ],
+  "skip": "no usable render found yet"
+ },
+ {
+  "id": "taif",
+  "date": "2026-12-15",
+  "name": "TAIF",
+  "city": "الشيخ زايد",
+  "dp": 10,
+  "years": 10,
+  "kind": "سكني",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/5-N_fvKqSlhxpBMAgEigqHlR9TQjP5uVspt8yNj1_g0=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/sv3rUEf7NJpMK-_nlddKNi3wce0q7b9FBcP-PzVZ2JI=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/xuhm6IDw5tA3j7ySV3Ifioh-lzgPNBHtLNVe54lA8ME=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/2e969524-3e5d-4fc8-a493-3a8577cdae40/gallery/image/6VUZ-Dr27Hr1mryy9IboyaBEMmFvzWN8BRPfNiS94Es=/original.webp"
+  ],
+  "pick": 0,
+  "site": "taif-sheikh-zayed",
+  "price": 3900000
+ },
+ {
+  "id": "haus-residence",
+  "date": "2026-11-04",
+  "name": "Haus Residence",
+  "city": "الشيخ زايد",
+  "dp": 10,
+  "years": 10,
+  "kind": "فيلات وتاون هاوس",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/2ZMSorp_eBou4m4BSjSTOKbFvjfc5HXzz7jMkcPDRvY=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/F_EUXFe3RIBJTsYFAdfKb4-Wefl9HGOhfexW9i7PFDo=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/HoDK-6rmBL-k54n2UzneQz1O9Qf1P-ElLNct33_DUeQ=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/4Wygf6Uji8XYUBuP49d6J0F3KQLJGCXfY_QGcFgcpZc=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/uESMXyobhJBTLDzJftx-OiZxt7hFrSW5J973f4pLNns=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/ccef5ddb-321e-436c-89eb-03f05b55e893/gallery/image/azlmH2zoZCsqUqJsVuPtrsXBErfsmMZKDQ42PJrSJ1M=/original.webp"
+  ],
+  "pick": 0,
+  "batch": "west-dec",
+  "scheduled": "2026-12-25 15:00",
+  "price": 9200000
+ },
+ {
+  "id": "la-quilla",
+  "date": "2026-11-10",
+  "name": "La Quilla",
+  "city": "6 أكتوبر",
+  "dp": 5,
+  "years": 10,
+  "kind": "شقق",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/oLpw_y8k9NaeySi8nwvfUWNCLhKlHfWJFrPekUU9spk=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/oOfkVySdTF3jAXK2sRQ8-b3ynTSKVcu2J3v_8dTiNck=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/eEPPQbfapxLX5gvdzIyBvGBAQeaQvKYggjUt-MQBo54=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/AJ6thDZlCwGrn7CVnMqricytFgKG07vDf17Pc3TK1ZI=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/8f80JNBD_RHQIX5aF6PC0FKXxBja4UbSvixM2OCUtT0=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/d06fa8c0-8f41-4551-bb92-9f7d88754315/gallery/image/M7cTX6zVXxqu05BvJSjBgXVQQnFgZpDJHV9-P1J8gyo=/original.webp"
+  ],
+  "pick": 0,
+  "batch": "west-dec",
+  "scheduled": "2026-12-26 15:00",
+  "price": 2970000
+ },
+ {
+  "id": "girona-4",
+  "date": "2026-11-10",
+  "name": "Girona 4",
+  "city": "زايد الجديدة",
+  "dp": 10,
+  "years": 10,
+  "kind": "فيلات وتاون هاوس",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/b58e34b4-f3c5-4730-ad23-271c620e393f/gallery/image/z3YDmAu_dLklnzOLILRGuVcvQLaRvBKEWRmLmhtm8ZM=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/b58e34b4-f3c5-4730-ad23-271c620e393f/gallery/image/rc5CqfRtPLLLB9qYaaIrTI-8BmyH0TR75SkEPX2y3PA=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/b58e34b4-f3c5-4730-ad23-271c620e393f/gallery/image/JnqgXZuOfxngTF3S2B10y2eTmEyLktujrvHHziIpe5w=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/b58e34b4-f3c5-4730-ad23-271c620e393f/gallery/image/spA6lCs7P_JdHPZyDWK7FPvPjJYIr4r9qWe2gPMpsCg=/original.webp"
+  ],
+  "pick": 1,
+  "batch": "west-dec",
+  "scheduled": "2026-12-27 15:00",
+  "price": 7950000
+ },
+ {
+  "id": "moon-hills-6",
+  "date": "2026-11-12",
+  "name": "Moon Hills 6",
+  "city": "6 أكتوبر",
+  "dp": 5,
+  "years": 10,
+  "kind": "فيلات وتاون هاوس",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/lgiOEIJ0wZY_U844meGIgnx2jIHUKu_DfiL4dh0XfzY=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/VW7CyPGR5gPvBpU_M7ujc2L5MR1lZffGrMFo5FJx5xU=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/WIQyqGe0oeXa9YNRH-VcPuJ_FMA5BRqnKualF9UTiKo=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/q-Xa4Fw6zKGD9TqG7K8awh2BFlqm6ZYoy3XYCIZsbhk=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/bsCWKkPygICs19RSKmtVct-7LNuyyzg3a7rg7cou42A=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/92307413-80d6-4622-b94c-1fa8243567e8/gallery/image/9uyznxd3Xp-48iYeb-cM5FfgVxMP-Kv8muwO3RbZJXo=/original.webp"
+  ],
+  "pick": 4,
+  "batch": "west-dec",
+  "scheduled": "2026-12-28 15:00",
+  "price": 10300000
+ },
+ {
+  "id": "kenan",
+  "date": "2026-11-23",
+  "name": "Kenan",
+  "city": "زايد الجديدة",
+  "dp": 5,
+  "years": 10,
+  "kind": "شقق وفيلات",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/PzvQNqRmb8LymwbPuvnsBuIqShktF0kjDMYjlcNuk4o=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/xkUZeGkZKGzgGMCSByAn-2pKT1hZZCGXRU2pZS1yOsY=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/5KKbHtnPVJsq20HM8YeqTxjvw-xdjCNGFk6Y4M2yoT0=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/rKQ0nEeRshnvaOyPExLb-BLIw7uDWzf9w0qzAngQUaY=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/Lzk_qWY1ysiaQlBW9fjF9-eG6tFkLuimDhNoaFtcGFU=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/a5c6d419-0b1f-4f02-b56e-b73484b6bda9/gallery/image/3MHt5ho1nMmWl4dkooDEc_ZYzjKIYYDmxTYDXtoaZ2w=/original.webp"
+  ],
+  "pick": 0,
+  "batch": "west-dec",
+  "scheduled": "2026-12-29 15:00",
+  "price": 3580000
+ },
+ {
+  "id": "u-rexor",
+  "date": "2026-11-23",
+  "name": "U Rexor",
+  "city": "الشيخ زايد",
+  "dp": 0,
+  "years": 10,
+  "kind": "شقق ودوبلكس",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/FmH6pZpfT21Jt4mSZfI52QBMUEdWVL8701CqFadOUXY=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/BLCeoQpLHBY0dCgN2dad2ND_I2jMpFmZkHNX6tTeB8I=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/kdrD2pnuZ7dcEzeb6U_H4NSWz_wD3ySW04w3fjoUPAs=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/4UnouLyREqSB26JoTmGaV75iGnQ9nStLaLe80EqV-9o=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/u8ulmpJZQmNFvYOlUk5DOGkHfnoMuhAgw0rewHpxNd4=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/b7ba1453-3c43-4006-9806-189e1eca02b3/gallery/image/8Fqc86rmJ7Ew-PTIKJVpC4Ckz9wUm0wWWYOCtS8lbnk=/original.webp"
+  ],
+  "pick": 1,
+  "batch": "west-dec",
+  "scheduled": "2026-12-30 15:00",
+  "price": 4890000
+ },
+ {
+  "id": "safw-residence",
+  "date": "2026-11-30",
+  "name": "Safw Residence",
+  "city": "الشيخ زايد - الثورة الخضراء",
+  "dp": 0,
+  "years": 10,
+  "kind": "شقق",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/93f3c9f6-2894-4ed1-8089-412de2046de8/gallery/image/AMQMcVRL3FnPsRd0h5A_K6H7AamR48Fx5WbYUufaYBw=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/93f3c9f6-2894-4ed1-8089-412de2046de8/gallery/image/DC5Oipfik5gmckR8fAlbitDPp0t97SDs3uAQMWY8YaI=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/93f3c9f6-2894-4ed1-8089-412de2046de8/gallery/image/JlosbfB_zr0v2mZqJr9La9BD50LU1OeWoQ2hZ0nljEU=/original.webp"
+  ],
+  "pick": 0,
+  "batch": "west-dec",
+  "scheduled": "2026-12-31 15:00",
+  "price": 4500000
+ },
+ {
+  "id": "t-lake-west",
+  "date": "2026-12-01",
+  "name": "T.Lake West",
+  "city": "زايد الجديدة",
+  "dp": 10,
+  "years": 9,
+  "kind": "فيلات وتاون هاوس",
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/idXZMIIOe-qoOHD4alpk70pYpETdv5cTvduhDhO_sss=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/Zxy1BODAVvObvIkT3QeHCXuG_MBYU2vOQ4wRrM9Hqr8=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/dBHHbiCbCMuq81iwb2Y_BM4G8U4BuT8nyLXc0F7c2VA=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/hUQ4wgh1kFw55BdkwueGDSyqxAAzjler4iqWEAEDEOk=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/TbwuznLiK6PAlD-aGllaUz4kZONe2lmogrb5cTZFrug=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/9de3b498-4250-4f2a-8d12-0bdf8f4a41a0/gallery/image/ieKpQcR8rVO41-Jfs_4VSYsIet8o0WJwDQkdMGZqc8I=/original.webp"
+  ],
+  "pick": 2,
+  "batch": "west-dec",
+  "price": 16000000
+ },
+ {
+  "id": "jan-blue-walk-new-cairo",
+  "date": "2027-01-02",
+  "name": "Bluewalk",
+  "city": "القاهرة الجديدة",
+  "dp": 5,
+  "years": 9,
+  "images": [
+   "https://egyprop.com/wp-content/uploads/2026/01/high-2026-01-14T094420.616.webp",
+   "https://egyprop.com/wp-content/uploads/2026/01/high-2026-01-14T094426.095.webp",
+   "https://egyprop.com/wp-content/uploads/2026/01/high-2026-01-14T094423.464.webp",
+   "https://egyprop.com/wp-content/uploads/2026/01/high-2026-01-14T094417.519.webp",
+   "https://egyprop.com/wp-content/uploads/2026/01/high-2026-01-14T094414.539.webp"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "price": 4600000
+ },
+ {
+  "id": "jan-lugar-new-zayed",
+  "date": "2027-01-03",
+  "name": "Lugar",
+  "city": "زايد الجديدة",
+  "dp": 5,
+  "years": 10,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/master_plan/image/slnNfuG1U5z17bVAqxBaH90lDA2uJwARtOPj7GccVi0=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/1077ba38-42e7-4571-b334-dc5e50c4c5bf/gallery/image/G819alDg5FuHeh5lpOC6ygD15nZzBCICsT3egWKpm4o=/big.webp",
+   "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-scaled-1.webp",
+   "https://gatesdevelopments.com/wp-content/uploads/2024/06/Misonet-Front-scaled.jpg",
+   "https://gatesdevelopments.com/wp-content/uploads/2024/06/STAND-ALONE_01.jpg",
+   "https://gatesdevelopments.com/wp-content/uploads/2024/06/Lugar-Snips-I-018.jpg"
+  ],
+  "pick": 2,
+  "batch": "jan-story",
+  "price": 9500000
+ },
+ {
+  "id": "jan-cityzen-mostakbal-city",
+  "date": "2027-01-04",
+  "name": "Cityzen",
+  "city": "مستقبل سيتي",
+  "dp": 5,
+  "years": 9,
+  "images": [
+   "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2601/6970a1d51e3af021773491.jpg",
+   "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2601/6970a1d4e660d581069587.jpg",
+   "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2601/6970a1d482144049417814.jpg",
+   "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2601/6970a1d5ed2dd983264637.jpg",
+   "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2601/6970a1d5c572a727005134.jpg",
+   "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2601/6970a1d5926d8479568549.jpg",
+   "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2601/6970a1d549bf7976475950.jpg",
+   "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2601/6970a1d5656fd954117259.jpg"
+  ],
+  "pick": 2,
+  "batch": "jan-story",
+  "price": 6100000
+ },
+ {
+  "id": "jan-karmell-new-zayed",
+  "date": "2027-01-05",
+  "name": "Karmell",
+  "city": "زايد الجديدة",
+  "dp": 5,
+  "years": 10,
+  "images": [
+   "https://cms.sodic.com/uploads/Karmell_Masterplan_8a352b2f42.jpg",
+   "https://images.bayut.eg/thumbnails/55305179-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305183-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305184-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305185-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305180-800x600.jpeg"
+  ],
+  "pick": 3,
+  "batch": "jan-story",
+  "price": 11700000
+ },
+ {
+  "id": "jan-crown-medical-park",
+  "date": "2027-01-06",
+  "name": "Crown Medical Park",
+  "city": "الشيخ زايد",
+  "dp": 15,
+  "years": 4,
+  "images": [
+   "https://alremasdev.com/wp-content/uploads/2025/01/crowen-medical-park-5-1-1_compressed-01-e1736445255248.jpg",
+   "https://alremasdev.com/wp-content/uploads/2025/01/Sq-park-1-1024x1024.jpg",
+   "https://alremasdev.com/wp-content/uploads/2025/01/Sq-park-2-1024x1024.jpg",
+   "https://alremasdev.com/wp-content/uploads/2025/01/Sq-park-3-1024x1024.jpg"
+  ],
+  "pick": 2,
+  "batch": "jan-story",
+  "price": 5330000
+ },
+ {
+  "id": "jan-belle-vie-new-zayed",
+  "date": "2027-01-07",
+  "name": "Belle Vie",
+  "city": "زايد الجديدة",
+  "dp": null,
+  "years": 8,
+  "images": [
+   "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Communities-Belle-Vie-Mar-26-Cover.jpg",
+   "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Beach-Residences-Photo.jpg",
+   "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Plaza-Nodes-Photo.jpg",
+   "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Plaza-Photo.jpg",
+   "https://new-projects-media.propertyfinder.com/project/ccabf263-0819-4aae-977d-ca2fb4616fe9/gallery/image/A33XRJBqENcLZEMTP-R_G4WTwZdT0blQ8NUsCGwOmuI=/big.webp",
+   "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Lake-Photo-scaled.jpg",
+   "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-BV-Gate-Night-Photo.jpg",
+   "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Gate-Photo.jpg",
+   "https://www.emaarmisr.com/wp-content/uploads/2025/10/Emaar-Misr-Belle-Vie-Real-Photos-Mockup-Photo-scaled.jpg"
+  ],
+  "pick": 0,
+  "batch": "jan-story",
+  "price": 13800000
+ },
+ {
+  "id": "jan-el-patio-oro",
+  "date": "2027-01-08",
+  "name": "El Patio Oro",
+  "city": "القاهرة الجديدة",
+  "dp": 5,
+  "years": 8,
+  "images": [
+   "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e1140e8dd8715722548.jpg",
+   "https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2305/646e114005bad170382439.jpg",
+   "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113fbca94650992044.jpg",
+   "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113f10e86861585689.jpg",
+   "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113fe24ae951366594.jpg",
+   "https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2305/646e11408a17c664781508.jpg",
+   "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2305/646e114044ece454400761.jpg",
+   "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2305/646e113f9ab75681643165.jpg"
+  ],
+  "pick": 3,
+  "batch": "jan-story",
+  "price": 14500000
+ },
+ {
+  "id": "jan-village-de-la-capitale-new-capital",
+  "date": "2027-01-09",
+  "name": "Village de la Capitale",
+  "city": "العاصمة الإدارية",
+  "dp": 2,
+  "years": 12,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/4eac1a7c-8d31-4a62-b35c-55cca7f9ac56/master_plan/image/Dtq17wN8A3e9TnLpwRtyO-nRwhWAiQ4YsyqZbR4GxLs=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/4eac1a7c-8d31-4a62-b35c-55cca7f9ac56/gallery/image/-bvHmuOJiBiEN6jgLaV0i0HyT7kvnwywzrOMpUhsPnI=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/4eac1a7c-8d31-4a62-b35c-55cca7f9ac56/gallery/image/4WaeXSmJAiXPfQ0YcIfKtWfKLPS0yw-2ejYc1Db-Nqk=/medium.webp"
+  ],
+  "pick": 2,
+  "batch": "jan-story",
+  "price": 5500000
+ },
+ {
+  "id": "jan-vye-new-zayed",
+  "date": "2027-01-10",
+  "name": "VYE",
+  "city": "زايد الجديدة",
+  "dp": 10,
+  "years": 10,
+  "images": [
+   "https://cms.sodic.com/uploads/Vye_Masterplan_7168004844.jpg",
+   "https://cms.sodic.com/uploads/Nova_c04_1_1_1_cfea8b6aaf.jpg",
+   "https://new-projects-media.propertyfinder.com/project/09af4397-ab54-4961-933c-f45b02f0b392/gallery/image/pgkEu62ywcZ7zproe0RCnv1jbZ0jn9vivrLD_BBYPkI=/big.webp"
+  ],
+  "pick": 2,
+  "batch": "jan-story",
+  "hero": [
+   "كمبوند على",
+   "464",
+   "فدان"
+  ]
+ },
+ {
+  "id": "jan-scenes-mostakbal-city",
+  "date": "2027-01-11",
+  "name": "SCENES",
+  "city": "مستقبل سيتي",
+  "dp": 5,
+  "years": 10,
+  "images": [
+   "https://assets.live.beyond-creation.net/tatweer-misr/media/library/masterplan%20%281%291712202513061028092026125223.webp?w=1680&q=75&ext=webp",
+   "https://assets.live.beyond-creation.net/tatweer-misr/media/library/zone-banner-d17122025130905.webp",
+   "https://assets.live.beyond-creation.net/tatweer-misr/media/library/townhouse%20%281%2927092026080205.webp?w=1680&q=75&ext=webp",
+   "https://assets.live.beyond-creation.net/tatweer-misr/media/library/TVILLA27092026080640.webp?w=1680&q=75&ext=webp",
+   "https://assets.live.beyond-creation.net/tatweer-misr/media/library/standalone%20%282%2927092026081015.webp?w=1680&q=75&ext=webp"
+  ],
+  "pick": 2,
+  "batch": "jan-story",
+  "price": 12900000
+ },
+ {
+  "id": "jan-vaha-new-zayed",
+  "date": "2027-01-12",
+  "name": "VAHA",
+  "city": "زايد الجديدة",
+  "dp": 5,
+  "years": 7,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/90f37388-2bf9-4e8e-8d80-b0ee9d04297a/master_plan/image/kfOW2ROAiCwggTWclCNOoQayntivcH-YBC2XDlX8eY0=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/90f37388-2bf9-4e8e-8d80-b0ee9d04297a/gallery/image/fn7mGs-4pbcE1t2lBYJ-aoAz2j5Pt2I_A5t6TkYunDk=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/90f37388-2bf9-4e8e-8d80-b0ee9d04297a/gallery/image/vRvAkBmLud3UsaQi_2c59eDwdPM_jMrJTWslKlBbDfE=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/90f37388-2bf9-4e8e-8d80-b0ee9d04297a/gallery/image/GiVhMe7t0B8TTGq50N_yiN6o5hULnrd-bsWm28nf8pg=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/90f37388-2bf9-4e8e-8d80-b0ee9d04297a/gallery/image/jt-iA1QHchXCvL1G-plWV2gtZWEWH0W30qPpnYhDngA=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/90f37388-2bf9-4e8e-8d80-b0ee9d04297a/gallery/image/NU153hXeStkayiT0w_YE9kERv7jPYB3euHU0JxMjHnQ=/big.webp"
+  ],
+  "pick": 3,
+  "batch": "jan-story",
+  "hero": [
+   "مساحات تبدأ من",
+   "230",
+   "متر مربع"
+  ]
+ },
+ {
+  "id": "jan-barah-residence-hadayek-october",
+  "date": "2027-01-13",
+  "name": "Barah Residence",
+  "city": "حدائق أكتوبر",
+  "dp": 0,
+  "years": 10,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/b59f2b6c-c73d-416f-bf24-0c8986374d72/master_plan/image/RetPjNVe-djfOKYAyiFGqplr-G2mJjYdz6XvOwmR7co=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/b59f2b6c-c73d-416f-bf24-0c8986374d72/gallery/image/Ux7SFs3Kmpdu5kmbZhfqT7cWKbdcf95w0tYVNXWjrHc=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/b59f2b6c-c73d-416f-bf24-0c8986374d72/gallery/image/3V5FXWBo2QwMrAaX9rLlxo9JNRnf91PbQeM7AKEBIq8=/medium.webp"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "hero": [
+   "مساحات تبدأ من",
+   "35",
+   "متر مربع"
+  ]
+ },
+ {
+  "id": "jan-jadinah-new-heliopolis",
+  "date": "2027-01-14",
+  "name": "JADINAH",
+  "city": "هليوبوليس الجديدة",
+  "dp": 5,
+  "years": 10,
+  "images": [
+   "https://assets.cairo360.com/app/uploads/2025/12/14/New-Heliopolis-City_MIXED_USE_BL_AG_C01-1024x576.jpg",
+   "https://assets.cairo360.com/app/uploads/2025/12/14/3494_New-Heliopolis-city_Residential-BL_AG_C03.jpg",
+   "https://assets.cairo360.com/app/uploads/2025/12/14/3494_New-Heliopolis-city_Residential-BL_AG_C05.jpg"
+  ],
+  "pick": 2,
+  "batch": "jan-story",
+  "price": 5500000
+ },
+ {
+  "id": "jan-ranches-new-zayed",
+  "date": "2027-01-15",
+  "name": "Ranches",
+  "city": "زايد الجديدة",
+  "dp": 5,
+  "years": 9,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/86ecdaa5-0e2e-49b9-ac17-6fd4e91c942f/master_plan/image/aYDWvLMG8INsxsodn6bcsJKvlL1L_jGGRh3yLSfjgQ0=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/86ecdaa5-0e2e-49b9-ac17-6fd4e91c942f/gallery/image/yAwobryhpZOlfJaazuu8XMz7oYi-mDFpS10NCz1zMpE=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/86ecdaa5-0e2e-49b9-ac17-6fd4e91c942f/gallery/image/0CiW0bVTIS4-jjN-4Zc8P2qTR3fmdJ7PUXFs0HUNr44=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/86ecdaa5-0e2e-49b9-ac17-6fd4e91c942f/gallery/image/3Fj0kAp9u6XVNv-N-T9Hc7r6duScedfpCj9XrfoPP_A=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/86ecdaa5-0e2e-49b9-ac17-6fd4e91c942f/gallery/image/WkvotHFitF8tCWgXmleLTI9NfzQh9ss83INMhmI4L5o=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/86ecdaa5-0e2e-49b9-ac17-6fd4e91c942f/gallery/image/xBD5nGCUSFBG8Fxy9RzjAH9kfZnjnLizITnGR7BPqnM=/big.webp"
+  ],
+  "pick": 3,
+  "batch": "jan-story",
+  "price": 24000000
+ },
+ {
+  "id": "jan-aurevia-new-cairo",
+  "date": "2027-01-16",
+  "name": "Aurevia",
+  "city": "القاهرة الجديدة",
+  "dp": 5,
+  "years": 7,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/e1bbcc6e-2bd6-4dfb-9110-e45df3bf5ed1/master_plan/image/dTmKuyupXW13n4nlxkUaE9VOcQdYMxi8ST561oYb7-o=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/e1bbcc6e-2bd6-4dfb-9110-e45df3bf5ed1/gallery/image/SMPJS4H8U11VHS8xzuy_RPerzIT5K-lNxVkoVlgc6A4=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/e1bbcc6e-2bd6-4dfb-9110-e45df3bf5ed1/gallery/image/3slnFF2kXONCZKFkDj-Ch9MqnXCx0ywE9Rye-JLGsjI=/medium.webp"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "price": 4700000
+ },
+ {
+  "id": "jan-hills-of-one-new-zayed",
+  "date": "2027-01-17",
+  "name": "Hills of One",
+  "city": "زايد الجديدة",
+  "dp": 5,
+  "years": 10,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/25617a51-22b9-49c2-a3be-0bfb3c362242/master_plan/image/Nt6hEecfp2kc3ynyJIg7BScOtf6esLDL-yOlKUbw9Wo=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/25617a51-22b9-49c2-a3be-0bfb3c362242/gallery/image/_S-6gfdL3-BPorhYvKQ83M8hihHSA8pF60OKq13SP3U=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/25617a51-22b9-49c2-a3be-0bfb3c362242/gallery/image/IMVgbPgAeOYFEiHNw-rUCSdv9NsngiNk9smmrG4KmRs=/medium.webp",
+   "https://new-projects-media.propertyfinder.com/project/6bb74a29-44ae-41e1-a4cd-e003ea9f19ba/master_plan/image/XnBRU6l2MEffZSPgAVNMB0SDv5qD3jTBT-vvMQNnNZ0=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/6bb74a29-44ae-41e1-a4cd-e003ea9f19ba/gallery/image/Tn-SJs3j64hAoIoCr9b7Vc9RfvmOGqI7wcSp8vyT3lg=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/6bb74a29-44ae-41e1-a4cd-e003ea9f19ba/gallery/image/YoeiDhE7fnHIWlVqbfgi4h0m4jFjenFl9XZYqFPqnrs=/medium.webp"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "price": 11000000
+ },
+ {
+  "id": "jan-o-west-6-october",
+  "date": "2027-01-18",
+  "name": "O West",
+  "city": "6 أكتوبر",
+  "dp": 5,
+  "years": 9,
+  "images": [
+   "https://images.bayut.eg/thumbnails/55305137-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305129-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305128-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305122-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305123-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305130-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305131-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305118-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305120-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305121-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305124-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305125-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305127-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305126-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55305119-800x600.jpeg"
+  ],
+  "pick": 3,
+  "batch": "jan-story",
+  "price": 20000000
+ },
+ {
+  "id": "jan-solana-new-zayed",
+  "date": "2027-01-19",
+  "name": "Solana",
+  "city": "زايد الجديدة",
+  "dp": 2.5,
+  "years": 10,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/101c2f10-3bee-4921-a90f-f85b7276c733/master_plan/image/ysNXf96p-8iV6G73qNLDAVxt4ICBOJn7YFBAjI9cOik=/original.webp",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/solana-by-ora-web-2.jpg",
+   "https://new-projects-media.propertyfinder.com/project/101c2f10-3bee-4921-a90f-f85b7276c733/gallery/image/N76xZK42z5rsI-i4hlGLEMrYA_Uqyc3E4F1sALJElMM=/big.webp",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/480_0201_villa1a_pool_fb_02_5k.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/480_0501_villa1b_pool_fb_02_5k.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/480_1302_twin_villa_pool_fb_02_5k.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/CAM08-TOWN-STREET-VIEW.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/CAM07-TOWN-GARDEN-VIEW.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/CAM09-TWIN-CLOSE-VIEW.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/CAM16-VILLA02-GARDEN-VIEW.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/CAM03--TYPE-B-GARDEN-VIEW.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/480_1201_twin_villa_tree_fb_02_5K.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/V01_NZ_TWIN-VILLA_LIVING-KITCHEN.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/V04_NZ_TOWN-HOUSE_LIVING-ROOM.jpg",
+   "https://d3lfybzdo3x59a.cloudfront.net/website-assets/V14_NZ_TWIN-HOUSE_DINNING-ROOM.jpg"
+  ],
+  "pick": 4,
+  "batch": "jan-story",
+  "price": 17600000
+ },
+ {
+  "id": "jan-il-bosco-city",
+  "date": "2027-01-20",
+  "name": "IL BOSCO City",
+  "city": "مستقبل سيتي",
+  "dp": 5,
+  "years": 10,
+  "images": [
+   "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe408b964e945007177.jpg",
+   "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe406adef2270966612.jpg",
+   "https://img-2.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe4086d705763982184.jpg",
+   "https://img-4.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe407812d8907102669.jpg",
+   "https://img-0.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe40893eb9761812198.jpeg",
+   "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe407af175292935275.jpg",
+   "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe407e0964705490256.jpg",
+   "https://img-3.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe4081b22a586140580.jpg",
+   "https://img-1.aqarmap.com.eg/new-aqarmap-media/large/2307/64afe40845ddd020873562.jpg"
+  ],
+  "pick": 4,
+  "batch": "jan-story",
+  "price": 9600000
+ },
+ {
+  "id": "jan-the-estates",
+  "date": "2027-01-21",
+  "name": "The Estates",
+  "city": "زايد الجديدة",
+  "dp": 10,
+  "years": 10,
+  "images": [
+   "https://cms.sodic.com/uploads/FV_Scene4_Duskt_m1_5a7ef80f9f.jpg",
+   "https://cms.sodic.com/uploads/Type_TV_back_amends1_m1_546f4251f9.jpg",
+   "https://cms.sodic.com/uploads/Cluster_2_panorama_amends5_M02_0b50e850ce.jpg",
+   "https://cms.sodic.com/uploads/05_FV_Scene5_Night_amends_1_1_b24422534c.jpg",
+   "https://cms.sodic.com/uploads/The_Eastates_Masterplan_4e31372738.jpg"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "price": 9880000
+ },
+ {
+  "id": "jan-moray-new-cairo",
+  "date": "2027-01-22",
+  "name": "Moray",
+  "city": "القاهرة الجديدة",
+  "dp": 15,
+  "years": 8,
+  "images": [
+   "https://mainmarks.com/wp-content/uploads/2026/11/00_250911-Moray-master-plan-and-roof.png",
+   "https://mainmarks.com/wp-content/uploads/2025/11/m3-1.webp",
+   "https://mainmarks.com/wp-content/uploads/2026/10/r.jpg",
+   "https://mainmarks.com/wp-content/uploads/2026/10/m1.jpg",
+   "https://mainmarks.com/wp-content/uploads/2025/11/m4-1.webp",
+   "https://mainmarks.com/wp-content/uploads/2025/11/M1.webp",
+   "https://mainmarks.com/wp-content/uploads/2025/11/M5.webp",
+   "https://mainmarks.com/wp-content/uploads/2025/11/M3.webp",
+   "https://mainmarks.com/wp-content/uploads/2025/11/M4.webp",
+   "https://mainmarks.com/wp-content/uploads/2025/11/M2.webp",
+   "https://mainmarks.com/wp-content/uploads/2025/11/m5-1.webp"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "price": 5300000
+ },
+ {
+  "id": "jan-vert-new-zayed",
+  "date": "2027-01-23",
+  "name": "Vert",
+  "city": "زايد الجديدة",
+  "dp": 10,
+  "years": 10,
+  "images": [
+   "https://palmierdevelopments.com/storage/projects/F9dJGzLZun3mjZ3bM0oYSjrAtFIhw547dfUYJj0s.jpg",
+   "https://new-projects-media.propertyfinder.com/project/fca7093a-ac36-4f62-9e8c-6f9244fa775c/gallery/image/BUAEbMnM8KOoX752Tln5nqqHzM7y_OcqpenmQV-mEA8=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/fca7093a-ac36-4f62-9e8c-6f9244fa775c/gallery/image/5UuHiFxW0mLzzCInphmJJEAuoNyYw3ybd56_SPRF7Go=/big.webp"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "price": 11800000
+ },
+ {
+  "id": "jan-px-palm-hills-6-october",
+  "date": "2027-01-24",
+  "name": "PX",
+  "city": "6 أكتوبر",
+  "dp": 5,
+  "years": 10,
+  "images": [
+   "https://images.bayut.eg/thumbnails/55309178-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309177-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309166-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309169-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309176-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309172-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309174-800x600.jpeg"
+  ],
+  "pick": 4,
+  "batch": "jan-story",
+  "price": 15900000
+ },
+ {
+  "id": "jan-kin-new-cairo",
+  "date": "2027-01-25",
+  "name": "KIN",
+  "city": "القاهرة الجديدة",
+  "dp": 5,
+  "years": 10,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/42d094e6-bfa5-4d3b-a6bd-dc0a1725291e/master_plan/image/tqk4Fm8OEG-JweUhV9bbSgWYyvPdMVjCiGVBXgEhM1Y=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/42d094e6-bfa5-4d3b-a6bd-dc0a1725291e/gallery/image/m5Tv0geU5WsPO1CdW1beOBHitHZ-h9l0LILGq8vryho=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/42d094e6-bfa5-4d3b-a6bd-dc0a1725291e/gallery/image/WFy_iZSZ0crT53ZaKwHHo7NGvZtsVM4wiIeHzytc5IM=/big.webp"
+  ],
+  "pick": 2,
+  "batch": "jan-story",
+  "price": 6980000
+ },
+ {
+  "id": "jan-rock-green",
+  "date": "2027-01-26",
+  "name": "Rock Green",
+  "city": "هليوبوليس الجديدة",
+  "dp": 15,
+  "years": 8,
+  "images": [
+   "https://rock-developments.com/wp-content/uploads/2025/06/Hero-Section-Top-Banner.jpg",
+   "https://rock-developments.com/wp-content/uploads/2025/06/Gallery-Slider-Images1.jpg",
+   "https://rock-developments.com/wp-content/uploads/2025/06/Gallery-Slider-Images2.jpg",
+   "https://rock-developments.com/wp-content/uploads/2025/06/Gallery-Slider-Images3.jpg",
+   "https://rock-developments.com/wp-content/uploads/2025/06/Gallery-Slider-Images4.jpg",
+   "https://rock-developments.com/wp-content/uploads/2025/06/Rock-Green-master-plane.webp"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "price": 3700000
+ },
+ {
+  "id": "jan-key-of-greens",
+  "date": "2027-01-27",
+  "name": "Key of Greens",
+  "city": "زايد الجديدة",
+  "dp": 5,
+  "years": 5,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/bbd55b87-550b-436d-8e2b-29185e23283b/master_plan/image/PNb0Mi_Q46TtHPGXiwtmjc_SLmLS5BDJvQ3ak8SYq6E=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/bbd55b87-550b-436d-8e2b-29185e23283b/gallery/image/8KnWg7QG3U94SOKcHVxNCGy4xXN_6HcKvGtNEiE3SRE=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/bbd55b87-550b-436d-8e2b-29185e23283b/gallery/image/mZIwj4iGZeD477jXPMrBoQ3-zr3mZlKFYih6HyIzb4A=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/bbd55b87-550b-436d-8e2b-29185e23283b/gallery/image/3aIC7Z4qMPeEA9CRzN88NKUNc5dX5CAo1-2wfSaKvcM=/big.webp"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "price": 10700000
+ },
+ {
+  "id": "jan-kite-residence-6-october",
+  "date": "2027-01-28",
+  "name": "Kite Residence",
+  "city": "6 أكتوبر",
+  "dp": 1,
+  "years": 8,
+  "images": [
+   "https://images.bayut.eg/thumbnails/55309737-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309718-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309714-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309708-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309723-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309729-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309730-800x600.jpeg",
+   "https://images.bayut.eg/thumbnails/55309733-800x600.jpeg",
+   "https://new-projects-media.propertyfinder.com/project/9a5aa5ee-6065-4c6e-aa82-1a0afbcee9f3/gallery/image/-FNOFFnjfnVVdGrT5JxTH-3nfS3kF1Zi0v-M3YtOmOc=/big.webp"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "price": 3840000
+ },
+ {
+  "id": "jan-naia-west-new-zayed",
+  "date": "2027-01-29",
+  "name": "Naia West",
+  "city": "زايد الجديدة",
+  "dp": 10,
+  "years": 10,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/58dc6fd4-919f-4b92-b3c7-a5ef48eac58c/master_plan/image/nrr9zaSs5G0pkzlziAtJ_pVlFpiIwjNdaJgiWdqFHQ0=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/58dc6fd4-919f-4b92-b3c7-a5ef48eac58c/gallery/image/IMYEKINHDSjQYtlAw8yHAqg8rc-UyFF1h8RjksB6aDg=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/58dc6fd4-919f-4b92-b3c7-a5ef48eac58c/gallery/image/uGZXEMmYdPwq4uXrm2ORCEFcbf3lTm8S9rQ65Z0aXhs=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/58dc6fd4-919f-4b92-b3c7-a5ef48eac58c/gallery/image/laWMifOn8r8I8ZeNp3QfOk_P5x2hRCrovknjj8mtbqw=/big.webp"
+  ],
+  "pick": 3,
+  "batch": "jan-story",
+  "price": 10130000
+ },
+ {
+  "id": "jan-ozel-sheikh-zayed",
+  "date": "2027-01-30",
+  "name": "Özel",
+  "city": "الشيخ زايد",
+  "dp": null,
+  "years": 8,
+  "images": [
+   "https://static.wixstatic.com/media/253de8_28f96df5095f49ebacec10f1c8c35e45~mv2.png",
+   "https://static.wixstatic.com/media/253de8_04edffdf653140b3915a9a835f20f791~mv2.png",
+   "https://static.wixstatic.com/media/253de8_53ea143df77e4c029f561da282db8334~mv2.png",
+   "https://static.wixstatic.com/media/253de8_031adf1278674373803adfcfce632dd1~mv2.jpg",
+   "https://static.wixstatic.com/media/253de8_c6709ca504d9490ba54ed9e847612169~mv2.png",
+   "https://static.wixstatic.com/media/253de8_96c7f4d99a69417e8a1055da70dbf351~mv2.png",
+   "https://static.wixstatic.com/media/253de8_e7de0a04381144a7be3935be8c288890~mv2.png",
+   "https://static.wixstatic.com/media/253de8_b7941031a596453680fb044893113560~mv2.png",
+   "https://static.wixstatic.com/media/253de8_9644832818f847969c7335d4665d34dc~mv2.png",
+   "https://static.wixstatic.com/media/253de8_9d0c2509f24c44cab906994ccf279bdb~mv2.png"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "hero": [
+   "مساحات تبدأ من",
+   "132",
+   "متر مربع"
+  ]
+ },
+ {
+  "id": "jan-dahya-new-zayed",
+  "date": "2027-01-31",
+  "name": "Dahya",
+  "city": "زايد الجديدة",
+  "dp": 15,
+  "years": 15,
+  "images": [
+   "https://new-projects-media.propertyfinder.com/project/0ab4ff03-05e7-407b-89f8-566609febde6/master_plan/image/AQljtqTvP6hBvmrQLrDStzXACvJaxgkKPAtI5qTu42U=/original.webp",
+   "https://new-projects-media.propertyfinder.com/project/0ab4ff03-05e7-407b-89f8-566609febde6/gallery/image/aS0tCWlsy3HXaIPJ19a5AV6-5CUmlG7I0SOGCgojQFc=/big.webp",
+   "https://new-projects-media.propertyfinder.com/project/0ab4ff03-05e7-407b-89f8-566609febde6/gallery/image/88PnMJ0oloWeNoikcNLReVMdZS5jeWZpEk8FepP7kVw=/big.webp"
+  ],
+  "pick": 1,
+  "batch": "jan-story",
+  "price": 2500000
+ }
 ]
