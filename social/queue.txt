@@ -1,6 +1,1 @@
 story jan-crown-medical-park
-story jan-barah-residence-hadayek-october
-story jan-kite-residence-6-october
-story jan-key-of-greens
-story jan-village-de-la-capitale-new-capital
-story jan-il-bosco-city
